@@ -1,0 +1,34 @@
+---
+id: corpo-fascite-plantar
+temas: [fascite plantar, dor calcanhar, dor pé, esporão calcâneo, dor plantar, palmilhas fascite, ondas de choque fascite, alongamento fascite plantar]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-11-28
+tipo: corpo e movimento — informação geral, nunca diagnóstico nem reabilitação individual
+---
+
+# Fascite plantar — dor no calcanhar que melhora com força, palmilhas e ondas de choque; só as ondas de choque mantêm o efeito a longo prazo
+
+**Pergunta-tipo:** "Dor no calcanhar de manhã é fascite plantar?" / "Alongar resolve a fascite plantar?" / "Palmilhas ajudam?" / "Ondas de choque funcionam?" / "Quanto tempo demora a passar?"
+
+**Resposta baseada em evidência:**
+
+- ✅ **O que é:** a fascite plantar é a causa mais comum de dor no calcanhar — dor na planta do pé, junto ao calcanhar, pior nos primeiros passos da manhã e após estar sentado, que melhora com o movimento e volta com a carga prolongada. Afecta tanto pessoas activas como sedentárias, e é frequente em corredores e em quem está muito tempo em pé. A maioria dos casos resolve-se em meses com tratamento conservador, mas pode demorar 6 a 12 meses.
+- ✅ **Alongar alivia a dor a curto prazo — efeito pequeno:** uma meta-análise alargada (*Clin Rehabil*, 2023; 236 estudos, 15.401 doentes) encontrou que o alongamento reduziu a dor a curto prazo com uma diferença média de −1,14 pontos numa escala de 0 a 10 (IC 95% −2,02 a −0,26) — **efeito pequeno**, mas real e com provas. É a intervenção mais simples e mais estudada.
+- ✅ **Treino de força com carga alta acelera a melhoria — efeito grande aos 3 meses:** no ensaio aleatorizado de Rathleff et al. (*Scand J Med Sci Sports*, 2015; 48 doentes com fascite confirmada por ecografia), o grupo de elevações de calcanhar unilaterais com carga progressiva (toalha enrolada sob os dedos, em dias alternados, com mochila com peso quando 12 repetições ficavam fáceis) teve um índice de função do pé 29 pontos melhor (IC 95% 6–52; p = 0,016) do que o grupo de alongamento aos 3 meses. Aos 6 e 12 meses já não havia diferença entre os grupos — a força acelera a recuperação, não muda o resultado final. Ambos os grupos usavam palmilhas.
+- ✅ **Palmilhas personalizadas aliviam a dor a curto prazo — efeito moderado:** uma meta-análise (*Braz J Phys Ther*, 2024; 28 estudos na análise quantitativa) encontrou, com certeza moderada, que as ortóteses personalizadas reduziram a dor a curto prazo em 12,0 pontos numa escala de 0 a 100 (IC 95% −17,1 a −7,0) em comparação com o controlo — **efeito moderado** — mas não reduziram a dor a longo prazo (diferença −5,9; IC 95% −21,2 a 9,5, não significativa). O taping (ligadura funcional) também aliviou a dor a curto prazo (diferença −21,3; certeza baixa).
+- ✅ **Ondas de choque — o único tratamento eficaz a médio e longo prazo:** na meta-análise de 2023 (236 estudos, 15.401 doentes), a médio e longo prazo só as ondas de choque extracorporais mantiveram eficácia contra o controlo (diferença média −0,97 a médio prazo e −2,49 a longo prazo, numa escala de 0 a 10). Uma meta-análise de 2025 (*Foot Ankle Surg*; 15 estudos, 1.123 doentes) confirmou que as ondas de choque são significativamente melhores do que o placebo na dor. O plasma rico em plaquetas superou as ondas de choque na dor e na função, mas é um procedimento tecnicamente mais exigente.
+- 🟡 **Agulhamento a seco, laser e terapia manual — bons a curto prazo quando somados ao exercício em casa:** uma meta-análise em rede de 2026 (24 ensaios, 1.240 participantes) encontrou que o agulhamento a seco, o laser de baixa intensidade e a terapia manual, somados a um programa de exercícios em casa, deram melhorias clinicamente significativas da dor a curto prazo em comparação com o exercício em casa sozinho; o agulhamento manteve o benefício a médio prazo. A certeza da evidência foi moderada. [SÍNTESE SECUNDÁRIA — verificar na fonte primária]
+- ❌ **Corticosteróides — alívio rápido, sem durabilidade:** as injecções de corticosteróides dão o maior ganho de função a curto prazo, mas o efeito não se mantém — e há risco de ruptura da fáscia e de atrofia da gordura do calcanhar com injecções repetidas. São uma opção de segunda linha, não de primeira. [SÍNTESE SECUNDÁRIA — verificar na fonte primária]
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Fisioterapeutas relatam que o erro mais comum é tratar a fascite plantar como uma inflamação aguda — gelo e repouso total — quando é uma sobrecarga crónica do tecido que precisa de carga progressiva. A prática consagrada é combinar palmilhas ou calçado com apoio, elevações de calcanhar com carga alta em dias alternados e gestão da carga (evitar picos súbitos de caminhada ou corrida). Relatam também que a dor matinal é o melhor marcador: quando os primeiros passos deixam de doer, o tratamento está a funcionar. Isto é prática profissional, não resultado de ensaio.
+
+**Limites desta ficha:** muitos tratamentos têm certeza baixa ou muito baixa; a maioria dos ensaios é pequena e a curto prazo; não há consenso sobre a dose óptima de ondas de choque nem sobre a duração ideal do treino de força. A ficha não diagnostica: dor no calcanhar pode ser esporão, bursite, fractura de stress ou compressão nervosa — exige avaliação clínica. Ver também `corpo-dor-cronica-exercicio` e `corpo-tendao-tecidos`.
+
+**Fontes:**
+- Guimarães JS, Arcanjo FL et al. Effects of therapeutic interventions on pain due to plantar fasciitis: a systematic review and meta-analysis. *Clin Rehabil* 2023 (236 estudos, 15.401 doentes; alongamento MD −1,14 a curto prazo; ondas de choque MD −0,97/−2,49 a médio/longo prazo).
+- Rathleff MS, Mølgaard CM, Fredberg U, Kaalund S, Andersen KB, Jensen TT, Aaskov S, Olesen JL. High-load strength training improves outcome in patients with plantar fasciitis: a randomized controlled trial with 12-month follow-up. *Scand J Med Sci Sports* 2015;25(3):e292–e300 (48 doentes; FFI 29 pontos melhor aos 3 meses; sem diferença aos 6 e 12 meses).
+- Efficacy of pharmacological and non-pharmacological therapies on pain and disability in plantar fasciitis: a systematic review and meta-analysis. *Braz J Phys Ther* 2024 (28 estudos; ortóteses personalizadas MD −12,0 a curto prazo, certeza moderada; sem efeito a longo prazo; taping MD −21,3, certeza baixa).
+- Extracorporeal shock wave therapy shows comparative results with other modalities for the management of plantar fasciitis: a systematic review and meta-analysis. *Foot Ankle Surg* 2025;31(4):283–290 (15 estudos, 1.123 doentes; ondas de choque melhores que placebo; PRP superior nas dores e função).
+- Efficacy of physical therapy interventions delivered with home exercise programs for pain and function in plantar fasciitis: a systematic review and network meta-analysis. *JAMA Network Open* 2026 (24 ensaios, 1.240 participantes; agulhamento, laser e terapia manual com exercício em casa). [SÍNTESE SECUNDÁRIA — verificar na fonte primária]

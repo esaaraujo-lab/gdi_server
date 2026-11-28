@@ -43,11 +43,20 @@
 > imunidade, incontinência masculina pós-próstata, nutrição e sarcopenia — proteína
 > por refeição, quedas e medicação; actualização: TRIUMPH-4 publicado no NEJM
 > 8 Nov 2026; CagriSema reconfirmado ainda sem decisão a 27 Nov 2026).
+> ✴ = ficha nova da ronda diária de 2026-11-28 15:01 (rotação: força em idosos com
+> cancro, treino em DPOC, força em insuficiência cardíaca, banda iliotibial, fascite
+> plantar, instabilidade crónica do tornozelo, dieta FODMAP, hidratos peri-treino em
+> idosos, HMB em sarcopenia, vitamina D em institucionalizados, colagénio em desportos
+> de impacto, quedas e visão/audição, mediterrânica e fragilidade, sono e quedas
+> nocturnas, EVOKE/Alzheimer; actualizações: CagriSema/FDA — ainda sem decisão a
+> 28 Nov 2026; orforglipron — Comissão Europeia pendente, aprovado no Canadá e na
+> Austrália; TRIUMPH-3 sem artigo; TRANSCEND-T2D-2 resultados de topo; amicretina
+> fase 2 no Lancet).
 > Relatório de cobertura: `COBERTURA.md`.
 
-versao: 10
-actualizado: 2026-11-27
-fichas: 174
+versao: 11
+actualizado: 2026-11-28
+fichas: 189
 
 ## Fichas
 
@@ -227,6 +236,21 @@ fichas: 174
 | vovo-incontinencia-masculina.md ✳ | idosos | vovo | incontinência masculina, incontinencia homem, perder urina homem, próstata incontinência, prostatectomia incontinência, pós-prostatectomia, pavimento pélvico homem, kegel homem, fuga urina homem, penso homem próstata |
 | vovo-nutricao-sarcopenia.md ✳ | idosos | vovo | nutrição sarcopenia, proteína sarcopenia, proteína por refeição, leucina idoso, proteína idoso refeição, vitamina d sarcopenia, ómega-3 sarcopenia, creatina sarcopenia, comer músculo idoso, distribuição proteína |
 | vovo-quedas-medicacao.md ✳ | idosos | vovo | quedas medicação, remédio queda idoso, medicamentos queda, benzodiazepina queda, antidepressivo queda, anti-hipertensor queda, polifarmácia queda, desprescrição queda, beers, stopp, comprimido cair |
+| corpo-banda-iliotibial.md ✴ | corpo/movimento | bibi, vovo | banda iliotibial, síndrome banda iliotibial, dor lateral joelho, dor joelho corredor, ITBS, joelho ciclista, tensor fascia lata |
+| corpo-fascite-plantar.md ✴ | corpo/movimento | bibi, vovo | fascite plantar, dor calcanhar, dor pé, esporão calcâneo, dor plantar, palmilhas fascite, ondas de choque fascite, alongamento fascite plantar |
+| corpo-tornozelo-instabilidade.md ✴ | corpo/movimento | bibi, vovo | instabilidade tornozelo, tornozelo instável, entorse recorrente, entorse tornozelo, propriocepção tornozelo, equilíbrio tornozelo, torção tornozelo |
+| med-glp1-evoke-alzheimer.md ✴ | medicamentos | bibi, vovo | evoke, evoke+, semaglutida oral, alzheimer, demência, glp-1, cognição, cdr-sb, ensaio fase 3, novo nordisk |
+| nutri-fodmap-intestino.md ✴ | nutrição | bibi, vovo | FODMAP, dieta baixo FODMAP, síndrome do intestino irritável, SII, inchaço, dor abdominal, microbiota, reintrodução, dieta de eliminação |
+| nutri-hidratos-peri-treino-idosos.md ✴ | nutrição | bibi, vovo | hidratos peri-treino, carboidrato antes treino idoso, carboidrato depois treino idoso, timing hidratos idoso, glicogénio idoso, hipoglicemia exercício idoso, comer antes de treinar +60 |
+| sup-colageno-impacto.md ✴ | suplementos | bibi, vovo | colagénio corrida, colagénio impacto, colagénio saltos, colagénio tendão corredor, colagénio osso atleta, gelatina vitamina C corrida, colagénio desporto impacto |
+| sup-hmb-sarcopenia.md ✴ | suplementos | bibi, vovo | HMB, sarcopenia, beta-hidroxi-beta-metilbutirato, força de preensão, massa muscular idoso, fragilidade, HMB sarcopenia |
+| sup-vitamina-d-institucionalizados.md ✴ | suplementos | bibi, vovo | vitamina D lar, vitamina D institucionalizados, vitamina D lares idosos, vitamina D quedas lar, vitamina D fracturas lar, deficiência vitamina D idosos institucionalizados, D3 lar |
+| treino-dpoc-exercicio.md ✴ | treino | bibi, vovo | DPOC exercício, reabilitação pulmonar, DPOC treino de força, DPOC caminhada, falta de ar exercício, DPOC endurance, DPOC qualidade de vida |
+| treino-forca-cancro-idosos.md ✴ | treino | bibi, vovo | treino de força cancro, força idosos cancro, exercício cancro idosos, fadiga cancro exercício, sobreviventes cancro treino, sarcopenia cancro, exercício durante quimioterapia |
+| treino-forca-insuficiencia-cardiaca.md ✴ | treino | bibi, vovo | treino de força insuficiência cardíaca, força coração fraco, exercício insuficiência cardíaca, reabilitação cardíaca força, VO2 insuficiência cardíaca, caminhada insuficiência cardíaca |
+| vovo-mediterranica-fragilidade.md ✴ | 60+ | vovo | dieta mediterrânica, mediterrâneo, fragilidade, função física, idosos, azeite, leguminosas, peixe, incapacidade funcional, envelhecimento |
+| vovo-quedas-visao-audicao.md ✴ | 60+ | vovo | quedas, visão, audição, deficiência visual, deficiência auditiva, catarata, aparelho auditivo, idosos, sensorial, queda |
+| vovo-sono-quedas-nocturnas.md ✴ | 60+ | vovo | sono, quedas nocturnas, noctúria, levantar de noite, fragmentação do sono, insónia, idosos, queda nocturna, soníferos, benzodiazepinas |
 
 ## Regras de uso (resumo — o desenho manda)
 
