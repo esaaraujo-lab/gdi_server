@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "updated": "2026-11-12",
-  "total_marcas": 272,
+  "updated": "2026-11-28",
+  "total_marcas": 273,
   "description": "Catálogo completo de marcas da MAISON de MiMi — perfumes árabes, maisons de nicho, designers e body splashes. Dados consumidos pelas páginas SEO /marca-arabe/[slug] via jsdelivr CDN.",
   "marcas": [
     {
@@ -54,7 +54,27 @@
         "atlas",
         "custo beneficio arabes"
       ],
-      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/ard-al-zaafaran.jpg"
+      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/ard-al-zaafaran.jpg",
+      "perfumes": [
+        {
+          "name": "Amber Saffron",
+          "slug": "43-ard-al-zaafaran-amber-saffron-ard-al-zaafaran",
+          "url": "/marca-arabe/43-ard-al-zaafaran-amber-saffron-ard-al-zaafaran",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Mously",
+          "slug": "41-ard-al-zaafaran-mously-ard-al-zaafaran",
+          "url": "/marca-arabe/41-ard-al-zaafaran-mously-ard-al-zaafaran",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Oud 24 Hours",
+          "slug": "42-ard-al-zaafaran-oud-24-hours-ard-al-zaafaran",
+          "url": "/marca-arabe/42-ard-al-zaafaran-oud-24-hours-ard-al-zaafaran",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "abdul-samad-al-qurashi",
@@ -125,7 +145,27 @@
         "oscart",
         "dupe arabes"
       ],
-      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/paris-corner.jpg"
+      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/paris-corner.jpg",
+      "perfumes": [
+        {
+          "name": "Celestial",
+          "slug": "39-paris-corner-celestial-paris-corner",
+          "url": "/marca-arabe/39-paris-corner-celestial-paris-corner",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Emir",
+          "slug": "38-paris-corner-emir-paris-corner",
+          "url": "/marca-arabe/38-paris-corner-emir-paris-corner",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Sorbonne",
+          "slug": "40-paris-corner-sorbonne-paris-corner",
+          "url": "/marca-arabe/40-paris-corner-sorbonne-paris-corner",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "luxe-perfumes",
@@ -174,7 +214,21 @@
         "twenty two",
         "boutique arabes"
       ],
-      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/khadlaj.jpg"
+      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/khadlaj.jpg",
+      "perfumes": [
+        {
+          "name": "Hareem",
+          "slug": "45-khadlaj-hareem-khadlaj",
+          "url": "/marca-arabe/45-khadlaj-hareem-khadlaj",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Khadlaj Oud 1",
+          "slug": "44-khadlaj-khadlaj-oud-1-khadlaj",
+          "url": "/marca-arabe/44-khadlaj-khadlaj-oud-1-khadlaj",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "asdaaf",
@@ -190,7 +244,15 @@
         "royal couture",
         "millionaire arabes"
       ],
-      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/asdaaf.jpg"
+      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/asdaaf.jpg",
+      "perfumes": [
+        {
+          "name": "Ameerat Al Arab Asdaaf  Lattafa",
+          "slug": "bc-1793550743127",
+          "url": "/perfume/arabe-ameerat-al-arab-asdaaf-lattafa",
+          "tipo": "loja"
+        }
+      ]
     },
     {
       "slug": "lelas",
@@ -1500,7 +1562,153 @@
         "Lattafa brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Afeer Asad Sultan",
+          "slug": "af-02",
+          "url": "/perfume/afeer-02-afeer-asad-sultan",
+          "tipo": "loja"
+        },
+        {
+          "name": "Afeer Fakhar Rose",
+          "slug": "af-07",
+          "url": "/perfume/afeer-07-afeer-fakhar-rose",
+          "tipo": "loja"
+        },
+        {
+          "name": "Ajwad",
+          "slug": "11-lattafa-ajwad-lattafa",
+          "url": "/marca-arabe/11-lattafa-ajwad-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Al Noble Ameer - Lattafa-  Preto",
+          "slug": "bc-1793821974798",
+          "url": "/perfume/arabe-375-al-noble-ameer-lattafa-preto",
+          "tipo": "loja"
+        },
+        {
+          "name": "Ameer Al Oudh Intense Oud",
+          "slug": "9-lattafa-ameer-al-oudh-intense-oud-lattafa",
+          "url": "/marca-arabe/9-lattafa-ameer-al-oudh-intense-oud-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Ameerat Al Arab Asdaaf  Lattafa",
+          "slug": "bc-1793550743127",
+          "url": "/perfume/arabe-ameerat-al-arab-asdaaf-lattafa",
+          "tipo": "loja"
+        },
+        {
+          "name": "Ana Abiyedh",
+          "slug": "10-lattafa-ana-abiyedh-lattafa",
+          "url": "/marca-arabe/10-lattafa-ana-abiyedh-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Arabic Collection - Yara Rosa",
+          "slug": "bc-1793547273879",
+          "url": "/perfume/arabic-collection-002-arabic-collection-yara-rosa",
+          "tipo": "loja"
+        },
+        {
+          "name": "Asad",
+          "slug": "5-lattafa-asad-lattafa",
+          "url": "/marca-arabe/5-lattafa-asad-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Bade'e Al Oud — Oud for Glory",
+          "slug": "2-lattafa-bade-e-al-oud-oud-for-glory-lattafa",
+          "url": "/marca-arabe/2-lattafa-bade-e-al-oud-oud-for-glory-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Eclair",
+          "slug": "8-lattafa-eclair-lattafa",
+          "url": "/marca-arabe/8-lattafa-eclair-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Fakhar Black",
+          "slug": "7-lattafa-fakhar-black-lattafa",
+          "url": "/marca-arabe/7-lattafa-fakhar-black-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Khamrah",
+          "slug": "1-lattafa-khamrah-lattafa",
+          "url": "/marca-arabe/1-lattafa-khamrah-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Khamrah Qahwa",
+          "slug": "6-lattafa-khamrah-qahwa-lattafa",
+          "url": "/marca-arabe/6-lattafa-khamrah-qahwa-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Lattafa Asad Bourbon",
+          "slug": "bc-1793821245933",
+          "url": "/perfume/arabe-375-lattafa-asad-bourbon",
+          "tipo": "loja"
+        },
+        {
+          "name": "Lattafa Badee  Al Oud for Glory",
+          "slug": "bc-af-oud-glory",
+          "url": "/perfume/arabe-404-lattafa-badee-al-oud-for-glory",
+          "tipo": "loja"
+        },
+        {
+          "name": "Lattafa Khamrah Dukhan Eau De Parfum",
+          "slug": "bc-1794351256565",
+          "url": "/perfume/arabe-375-lattafa-khamrah-dukhan-eau-de-parfum",
+          "tipo": "loja"
+        },
+        {
+          "name": "Lattafa Qaed Al Fursan",
+          "slug": "bc-1793820635493",
+          "url": "/perfume/arabe-260-lattafa-qaed-al-fursan",
+          "tipo": "loja"
+        },
+        {
+          "name": "Liyana",
+          "slug": "13-lattafa-liyana-lattafa",
+          "url": "/marca-arabe/13-lattafa-liyana-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Maahir Black Edition",
+          "slug": "14-lattafa-maahir-black-edition-lattafa",
+          "url": "/marca-arabe/14-lattafa-maahir-black-edition-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Najdia",
+          "slug": "15-lattafa-najdia-lattafa",
+          "url": "/marca-arabe/15-lattafa-najdia-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Tariq",
+          "slug": "12-lattafa-tariq-lattafa",
+          "url": "/marca-arabe/12-lattafa-tariq-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Yara",
+          "slug": "3-lattafa-yara-lattafa",
+          "url": "/marca-arabe/3-lattafa-yara-lattafa",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Yara Tous",
+          "slug": "4-lattafa-yara-tous-lattafa",
+          "url": "/marca-arabe/4-lattafa-yara-tous-lattafa",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "armaf",
@@ -1515,7 +1723,39 @@
         "Armaf brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Club de Nuit Intense Man",
+          "slug": "16-armaf-club-de-nuit-intense-man-armaf",
+          "url": "/marca-arabe/16-armaf-club-de-nuit-intense-man-armaf",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Club de Nuit Intense Woman",
+          "slug": "20-armaf-club-de-nuit-intense-woman-armaf",
+          "url": "/marca-arabe/20-armaf-club-de-nuit-intense-woman-armaf",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Hunter Intense",
+          "slug": "18-armaf-hunter-intense-armaf",
+          "url": "/marca-arabe/18-armaf-hunter-intense-armaf",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Shades Man",
+          "slug": "19-armaf-shades-man-armaf",
+          "url": "/marca-arabe/19-armaf-shades-man-armaf",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Tres Nuit",
+          "slug": "17-armaf-tres-nuit-armaf",
+          "url": "/marca-arabe/17-armaf-tres-nuit-armaf",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "maison-alhambra",
@@ -1530,7 +1770,39 @@
         "Maison Alhambra brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Chants Tenderina",
+          "slug": "bc-1793822269839",
+          "url": "/perfume/arabe-250-chants-tenderina",
+          "tipo": "loja"
+        },
+        {
+          "name": "Haya",
+          "slug": "23-maison-alhambra-haya-maison-alhambra",
+          "url": "/marca-arabe/23-maison-alhambra-haya-maison-alhambra",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Just Tobacco",
+          "slug": "29-maison-alhambra-just-tobacco-maison-alhambra",
+          "url": "/marca-arabe/29-maison-alhambra-just-tobacco-maison-alhambra",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Lost Cherry",
+          "slug": "30-maison-alhambra-lost-cherry-maison-alhambra",
+          "url": "/marca-arabe/30-maison-alhambra-lost-cherry-maison-alhambra",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Porto Neroli",
+          "slug": "31-maison-alhambra-porto-neroli-maison-alhambra",
+          "url": "/marca-arabe/31-maison-alhambra-porto-neroli-maison-alhambra",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "afnan",
@@ -1545,7 +1817,45 @@
         "Afnan brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "9AM",
+          "slug": "22-afnan-9am-afnan",
+          "url": "/marca-arabe/22-afnan-9am-afnan",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Arabic Miniatura  9PM ",
+          "slug": "af-04",
+          "url": "/perfume/arabic-collection-04-arabic-miniatura-9pm",
+          "tipo": "loja"
+        },
+        {
+          "name": "Modest Une",
+          "slug": "23-afnan-modest-une-afnan",
+          "url": "/marca-arabe/23-afnan-modest-une-afnan",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Supremacy Not Only Intense",
+          "slug": "21-afnan-supremacy-not-only-intense-afnan",
+          "url": "/marca-arabe/21-afnan-supremacy-not-only-intense-afnan",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Supremacy Silver",
+          "slug": "24-afnan-supremacy-silver-afnan",
+          "url": "/marca-arabe/24-afnan-supremacy-silver-afnan",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Turathi Blue",
+          "slug": "25-afnan-turathi-blue-afnan",
+          "url": "/marca-arabe/25-afnan-turathi-blue-afnan",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "al-haramain",
@@ -1560,7 +1870,27 @@
         "Al Haramain brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Amber Oud Gold Edition",
+          "slug": "28-al-haramain-amber-oud-gold-edition-al-haramain",
+          "url": "/marca-arabe/28-al-haramain-amber-oud-gold-edition-al-haramain",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Amber Oud — Rouge Edition",
+          "slug": "26-al-haramain-amber-oud-rouge-edition-al-haramain",
+          "url": "/marca-arabe/26-al-haramain-amber-oud-rouge-edition-al-haramain",
+          "tipo": "artigo"
+        },
+        {
+          "name": "L'Aventure",
+          "slug": "27-al-haramain-l-aventure-al-haramain",
+          "url": "/marca-arabe/27-al-haramain-l-aventure-al-haramain",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "al-wataniah",
@@ -1575,7 +1905,39 @@
         "Al Wataniah brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Bareeq Al Dhahab",
+          "slug": "bc-1793823176528",
+          "url": "/perfume/arabe-257-bareeq-al-dhahab",
+          "tipo": "loja"
+        },
+        {
+          "name": "Oud 24 Hours",
+          "slug": "35-al-wataniah-oud-24-hours-al-wataniah",
+          "url": "/marca-arabe/35-al-wataniah-oud-24-hours-al-wataniah",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Oud Mistery Intense",
+          "slug": "bc-1793822558279",
+          "url": "/perfume/arabe-267-oud-mistery-intense",
+          "tipo": "loja"
+        },
+        {
+          "name": "Royal Oud",
+          "slug": "37-al-wataniah-royal-oud-al-wataniah",
+          "url": "/marca-arabe/37-al-wataniah-royal-oud-al-wataniah",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Watani Noir",
+          "slug": "36-al-wataniah-watani-noir-al-wataniah",
+          "url": "/marca-arabe/36-al-wataniah-watani-noir-al-wataniah",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "rasasi",
@@ -1590,7 +1952,33 @@
         "Rasasi brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Fattan",
+          "slug": "26-rasasi-fattan-rasasi",
+          "url": "/marca-arabe/26-rasasi-fattan-rasasi",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Fattan La Oud",
+          "slug": "34-rasasi-fattan-la-oud-rasasi",
+          "url": "/marca-arabe/34-rasasi-fattan-la-oud-rasasi",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Hawas For Her",
+          "slug": "33-rasasi-hawas-for-her-rasasi",
+          "url": "/marca-arabe/33-rasasi-hawas-for-her-rasasi",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Hawas For Him",
+          "slug": "32-rasasi-hawas-for-him-rasasi",
+          "url": "/marca-arabe/32-rasasi-hawas-for-him-rasasi",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "pendora-scents",
@@ -1605,7 +1993,15 @@
         "Pendora Scents brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Tobacco Bay",
+          "slug": "50-pendora-scents-tobacco-bay-pendora-scents",
+          "url": "/marca-arabe/50-pendora-scents-tobacco-bay-pendora-scents",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "zimaya",
@@ -1620,7 +2016,21 @@
         "Zimaya brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Momentum Gold",
+          "slug": "48-zimaya-momentum-gold-zimaya",
+          "url": "/marca-arabe/48-zimaya-momentum-gold-zimaya",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Rakaaee",
+          "slug": "49-zimaya-rakaaee-zimaya",
+          "url": "/marca-arabe/49-zimaya-rakaaee-zimaya",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "fragrance-world",
@@ -1635,7 +2045,21 @@
         "Fragrance World brasil",
         "perfume importado original"
       ],
-      "image": ""
+      "image": "",
+      "perfumes": [
+        {
+          "name": "Aqua Mor",
+          "slug": "47-fragrance-world-aqua-mor-fragrance-world",
+          "url": "/marca-arabe/47-fragrance-world-aqua-mor-fragrance-world",
+          "tipo": "artigo"
+        },
+        {
+          "name": "Onyx",
+          "slug": "46-fragrance-world-onyx-fragrance-world",
+          "url": "/marca-arabe/46-fragrance-world-onyx-fragrance-world",
+          "tipo": "artigo"
+        }
+      ]
     },
     {
       "slug": "riiffs",
@@ -4246,6 +4670,41 @@
         "perfume importado original"
       ],
       "image": ""
+    },
+    {
+      "slug": "afeer",
+      "name": "Afeer",
+      "country": "EAU - Emirados Árabes Unidos",
+      "founded": 0,
+      "category": "arabe",
+      "story": "Afeer é uma marca árabe presente no catálogo da MAISON de MiMi com miniaturas árabes — entre elas Fakhar Rose, Atheeri e Asad Sultan.",
+      "keywords": [
+        "afeer",
+        "perfume árabe",
+        "miniatura árabe",
+        "perfume afeer"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/mimi/brands/asdaaf.jpg",
+      "perfumes": [
+        {
+          "name": "Afeer Asad Sultan",
+          "slug": "af-02",
+          "url": "/perfume/afeer-02-afeer-asad-sultan",
+          "tipo": "loja"
+        },
+        {
+          "name": "Afeer Atheeri Abelhinha",
+          "slug": "af-01",
+          "url": "/perfume/afeer-01-afeer-atheeri-abelhinha",
+          "tipo": "loja"
+        },
+        {
+          "name": "Afeer Fakhar Rose",
+          "slug": "af-07",
+          "url": "/perfume/afeer-07-afeer-fakhar-rose",
+          "tipo": "loja"
+        }
+      ]
     }
   ]
 }
