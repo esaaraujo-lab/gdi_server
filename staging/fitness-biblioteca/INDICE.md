@@ -52,11 +52,19 @@
 > 28 Nov 2026; orforglipron — Comissão Europeia pendente, aprovado no Canadá e na
 > Austrália; TRIUMPH-3 sem artigo; TRANSCEND-T2D-2 resultados de topo; amicretina
 > fase 2 no Lancet).
+> ✵ = ficha nova da ronda diária de 2026-11-29 15:01 (rotação: força em idosos com
+> osteoporose, treino de equilíbrio no Parkinson, treino aquático em dor crónica,
+> tendinopatia do Aquiles, dor anterior do joelho em corredores, túnel cubital,
+> proteína e rins em idosos com DRC, creatina e cognição em idosos, vitamina B12
+> em idosos, ómega-3 e saúde ocular em idosos, magnésio e cãibras nocturnas, quedas
+> e calçado, solidão e actividade física, nutrição e cicatrização; actualizações:
+> CagriSema/FDA — ainda sem decisão a 29 Nov 2026; orforglipron — Comissão Europeia
+> pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
 > Relatório de cobertura: `COBERTURA.md`.
 
-versao: 11
-actualizado: 2026-11-28
-fichas: 189
+versao: 12
+actualizado: 2026-11-29
+fichas: 203
 
 ## Fichas
 
@@ -251,6 +259,20 @@ fichas: 189
 | vovo-mediterranica-fragilidade.md ✴ | 60+ | vovo | dieta mediterrânica, mediterrâneo, fragilidade, função física, idosos, azeite, leguminosas, peixe, incapacidade funcional, envelhecimento |
 | vovo-quedas-visao-audicao.md ✴ | 60+ | vovo | quedas, visão, audição, deficiência visual, deficiência auditiva, catarata, aparelho auditivo, idosos, sensorial, queda |
 | vovo-sono-quedas-nocturnas.md ✴ | 60+ | vovo | sono, quedas nocturnas, noctúria, levantar de noite, fragmentação do sono, insónia, idosos, queda nocturna, soníferos, benzodiazepinas |
+| corpo-dor-anterior-joelho-corredores.md | corpo/movimento | bibi, vovo | dor anterior joelho, joelho de corredor, síndrome patelofemoral, dor rótula corrida, quadril joelho corredor, cadência corrida dor joelho  ✵ |
+| corpo-tendinopatia-aquiles.md | corpo/movimento | bibi, vovo | tendinopatia Aquiles, tendão Aquiles dor, excêntrico Aquiles, Alfredson, heavy slow resistance, HSR Aquiles, corrida Aquiles, tendinite Aquiles  ✵ |
+| corpo-tunel-cubital.md | corpo/movimento | bibi, vovo | túnel cubital, nervo ulnar cotovelo, dormência dedo mínimo, cotovelo formigueiro, tala cotovelo noite, deslizamento nervo ulnar  ✵ |
+| nutri-creatina-cognicao-idosos.md | nutrição | bibi, vovo | creatina cognição, creatina memória idosos, creatina cérebro idoso, creatina demência, creatina função cognitiva  ✵ |
+| nutri-proteina-rins-idosos-drc.md | nutrição | bibi, vovo | proteína doença renal crónica, proteína DRC idosos, proteína rins idosos, dieta renal idoso, sarcopenia DRC, KDIGO proteína, diálise proteína  ✵ |
+| sup-magnesio-caibras-nocturnas.md | suplementos | bibi, vovo | magnésio cãibras, magnésio cãibras nocturnas, cãibras pernas noite, cãibras idoso magnésio, suplemento cãibras  ✵ |
+| sup-omega3-saude-ocular-idosos.md | suplementos | bibi, vovo | ómega-3 olhos, ómega-3 degeneração macular, ómega-3 olho seco, AREDS2, vista idoso suplemento, DHA visão  ✵ |
+| sup-vitamina-b12-idosos.md | suplementos | bibi, vovo | vitamina B12 idosos, B12 deficiência idosos, B12 metformina, B12 cognição, B12 anemia, cobalamina idoso  ✵ |
+| treino-aquatico-dor-cronica.md | treino | bibi, vovo | exercício aquático, hidroginástica, dor crónica água, fibromialgia água, lombalgia água, piscina dor, artrose água  ✵ |
+| treino-equilibrio-parkinson.md | treino | bibi, vovo | Parkinson equilíbrio, Parkinson quedas, treino Parkinson, equilíbrio Parkinson, marcha Parkinson, tai chi Parkinson, fisioterapia Parkinson  ✵ |
+| treino-forca-osteoporose-idosos.md | treino | bibi, vovo | força osteoporose, treino osteoporose idosos, densidade óssea treino, LIFTMOR, treino pesado osso, osteopenia exercício, fractura prevenção treino  ✵ |
+| vovo-nutricao-cicatrizacao.md | 60+ | vovo | nutrição cicatrização, feridas idosos nutrição, úlcera pressão nutrição, proteína cicatrização, vitamina C feridas, zinco cicatrização  ✵ |
+| vovo-quedas-calcado.md | 60+ | vovo | calçado quedas, sapatos idosos quedas, chinelos quedas, descalço quedas, sapatos seguros idosos, palmilhas equilíbrio  ✵ |
+| vovo-solidao-atividade-fisica.md | 60+ | vovo | solidão idosos, isolamento social idosos, actividade física solidão, exercício grupo solidão, convívio idosos exercício  ✵ |
 
 ## Regras de uso (resumo — o desenho manda)
 
