@@ -60,10 +60,17 @@
 > e calçado, solidão e actividade física, nutrição e cicatrização; actualizações:
 > CagriSema/FDA — ainda sem decisão a 29 Nov 2026; orforglipron — Comissão Europeia
 > pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
+> ❖ = ficha nova da ronda diária de 2026-11-30 15:01 (rotação: força pós-AVC,
+> força na DPOC, equilíbrio na neuropatia diabética, tendinopatia patelar, dor
+> lombar em corredores, desfiladeiro torácico, proteína em diálise, creatina em
+> défice cognitivo, mediterrânica e ossos, vitamina D e quedas, colagénio e pele,
+> ómega-3 cardiovascular, palmilhas texturizadas, solidão — intervenções, leucina
+> e sarcopenia; actualizações: CagriSema/FDA — ainda sem decisão a 30 Nov 2026;
+> orforglipron — Comissão Europeia pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
 > Relatório de cobertura: `COBERTURA.md`.
 
-versao: 12
-actualizado: 2026-11-29
+versao: 13
+actualizado: 2026-11-30
 fichas: 203
 
 ## Fichas
@@ -273,6 +280,21 @@ fichas: 203
 | vovo-nutricao-cicatrizacao.md | 60+ | vovo | nutrição cicatrização, feridas idosos nutrição, úlcera pressão nutrição, proteína cicatrização, vitamina C feridas, zinco cicatrização  ✵ |
 | vovo-quedas-calcado.md | 60+ | vovo | calçado quedas, sapatos idosos quedas, chinelos quedas, descalço quedas, sapatos seguros idosos, palmilhas equilíbrio  ✵ |
 | vovo-solidao-atividade-fisica.md | 60+ | vovo | solidão idosos, isolamento social idosos, actividade física solidão, exercício grupo solidão, convívio idosos exercício  ✵ |
+| corpo-desfiladeiro-toracico.md | corpo/movimento | bibi, vovo | síndrome desfiladeiro torácico, desfiladeiro torácico, TOS, dor braço pescoço, formigueiro braço, compressão plexo braquial, costela cervical ❖ |
+| corpo-dor-lombar-corredores.md | corpo/movimento | bibi, vovo | dor lombar corrida, lombalgia corredor, dor costas correr, correr dor lombar, corrida coluna, prevenção lombalgia corredor ❖ |
+| corpo-tendinopatia-patelar.md | corpo/movimento | bibi, vovo | tendinopatia patelar, joelho saltador, dor joelho salto, HSR patelar, carga pesada patelar, VISA-P, tendão patelar dor ❖ |
+| nutri-creatina-cognicao-defice.md | nutrição | bibi, vovo | creatina défice cognitivo, creatina demência, creatina Alzheimer, creatina memória défice, creatina MCI, creatina cognição doença ❖ |
+| nutri-mediterranica-ossos.md | nutrição | bibi, vovo | dieta mediterrânica ossos, mediterrânica fracturas, mediterrânica densidade óssea, azeite ossos, dieta mediterrânica osteoporose, alimentação ossos idosos ❖ |
+| nutri-proteina-rins-dialise-idosos.md | nutrição | bibi, vovo | proteína diálise, proteína diálise idosos, dieta diálise proteína, DRC diálise nutrição, sarcopenia diálise, proteína hemodiálise ❖ |
+| sup-colageno-pele-idosos.md | suplementos | bibi, vovo | colagénio pele, colagénio pele idosos, colagénio rugas, colagénio hidratação pele, colagénio envelhecimento pele, péptidos colagénio pele ❖ |
+| sup-omega3-cardiovascular-idosos.md | suplementos | bibi, vovo | ómega-3 coração idosos, ómega-3 cardiovascular idosos, EPA coração, ómega-3 fibrilhação auricular, óleo peixe coração idoso, ómega-3 triglicéridos idosos ❖ |
+| sup-vitamina-d-quedas-idosos.md | suplementos | bibi, vovo | vitamina D quedas, vitamina D quedas idosos, vitamina D fracturas idosos, vitamina D dose quedas, vitamina D institucionalizados quedas, STURDY vitamina D ❖ |
+| treino-equilibrio-neuropatia.md | treino | bibi, vovo | equilíbrio neuropatia diabética, neuropatia diabética quedas, treino equilíbrio diabetes, neuropatia periférica equilíbrio, DPN equilíbrio, sensibilidade pé equilíbrio ❖ |
+| treino-forca-avc-idosos.md | treino | bibi, vovo | força AVC, treino força AVC, AVC idosos exercício, reabilitação AVC força, marcha AVC treino, espasticidade força ❖ |
+| treino-forca-dpoc-idosos.md | treino | bibi, vovo | força DPOC, treino força DPOC, DPOC idosos exercício, reabilitação pulmonar força, DPOC caminhada força, carga alta DPOC ❖ |
+| vovo-nutricao-leucina-sarcopenia.md | 60+ | vovo | leucina sarcopenia, leucina idosos, leucina músculo idosos, leucina por refeição, limiar leucina, proteína leucina sarcopenia ❖ |
+| vovo-quedas-palmilhas-texturizadas.md | 60+ | vovo | palmilhas texturizadas quedas, palmilhas equilíbrio idosos, palmilhas quedas, ortóteses equilíbrio, palmilhas sensoriais idosos, pé sensibilidade equilíbrio ❖ |
+| vovo-solidao-intervencoes.md | 60+ | vovo | solidão intervenções idosos, solidão idosos tratamento, combater solidão idosos, intervenções solidão, solidão ensaio, solidão grupo idosos ❖ |
 
 ## Regras de uso (resumo — o desenho manda)
 
