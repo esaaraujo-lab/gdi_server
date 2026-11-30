@@ -2,7 +2,7 @@
 id: med-cagrisema-fda
 temas: [cagrisema, cagrilintida, semaglutida, fda, aprovação, redefine 1, redefine 2, redefine 4, amilina, glp-1, emagrecimento, novo remédio]
 personas: [fitness-bibi, fitness-vovo]
-actualizado: 2026-11-29
+actualizado: 2026-11-30
 tipo: medicamento — informação geral de ensaios e regulação, não é prescrição nem recomendação pessoal
 ---
 
@@ -27,7 +27,7 @@ tipo: medicamento — informação geral de ensaios e regulação, não é presc
 
 - Médicos que acompanham a área leem o REDEFINE 4 como o dado mais importante de 2026: a CagriSema não é "a tirzepatida melhorada" — é uma opção com mecanismo diferente (amilina + GLP-1) que perde peso a menos que a tirzepatida na dose máxima, mas pode interessar a quem não tolera ou não responde à tirzepatida. Isto é interpretação clínica, não resultado de ensaio.
 
-**Limites desta ficha:** a decisão da FDA ainda não saiu (verificado até 29 de novembro de 2026; sem data-limite PDUFA anunciada publicamente) — o estado regulatório pode mudar a qualquer dia e deve ser confirmado em Drugs@FDA. Os resultados são médias de ensaio com dieta e atividade acompanhadas; a perda individual varia muito. Não há dados de manutenção do peso após parar, nem de desfechos cardiovasculares — o REDEFINE 3 ainda decorre. O REIMAGINE 5 é resultado de topo, não artigo publicado.
+**Limites desta ficha:** a decisão da FDA ainda não saiu (verificado até 30 de novembro de 2026; sem data-limite PDUFA anunciada publicamente) — o estado regulatório pode mudar a qualquer dia e deve ser confirmado em Drugs@FDA. Os resultados são médias de ensaio com dieta e atividade acompanhadas; a perda individual varia muito. Não há dados de manutenção do peso após parar, nem de desfechos cardiovasculares — o REDEFINE 3 ainda decorre. O REIMAGINE 5 é resultado de topo, não artigo publicado.
 
 **Fontes:**
 - Davies M et al. CagriSema in adults with overweight or obesity (REDEFINE 1). *N Engl J Med* 2025 (3.417 participantes; −20,4% vs. −3,0% às 68 semanas; estimando de tratamento −22,7%).
@@ -35,7 +35,7 @@ tipo: medicamento — informação geral de ensaios e regulação, não é presc
 - Novo Nordisk. Anúncios de 18 dez 2025 (pedido à FDA), 23 fev 2026 (REDEFINE 4: −20,2% vs. −23,6% com tirzepatida 15 mg; decisão esperada no fim de 2026), 4 nov 2026 (decisão no Q4 2026; lançamento no início de 2027 se aprovada) e 14 nov 2026 (REDEFINE 9; decisão no Q4 2026).
 - Wharton S et al. CagriSema in adults with obesity: the REDEFINE 9 randomised controlled phase 3b trial. *Lancet Diabetes Endocrinol* 2026 (publicado online 14 nov 2026; n=309; 68 semanas; −20,7%/−21,0% vs. −2,0% no estimando de eficácia; −19,4%/−18,6% vs. −4,6% contando todos).
 - REDEFINE 2 — subestudo com monitor contínuo de glicose. *Lancet Diabetes Endocrinol* 2026 (PMID 43085379; n=199; tempo na faixa-alvo +45,9 pp vs. +3,0 pp).
-- Verificações de estado a 15, 21, 27, 28 e 29 nov 2026: sem rótulo no DailyMed; sem CagriSema na lista de novos medicamentos aprovados pela FDA em 2026 (atualizada a 20 out 2026); a 29 nov 2026 nenhuma data-limite PDUFA foi anunciada publicamente (pdufa.bio, actualizado 27 nov 2026; verificação independente detalhada a 26 nov 2026 sem decisão anunciada).
+- Verificações de estado a 15, 21, 27, 28, 29 e 30 nov 2026: sem rótulo no DailyMed; sem CagriSema na lista de novos medicamentos aprovados pela FDA em 2026 (lista actual a 24 nov 2026, lida a 26 nov 2026); a 30 nov 2026 nenhuma data-limite PDUFA foi anunciada publicamente (pdufa.bio, actualizado 27 nov 2026; verificação independente detalhada a 26 nov 2026 sem decisão anunciada).
 - Novo Nordisk, relatório 6-K de 4 nov 2026 (9 meses de 2026): preparação do lançamento nos EUA no início de 2027, sujeito a aprovação; decisão esperada no 4.º trimestre de 2026; pedido entregue na China, revisão a concluir no 1.º semestre de 2028; dados do REDEFINE 11 esperados no 1.º semestre de 2027.
 - Novo Nordisk, anúncio de 21 set 2026 (EASD 2026): REIMAGINE 5, resultados de topo — CagriSema 1,0/1,0 mg vs. tirzepatida 5 mg em diabetes tipo 2: ~12,4% vs. ~9,1% de perda de peso, HbA1c comparável.
 - Healthline, "CagriSema: FDA Status, Results, and Uses" (atualizado out 2026): efeitos digestivos em ~80% vs. ~40% com placebo no REDEFINE 1; REDEFINE 3 com 7.101 participantes, conclusão primária estimada em set 2027.

@@ -1,0 +1,32 @@
+---
+id: corpo-desfiladeiro-toracico
+temas: [síndrome desfiladeiro torácico, desfiladeiro torácico, TOS, dor braço pescoço, formigueiro braço, compressão plexo braquial, costela cervical]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-11-30
+tipo: corpo e movimento — informação geral, nunca diagnóstico nem reabilitação individual
+---
+
+# Síndrome do desfiladeiro torácico — a fisioterapia é o primeiro tratamento e ajuda na dor e na função; não há um protocolo único provado por ensaios
+
+**Pergunta-tipo:** "Dor e formigueiro no braço, será o desfiladeiro torácico?" / "Exercício ajuda o desfiladeiro torácico?" / "O que é a síndrome do desfiladeiro torácico?" / "Quando se opera o desfiladeiro torácico?"
+
+**Resposta baseada em evidência:**
+
+- 🟡 **A fisioterapia estruturada é o primeiro tratamento e é eficaz na dor e na função:** a revisão sistemática mais recente (Joshi et al., *Cureus*, 2026; 10 artigos) conclui que a fisioterapia estruturada — correcção postural, alongamento dos escalenos e do peitoral menor, estabilização da escápula e mobilização neural — é **altamente eficaz como tratamento conservador de primeira linha** para reduzir a dor e melhorar a função do membro superior. Os programas intensivos de reabilitação em internamento também mostraram melhorias significativas e sustentadas na força e na capacidade funcional, mesmo depois de uma fisioterapia ambulatória falhada. Mas a mesma revisão sublinha a falta de protocolos padronizados de diagnóstico e de tratamento.
+- 🟡 **Não há ensaios aleatorizados que provem a fisioterapia — a evidência é de coortes e séries de casos:** a revisão sistemática de Lo et al. (*Hong Kong Physiother J*, 2011; 11 artigos, 1990–2009) encontrou que os tratamentos físicos podem reduzir a dor, mas **sem prova firme** — não havia nenhum ensaio aleatorizado na revisão, e o artigo mais recente era de 2002. A revisão de escopo de 2022 (47 artigos) confirma o padrão: o exercício é a intervenção mais frequente (90% dos programas), com alongamento, fortalecimento e mobilidade neural, mas os estudos são observacionais. Ou seja: toda a gente trata com fisioterapia, mas ninguém provou num ensaio que funciona melhor que não tratar — a prova é a prática acumulada, não o ensaio.
+- ✅ **O que os programas fazem, na prática:** a revisão de escopo de O'Sullivan et al. (2022; 29 estudos) descreve os componentes mais frequentes: **exercício** (90% dos programas — alongamento dos escalenos e do peitoral menor, fortalecimento da escápula, do trapézio e do serrátil anterior, mobilidade neural), **melhoria da postura** (13 estudos), **terapia manual** (10), **adjuvantes** como taping (8) e **modificação da actividade** (7). O objectivo declarado é "descomprimir o desfiladeiro" — abrir espaço onde o plexo braquial e os vasos passam entre a clavícula, a primeira costela e os escalenos. E há uma regra prática que os programas repetem: **evitar actividades aeróbias intensas** que aumentem a respiração de esforço — porque activam os escalenos e apertam o desfiladeiro.
+- 🟡 **Há três tipos — e o mais comum é o mais difícil de diagnosticar:** o desfiladeiro torácico divide-se em **neurogénico** (mais de 90% dos casos — compressão do plexo braquial: dor, formigueiro e fraqueza no braço e na mão), **venoso** (inchaço e cor azulada do braço) e **arterial** (o mais raro e o mais grave — isquemia, palidez, dor com o esforço). O neurogénico é o "disputado": não há um teste único que o confirme, e o diagnóstico é clínico — testes de provocação, palpação e avaliação da postura — com sobreposição com a cervical, o ombro e o túnel do carpo. A revisão de 2026 recomenda a educação em neurociência da dor integrada no protocolo — porque a dor crónica muda a forma como o sistema nervoso processa os sinais.
+- 🟡 **Quando a fisioterapia não chega:** a cirurgia (remover a primeira costela e/ou o escaleno) é o passo seguinte quando o tratamento conservador falha — sobretudo no tipo venoso e arterial, onde é o tratamento de primeira linha. Não há ensaio que compare cirurgia com fisioterapia no tipo neurogénico, por isso a decisão é individual, com o cirurgião vascular. Sintomas que exigem avaliação urgente: braço inchado e azulado, mão pálida e fria, dor que não passa em repouso, ou fraqueza a progredir — não é para insistir com exercícios.
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Fisioterapeutas relatam que o erro mais comum é tratar só o pescoço ou só o ombro — o desfiladeiro torácico é um problema de postura global (ombros enrolados para a frente, cabeça avançada, respiração torácica alta) — e que o que distingue quem melhora é a correcção da respiração e da postura no trabalho, não o alongamento isolado. Relatam também que os doentes que passam o dia ao computador com os braços levantados são os que mais recaem. Isto é prática clínica consagrada, não resultado de ensaio directo.
+
+**Limites desta ficha:** não há nenhum ensaio aleatorizado de fisioterapia para o desfiladeiro torácico; a evidência é de coortes, séries de casos e revisões de escopo; não há protocolo padronizado nem dose definida. O diagnóstico é clínico e controverso — sobretudo no tipo neurogénico. Esta ficha é o recorte do desfiladeiro: o túnel do carpo está em `corpo-punho-tunel-carpo`, o túnel cubital em `corpo-tunel-cubital` e a cervical em `corpo-cervical-exercicio`.
+
+**Fontes:**
+- Joshi AV et al. Evidence-based diagnostic and therapeutic methods for thoracic outlet syndrome: a systematic review. *Cureus* 2026 (10 artigos; fisioterapia altamente eficaz como primeira linha; falta de protocolos padronizados).
+- Lo CNC et al. Systematic review: the effectiveness of physical treatments on thoracic outlet syndrome in reducing clinical symptoms. *Hong Kong Physiother J* 2011 (11 artigos; sem nenhum ECR; sem prova firme).
+- Exercise rehabilitation for neurogenic thoracic outlet syndrome: a scoping review. *J Man Manip Ther* 2022 (47 artigos; exercício em 90% dos programas; alongamento, fortalecimento, mobilidade neural).
+- O'Sullivan J et al. Physical therapy management of neurogenic thoracic outlet syndrome: a scoping review. *J Hand Ther* 2021 (29 estudos; componentes: exercício, postura, terapia manual, taping, modificação da actividade).
+- Illig KA et al. A comprehensive review of thoracic outlet syndrome. *J Vasc Surg* 2021 (três tipos: neurogénico >90%, venoso, arterial; cirurgia na falha do conservador e de primeira linha no venoso/arterial).
