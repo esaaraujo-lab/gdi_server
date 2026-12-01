@@ -177,6 +177,33 @@
                         android:focusable="false" />
                 </FrameLayout>
 
+                <!-- v2.1.48: Destaques — PRIMEIRA fileira sob o hero
+                     ambiente (precedente Meggy 2.7.60): cursos em
+                     scroll (Hipopressivos + Clube Fit VIP
+                     intercalados; "Se Liga Se Cuida" fixo em 1.º). -->
+                <TextView
+                    android:id="@+id/labelFeatured"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/tv_section_spacing"
+                    android:text="@string/home_highlights"
+                    android:textColor="@color/md_on_surface"
+                    android:textSize="@dimen/tv_section_title"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/railFeatured"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/tv_rail_spacing"
+                    android:clipToPadding="false"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="12dp"
+                    android:clipChildren="false"
+                    android:overScrollMode="never"
+                    android:visibility="gone" />
+
                 <!-- Hero de drives (na TV 2.1.44 fica GONE — o topo
                      é do hero ambiente; mantido p/ o binding e p/ o
                      modo sem rail). -->
