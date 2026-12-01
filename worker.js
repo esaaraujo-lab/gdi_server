@@ -5199,6 +5199,7 @@ async function gdiRegistryFileId(folderId) {
 async function gdiLoadDynamicUsers() {
   if (globalThis.__dynUsers && globalThis.__dynUsersAt && (Date.now() - globalThis.__dynUsersAt) < 60000) return globalThis.__dynUsers;
   // ★ v2.2: novos alunos no D1 (tabela users). O registro no Drive vira fallback legado.
+  let _d1UsersErr215101 = null;
   const d1 = meggyD1Binding();
   if (d1) {
     try {
@@ -5220,6 +5221,28 @@ async function gdiLoadDynamicUsers() {
           }
         } catch (_) {}
       }
+    } catch (e) { _d1UsersErr215101 = e; try { d1StampQuotaDead21559(e); } catch (_) {} }
+  }
+  // ★ v2.15.101: o D1 FALHOU a ler (quota 7500 à tarde) — a falha de
+  //   LEITURA não é uma base vazia: a .29-C devolvia [] e o portão
+  //   rejeitava todas as sessões válidas com 401 "Invalid user" até à
+  //   renovação da quota (provado ao vivo 2026-12-01). Degrada por
+  //   ordem: (1) cache anterior deste isolate, (2) snapshot da tabela
+  //   users no fallback do Drive, (3) registo legado no Drive. Só com
+  //   as três fontes mortas cai na cauda .29-C como antes.
+  if (_d1UsersErr215101) {
+    if (globalThis.__dynUsers && globalThis.__dynUsers.length) return globalThis.__dynUsers;
+    try {
+      const _snap101 = await loadTableSnapshot('users');
+      if (_snap101 && _snap101.length) {
+        const _rows101 = _snap101.map(function(r) { return { username: r.username, salt: r.salt, password_hash: r.password_hash, created: r.created }; });
+        globalThis.__dynUsers = _rows101; globalThis.__dynUsersAt = Date.now();
+        return _rows101;
+      }
+    } catch (_) {}
+    try {
+      const _legacy101 = await gdiLoadDynamicUsersFromDrive();
+      if (_legacy101 && _legacy101.length) { globalThis.__dynUsers = _legacy101; globalThis.__dynUsersAt = Date.now(); return _legacy101; }
     } catch (_) {}
   }
   // ★ v2.15.29-C: CORTE D1 — sem D1 não há fallback silencioso p/ o Drive.
