@@ -139,7 +139,7 @@ class BrowseActivity : AppCompatActivity() {
         if (TvUtils.isTv(this)) return 5
         val displayMetrics = resources.displayMetrics
         val screenWidthDp = displayMetrics.widthPixels / displayMetrics.density
-        return if (screenWidthDp >= 900) 5 else if (screenWidthDp >= 600) 4 else 2
+        return if (screenWidthDp >= 900) 5 else if (screenWidthDp >= 600) 4 else 3
     }
 
     private fun loadFolder() {
