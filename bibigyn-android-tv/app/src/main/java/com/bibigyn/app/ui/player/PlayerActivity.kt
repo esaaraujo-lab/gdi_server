@@ -436,6 +436,17 @@ class PlayerActivity : AppCompatActivity() {
     }
     // Frente H — o enriquecimento da playlist (1× por sessão).
     private var playlistEnriched = false
+    // v2.1.48 — tentativas de enriquecimento por aula (chave
+    // pasta|nome): falha transitória agenda UMA nova tentativa ~4 s
+    // depois, no máximo MAX_ENRICH_ATTEMPTS tentativas por aula
+    // nesta instância do player. enrichRunning impede duas
+    // varreduras simultâneas (onStart + playItem).
+    private var enrichAttempts = 0
+    private var enrichKey: String? = null
+    private var enrichRunning = false
+
+    private val maxEnrichAttempts = 2
+    private val enrichRetryDelayMs = 4_000L
 
     // Frente R4 — Materiais da aula no retrato (ver bloco no fim da classe).
     private var materialsJob: Job? = null
@@ -1469,12 +1480,29 @@ class PlayerActivity : AppCompatActivity() {
      * seguintes para logo a seguir a ele; o PlaylistManager é
      * substituído pela lista completa no mesmo índice, por isso
      * Anterior/Próxima e o autoplay continuam alinhados com o
-     * ExoPlayer. Corre no máximo 1× por sessão do player; falha de
-     * rede = ignora (a fila de 1 item continua válida).
+     * ExoPlayer.
+     *
+     * v2.1.48 — fiabilidade (a queixa do Elton: "às vezes carrega a
+     * playlist e às vezes não"):
+     *  (a) PRIMEIRO lista-se a PRÓPRIA pasta do vídeo: com ≥2 vídeos
+     *      tocáveis, a playlist é essa — sem varredura nenhuma (os
+     *      cursos "planos" resolviam-se antes só pela varredura do
+     *      pai, lenta e falível).
+     *  (b) Com <2, a varredura interfolder corre como antes, mas a
+     *      localização do item actual é tolerante (ver
+     *      CrossFolderPlaylist) e a guarda de segurança compara o
+     *      LINK do item actual — não nome+pasta por igualdade exacta
+     *      de strings, que descartava a lista inteira em silêncio.
+     *  (c) Falha (rede/quota) já NÃO queima a sessão: antes
+     *      playlistEnriched=true era posto ANTES da varredura e um
+     *      listFolder falhado dava "1 item" para sempre. Agora só se
+     *      marca enriquecido em sucesso — ou quando a varredura SEM
+     *      falhas confirma curso de vídeo único — e uma falha agenda
+     *      uma nova tentativa ~4 s depois (máx. 2 por aula).
      */
     private fun enrichPlaylistInBackground() {
         if (playlistEnriched) return
-        val exo = player ?: return
+        if (player == null) return
         if (PlaylistManager.size() > 1) {
             playlistEnriched = true
             return
@@ -1484,28 +1512,125 @@ class PlayerActivity : AppCompatActivity() {
             ?: intent.getStringExtra(EXTRA_FOLDER_PATH)
             ?: return
         if (item.link.isNullOrBlank()) return
-        playlistEnriched = true
-        lifecycleScope.launch {
-            val api = ApiService(this@PlayerActivity)
-            val result = withContext(kotlinx.coroutines.Dispatchers.IO) {
-                runCatching { com.bibigyn.app.util.CrossFolderPlaylist.build(folder, item, api) }.getOrNull()
-            } ?: return@launch
-            if (result.items.size <= 1) return@launch
-            val p = player ?: return@launch
-            if (p.mediaItemCount != 1 || isFinishing || isDestroyed) return@launch
-            val current = PlaylistManager.getCurrent()
-            val target = result.items[result.startIndex]
-            if (current?.name != target.name) return@launch
-            if ((current.folderPath ?: "") != (target.folderPath ?: "")) return@launch
-            fun toMedia(f: FileItem) =
-                MediaItem.Builder().setUri(linkBaseUrl() + (f.link ?: "")).build()
-            val before = result.items.subList(0, result.startIndex)
-            val after = result.items.subList(result.startIndex + 1, result.items.size)
-            if (before.isNotEmpty()) p.addMediaItems(0, before.map(::toMedia))
-            if (after.isNotEmpty()) p.addMediaItems(result.startIndex + 1, after.map(::toMedia))
-            PlaylistManager.setPlaylist(result.items, result.startIndex, this@PlayerActivity)
-            updatePrevNextButtons()
+        val key = "$folder|${item.name}"
+        if (key != enrichKey) {
+            enrichKey = key
+            enrichAttempts = 0
         }
+        if (enrichRunning) return
+        enrichRunning = true
+        lifecycleScope.launch {
+            try {
+                val api = ApiService(this@PlayerActivity)
+                while (true) {
+                    val done = runEnrichAttempt(api, folder, item)
+                    if (done) {
+                        playlistEnriched = true
+                        break
+                    }
+                    enrichAttempts++
+                    if (enrichAttempts >= maxEnrichAttempts) break
+                    delay(enrichRetryDelayMs)
+                    // O player pode ter sido libertado durante a
+                    // espera — sem ele, não há nada a enriquecer.
+                    if (player == null || isFinishing || isDestroyed) break
+                    // A aula mudou durante a espera: esta tentativa
+                    // era da aula antiga — não aplicar nada por cima.
+                    val now = currentItem
+                    if (now == null || now.name != item.name ||
+                        now.link != item.link ||
+                        (now.folderPath ?: "") != (item.folderPath ?: "")
+                    ) break
+                    if (PlaylistManager.size() > 1) {
+                        playlistEnriched = true
+                        break
+                    }
+                }
+            } finally {
+                enrichRunning = false
+            }
+        }
+    }
+
+    /**
+     * v2.1.48 — UMA tentativa de enriquecimento. Devolve true quando
+     * o assunto fica encerrado (playlist aplicada, ou curso de vídeo
+     * único confirmado sem falhas); false = falha transitória, vale
+     * a pena tentar outra vez.
+     */
+    private suspend fun runEnrichAttempt(
+        api: ApiService,
+        folder: String,
+        item: FileItem
+    ): Boolean {
+        // (a) A própria pasta primeiro.
+        val ownResult = withContext(kotlinx.coroutines.Dispatchers.IO) {
+            runCatching { api.listFolder(folder) }.getOrNull()
+        }
+        val ownFiles = ownResult?.filesOrNull
+        if (ownFiles != null) {
+            val ownVideos = ownFiles.filter {
+                (it.isVideo || it.isAudio) && !it.link.isNullOrEmpty()
+            }
+            if (ownVideos.size >= 2) {
+                val label = folder.trimEnd('/').substringAfterLast('/')
+                val stamped = ownVideos.map {
+                    it.copy(folderPath = folder, folderLabel = label)
+                }
+                val idx = stamped.indexOfFirst { it.link == item.link }
+                    .let { if (it >= 0) it else stamped.indexOfFirst { it.name == item.name } }
+                if (idx >= 0) {
+                    return applyEnrichedPlaylist(stamped, idx, item)
+                }
+            }
+        }
+        // (b) Varredura interfolder (cursos de 1 vídeo por pasta).
+        val result = withContext(kotlinx.coroutines.Dispatchers.IO) {
+            runCatching {
+                com.bibigyn.app.util.CrossFolderPlaylist.build(folder, item, api)
+            }.getOrNull()
+        } ?: return false
+        if (result.items.size <= 1) {
+            // Definitivo só SEM falhas: a varredura listou o pai e as
+            // irmãs e não achou mais vídeos — curso de vídeo único.
+            // Com falhas, o "1 item" pode ser só a quota da tarde.
+            return !result.hadFailure
+        }
+        // (d) A guarda de segurança pelo LINK do item actual vive
+        // dentro de applyEnrichedPlaylist (vale para as duas vias).
+        return applyEnrichedPlaylist(result.items, result.startIndex, item)
+    }
+
+    /**
+     * v2.1.48 — aplica a playlist montada à fila do ExoPlayer sem
+     * interromper a reprodução (o mecanismo da Frente H): os itens
+     * anteriores ao actual entram no início, os seguintes logo a
+     * seguir a ele, e o PlaylistManager é substituído pela lista
+     * completa no mesmo índice.
+     */
+    private fun applyEnrichedPlaylist(
+        items: List<FileItem>,
+        startIndex: Int,
+        expected: FileItem
+    ): Boolean {
+        val p = player ?: return false
+        if (p.mediaItemCount != 1 || isFinishing || isDestroyed) return false
+        // (d) Guarda de segurança: o item actual do PlaylistManager
+        // tem de ser o vídeo desta montagem — comparado pelo LINK
+        // (nome+pasta por igualdade exacta era o defeito A: qualquer
+        // diferença de normalização descartava a lista em silêncio;
+        // e se a aula mudou durante a varredura, não se aplica nada).
+        val current = PlaylistManager.getCurrent()
+        if ((current?.link ?: "") != (expected.link ?: "")) return false
+        fun toMedia(f: FileItem) =
+            MediaItem.Builder().setUri(linkBaseUrl() + (f.link ?: "")).build()
+        val before = items.subList(0, startIndex)
+        val after = items.subList(startIndex + 1, items.size)
+        if (before.isNotEmpty()) p.addMediaItems(0, before.map(::toMedia))
+        if (after.isNotEmpty()) p.addMediaItems(startIndex + 1, after.map(::toMedia))
+        PlaylistManager.setPlaylist(items, startIndex, this)
+        updatePrevNextButtons()
+        return true
     }
 
     /**
