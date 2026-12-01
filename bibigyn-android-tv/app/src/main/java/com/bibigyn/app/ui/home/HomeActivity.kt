@@ -88,6 +88,12 @@ class HomeActivity : AppCompatActivity() {
     private var drivesAdapter: DriveRailAdapter? = null
     private var lastFocusContinue = -1
     private var lastFocusDrives = -1
+    // v2.1.48 — faixa Destaques (topo): adapter + última posição
+    // focada + o menu lateral guardado (o alvo DIREITA das linhas
+    // muda quando a faixa aparece — ver refreshTopFocusTargets).
+    private var featuredRailAdapter: FeaturedRailAdapter? = null
+    private var lastFocusFeatured = -1
+    private var sideMenuView: SideMenuView? = null
     // Ronda 18 Frente C (F3) — geração do restauro de foco/rolagem:
     // cada restoreHomeFocus() carimba a sua geração e os post{} só
     // actuam se ainda for a actual. O foco (D-pad) ou um toque depois
@@ -114,6 +120,16 @@ class HomeActivity : AppCompatActivity() {
     }
     private val globalFocusListener = ViewTreeObserver.OnGlobalFocusChangeListener { _, newFocus ->
         val view = newFocus ?: return@OnGlobalFocusChangeListener
+        // v2.1.48 — a faixa Destaques é a 1.ª fileira: o foco nela
+        // também alimenta o hero ambiente e o restauro (alvo 3).
+        val featuredPos = adapterPositionIn(binding.railFeatured, view)
+        if (featuredPos != null) {
+            lastFocusFeatured = featuredPos
+            lastFocusedRail = 3
+            featuredRailAdapter?.itemAt(featuredPos)?.let { ambientFromFeaturedItem(it) }
+            invalidateStaleFocusRestore(3, featuredPos)
+            return@OnGlobalFocusChangeListener
+        }
         val continuePos = adapterPositionIn(binding.railContinue, view)
         if (continuePos != null) {
             lastFocusContinue = continuePos
@@ -180,6 +196,7 @@ class HomeActivity : AppCompatActivity() {
         savedInstanceState?.let {
             lastFocusContinue = it.getInt("r17b_focus_continue", -1)
             lastFocusDrives = it.getInt("r17b_focus_drives", -1)
+            lastFocusFeatured = it.getInt("r17b_focus_featured", -1)
             savedScrollY = it.getInt("r17b_scroll_y", 0)
             isFirstResume = false
         }
@@ -238,7 +255,16 @@ class HomeActivity : AppCompatActivity() {
         // Ronda 7 Frente B — medir o viewport ANTES de montar os
         // rails (o gutter do rail depende da escala). So TV.
         if (TvUtils.isTv(this)) tvAutoFit = TvAutoFit.forContext(this)
-        setupHero()
+        // v2.1.48 — topo novo (pedido do Elton): os dois tiles
+        // grandes (heroCard de drives + featuredCard "Continuar"
+        // gigante) eram quase repetidos e saem de cena — GONE
+        // permanentes, sem remover as vistas do layout. O
+        // HeroRotator NÃO arranca (setupHero fica por chamar) e o
+        // topo passa a ser a faixa Destaques em scroll; a fileira
+        // Continuar (cartões uniformes) fica logo abaixo dela.
+        binding.heroCard.visibility = View.GONE
+        binding.featuredSection.visibility = View.GONE
+        setupFeaturedRail()
         setupContinueRail()
         setupDrivesRail()
         setupTvFocusChains()
@@ -373,6 +399,7 @@ class HomeActivity : AppCompatActivity() {
         outState.putInt("r17b_scroll_y", binding.homeScroll.scrollY)
         outState.putInt("r17b_focus_continue", lastFocusContinue)
         outState.putInt("r17b_focus_drives", lastFocusDrives)
+        outState.putInt("r17b_focus_featured", lastFocusFeatured)
     }
 
     // ──────────── Ronda 17 Frente B — foco + rolagem ────────────
@@ -407,6 +434,7 @@ class HomeActivity : AppCompatActivity() {
     private fun captureHomeFocus(): HomeFocusSnapshot {
         val y = binding.homeScroll.scrollY
         return when {
+            binding.railFeatured.hasFocus() -> HomeFocusSnapshot(3, lastFocusFeatured, y)
             binding.railContinue.hasFocus() -> HomeFocusSnapshot(1, lastFocusContinue, y)
             binding.railDrives.hasFocus() -> HomeFocusSnapshot(2, lastFocusDrives, y)
             else -> HomeFocusSnapshot(0, -1, y)
@@ -430,6 +458,7 @@ class HomeActivity : AppCompatActivity() {
             val rail = when (snap.target) {
                 1 -> binding.railContinue
                 2 -> binding.railDrives
+                3 -> binding.railFeatured
                 else -> null
             }
             if (rail == null) {
@@ -457,6 +486,7 @@ class HomeActivity : AppCompatActivity() {
         val snap = when (lastFocusedRail) {
             1 -> HomeFocusSnapshot(1, lastFocusContinue, y)
             2 -> HomeFocusSnapshot(2, lastFocusDrives, y)
+            3 -> HomeFocusSnapshot(3, lastFocusFeatured, y)
             else -> HomeFocusSnapshot(0, -1, y)
         }
         restoreHomeFocus(snap)
@@ -528,34 +558,18 @@ class HomeActivity : AppCompatActivity() {
         // hoje); regresso: foco + scrollY guardados.
         if (TvUtils.isTv(this)) {
             if (isFirstResume) {
-                if (SessionManager.get(this).tvSideMenuEnabled) {
-                    // v2.1.44 — foco inicial da home TV Plex: o 1.º
-                    // cartão da fileira Continuar (o CTA da página);
-                    // sem Continuar, o 1.º cartão de drives.
-                    if (binding.railContinue.visibility == View.VISIBLE) {
-                        binding.railContinue.post {
-                            binding.railContinue.findViewHolderForAdapterPosition(0)
-                                ?.itemView?.requestFocus()
-                        }
-                    } else {
-                        binding.railDrives.post {
-                            binding.railDrives.findViewHolderForAdapterPosition(0)
-                                ?.itemView?.requestFocus()
-                        }
-                    }
-                } else if (binding.featuredSection.visibility == View.VISIBLE) {
-                    // Sem rail (Ajustes): o comportamento de antes —
-                    // o herói (botão Continuar do destaque).
-                    binding.featuredCard.post { binding.featuredCard.requestFocus() }
-                } else {
-                    binding.railContinue.post {
-                        binding.railContinue.findViewHolderForAdapterPosition(0)
-                            ?.itemView?.requestFocus()
-                    }
-                    binding.railDrives.post {
-                        binding.railDrives.findViewHolderForAdapterPosition(0)
-                            ?.itemView?.requestFocus()
-                    }
+                // v2.1.48 — foco inicial da home TV: o 1.º cartão da
+                // PRIMEIRA fileira visível (Destaques → Continuar →
+                // Drives). Antes o ramo sem rail focava o
+                // featuredCard — que agora é GONE permanente.
+                val firstRail = when {
+                    binding.railFeatured.visibility == View.VISIBLE -> binding.railFeatured
+                    binding.railContinue.visibility == View.VISIBLE -> binding.railContinue
+                    else -> binding.railDrives
+                }
+                firstRail.post {
+                    firstRail.findViewHolderForAdapterPosition(0)
+                        ?.itemView?.requestFocus()
                 }
             } else {
                 restoreHomeFocusOnResume()
@@ -921,6 +935,128 @@ class HomeActivity : AppCompatActivity() {
         )
     }
 
+    /** Hero ambiente a partir de um cartão da faixa Destaques. */
+    private fun ambientFromFeaturedItem(item: FeaturedCourseItem) {
+        updateAmbientHero(
+            title = item.name,
+            meta = item.driveName,
+            progress = null,
+            thumbUrl = item.thumbUrl,
+            coverPath = item.path
+        )
+    }
+
+    // ──────────── v2.1.48: faixa Destaques do topo ────────────
+    //
+    // Cursos (pastas) das raízes /7: (HIPOPRESSIVOS) e /6: (CLUBE
+    // FIT) INTERCALADOS, com qualquer pasta "se liga"/"cuida" (o
+    // "Se Liga Se Cuida" da Úrsula) FIXA em primeiro. Listagem de
+    // 1 página por raiz; a arte do cartão é a cadeia de sempre
+    // (thumb do 1.º vídeo → biblioteca → capa do drive → ícone),
+    // resolvida no FeaturedRailAdapter. Sem cursos (rede falhou /
+    // raízes vazias), a faixa fica GONE e a Home é a de antes.
+
+    private fun setupFeaturedRail() {
+        if (binding.railFeatured.layoutManager == null) {
+            binding.railFeatured.layoutManager =
+                LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false)
+            binding.railFeatured.addItemDecoration(
+                RailGutterDecoration(tvAutoFit?.gutterDp(200f) ?: 8)
+            )
+        }
+        lifecycleScope.launch {
+            val courses = withContext(Dispatchers.IO) { fetchFeaturedCourses() }
+            if (isFinishing || isDestroyed) return@launch
+            if (courses.isEmpty()) {
+                binding.labelFeatured.visibility = View.GONE
+                binding.railFeatured.visibility = View.GONE
+                return@launch
+            }
+            binding.labelFeatured.visibility = View.VISIBLE
+            binding.railFeatured.visibility = View.VISIBLE
+            val isTvHome = TvUtils.isTv(this@HomeActivity)
+            val railMode = isTvHome && SessionManager.get(this@HomeActivity).tvSideMenuEnabled
+            val downId = if (binding.railContinue.visibility == View.VISIBLE) {
+                R.id.railContinue
+            } else R.id.railDrives
+            if (featuredRailAdapter == null) {
+                featuredRailAdapter = FeaturedRailAdapter(
+                    courses,
+                    nextFocusUpId = View.NO_ID,
+                    nextFocusDownId = downId,
+                    tvCardWidthDp = if (railMode) 240f else if (isTvHome) 300f else 200f,
+                    plainTvBody = railMode
+                ) { course ->
+                    lastFocusFeatured = featuredRailAdapter?.indexOf(course) ?: -1
+                    openFeaturedCourse(course)
+                }
+                binding.railFeatured.adapter = featuredRailAdapter
+            } else {
+                featuredRailAdapter?.updateItems(courses)
+                featuredRailAdapter?.updateFocusIds(View.NO_ID, downId)
+            }
+            // A faixa apareceu: o UP da fileira Continuar e o alvo
+            // DIREITA do menu passam a apontar para ela.
+            refreshTopFocusTargets()
+            setupContinueRail()
+            setupDrivesRail()
+        }
+    }
+
+    /** Recolhe os cursos das duas raízes (ver o bloco acima). */
+    private suspend fun fetchFeaturedCourses(): List<FeaturedCourseItem> {
+        // Hipopressivos primeiro na intercalação (índice 0).
+        val roots = listOf(7, 6).mapNotNull { idx ->
+            DriveItem.ALL.firstOrNull { it.index == idx }?.let { "/$idx:/" to it }
+        }
+        val perRoot = roots.map { (rootPath, drive) ->
+            val files = api.listFolder(rootPath, maxPages = 1).filesOrNull
+                ?: return@map drive to emptyList<FeaturedCourseItem>()
+            drive to files.filter { it.isFolder }.map { f ->
+                FeaturedCourseItem(
+                    name = f.name,
+                    path = "$rootPath${f.name}/",
+                    driveName = drive.name,
+                    driveIcon = drive.icon
+                )
+            }
+        }
+        // Intercalar alternando hipopressivos / clube-fit.
+        val lists = perRoot.map { it.second }
+        val interleaved = mutableListOf<FeaturedCourseItem>()
+        val maxSize = lists.maxOfOrNull { it.size } ?: 0
+        for (i in 0 until maxSize) {
+            for (list in lists) list.getOrNull(i)?.let { interleaved.add(it) }
+        }
+        // "Se Liga Se Cuida" (Úrsula) fixo em primeiro.
+        val pinned = interleaved.filter {
+            it.name.contains("se liga", ignoreCase = true) ||
+                it.name.contains("cuida", ignoreCase = true)
+        }
+        val ordered = pinned + interleaved.filterNot { pinned.contains(it) }
+        // Thumb do 1.º vídeo (best-effort; 1 listagem por curso, só
+        // os 10 primeiros — os restantes usam a cadeia de capas do
+        // adapter). Curso de 1 vídeo por subpasta não tem vídeo
+        // directo: fica sem thumb e a cadeia resolve.
+        return ordered.mapIndexed { index, course ->
+            if (index >= 10) return@mapIndexed course
+            val files = api.listFolder(course.path, maxPages = 1).filesOrNull
+                ?: return@mapIndexed course
+            val thumb = files.firstOrNull {
+                (it.isVideo || it.isAudio) && !it.thumbnailLink.isNullOrBlank()
+            }?.thumbnailLink
+            if (thumb.isNullOrBlank()) course else course.copy(thumbUrl = thumb)
+        }
+    }
+
+    /** Toque num curso dos Destaques: detalhe pelo caminho normal. */
+    private fun openFeaturedCourse(course: FeaturedCourseItem) {
+        val intent = Intent(this, DetailActivity::class.java)
+        intent.putExtra("drivePath", course.path)
+        intent.putExtra("folderName", course.name)
+        startActivity(intent)
+    }
+
     // ──────────── v2.0.0: Continue rail multi-item ────────────
 
     private fun setupContinueRail() {
@@ -930,6 +1066,8 @@ class HomeActivity : AppCompatActivity() {
         if (recents.isEmpty()) {
             binding.labelContinue.visibility = View.GONE
             binding.railContinue.visibility = View.GONE
+            // v2.1.48 — sem Continuar, o DOWN dos Destaques é Drives.
+            featuredRailAdapter?.updateFocusIds(View.NO_ID, R.id.railDrives)
             return
         }
 
@@ -954,28 +1092,13 @@ class HomeActivity : AppCompatActivity() {
         //  • TV SEM rail (Ajustes) e CELULAR: o "best" sai da fileira
         //    e vive no cartão de destaque (setupFeaturedContinue) —
         //    sem duplicação (a queixa do Elton na 2.1.41).
+        // v2.1.48 — o cartão de destaque SAIU (GONE permanente): o
+        // "best" já não sai da fileira em aparelho nenhum — a função
+        // Continuar vive inteira na fileira de cartões uniformes,
+        // logo abaixo da faixa Destaques.
         val isTvHome = TvUtils.isTv(this)
         val railMode = isTvHome && sm.tvSideMenuEnabled
-        val heroRecent = if (railMode) null else {
-            recents.filter { sm.hasResume(it.folderPath, it.videoName) }
-                .maxByOrNull { sm.getResumeProgress(it.folderPath, it.videoName) }
-        }
-        val railRecents = if (heroRecent != null) {
-            recents.filterNot {
-                it.folderPath == heroRecent.folderPath && it.videoName == heroRecent.videoName
-            }
-        } else recents
-        if (railRecents.isEmpty()) {
-            // Só existe o item do destaque: a fileira some, ele fica.
-            binding.labelContinue.visibility = View.GONE
-            binding.railContinue.visibility = View.GONE
-            continueAdapter?.updateItems(emptyList())
-            setupFeaturedContinue(recents)
-            if (recents.any { it.thumbnailLink.isNullOrBlank() }) {
-                lifecycleScope.launch { backfillRecentThumbs(recents) }
-            }
-            return
-        }
+        val railRecents = recents
 
         // ★ v2.5.0: Show the COURSE NAME (not the folder path) as subtitle.
         // Format.extractCourseName() returns a human-friendly label like
@@ -1014,19 +1137,17 @@ class HomeActivity : AppCompatActivity() {
                 driveIcon = DriveItem.iconForPath(r.folderPath)
             )
         }
-        // Frente A (TV) — o destaque ("Continuar de onde parou") só
-        // existe quando há resume: calcula-se ANTES do adapter,
-        // porque o nextFocusUp dos cards depende dele (o
-        // setupFeaturedContinue corre depois e já não o corrige).
-        // v2.1.44 — com o rail Plex a fileira é a de CIMA da página
-        // (o topo é o hero ambiente, não focável): UP = NO_ID.
-        val hasFeatured = !railMode && TvUtils.isTv(this) &&
-            recents.any { sm.hasResume(it.folderPath, it.videoName) }
-        val continueUpId = when {
-            railMode -> View.NO_ID
-            hasFeatured -> R.id.featured_card
-            else -> R.id.heroPlay
-        }
+        // Frente A (TV) — o nextFocusUp dos cards calcula-se ANTES
+        // do adapter (o setupFeaturedContinue corre depois e já não
+        // o corrige).
+        // v2.1.48 — acima da fileira Continuar está a faixa
+        // Destaques: UP = railFeatured quando ela está visível;
+        // sem ela, a fileira é o topo focável (UP = NO_ID). Os
+        // alvos antigos (featured_card / heroPlay) são vistas GONE
+        // permanentes e saíram da cadeia.
+        val continueUpId = if (binding.railFeatured.visibility == View.VISIBLE) {
+            R.id.railFeatured
+        } else View.NO_ID
         if (firstBuild) {
             continueAdapter = RailAdapter(
                 railItems,
@@ -1068,6 +1189,9 @@ class HomeActivity : AppCompatActivity() {
             if (changed) restoreHomeFocus(snap)
         }
         setupFeaturedContinue(recents)
+        // v2.1.48 — o DOWN da faixa Destaques acompanha a fileira
+        // Continuar (visível ou não) sem recriar o adapter dela.
+        featuredRailAdapter?.updateFocusIds(View.NO_ID, R.id.railContinue)
         // v2.1.44 — hero ambiente: estado por omissão (a aula em
         // curso) até o foco escolher outro item.
         showAmbientDefault()
@@ -1112,98 +1236,20 @@ class HomeActivity : AppCompatActivity() {
      *  • CELULAR: a seção passa a ser o CARTÃO CONTINUAR da Home
      *    (o "best" sai da fileira — ver setupContinueRail); sem
      *    item em curso, some e o hero de drives fica.
+     *
+     * v2.1.48 — o cartão GIGANTE saiu de vez (pedido do Elton: os
+     * dois tiles grandes do topo eram quase repetidos): a seção e
+     * o hero de drives ficam GONE PERMANENTES em todos os
+     * aparelhos e modos, e o "best" vive como cartão normal da
+     * fileira Continuar (setupContinueRail já não o retira). Esta
+     * função fica como o único sítio que garante o GONE — os
+     * chamadores antigos continuam válidos e nenhum caminho volta
+     * a mostrar as vistas. As vistas NÃO saem dos layouts (o
+     * binding e o modo sem rail histórico dependem dos ids).
      */
     private fun setupFeaturedContinue(recents: List<SessionManager.RecentItem>) {
-        val sm = SessionManager.get(this)
-        val isTv = TvUtils.isTv(this)
-        if (isTv && sm.tvSideMenuEnabled) {
-            binding.featuredSection.visibility = View.GONE
-            binding.heroCard.visibility = View.GONE
-            return
-        }
-        val best = recents
-            .filter { sm.hasResume(it.folderPath, it.videoName) }
-            .maxByOrNull { sm.getResumeProgress(it.folderPath, it.videoName) }
-        if (best == null) {
-            binding.featuredSection.visibility = View.GONE
-            // v2.1.41 — sem destaque, o herói de drives volta (a home
-            // nunca fica sem herói).
-            binding.heroCard.visibility = View.VISIBLE
-            return
-        }
-        // Com destaque, ELE é o herói/carta: o hero de drives some
-        // para não duplicar conteúdo.
+        binding.featuredSection.visibility = View.GONE
         binding.heroCard.visibility = View.GONE
-        val progress = sm.getResumeProgress(best.folderPath, best.videoName)
-        val pos = sm.getResume(best.folderPath, best.videoName)
-        val dur = sm.getResumeDuration(best.folderPath, best.videoName)
-        binding.featuredSection.visibility = View.VISIBLE
-        // v2.1.9 (c): título limpo ("001 - aula.mp4" → tema/"Aula NN").
-        // Port R28 — herói alinhado com o rail: o título é o NOME DO
-        // TEMA DA AULA (nome da pasta); sem segmento, o título antigo.
-        binding.featuredTitle.setWordEllipsized(
-            LessonDescription.folderNameFromPath(best.folderPath)
-                ?: Format.lessonTitle(best.videoName, Format.extractCourseName(best.folderPath))
-        )
-        binding.featuredSubtitle.setWordEllipsized(Format.extractCourseName(best.folderPath))
-        binding.featuredProgress.progress = progress
-        // v2.1.41 (conceito): "% concluído · X min restantes" — os
-        // minutos restantes só aparecem com duração conhecida
-        // (Format.progressText); sem duração, só o %.
-        binding.featuredProgressText.text =
-            if (dur > 0) Format.progressText(progress, dur, pos) else "$progress% concluído"
-        binding.featuredTimeText.text = Format.positionText(pos, dur)
-        // Onda 2 + camada 3 — "Continuar de onde parou": (b) thumb
-        // do Drive; sem ela (ou se ela falhar), (3) biblioteca por
-        // tipo, depois (4) capa gerada do drive; a arte do drive
-        // (ícone) só aparece quando não há capa gerada para o drive.
-        val featuredCoverRes = DriveItem.coverResForPath(best.folderPath)
-        binding.featuredDriveArt.text = DriveItem.iconForPath(best.folderPath)
-        if (!best.thumbnailLink.isNullOrBlank()) {
-            binding.featuredThumb.visibility = View.VISIBLE
-            binding.featuredDriveArt.visibility = View.GONE
-            binding.featuredThumb.load(best.thumbnailLink) {
-                error(featuredCoverRes
-                    ?: com.bibigyn.app.R.drawable.card_gradient_pink)
-                listener(onError = { _, _ ->
-                    showFeaturedFallback(best, featuredCoverRes)
-                })
-            }
-        } else {
-            showFeaturedFallback(best, featuredCoverRes)
-        }
-        binding.featuredContinue.setOnClickListener {
-            continueWatching(best.folderPath, best.videoName, Format.extractCourseName(best.folderPath))
-        }
-        // v2.1.8 — o CARD GRANDE e o alvo do foco na TV: clicavel e
-        // focavel, com FocusAnimator.attachCard (anel 3dp da marca +
-        // escala 1.00x na TV (R18B) + elevacao). Antes so o botao interno era
-        // focavel e o fundo dele (btn_primary_pill, shape estatico)
-        // nao tinha estado de foco — por isso o Elton nao via
-        // feedback nenhum no card de "Continuar de onde parou".
-        // O botao continua clicavel por toque; o foco D-pad vai para
-        // o card (o layout TV usa descendantFocusability=
-        // blocksDescendants). O card nao e reciclado (view fixa da
-        // Home), entao o attach nao depende de rebind.
-        binding.featuredCard.setOnClickListener {
-            continueWatching(best.folderPath, best.videoName, Format.extractCourseName(best.folderPath))
-        }
-        // R18B (Bug 1 #1): 1.00x na TV — o cartão tem largura total;
-        // qualquer escala é cortada nas laterais e invade o
-        // overscan. v2.1.41: o anel passa a BRANCO 4dp (conceito +
-        // padrão R27 das grades) — fica anel branco + elevação 16dp.
-        // v2.1.44 — no celular a seção é o cartão Continuar: o
-        // attach é o de toque (isTv=false), sem anel de TV.
-        if (TvUtils.isTv(this)) {
-            FocusAnimator.attachCard(
-                binding.featuredCard, true,
-                scaleTv = FocusAnimator.SCALE_TV_NONE,
-                ringColorRes = R.color.tile_focus_ring_white,
-                ringWidthDp = 4f
-            )
-        } else {
-            FocusAnimator.attachCard(binding.featuredCard, false)
-        }
     }
 
     /**
@@ -1405,6 +1451,7 @@ class HomeActivity : AppCompatActivity() {
      */
     private fun setupSideMenu() {
         val menu = findViewById<SideMenuView>(R.id.tvSideMenu) ?: return
+        sideMenuView = menu
         val sm = SessionManager.get(this)
         val topBar = findViewById<View>(R.id.homeTopBar)
         topBar?.visibility = if (sm.tvSideMenuEnabled) View.GONE else View.VISIBLE
@@ -1448,11 +1495,24 @@ class HomeActivity : AppCompatActivity() {
         val slidePx = (SideMenuView.WIDTH_EXPANDED_DP - SideMenuView.WIDTH_COLLAPSED_DP) *
             resources.displayMetrics.density
         menu.onExpandFractionChanged = { f -> content?.translationX = slidePx * f }
-        // DIREITA das linhas do menu → o 1.º conteúdo focável (a
-        // fileira Continuar; sem ela, a de drives).
-        val firstContent = if (binding.railContinue.visibility == View.VISIBLE) {
-            R.id.railContinue
-        } else R.id.railDrives
+        // DIREITA das linhas do menu → o 1.º conteúdo focável
+        // (v2.1.48: a faixa Destaques, quando visível).
+        refreshTopFocusTargets()
+    }
+
+    /**
+     * v2.1.48 — o alvo DIREITA das linhas do menu lateral é a
+     * PRIMEIRA fileira visível (Destaques → Continuar → Drives).
+     * A faixa Destaques carrega em 2.º plano, por isso isto corre
+     * outra vez quando ela aparece (setupFeaturedRail).
+     */
+    private fun refreshTopFocusTargets() {
+        val menu = sideMenuView ?: return
+        val firstContent = when {
+            binding.railFeatured.visibility == View.VISIBLE -> R.id.railFeatured
+            binding.railContinue.visibility == View.VISIBLE -> R.id.railContinue
+            else -> R.id.railDrives
+        }
         menu.rows().forEach { row -> row.nextFocusRightId = firstContent }
     }
 
@@ -1468,15 +1528,12 @@ class HomeActivity : AppCompatActivity() {
     private fun setupTvFocusChains() {
         if (!TvUtils.isTv(this)) return
         if (SessionManager.get(this).tvSideMenuEnabled) return
-        val featuredVisible = binding.featuredSection.visibility == View.VISIBLE
-        val continueVisible = binding.railContinue.visibility == View.VISIBLE
-        binding.heroPlay.nextFocusDownId =
-            if (featuredVisible) R.id.featured_card
-            else if (continueVisible) R.id.railContinue
-            else R.id.railDrives
-        binding.featuredCard.nextFocusUpId = R.id.heroPlay
-        binding.featuredCard.nextFocusDownId =
-            if (continueVisible) R.id.railContinue else R.id.railDrives
+        // v2.1.48 — as cadeias antigas (heroPlay → featured_card →
+        // fileiras) apontavam para vistas que agora são GONE
+        // permanentes. As cadeias UP/DOWN entre fileiras vivem nos
+        // adapters (nextFocusUp/Down dados na construção e no
+        // updateFocusIds): Destaques (topo, UP=NO_ID) → Continuar →
+        // Drives. Nada a ligar aqui.
     }
 
     /**
@@ -1532,15 +1589,18 @@ class HomeActivity : AppCompatActivity() {
         binding.featuredContinue.setTextSize(TypedValue.COMPLEX_UNIT_SP, fit.textSp(17f))
         binding.featuredDriveArt.setTextSize(TypedValue.COMPLEX_UNIT_SP, fit.textSp(56f))
         // Seccoes + rodape.
+        binding.labelFeatured.setTextSize(TypedValue.COMPLEX_UNIT_SP, fit.textSp(18f))
         binding.labelContinue.setTextSize(TypedValue.COMPLEX_UNIT_SP, fit.textSp(18f))
         binding.labelDrives.setTextSize(TypedValue.COMPLEX_UNIT_SP, fit.textSp(18f))
         binding.footerVersion.setTextSize(TypedValue.COMPLEX_UNIT_SP, fit.textSp(13f))
         // Espacamentos verticais com marginScale.
         fit.applyTopMargin(binding.heroCard, fit.marginPx(26f))
         fit.applyTopMargin(binding.featuredSection, fit.marginPx(26f))
+        fit.applyTopMargin(binding.labelFeatured, fit.marginPx(26f))
         fit.applyTopMargin(binding.labelContinue, fit.marginPx(26f))
         fit.applyTopMargin(binding.labelDrives, fit.marginPx(26f))
         fit.applyTopMargin(binding.footerVersion, fit.marginPx(26f))
+        fit.applyTopMargin(binding.railFeatured, fit.marginPx(12f))
         fit.applyTopMargin(binding.railContinue, fit.marginPx(12f))
         fit.applyTopMargin(binding.railDrives, fit.marginPx(12f))
     }
@@ -1551,11 +1611,12 @@ class HomeActivity : AppCompatActivity() {
         // v2.1.44 — com o rail Plex, sem Continuar visível o UP não
         // tem alvo (o topo é o hero ambiente, não focável): NO_ID.
         val railMode = TvUtils.isTv(this) && SessionManager.get(this).tvSideMenuEnabled
+        // v2.1.48 — UP dos drives: Continuar → Destaques → nada
+        // (os alvos antigos featured_card/heroPlay são GONE).
         val drivesUpId = when {
             binding.railContinue.visibility == View.VISIBLE -> R.id.railContinue
-            railMode -> View.NO_ID
-            binding.featuredSection.visibility == View.VISIBLE -> R.id.featured_card
-            else -> R.id.heroPlay
+            binding.railFeatured.visibility == View.VISIBLE -> R.id.railFeatured
+            else -> View.NO_ID
         }
         // Ronda 17 Frente B — LayoutManager, decoração e adapter
         // criados UMA só vez (como o rail Continue): hoje corriam em
