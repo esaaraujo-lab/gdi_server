@@ -61,6 +61,34 @@
                     android:textSize="@dimen/text_topbar_action" />
             </LinearLayout>
 
+            <!-- v2.1.48: Destaques — faixa de cursos em scroll no
+                 topo (pastas dos Hipopressivos + Clube Fit VIP
+                 intercaladas; "Se Liga Se Cuida" fixo em 1.º).
+                 Substitui os dois tiles grandes antigos (heroCard +
+                 featuredSection, que ficam GONE permanentes). -->
+            <TextView
+                android:id="@+id/labelFeatured"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_xl"
+                android:text="@string/home_highlights"
+                android:textColor="@color/md_on_surface"
+                android:textSize="@dimen/text_section_title"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/railFeatured"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:clipToPadding="false"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="12dp"
+                android:clipChildren="false"
+                android:overScrollMode="never"
+                android:visibility="gone" />
+
             <!-- Hero -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/heroCard"
