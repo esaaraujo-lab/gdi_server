@@ -57,6 +57,9 @@ import com.bibigyn.app.util.MaterialDiscovery
 import com.bibigyn.app.util.FocusAnimator
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
@@ -758,10 +761,11 @@ class DetailActivity : AppCompatActivity() {
     private fun calculateSpanCount(): Int {
         val displayMetrics = resources.displayMetrics
         val screenWidthDp = displayMetrics.widthPixels / displayMetrics.density
-        return if (screenWidthDp >= 900) 5 else if (screenWidthDp >= 600) 4 else 2
+        return if (screenWidthDp >= 900) 5 else if (screenWidthDp >= 600) 4 else 3
     }
 
-    /** Largura ≥ 600dp (tablet/TV): grade 2 colunas de aulas. */
+    /** Largura ≥ 600dp (tablet/TV): grade de aulas (v2.1.48: 3 tiles
+     *  por linha nos níveis estreitos — pedido do Elton). */
     private fun isWide(): Boolean {
         val dm = resources.displayMetrics
         return dm.widthPixels / dm.density >= 600
@@ -1829,7 +1833,7 @@ class DetailActivity : AppCompatActivity() {
                 onOpenLesson = { group -> openLessonGroup(group) }
             )
             lessonGridAdapter = adapter
-            binding.recycler.layoutManager = GridLayoutManager(this, 2)
+            binding.recycler.layoutManager = GridLayoutManager(this, 3)
             binding.recycler.addItemDecoration(GridGutterDecoration(12))
             binding.recycler.adapter = adapter
             adapter.submit(lessonGroups)
@@ -1853,15 +1857,28 @@ class DetailActivity : AppCompatActivity() {
         }
     }
 
-    /** Pré-carrega os filhos das aulas (máx. 20, em paralelo) para os
-     *  selos/progresso — sem isso, cada aula mostraria "0/5" até abrir. */
+    /** Pré-carrega os filhos das aulas (máx. 20, em LOTES PARALELOS
+     *  de 6 — padrão do CrossFolderPlaylist) para os selos/progresso
+     *  — sem isso, cada aula mostraria "0/5" até abrir.
+     *  v2.1.48: antes os 20 grupos carregavam EM SÉRIE (1 listFolder
+     *  de cada vez); em cursos de muitas pastas o prefetch chegava
+     *  tarde e o toque num tile ainda sem filhos navegava para
+     *  dentro da pasta em vez de tocar (ver playLessonGroup). */
     private fun prefetchLessonChildren() {
         lifecycleScope.launch {
             val toLoad = lessonGroups.filter { it.children == null }.take(20)
+            if (toLoad.isEmpty()) return@launch
             val results = withContext(Dispatchers.IO) {
-                toLoad.map { group ->
-                    group to api.listFolder(group.folderPath).orEmpty()
+                val acc = mutableListOf<Pair<LessonGroup, List<FileItem>>>()
+                for (chunk in toLoad.chunked(6)) {
+                    val batch = coroutineScope {
+                        chunk.map { group ->
+                            async { group to api.listFolder(group.folderPath).orEmpty() }
+                        }.awaitAll()
+                    }
+                    acc.addAll(batch)
                 }
+                acc
             }
             var changed = false
             results.forEach { (group, children) ->
@@ -2216,9 +2233,40 @@ class DetailActivity : AppCompatActivity() {
         }
     }
 
-    /** Reproduz o vídeo principal do grupo (grade TV/tablet). */
+    /** Reproduz o vídeo principal do grupo (grade TV/tablet).
+     *  v2.1.48: com os filhos ainda por carregar (children == null —
+     *  prefetch não chegou lá ou falhou), o toque já NÃO desiste
+     *  para a navegação: carrega ESTA pasta sob demanda (com
+     *  re-login, como os outros caminhos) e toca o 1.º vídeo — o
+     *  openFileInFolder monta a playlist com os vídeos tocáveis da
+     *  pasta. Só com a rede a falhar é que se mantém o comportamento
+     *  antigo (abrir o detalhe do grupo). */
     private fun playLessonGroup(group: LessonGroup) {
-        val video = group.children?.firstOrNull { (it.isVideo || it.isAudio) && !it.link.isNullOrEmpty() }
+        val children = group.children
+        if (children == null) {
+            lifecycleScope.launch {
+                val result = withContext(Dispatchers.IO) {
+                    AuthHelper.listFolderWithRelogin(api, group.folderPath)
+                }
+                val files = result.filesOrNull
+                if (files == null) {
+                    openLessonGroupDetail(group)
+                    return@launch
+                }
+                group.children = files
+                group.pdfFolderCount = files.count { it.isFolder }
+                val video = files.firstOrNull {
+                    (it.isVideo || it.isAudio) && !it.link.isNullOrEmpty()
+                }
+                if (video != null) {
+                    openFileInFolder(video, group.folderPath)
+                } else {
+                    openLessonGroupDetail(group)
+                }
+            }
+            return
+        }
+        val video = children.firstOrNull { (it.isVideo || it.isAudio) && !it.link.isNullOrEmpty() }
         if (video != null) {
             openFileInFolder(video, group.folderPath)
         } else {
