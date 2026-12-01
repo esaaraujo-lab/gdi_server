@@ -2,7 +2,7 @@
 id: med-retatrutida-triumph
 temas: [retatrutida, retatrutide, triumph, agonista triplo, triple agonist, glp-1 gip glucagon, novo remédio, zepbound novo, lilly]
 personas: [fitness-bibi, fitness-vovo]
-actualizado: 2026-11-30
+actualizado: 2026-12-01
 tipo: medicamento — só informação geral, nunca dose nem recomendação pessoal
 ---
 
@@ -31,4 +31,4 @@ tipo: medicamento — só informação geral, nunca dose nem recomendação pess
 - Eli Lilly. Comunicado 23 Jul 2026: resultados de topo TRIUMPH-2 e TRIUMPH-3; TRIUMPH-3 (n=1.949): −21,6%/−22,6% vs. −3,2% (estimando de eficácia); triglicéridos −37,0%, não-HDL −16,5%, PAS −9,3 mmHg, cintura −19,0 cm, hsCRP −51,2%; MACE-5 HR 0,82 (0,55–1,22), MACE-3 HR 1,12 (0,64–1,96); interrupção por efeitos adversos 9,8%/13,5% vs. 4,8%; eventos cardiovasculares abaixo do esperado, riscos relativos inconclusivos; pedido de aprovação (BLA) previsto para o 1.º trimestre de 2027.
 - Retatrutide as a Unimolecular GIP/GLP-1/Glucagon Receptor Tri-Agonist: Molecular Design, Pharmaceutical Development and Critical Interpretation of Emerging Phase 3 Evidence. *Pharmaceutics* 2026;18:1277 (revisão crítica, corte a 11 set 2026: só o TRANSCEND-T2D-1 tem relatório completo revisto por pares; os ensaios de obesidade circulam como comunicado/artigo).
 - TRIUMPH-4 (fase 3, artrose do joelho, n=445, 68 semanas): WOMAC dor −3,96/−3,74 vs. −2,12 placebo; peso −20,0%/−23,7% vs. −4,6%. Schnitzer TJ et al., *N Engl J Med* 2026 (publicado 8 nov 2026; apresentado no ACR Convergence 2026).
-- Eli Lilly. Comunicado 28 out 2026: TRANSCEND-T2D-2, resultados de topo (n=1.298; 80 semanas; HbA1c −2,2 pp vs. −1,8 pp com semaglutida 2 mg; peso −19,5%/−20,9% vs. −9,4%; diarreia 28,3%/32,7% vs. 26,4%; interrupção por efeitos adversos 4,8%/7,9% vs. 2,7%) — sem artigo revisto por pares a 30 nov 2026; TRIUMPH-3 igualmente sem artigo (busca Europe PMC a 31 out 2026).
+- Eli Lilly. Comunicado 28 out 2026: TRANSCEND-T2D-2, resultados de topo (n=1.298; 80 semanas; HbA1c −2,2 pp vs. −1,8 pp com semaglutida 2 mg; peso −19,5%/−20,9% vs. −9,4%; diarreia 28,3%/32,7% vs. 26,4%; interrupção por efeitos adversos 4,8%/7,9% vs. 2,7%) — sem artigo revisto por pares a 30 nov 2026; TRIUMPH-3 igualmente sem artigo (busca Europe PMC a 31 out 2026); **reconfirmado a 1 dez 2026**: TRIUMPH-3 e TRANSCEND-T2D-2 continuam sem artigo revisto por pares (TRIUMPH-1 publicado no *NEJM* a 29 set 2026; TRIUMPH-2 no *Lancet* a 29 set 2026; pedido de aprovação previsto para o 1.º trimestre de 2027).

@@ -1,0 +1,30 @@
+---
+id: nutri-mediterranica-funcao-fisica
+temas: [dieta mediterrânica função física, mediterrânica marcha idosos, mediterrânica força idosos, dieta mediterrânica fragilidade, mediterrânica desempenho físico, alimentação mediterrânica mobilidade]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-12-01
+tipo: nutrição — informação geral, nunca prescrição dietética individual
+---
+
+# Dieta mediterrânica e função física em idosos — quem adere mais anda mais depressa, tem mais força nas pernas e fica menos frágil; na sarcopenia, a dieta sozinha não chega
+
+**Pergunta-tipo:** "Dieta mediterrânica ajuda a andar melhor?" / "Comer mediterrânico previne a fragilidade?" / "Dieta mediterrânica e força muscular?" / "Alimentação e mobilidade aos 70 anos?"
+
+**Resposta baseada em evidência:**
+
+- ✅ **Quem adere mais anda mais depressa e tem mais força:** a meta-análise de 2022 (19 estudos transversais, n=19.734; 34 prospectivos, n=98.315; ≥60 anos) encontrou que a adesão alta à dieta mediterrânica se associou, em corte transversal, a melhor **velocidade de marcha** (SMD **0,42**, IC 95% 0,12–0,72) e a maior **força do joelho** (SMD **0,26**, 0,17–0,36) — e também a melhor cognição global (SMD 0,24) e memória (SMD 0,18). São associações transversais — não provam que a dieta cause a melhoria — mas são consistentes e na direcção certa, e a velocidade da marcha é um dos melhores marcadores de saúde global em idosos.
+- ✅ **A fragilidade cai — e a incapacidade funcional também:** a meta-análise de 2017 (*J Nutr Health Aging*; 12 estudos, n=20.518) encontrou que a adesão alta se associou a menos fragilidade (OR **0,42**, 0,28–0,65) e a menos incapacidade funcional (OR **0,75**, 0,61–0,93). A meta-análise de dose-resposta de 2018 (5 estudos prospectivos, n=10.210) confirma: risco de fragilidade futura RR **0,56** (0,36–0,89) com a adesão mais alta — e nos países ocidentais RR 0,48 (52% menos risco). A actualização de 2026 confirma uma associação robusta entre a adesão à mediterrânica e menos fragilidade incidente, com dados de dose-resposta de certeza alta. A dieta mediterrânica — muito azeite, fruta, legumes, cereais integrais, leguminosas e frutos secos; peixe e lacticínios com moderação; pouca carne — é o padrão alimentar com mais prova em idosos.
+- ❌ **Na sarcopenia, a dieta sozinha não chega:** na meta-análise de 2017, os dados de coorte **não mostraram associação** entre a adesão à mediterrânica e a sarcopenia (os transversais mostraram, os prospectivos não) — e a actualização de 2026 diz o mesmo: a evidência para a sarcopenia é escassa e inconclusiva. A fragilidade melhora, a massa muscular não: a dieta protege a função, mas não substitui o treino de força nem a proteína suficiente. É o mesmo padrão das outras fichas — ver `vovo-mediterranica-fragilidade` (fragilidade OR 0,42, sem efeito em sarcopenia) e `vovo-nutricao-sarcopenia` (a proteína por refeição é o que move a síntese muscular).
+- 🟡 **O limite honesto: quase tudo é observacional:** a meta-análise de 2022 não encontrou associação significativa entre a mediterrânica e a incidência de problemas de mobilidade, de défice cognitivo leve ou de demência no seguimento longitudinal — e a revisão de 2026 sublinha que faltam ensaios aleatorizados: quem come mediterrânico também faz mais exercício, fuma menos e tem mais escolaridade, e os estudos observacionais não separam tudo. O ensaio MIND (*NEJM*, 2023) — dieta mediterrânica adaptada contra controlo saudável, 3 anos — não encontrou diferença na cognição (ver `vovo-nutricao-cognicao`). Por isso o grau aqui é de **associação forte e consistente, não de causalidade provada** — e a recomendação prática é comer assim porque é o padrão com menos riscos e mais benefícios medidos, não porque seja uma prescrição.
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Nutricionistas relatam que a versão que adere em Portugal e no Brasil não é a dieta grega do livro — é a adaptação local: azeite no lugar da manteiga, feijão e grão todos os dias, peixe duas vezes por semana, fruta à sobremesa — e que o que faz a diferença é a regularidade, não a perfeição. Relatam também que os idosos que cozinham em casa aderem mais que os que dependem de refeições prontas. Isto é prática profissional, não resultado de ensaio directo.
+
+**Limites desta ficha:** quase todos os dados são observacionais; a heterogeneidade é alta (I² até 82–100% em vários desfechos); não há ensaio aleatorizado que teste a dieta mediterrânica na função física de idosos. Esta ficha é o recorte da função física: a fragilidade está em `vovo-mediterranica-fragilidade`, os ossos em `nutri-mediterranica-ossos` e a cognição em `vovo-nutricao-cognicao`.
+
+**Fontes:**
+- Cross-sectional and longitudinal associations between adherence to Mediterranean diet with physical performance and cognitive function in older adults: a systematic review and meta-analysis. *Arch Gerontol Geriatr* 2022 (19 transversais, n=19.734; 34 prospectivos, n=98.315; marcha SMD 0,42; força do joelho SMD 0,26; cognição global SMD 0,24; declínio cognitivo RR 0,26; sem associação com incidência de problemas de mobilidade).
+- Silva R et al. Mediterranean diet and musculoskeletal-functional outcomes in community-dwelling older people: a systematic review and meta-analysis. *J Nutr Health Aging* 2017 (12 estudos, n=20.518; fragilidade OR 0,42; incapacidade funcional OR 0,75; sarcopenia sem associação nas coortes).
+- Kojima G et al. Adherence to the Mediterranean diet and risk of frailty and pre-frailty in elderly adults: a systematic review and dose-response meta-analysis. *J Nutr Health Aging* 2018 (5 prospectivos, n=10.210; fragilidade RR 0,56; países ocidentais RR 0,48).
+- Rationale of the association between Mediterranean diet and the risk of frailty in older adults and systematic review and meta-analysis. *Nutrients* 2026 (associação robusta com menos fragilidade incidente, dose-resposta de certeza alta; sarcopenia escassa e inconclusiva; maioria observacional, sem ensaios aleatorizados).

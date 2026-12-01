@@ -2,7 +2,7 @@
 id: med-orforglipron-europa
 temas: [orforglipron, foundayo, ema, europa, chmp, comissão europeia, união europeia, aprovação europa, wegovy comprimido, semaglutida oral europa]
 personas: [fitness-bibi, fitness-vovo]
-actualizado: 2026-11-30
+actualizado: 2026-12-01
 tipo: medicamento — só informação geral, nunca dose nem recomendação pessoal
 ---
 
@@ -28,7 +28,7 @@ tipo: medicamento — só informação geral, nunca dose nem recomendação pess
 - European Medicines Agency. Meeting highlights from the CHMP, 12–15 October 2026: parecer positivo para o Foundayo (orforglipron), gestão de peso e diabetes tipo 2 em adultos; comprimido uma vez por dia.
 - EMA approvals of new medicines in September and October 2026. *Lancet Reg Health Eur* 2026 (Foundayo: parecer positivo, outubro de 2026; indicação: diabetes tipo 2 e gestão de peso).
 - EMA. Foundayo (orforglipron): CHMP positive opinion, 15 October 2026 (publicado 16 outubro 2026): seis dosagens 0,8–17,2 mg; efeitos gastrointestinais os mais comuns; decisão da Comissão Europeia pendente.
-- Verificação de estado a 25, 29 e 30 nov 2026: Foundayo ausente do registo da UE de medicamentos autorizados (registo actualizado a 6 nov 2026); decisão da Comissão esperada por volta de 21 dez 2026 (prazo habitual de 67 dias após o parecer); aprovações no Canadá a 13 nov 2026 e na Austrália em nov 2026.
+- Verificação de estado a 25, 29 e 30 nov 2026: Foundayo ausente do registo da UE de medicamentos autorizados (registo actualizado a 6 nov 2026); decisão da Comissão esperada por volta de 21 dez 2026 (prazo habitual de 67 dias após o parecer); aprovações no Canadá a 13 nov 2026 e na Austrália em nov 2026; **reconfirmado a 1 dez 2026** (fontes de 19 nov 2026: Comissão Europeia ainda pendente; decisão por volta de 21 dez 2026).
 - Comissão Europeia, 15 julho 2026: autorização do comprimido de semaglutida 25 mg (Wegovy oral) para gestão de peso — primeiro GLP-1 oral para emagrecimento na UE.
 - FDA, 1 abril 2026: aprovação do Foundayo para gestão de peso; MHRA, 10 agosto 2026: autorização no Reino Unido para peso e diabetes tipo 2.
 

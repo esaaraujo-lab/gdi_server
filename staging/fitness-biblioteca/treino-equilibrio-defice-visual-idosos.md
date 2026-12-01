@@ -1,0 +1,31 @@
+---
+id: treino-equilibrio-defice-visual-idosos
+temas: [equilíbrio deficiência visual, equilíbrio visão fraca idosos, treino equilíbrio cego idosos, quedas deficiência visual, equilíbrio baixa visão, visão e quedas idosos]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-12-01
+tipo: treino — informação geral, nunca diagnóstico nem reabilitação individual
+---
+
+# Equilíbrio em idosos com défice visual — o exercício melhora o equilíbrio e a função física, mas ainda não há prova de que previna quedas neste grupo
+
+**Pergunta-tipo:** "Vejo mal, o treino de equilíbrio ajuda-me?" / "Exercício previne quedas em quem tem pouca visão?" / "Tai chi ajuda quem não vê bem?" / "Como treinar equilíbrio sem visão?"
+
+**Resposta baseada em evidência:**
+
+- ✅ **O exercício melhora o equilíbrio e a função física — mesmo com pouca visão:** a revisão sistemática de referência (Gleeson et al., *J Physiother*, 2014; 4 ensaios, n=522, ≥60 anos com deficiência visual) encontrou que o exercício multimodal em grupo e o Tai Chi melhoraram a função física em residentes de lares, e a meta-análise de dois ensaios mostrou uma melhoria significativa na escala de equilíbrio de Berg (diferença média ponderada **+3,9 pontos**, IC 95% 1,8–6,0). A revisão mais ampla (*BMJ Open*, 2020; 17 estudos em adultos com deficiência visual) confirma o padrão: resultados significativos a favor da intervenção foram mais comuns na capacidade funcional (9 de 17 estudos) e nos desfechos de quedas/equilíbrio (7 de 13). Sem visão, o equilíbrio apoia-se mais na propriocepção e no vestibular — e é exactamente isso que o treino multimodal treina.
+- ❌ **Nas quedas em si, não há prova — nem a favor nem contra:** na revisão de Gleeson, o efeito nas quedas não ficou claro: um ensaio pequeno (n=41) encontrou menos tempo até à primeira queda (p=0,049), mas o ensaio factorial em casa (n=391) não encontrou efeito significativo nas quedas (razão de taxas de incidência 1,15, 0,82–1,61). A actualização (Dillon et al., 2018; 3 ensaios, n=539) fez a meta-análise das quedas: **risco relativo 1,05** (0,73–1,50) — sem impacto. A conclusão honesta das revisões é a mesma: "não há estratégias de prevenção de quedas provadas" neste grupo — não porque o exercício não funcione, mas porque os ensaios são poucos, pequenos e nem sempre medem quedas.
+- 🟡 **O que funciona na prática, segundo os ensaios:** exercício multimodal em grupo (força + equilíbrio + marcha), Tai Chi, ioga e dança — sempre com supervisão próxima, em espaço conhecido e sem obstáculos, com um guia ou apoio ao lado nas primeiras sessões. O treino em casa sem supervisão não mostrou efeito nas quedas no ensaio factorial. A revisão sobre treino relacionado com a visão (Mak et al., *Exp Gerontol*, 2021; 17 estudos, ≥60 anos) acrescenta que o treino visual melhora o equilíbrio e a marcha em idosos saudáveis — mas isso é treino **da** visão, não treino **sem** visão, e não se aplica a quem tem perda visual estabelecida. Ver também `vovo-quedas-visao-audicao`: a perda de visão quase duplica o risco de quedas (OR 1,77) e a cirurgia da catarata reduz a taxa de quedas em 34% — tratar a visão, quando há tratamento, é a primeira medida.
+- 🟡 **Uma pista nova, ainda sem prova neste grupo:** a meta-análise de treino de integração multissensorial (*JMIR Aging*, 2026; 14 ensaios em idosos saudáveis) encontrou melhorias grandes no equilíbrio — Berg SMD 3,42, risco de quedas SMD −1,27, deslocamento do centro de pressão ântero-posterior SMD −1,64 — mas os participantes **não** tinham deficiência visual. É um sinal promissor para o mecanismo (treinar os outros sentidos quando a visão falha), não uma prova para este grupo — [EXTRAPOLAÇÃO].
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Fisioterapeutas que trabalham com baixa visão relatam que a primeira sessão é de orientação espacial — decorar o espaço, os apoios e o percurso — e só depois vem o treino de equilíbrio propriamente dito. Relatam também que o treino em dupla (uma pessoa vidente ao lado) e os exercícios com os olhos fechados em segurança, com apoio, são os que mais confiança dão. Isto é prática clínica consagrada, não resultado de ensaio directo.
+
+**Limites desta ficha:** só 4 a 7 ensaios no total, amostras pequenas (o maior ensaio em casa tem 391 pessoas), e as meta-análises dos testes funcionais (TUG, sentar-levantar, Berg) na revisão de 2020 não foram significativas — o efeito aparece nos estudos individuais, não no conjunto. Não há ensaio de quedas com seguimento longo neste grupo. Esta ficha é o recorte do equilíbrio com défice visual: as quedas e a visão estão em `vovo-quedas-visao-audicao` e o equilíbrio em idosos em geral em `vovo-equilibrio-quedas-ossos`.
+
+**Fontes:**
+- Gleeson M, Sherrington C, Keay L. Exercise and physical training improve physical function in older adults with visual impairments but their effect on falls is unclear: a systematic review. *J Physiother* 2014;60(3):130–135 (4 ensaios, n=522; Berg +3,9 pontos; TUG sem efeito; quedas: um ensaio n=41 com menos tempo até à primeira queda, um ensaio n=391 sem efeito, IRR 1,15).
+- Dillon L et al. A systematic review and meta-analysis of exercise-based falls prevention strategies in adults aged 50+ years with visual impairment. *Ophthalmic Physiol Opt* 2018 (7 ensaios; quedas RR 1,05, n=539; sentar-levantar WMD −1,85 s, NS).
+- Sweeting J et al. Physical activity interventions for adults who are visually impaired: a systematic review and meta-analysis. *BMJ Open* 2020;10:e034036 (17 estudos; função melhor em 9/17; quedas/equilíbrio em 7/13; meta-análises de TUG, sentar-levantar e Berg não significativas).
+- Mak TCT, Wong TWL, Ng SSM. Visual-related training to improve balance and walking ability in older adults: a systematic review. *Exp Gerontol* 2021;155:111612 (17 estudos, ≥60 anos; o treino relacionado com a visão melhora geralmente o equilíbrio e a marcha em idosos saudáveis).
+- Guo et al. Effects of multisensory integration training on postural stability characteristics and fall risk in older adults: systematic review and meta-analysis. *JMIR Aging* 2026;9:e80345 (14 ensaios, idosos saudáveis; Berg SMD 3,42; risco de quedas SMD −1,27; centro de pressão ântero-posterior SMD −1,64).
