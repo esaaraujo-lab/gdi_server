@@ -1,0 +1,30 @@
+---
+id: sup-colageno-tendao-idosos
+temas: [colagénio tendão idosos, colagénio tendão, colagénio tendinite idosos, péptidos colagénio tendão, colagénio Aquiles idosos, colagénio treino tendão]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-12-01
+tipo: suplementos — informação geral, nunca prescrição nem recomendação pessoal
+---
+
+# Colagénio e tendão em idosos — com treino pesado, o colagénio aumenta a secção e a rigidez do tendão em adultos jovens; em idosos não há nenhum ensaio que tenha medido a estrutura do tendão
+
+**Pergunta-tipo:** "Colagénio ajuda o tendão?" / "Colagénio previne tendinite?" / "Colagénio com vitamina C antes do treino?" / "Colagénio funciona aos 70 anos?"
+
+**Resposta baseada em evidência:**
+
+- ✅ **Em adultos jovens e de meia-idade, com treino pesado, o tendão responde:** a revisão sistemática de 2025 (*J Funct Morphol Kinesiol*; 8 ensaios, n=257) classificou como evidência forte (GRADE A) que **15–30 g de colagénio com pelo menos 50 mg de vitamina C, junto a treino de força de alta intensidade (≥70% de 1RM)**, aumentaram a **secção transversal e a rigidez do tendão** — e classificou também como forte a evidência **contra** qualquer efeito na força muscular (o colagénio não é um suplemento de força). A base é o trabalho de Shaw et al. (*Am J Clin Nutr*, 2017; n=8 homens): 15 g de gelatina com vitamina C 1 hora antes de 6 minutos de saltar à corda duplicaram o colagénio e a resistência mecânica — mas medidos em **construções de ligamento feitas em laboratório e banhadas no soro dos participantes**, não nos tendões deles. O tendão adapta-se devagar, com carga — e o colagénio, no máximo, é um modificador da carga, nunca o tratamento.
+- ❌ **Em idosos, não há prova directa — nenhum ensaio mediu o tendão:** os participantes da revisão de 2025 tinham **18 a 52 anos e eram maioritariamente homens** — e não se encontrou nenhum ensaio que medisse a estrutura do tendão em atletas com mais de 60 anos. O ensaio mais próximo em idosos mede o músculo, não o tendão: Zdzieblik et al. (*Br J Nutr*, 2015; 53 homens sarcopénicos) encontraram mais massa isenta de gordura com colagénio + treino (+4,2 vs. +2,9 kg) — ver `sup-colageno-homens`. Aplicar os resultados do tendão jovem a idosos é [EXTRAPOLAÇÃO]: o tendão envelhecido tem menos células, menos vascularização e responde mais devagar à carga — pode responder menos, ou precisar de mais tempo.
+- 🟡 **Os ensaios em adultos maduros medem sintomas, não tendão:** o ensaio de 2025 (*Biol Sport*; 90 adultos de 45–65 anos, 24 semanas, 10 g de colagénio hidrolisado com minerais e vitaminas, treino 2×/semana) encontrou melhoria no salto com contramovimento (p=0,032) e **72,1% contra 10,3%** a relatar menos desconforto musculoesquelético — mas não mediu a estrutura de nenhum tendão. O piloto de Aquiles (n=20) juntou colagénio ao fortalecimento da barriga da perna sem separar os dois — não prova que o colagénio sozinho repare o tendão. E o ensaio maior de dor no joelho em activos (n=167, 12 semanas) encontrou a dor a melhorar **tanto com colagénio como com placebo**. A leitura honesta: o colagénio pode ajudar o desconforto articular em alguns, mas não há prova de que repare tendões — em nenhuma idade.
+- 🟡 **O que tem prova para o tendão, em qualquer idade, é a carga progressiva:** ver `corpo-tendinopatia-patelar` (nenhum exercício superior à HSR — heavy slow resistance), `corpo-tendinopatia-aquiles` (carga de qualquer tipo; excêntrico = HSR) e `corpo-tendinopatia-manguito-rotador` (fortalecimento concêntrico à frente). O colagénio, se for tomado, é 15 g com vitamina C cerca de 1 hora antes do treino de carga — o protocolo dos estudos — e nunca substitui o treino. A pele é outro recorte (`sup-colageno-pele-idosos`: sem financiamento da indústria = sem efeito) e o osso também não tem ensaio em homens (`sup-colageno-homens`).
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Fisioterapeutas e médicos do desporto relatam que os doentes com tendinopatia crónica perguntam sempre pelo colagénio — e que a resposta honesta é que o tendão precisa de meses de carga progressiva, e que o suplemento, se ajudar, é um empurrão pequeno em cima do treino, não o tratamento. Relatam também que quem toma colagénio e melhora quase sempre começou o treino ao mesmo tempo — e que separar os dois efeitos é impossível na prática. Isto é prática profissional, não resultado de ensaio directo.
+
+**Limites desta ficha:** só 8 ensaios na revisão de referência, amostras pequenas (n=257 no total), quase só homens jovens; nenhum ensaio em idosos com desfecho de tendão; vários ensaios com financiamento da indústria. Esta ficha é o recorte do tendão em idosos: o colagénio em desportos de impacto está em `sup-colageno-impacto`, a pele em `sup-colageno-pele-idosos` e os homens em `sup-colageno-homens`.
+
+**Fontes:**
+- Systematic review of collagen supplementation and tendon adaptation. *J Funct Morphol Kinesiol* 2025 (8 ensaios, n=257, 18–52 anos, maioria homens; 15–30 g de colagénio + ≥50 mg vitamina C com treino ≥70% 1RM: secção e rigidez do tendão aumentadas, GRADE A; força muscular sem efeito, GRADE A; nenhum ensaio em >60 anos com desfecho de tendão).
+- Shaw G et al. Vitamin C-enriched gelatin supplementation before intermittent activity augments collagen synthesis. *Am J Clin Nutr* 2017;105(1):136–143 (n=8 homens; 15 g de gelatina + vitamina C 1 h antes de saltar à corda; colagénio e resistência duplicados em construções de ligamento em laboratório).
+- Elvira Aranda C et al. Effects of 24 weeks of collagen supplementation in active adults. *Biol Sport* 2025;42(3):197–209 (n=90, 45–65 anos, 24 semanas, 10 g de colagénio hidrolisado; salto com contramovimento p=0,032; desconforto melhor em 72,1% vs. 10,3%; sem medida de tendão).
+- Zdzieblik D et al. Collagen peptide supplementation in combination with resistance training improves body composition and increases muscle strength in elderly sarcopenic men. *Br J Nutr* 2015 (n=53 homens sarcopénicos; massa isenta de gordura +4,2 vs. +2,9 kg; desfecho de músculo, não de tendão).

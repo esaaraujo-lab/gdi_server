@@ -67,11 +67,19 @@
 > ómega-3 cardiovascular, palmilhas texturizadas, solidão — intervenções, leucina
 > e sarcopenia; actualizações: CagriSema/FDA — ainda sem decisão a 30 Nov 2026;
 > orforglipron — Comissão Europeia pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
+> ✺ = ficha nova da ronda diária de 2026-12-01 15:01 (rotação: força no Parkinson,
+> força na artrite reumatoide, equilíbrio com défice visual, tendinopatia do manguito
+> rotador, dor lombar em idosos, síndrome da dor regional complexa, proteína/energia/
+> potássio/fósforo em diálise, creatina e cognição no Parkinson, mediterrânica e função
+> física, vitamina D e fracturas na deficiência, colagénio e tendão em idosos, ómega-3
+> e cognição, calçado terapêutico, solidão — programas multicomponentes de longo prazo,
+> HMB em idosos frágeis; actualizações: CagriSema/FDA — ainda sem decisão a 1 Dez 2026;
+> orforglipron — Comissão Europeia pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
 > Relatório de cobertura: `COBERTURA.md`.
 
-versao: 13
-actualizado: 2026-11-30
-fichas: 203
+versao: 14
+actualizado: 2026-12-01
+fichas: 233
 
 ## Fichas
 
@@ -295,6 +303,21 @@ fichas: 203
 | vovo-nutricao-leucina-sarcopenia.md | 60+ | vovo | leucina sarcopenia, leucina idosos, leucina músculo idosos, leucina por refeição, limiar leucina, proteína leucina sarcopenia ❖ |
 | vovo-quedas-palmilhas-texturizadas.md | 60+ | vovo | palmilhas texturizadas quedas, palmilhas equilíbrio idosos, palmilhas quedas, ortóteses equilíbrio, palmilhas sensoriais idosos, pé sensibilidade equilíbrio ❖ |
 | vovo-solidao-intervencoes.md | 60+ | vovo | solidão intervenções idosos, solidão idosos tratamento, combater solidão idosos, intervenções solidão, solidão ensaio, solidão grupo idosos ❖ |
+| corpo-dor-lombar-idosos.md | corpo/movimento | bibi, vovo | dor lombar idosos, lombalgia idosos, dor costas idosos exercício, dor lombar crónica idosos, exercício dor lombar 60, tai chi dor lombar idosos ✺ |
+| corpo-dor-regional-complexa.md | corpo/movimento | bibi, vovo | dor regional complexa, SDRC, CRPS, síndrome dor regional complexa, dor complexa membro, distrofia simpática reflexa, dor crónica membro exercício ✺ |
+| corpo-tendinopatia-manguito-rotador.md | corpo/movimento | bibi, vovo | tendinopatia manguito rotador, dor ombro manguito, tendinite ombro exercício, ombro tendinopatia, manguito rotador fisioterapia, dor ombro treino ✺ |
+| nutri-creatina-cognicao-parkinson.md | nutrição | bibi, vovo | creatina Parkinson, creatina cognição Parkinson, creatina doença Parkinson, creatina Parkinson demência, creatina MCI Parkinson, creatina neuroprotecção Parkinson ✺ |
+| nutri-mediterranica-funcao-fisica.md | nutrição | bibi, vovo | dieta mediterrânica função física, mediterrânica marcha idosos, mediterrânica força idosos, dieta mediterrânica fragilidade, mediterrânica desempenho físico, alimentação mediterrânica mobilidade ✺ |
+| nutri-proteina-energia-dialise-idosos.md | nutrição | bibi, vovo | proteína diálise energia, dieta diálise potássio fósforo, hemodiálise nutrição idosos, energia diálise, fósforo diálise proteína, potássio hemodiálise dieta ✺ |
+| sup-colageno-tendao-idosos.md | suplementos | bibi, vovo | colagénio tendão idosos, colagénio tendão, colagénio tendinite idosos, péptidos colagénio tendão, colagénio Aquiles idosos, colagénio treino tendão ✺ |
+| sup-omega3-cognicao-idosos.md | suplementos | bibi, vovo | ómega-3 cognição idosos, ómega-3 memória idosos, ómega-3 demência prevenção, óleo peixe cérebro idoso, EPA DHA cognição, ómega-3 défice cognitivo leve ✺ |
+| sup-vitamina-d-fracturas-deficiencia-idosos.md | suplementos | bibi, vovo | vitamina D fracturas idosos, vitamina D deficiência fracturas, vitamina D osso idosos, vitamina D fractura anca, cálcio vitamina D fracturas, vitamina D deficientes idosos ✺ |
+| treino-equilibrio-defice-visual-idosos.md | treino | bibi, vovo | equilíbrio deficiência visual, equilíbrio visão fraca idosos, treino equilíbrio cego idosos, quedas deficiência visual, equilíbrio baixa visão, visão e quedas idosos ✺ |
+| treino-forca-artrite-reumatoide-idosos.md | treino | bibi, vovo | força artrite reumatoide, treino força artrite reumatoide, artrite reumatoide exercício, força AR idosos, artrite reumatoide ginásio, exercício artrite reumatoide seguro ✺ |
+| treino-forca-parkinson-idosos.md | treino | bibi, vovo | força Parkinson, treino força Parkinson, Parkinson idosos exercício, força membros inferiores Parkinson, marcha Parkinson força, congelamento marcha força ✺ |
+| vovo-hmb-frageis-sarcopenia.md | 60+ | vovo | HMB idosos frágeis, HMB sarcopenia idosos, beta-hidroxi-beta-metilbutirato idosos, HMB fragilidade, HMB força idosos, HMB massa muscular idosos ✺ |
+| vovo-quedas-calcado-terapeutico.md | 60+ | vovo | calçado terapêutico quedas, sapatos terapêuticos idosos, calçado ortopédico quedas, sapatos prevenção quedas, podologia quedas idosos, calçado seguro idosos ✺ |
+| vovo-solidao-multicomponente-longo-prazo.md | 60+ | vovo | solidão programas multicomponentes, solidão idosos longo prazo, solidão intervenções grupo, combater solidão idosos programa, solidão seguimento longo, isolamento social programa idosos ✺ |
 
 ## Regras de uso (resumo — o desenho manda)
 
