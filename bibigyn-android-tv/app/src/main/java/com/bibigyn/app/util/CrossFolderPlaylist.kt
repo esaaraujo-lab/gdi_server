@@ -27,8 +27,20 @@ object CrossFolderPlaylist {
     /** How many subfolders we list concurrently (matches the web's 6-way fan-out). */
     private const val CONCURRENCY = 6
 
-    /** Result of a cross-folder playlist build. */
-    data class Result(val items: List<FileItem>, val startIndex: Int)
+    /**
+     * Result of a cross-folder playlist build.
+     *
+     * v2.1.48 — [hadFailure]: true when ANY listing (parent or a
+     * sibling) failed (network / D1 quota / session). A failed listing
+     * reads as "empty" via orEmpty(), so without this flag a transient
+     * failure looked exactly like a single-video course and the caller
+     * never retried.
+     */
+    data class Result(
+        val items: List<FileItem>,
+        val startIndex: Int,
+        val hadFailure: Boolean = false
+    )
 
     /**
      * Builds a cross-folder playlist whose root is the parent of [currentPath].
@@ -57,12 +69,17 @@ object CrossFolderPlaylist {
 
         // R19B (P1): FolderResult — best-effort: qualquer falha
         // (expirada ou transitória) vale como lista vazia aqui.
-        val siblings = api.listFolder(parentPath).orEmpty()
+        // v2.1.48: a falha fica REGISTADA (hadFailure) — o chamador
+        // distingue "curso de 1 vídeo confirmado" de "não consegui
+        // listar" e tenta outra vez em vez de desistir em silêncio.
+        val parentResult = api.listFolder(parentPath)
+        var hadFailure = parentResult.filesOrNull == null
+        val siblings = parentResult.orEmpty()
             .filter { it.isFolder }
             .take(MAX_SIBLINGS)
 
         if (siblings.isEmpty()) {
-            return Result(listOf(clickedVideo.withFolder(currentPath)), 0)
+            return Result(listOf(clickedVideo.withFolder(currentPath)), 0, hadFailure)
         }
 
         // Concurrently scan each sibling subfolder in batches of CONCURRENCY.
@@ -72,12 +89,20 @@ object CrossFolderPlaylist {
                 chunk.map { sib ->
                     async {
                         val subPath = joinPath(parentPath, sib.name)
-                        val files = api.listFolder(subPath).orEmpty()
-                        subPath to files.filter { it.isVideo && !it.link.isNullOrEmpty() }
+                        val result = api.listFolder(subPath)
+                        if (result.filesOrNull == null) {
+                            subPath to (null as List<FileItem>?)
+                        } else {
+                            subPath to result.orEmpty()
+                                .filter { it.isVideo && !it.link.isNullOrEmpty() }
+                        }
                     }
                 }.awaitAll()
             }
-            scanned.addAll(batch)
+            for ((subPath, files) in batch) {
+                if (files == null) hadFailure = true
+                else scanned.add(subPath to files)
+            }
         }
 
         // Flatten + tag with folderLabel/folderPath.
@@ -95,15 +120,47 @@ object CrossFolderPlaylist {
         )
 
         if (tagged.isEmpty()) {
-            return Result(listOf(clickedVideo.withFolder(currentPath)), 0)
+            return Result(listOf(clickedVideo.withFolder(currentPath)), 0, hadFailure)
         }
 
-        // Locate the clicked video (match by name within the current folder).
-        val start = tagged.indexOfFirst {
-            it.name == clickedVideo.name && it.folderPath == currentPath
-        }.let { if (it < 0) 0 else it }
+        // v2.1.48 — localizar o vídeo tocado de forma TOLERANTE.
+        // Antes era igualdade exacta de strings (nome + folderPath
+        // construído por joinPath): qualquer diferença de
+        // normalização (barra final, %20 vs espaço) punha o índice a
+        // 0, o alvo passava a ser o 1.º vídeo da 1.ª pasta e o
+        // chamador DESCARTAVA a playlist inteira em silêncio.
+        // Escada: (pasta normalizada + nome) → (último segmento da
+        // pasta + nome) → (só nome) → INSERIR o item actual na
+        // posição ordenada natural em vez de descartar a lista.
+        val wantedPath = normalizePath(currentPath)
+        val wantedSegment = folderLabelFromPath(currentPath)
+        var start = tagged.indexOfFirst {
+            it.name == clickedVideo.name &&
+                normalizePath(it.folderPath ?: "") == wantedPath
+        }
+        if (start < 0) {
+            start = tagged.indexOfFirst {
+                it.name == clickedVideo.name &&
+                    folderLabelFromPath(it.folderPath ?: "") == wantedSegment
+            }
+        }
+        if (start < 0) {
+            start = tagged.indexOfFirst { it.name == clickedVideo.name }
+        }
+        if (start < 0) {
+            val self = clickedVideo.withFolder(currentPath)
+            val order = compareBy<FileItem>(
+                { naturalKey(it.folderLabel ?: "") }, { naturalKey(it.name) }
+            )
+            var insertAt = tagged.size
+            for (i in tagged.indices) {
+                if (order.compare(tagged[i], self) > 0) { insertAt = i; break }
+            }
+            tagged.add(insertAt, self)
+            start = insertAt
+        }
 
-        return Result(tagged, start)
+        return Result(tagged, start, hadFailure)
     }
 
     // ──────────────────── path helpers ────────────────────
@@ -125,6 +182,40 @@ object CrossFolderPlaylist {
         val p = if (path.endsWith("/")) path.dropLast(1) else path
         val idx = p.lastIndexOf('/')
         return if (idx < 0) p else p.substring(idx + 1)
+    }
+
+    /**
+     * v2.1.48 — forma canónica p/ COMPARAR caminhos: sem barra final
+     * e com as sequências %XX descodificadas (o folderPath guardado
+     * num recent pode vir com %20 onde a varredura monta o caminho
+     * com o nome cru). O '+' NÃO é tocado (não é espaço em caminhos).
+     */
+    private fun normalizePath(path: String): String {
+        var p = percentDecode(path).trim()
+        while (p.length > 1 && p.endsWith("/")) p = p.dropLast(1)
+        return p
+    }
+
+    /** Descodifica %XX (UTF-8) sem tocar em mais nada. */
+    private fun percentDecode(s: String): String {
+        if (!s.contains('%')) return s
+        val bytes = java.io.ByteArrayOutputStream(s.length)
+        var i = 0
+        while (i < s.length) {
+            val c = s[i]
+            if (c == '%' && i + 2 < s.length) {
+                val hex = s.substring(i + 1, i + 3)
+                val v = hex.toIntOrNull(16)
+                if (v != null) {
+                    bytes.write(v)
+                    i += 3
+                    continue
+                }
+            }
+            bytes.write(c.toString().toByteArray(Charsets.UTF_8))
+            i++
+        }
+        return String(bytes.toByteArray(), Charsets.UTF_8)
     }
 
     /**
