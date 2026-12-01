@@ -5272,11 +5272,20 @@ async function gdiSaveDynamicUsers(users) {
   if (d1) {
     try {
       await d1EnsureSchema();
-      await d1.prepare('DELETE FROM users').run();
+      // ★ v2.15.102: NUNCA apagar a tabela — upsert por utilizador.
+      //   O DELETE+reinsert antigo, com a lista degradada (quota
+      //   morta/fallback parcial), apagava os outros dinâmicos
+      //   (provado 2026-12-01: um registo apagou a conta anterior).
       for (const u of (users || [])) {
         await d1.prepare('INSERT OR REPLACE INTO users (username, salt, password_hash, created) VALUES (?,?,?,?)').bind(u.username, u.salt, u.password_hash, u.created || Date.now()).run();
       }
-      globalThis.__dynUsers = users; globalThis.__dynUsersAt = 0;
+      // Cache do isolate: MERGE por username (não substituir — os
+      // outros utilizadores continuam visíveis até à releitura,
+      // que __dynUsersAt=0 força na próxima chamada).
+      const _merged102 = new Map();
+      for (const u of (globalThis.__dynUsers || [])) _merged102.set(u.username, u);
+      for (const u of (users || [])) _merged102.set(u.username, u);
+      globalThis.__dynUsers = Array.from(_merged102.values()); globalThis.__dynUsersAt = 0;
       return true;
     } catch (e) { console.warn('[Users] D1 save falhou:', e.message); }
   }
