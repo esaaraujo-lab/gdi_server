@@ -1,0 +1,31 @@
+---
+id: corpo-tunel-carpo-idosos
+temas: [túnel do carpo idosos, tunel do carpo idosos, túnel do carpo cirurgia idoso, operar túnel do carpo 70 anos, túnel do carpo idade, tala punho idoso, formigueiro mão idoso, nervo mediano idoso]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-12-02
+tipo: corpo/movimento — informação geral, não é diagnóstico nem reabilitação individual
+---
+
+# Síndrome do túnel do carpo em idosos — a cirurgia alivia os sintomas mesmo depois dos 70 anos, com complicações iguais às dos mais novos; mas a força de preensão e a sensibilidade recuperam menos
+
+**Pergunta-tipo:** "Vale a pena operar o túnel do carpo aos 75 anos?" / "A cirurgia funciona em idosos?" / "Tala ou cirurgia no túnel do carpo?" / "Quando operar o túnel do carpo?"
+
+**Resposta baseada em evidência:**
+
+- ✅ **A cirurgia alivia os sintomas em idosos — a idade, por si só, não é contra-indicação:** a meta-análise de referência em doentes com ≥70 anos (Di Dio et al., *Med Sci*, 2026; 20 estudos, 3.841 mãos operadas, 1.139 em idosos) encontrou uma melhoria média de **1,8 pontos** na escala de gravidade dos sintomas de Boston (IC 95% 1,6–2,0), acima da diferença mínima clinicamente importante (1,04–1,05 pontos); só nos idosos, a melhoria foi de **1,7 pontos**. A satisfação foi de **72–94%** nos idosos, comparável aos **75–95%** dos mais novos (p=0,38). A taxa de complicações foi baixa e independente da idade (**3,1%**; RR 1,08, 0,86–1,35). A conclusão dos autores é directa: a idade não deve, por si só, contra-indicar a cirurgia quando o tratamento conservador falha. A certeza da evidência é baixa (GRADE) — não há ensaios aleatorizados cirurgia vs. conservador feitos só em idosos.
+- 🟡 **Mas a recuperação funcional é parcial — e é aqui que o idoso difere do jovem:** na mesma meta-análise, a melhoria da função (escala de Boston) foi de **1,1 pontos** (0,9–1,3), ligeiramente abaixo da diferença mínima importante (1,13). A força de preensão melhorou **15–25%** nos mais novos e **não mudou** nos idosos (p<0,001), e a recuperação sensorial chegou a **42%** nos idosos contra **58%** nos mais novos (p<0,01). Ou seja: a dor e o formigueiro nocturno aliviam, mas a força da mão e a sensibilidade fina nem sempre voltam — e o doente deve ser avisado disto antes de operar.
+- 🟡 **O conservador vem primeiro nos casos leves — e a vantagem da cirurgia aparece aos 6 meses:** a meta-análise de Shi et al. (*HAND*, 2020; 10 estudos) encontrou a cirurgia superior à tala ou à injecção de corticoide aos **6 meses** (função: diferença média ponderada 0,25, 0,07–0,44; sintomas: 0,64, 0,07–1,21), mas **sem diferença aos 3 nem aos 12 meses** — os dois tratamentos ajudam, e a vantagem cirúrgica é transitória e modesta. A revisão de 2018 (*Hong Kong Physiother J*; 15 estudos, 1.787 punhos) conclui o mesmo: o conservador deve ser preferido no túnel do carpo leve e de curta duração; a cirurgia ganha nos sintomas persistentes aos 6 meses (diferença média 0,52, 0,27–0,78). O panorama geral da tala, dos exercícios e do deslizamento do nervo está em `corpo-punho-tunel-carpo`.
+- 🟡 **Os idosos chegam mais tarde e mais graves — e isso pesa no resultado:** há um segundo pico de incidência entre os **70 e os 85 anos** (400–650 casos por 100.000 por ano). Os idosos chegam à consulta com **18 a 46 meses** de sintomas, contra 6 a 12 meses nos mais novos — em parte porque doentes e médicos atribuem o formigueiro ao "envelhecimento normal". Têm mais diabetes (**25–36%** vs. 8–12%) e mais artrose (**43–46%** vs. 8–15%). A diabetes, por si só, não impede uma boa recuperação pós-operatória. A norma da Academia Americana de Cirurgiões Ortopédicos (AAOS, 2025) não traz recomendações específicas para os ≥70 anos.
+- ❌ **Sinais de alarme — operar sem esperar:** fraqueza ou atrofia do músculo do polegar (eminência tenar), dormência constante (não só nocturna) e perda de sensibilidade que não passa com a tala são sinais de doença avançada — nestes casos, esperar pelo conservador arrisca uma lesão do nervo que já não recupera. A decisão é do médico, com electrodiagnóstico.
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Cirurgiões de mão relatam que o idoso típico chega a dizer "achei que era da idade" — e que a conversa pré-operatória mais importante é gerir expectativas: "a dor nocturna e o formigueiro vão melhorar; a força para abrir um frasco pode não voltar ao que era". Relatam também que a tala nocturna é muitas vezes mal tolerada por quem já dorme mal, e que a injecção de corticoide alivia por semanas a meses mas raramente resolve. Isto é prática profissional, não resultado de ensaio directo.
+
+**Limites desta ficha:** não existe nenhum ensaio aleatorizado cirurgia vs. conservador feito só em idosos — a comparação directa tem certeza muito baixa (GRADE); a meta-análise de 2026 não foi registada prospectivamente; a melhoria funcional ficou abaixo do limiar clínico. Esta ficha é o recorte IDOSOS: o panorama geral (tala, exercícios, deslizamento do nervo) está em `corpo-punho-tunel-carpo`.
+
+**Fontes:**
+- Di Dio E et al. Efficacy and safety of carpal tunnel release in patients aged 70 years and older: a systematic review and meta-analysis. *Med Sci* 2026;14(2):264 (20 estudos, 3.841 mãos; sintomas +1,8, MCID 1,04–1,05; função +1,1, MCID 1,13; satisfação 72–94% vs. 75–95%; força de preensão sem mudança em idosos vs. +15–25% em jovens; recuperação sensorial 42% vs. 58%; complicações 3,1%, RR 1,08).
+- Shi Q et al. Comparison of the short-term and long-term effects of surgery and nonsurgical intervention in treating carpal tunnel syndrome: a systematic review and meta-analysis. *HAND* 2020;15(1):13–22 (10 estudos; cirurgia superior aos 6 meses — função 0,25, sintomas 0,64 — sem diferença aos 3 e 12 meses).
+- Effectiveness of surgical versus conservative treatment for carpal tunnel syndrome: a systematic review, meta-analysis and qualitative analysis. *Hong Kong Physiother J* 2018;38(2):91–114 (15 estudos, 1.787 punhos; cirurgia melhor nos sintomas aos 6 meses, diferença média 0,52; conservador preferido nos casos leves).
+- American Academy of Orthopaedic Surgeons. Clinical Practice Guideline for the management of carpal tunnel syndrome, 2025 (sem recomendações específicas para ≥70 anos; citada em Di Dio et al. 2026).
