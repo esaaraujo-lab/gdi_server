@@ -5589,6 +5589,7 @@ async function admListUsers() {
   // (undefined) — o Map ficava vazio e a aba Alunos sempre mostrava 0.
   const merge = (username, patch) => {
     if (!username) return;
+    if (typeof username === 'string' && username.charAt(0) === '.') return;  // ★ v2.15.105: dotfiles de sistema (.gdi-*) não são alunos
     const key = username;
     if (!key) return;
     const e = map.get(key) || { username: key, courses: 0, summaries: 0, flashcards: 0, watched: 0, migrated: null, last: 0, lastLessonName: null, lastAt: 0 };
@@ -24942,7 +24943,7 @@ async function driveMigDownload(gd0, fileId) {
 // resolve para o username real quando conhecido (o D1 grava o real).
 async function driveMigDiscoverUsernames(d1, gd0, folderId) {
   const set = new Set();
-  const add = (u) => { u = String(u || '').trim(); if (u) set.add(u); };
+  const add = (u) => { u = String(u || '').trim(); if (u && u.charAt(0) !== '.') set.add(u); };  // ★ v2.15.105: idem — nenhuma fonte regista dotfiles como alunos
   try { const r = await d1.prepare('SELECT DISTINCT username FROM user_courses').all(); for (const x of (r.results || [])) add(x.username); } catch (_) {}
   try { const r = await d1.prepare('SELECT username FROM users').all(); for (const x of (r.results || [])) add(x.username); } catch (_) {}
   try { const r = await d1.prepare('SELECT DISTINCT username FROM history_migrations').all(); for (const x of (r.results || [])) add(x.username); } catch (_) {}
@@ -24957,6 +24958,7 @@ async function driveMigDiscoverUsernames(d1, gd0, folderId) {
       if (!m) continue;
       // Stem não-ganancioso: 'ana.courses.json' → 'ana' (não 'ana.courses').
       if (!m) continue;
+      if (m[1].charAt(0) === '.') continue;  // ★ v2.15.105: dotfiles de sistema (.gdi-*) não são alunos
       add(bySafe.get(m[1]) || m[1]);
     }
   } catch (_) {}
