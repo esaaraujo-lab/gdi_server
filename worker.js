@@ -15756,23 +15756,7 @@ function planEditalExcerpt(text, cap){
     { re: /conte[uú]do\s+das\s+provas/i, section: 'conteúdo das provas' },
   ];
   let start = -1, section = null;
-  // ★ v2.15.107: a PRIMEIRA ocorrência costuma ser uma menção de
-  //   passagem ("o conteúdo programático consta do anexo") e o
-  //   anexo verdadeiro está no fim. Escolher a janela com maior
-  //   densidade de termos de disciplinas; empate → a mais tardia.
-  {
-    const dens = /\bDireito\b|\bProcesso\b|Ética|Língua|Português|Matemática|Raciocínio|Constitucional|Administrativo|Penal|Civil|Trabalho|Tributário|Empresarial/g;
-    let bestScore = -1;
-    for (const m of markers){
-      const re = new RegExp(m.re.source, 'gi');
-      let hit;
-      while ((hit = re.exec(full)) !== null){
-        const win = full.slice(hit.index, hit.index + limit);
-        const score = (win.match(dens) || []).length;
-        if (score > bestScore || (score === bestScore && hit.index > start)){ bestScore = score; start = hit.index; section = m.section; }
-      }
-    }
-  }
+  for (const m of markers){ const hit = full.match(m.re); if (hit && hit.index !== undefined){ start = hit.index; section = m.section; break; } }
   const excerpt = start >= 0 ? full.slice(start, start + limit) : full.slice(0, limit);
   return { excerpt, totalChars, usedChars: excerpt.length, truncated: true, section };
 }
@@ -17964,13 +17948,13 @@ async function planFetchEditalUrl(url){
       // ★ v2.15.106: PDF lido no servidor — antes era recusado e o
       //   plano caía no perfil genérico da banca.
       const pdfText = await planPdfToText(buf);
-      if (pdfText && pdfText.length >= 200 && planPdfReadable106(pdfText)) return { ok: true, text: pdfText.slice(0, 170000), source: 'url' };  // ★ v2.15.107: 80 mil cortava o anexo (começa ~101 mil neste edital)
+      if (pdfText && pdfText.length >= 200 && planPdfReadable106(pdfText)) return { ok: true, text: pdfText.slice(0, 80000), source: 'url' };
       return { ok: false, source: 'url-falha', note: 'A URL aponta para um PDF que não consegui ler aqui — baixe o arquivo e envie-o no formulário para a Meggy ler o edital.' };
     }
     if (ct && !/text\/(html|plain)|application\/(xhtml\+xml|json)/i.test(ct)) return { ok: false, source: 'url-falha', note: 'A URL não trouxe uma página de texto legível — o plano foi gerado sem o edital.' };
     const html = new TextDecoder('utf-8', { fatal: false }).decode(buf);
     if (!html || html.length > 2 * 1024 * 1024) return { ok: false, source: 'url-falha', note: 'A página do edital é grande demais para ler aqui — cole o texto do edital ou envie o PDF.' };
-    const text = planHtmlToText(html).slice(0, 170000);  // ★ v2.15.107: idem
+    const text = planHtmlToText(html).slice(0, 80000);
     if (text.length < 200) return { ok: false, source: 'url-falha', note: 'A página do edital não trouxe texto suficiente para a Meggy ler — o plano foi gerado sem o edital.' };
     return { ok: true, text, source: 'url' };
   } catch (e) {
