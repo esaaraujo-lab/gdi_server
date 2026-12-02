@@ -76,10 +76,11 @@
 > HMB em idosos frágeis; actualizações: CagriSema/FDA — ainda sem decisão a 1 Dez 2026;
 > orforglipron — Comissão Europeia pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
 > Relatório de cobertura: `COBERTURA.md`.
+> ✻ = ficha nova da ronda diária de 2026-12-02 15:01 (rotação: força no Parkinson — dose e casa, força na espondiloartrite, equilíbrio com défice auditivo, manguito rotador — cirurgia vs. conservador, dor lombar — intervenções psicológicas, túnel do carpo em idosos, proteína/energia em diálise peritoneal, creatina e cognição na depressão, mediterrânica cardiovascular, vitamina D e DMO na deficiência, colagénio e osso pós-menopausa, ómega-3 e humor/depressão, calçado minimalista, solidão — voluntários de longo prazo, proteína por refeição em frágeis).
 
-versao: 14
-actualizado: 2026-12-01
-fichas: 233
+versao: 15
+actualizado: 2026-12-02
+fichas: 248
 
 ## Fichas
 
@@ -318,6 +319,21 @@ fichas: 233
 | vovo-hmb-frageis-sarcopenia.md | 60+ | vovo | HMB idosos frágeis, HMB sarcopenia idosos, beta-hidroxi-beta-metilbutirato idosos, HMB fragilidade, HMB força idosos, HMB massa muscular idosos ✺ |
 | vovo-quedas-calcado-terapeutico.md | 60+ | vovo | calçado terapêutico quedas, sapatos terapêuticos idosos, calçado ortopédico quedas, sapatos prevenção quedas, podologia quedas idosos, calçado seguro idosos ✺ |
 | vovo-solidao-multicomponente-longo-prazo.md | 60+ | vovo | solidão programas multicomponentes, solidão idosos longo prazo, solidão intervenções grupo, combater solidão idosos programa, solidão seguimento longo, isolamento social programa idosos ✺ |
+| corpo-dor-lombar-psicologico-idosos.md | corpo/movimento | bibi, vovo | dor lombar psicológica idosos, TCC dor lombar idosos, cinesiofobia idosos, medo movimento lombar, aceitação dor lombar, mindfulness dor costas idosos, educação dor lombar ✻ |
+| corpo-manguito-rotador-cirurgia-conservador.md | corpo/movimento | bibi, vovo | manguito rotador cirurgia ou fisioterapia, cirurgia manguito rotador idosos, rotura manguito operar ou não, reparação manguito vs conservador, manguito rotador cirurgia riscos, re-rotura manguito ✻ |
+| corpo-tunel-carpo-idosos.md | corpo/movimento | bibi, vovo | túnel do carpo idosos, tunel do carpo idosos, túnel do carpo cirurgia idoso, operar túnel do carpo 70 anos, túnel do carpo idade, tala punho idoso, formigueiro mão idoso, nervo mediano idoso ✻ |
+| nutri-creatina-cognicao-depressao-idosos.md | nutrição | bibi, vovo | creatina depressão idosos, creatina depressão tardia, creatina humor idosos, creatina sintomas depressivos, creatina cognição depressão, creatina antidepressivo idosos, creatina saúde mental idosos ✻ |
+| nutri-mediterranica-cardiovascular-idosos.md | nutrição | bibi, vovo | dieta mediterrânica cardiovascular idosos, mediterrânica coração idosos, mediterrânica enfarte idosos, mediterrânica AVC idosos, PREDIMED idosos, mediterrânica pressão arterial, mediterrânica colesterol ✻ |
+| nutri-proteina-energia-dialise-peritoneal-idosos.md | nutrição | bibi, vovo | proteína diálise peritoneal idosos, diálise peritoneal nutrição, proteína DP idosos, energia diálise peritoneal, glicose dialisado calorias, perdas proteína peritoneu, dieta DP idosos, potássio diálise peritoneal ✻ |
+| sup-colageno-osso-pos-menopausa.md | suplementos | bibi, vovo | colagénio osso pós-menopausa, colagénio densidade óssea menopausa, péptidos colagénio osso, colagénio osteoporose, colagénio DMO, colagénio fractura osso ✻ |
+| sup-omega3-humor-depressao-idosos.md | suplementos | bibi, vovo | ómega-3 depressão idosos, ómega-3 humor idosos, EPA depressão idoso, ómega-3 depressão tardia, óleo peixe humor, ómega-3 sintomas depressivos ✻ |
+| sup-vitamina-d-dmo-deficiencia-idosos.md | suplementos | bibi, vovo | vitamina D DMO idosos, vitamina D densidade óssea deficiência, vitamina D osso deficientes, vitamina D densidade mineral óssea, vitamina D 25(OH)D baixo osso, vitamina D colo fémur idosos ✻ |
+| treino-equilibrio-defice-auditivo-idosos.md | treino | bibi, vovo | equilíbrio défice auditivo, equilíbrio perda audição idosos, audição quedas idosos, treino equilíbrio surdez idoso, aparelho auditivo quedas, ouvir mal cair idoso ✻ |
+| treino-forca-espondiloartrite-idosos.md | treino | bibi, vovo | força espondiloartrite, treino força espondilite anquilosante, espondiloartrite axial exercício, força coluna espondilite, BASDAI exercício, espondilite anquilosante idosos treino ✻ |
+| treino-forca-parkinson-dose-casa-idosos.md | treino | bibi, vovo | força Parkinson dose, treino força Parkinson em casa, dose exercício Parkinson, Parkinson treino domiciliário, força Parkinson frequência intensidade, Parkinson exercício casa idosos, MET-min Parkinson ✻ |
+| vovo-proteina-refeicao-frageis.md | 60+ | vovo | proteína por refeição frágeis, proteína refeição idosos frágeis, limiar proteína refeição, proteína sarcopenia frágeis, distribuição proteína idosos, 0.4 g/kg proteína refeição ✻ |
+| vovo-quedas-calcado-minimalista.md | 60+ | vovo | calçado minimalista quedas, sapatos minimalistas idosos, calçado minimalista equilíbrio, barefoot idosos, sapatos sola fina quedas, calçado minimalista propriocepção ✻ |
+| vovo-solidao-voluntarios-longo-prazo.md | 60+ | vovo | solidão voluntários idosos, voluntariado solidão idosos, visitas voluntários solidão, telefone voluntários idosos, solidão seguimento 12 meses, befriending idosos ✻ |
 
 ## Regras de uso (resumo — o desenho manda)
 
