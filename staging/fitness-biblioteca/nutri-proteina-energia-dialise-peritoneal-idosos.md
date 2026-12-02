@@ -1,0 +1,35 @@
+---
+id: nutri-proteina-energia-dialise-peritoneal-idosos
+temas: [proteína diálise peritoneal idosos, diálise peritoneal nutrição, proteína DP idosos, energia diálise peritoneal, glicose dialisado calorias, perdas proteína peritoneu, dieta DP idosos, potássio diálise peritoneal]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-12-02
+tipo: nutrição — informação geral, nunca prescrição dietética individual
+---
+
+# Proteína e energia em idosos em diálise peritoneal — a diálise peritoneal rouba proteína todos os dias e dá calorias escondidas; a regra é proteína alta e energia contada com a glicose do dialisado
+
+**Pergunta-tipo:** "Em diálise peritoneal, quanta proteína posso comer?" / "A diálise peritoneal faz perder proteína?" / "A glicose do dialisado engorda?" / "Dieta em diálise peritoneal, o que é diferente da hemodiálise?"
+
+**Resposta baseada em evidência:**
+
+- ✅ **A regra da KDOQI 2020 para adultos estáveis em diálise peritoneal (DP): proteína 1,0–1,2 g/kg de peso ideal por dia e energia 25–35 kcal/kg de peso ideal por dia** (Ikizler et al., *Am J Kidney Dis*, 2020). É o inverso da dieta pré-diálise, onde a proteína se restringe: em diálise, comer pouca proteína é o caminho para definhar. As doses individualizam-se com a idade, a actividade, a composição corporal, a inflamação e as perdas de cada doente — e a norma recomenda rastreio nutricional pelo menos duas vezes por ano e avaliação completa por dietista nos primeiros 90 dias de diálise.
+- 🟡 **A DP rouba proteína todos os dias — e é por isso que a fasquia é mais alta do que na hemodiálise:** as perdas de proteína para o efluente peritoneal são em média de **5 a 15 g por dia** (sobretudo albumina), e as de aminoácidos de cerca de **3 g por dia**; durante a peritonite, sobem muito (norma KDOQI de nutrição, 2000). Os estudos de balanço azotado mostram que são precisos **1,2 g/kg/dia ou mais** para manter o balanço neutro ou positivo; **1,2–1,3 g/kg/dia** é a dose segura citada nos estudos clássicos em DPAC. Quem come menos de 1,0 g/kg/dia — e muitos doentes em DP comem — está a perder músculo todos os dias sem dar por isso.
+- 🟡 **A glicose do dialisado é energia escondida — e tem de se contar:** no estudo clássico de Grodstein et al. (*Kidney Int*, 1981; 19 estudos em DPAC), a absorção líquida média de glicose foi de **182 ± 61 g por dia**, ou seja, **8,4 ± 2,8 kcal/kg/dia — 12 a 34% da energia total**. Depende da concentração da bolsa (1,5%, 2,5% ou 4,25%), do número de trocas e da velocidade de transporte do peritoneu de cada um. Num doente magro, estas calorias ajudam; num doente diabético ou obeso, pesam na glicemia, no peso e nos triglicéridos — e tiram o apetite, o que agrava a perda de proteína. A KDOQI 2020 manda contar a energia do dialisado na energia total: a equipa de DP deve estimar a absorção de cada doente, não se adivinha.
+- 🟡 **A desnutrição é frequente e mata — sobretudo no idoso:** a má nutrição afecta cerca de **30–50%** dos doentes em DP, e no idoso soma-se a sarcopenia, a fragilidade, o isolamento social e o défice cognitivo (revisão sobre nutrição em idosos em DP, *Renal Replacement Therapy*, 2026). Numa coorte de 368 doentes em DP (idade média 60,9 anos; Davenport, 2022), **19,3%** eram frágeis e **17,7%** tinham sarcopenia; num estudo com 42 doentes (idade média 62 anos; Shaaker et al., 2026), a desnutrição foi de **43%**. A hipoalbuminemia é um preditor importante de mortalidade nos idosos em DP — mas reflecte inflamação e perdas, não só o que se come, por isso não serve de medidor directo da ingestão de proteína.
+- 🟡 **O potássio é o contrário da hemodiálise:** em DP o potássio tende a andar **baixo** e não alto, por isso a restrição costuma ser menos apertada do que na hemodiálise. O fósforo controla-se pelos aditivos e pelos quelantes, não cortando a proteína (ver `nutri-proteina-energia-dialise-idosos`). Quando o aconselhamento não chega, a KDOQI 2020 sugere um ensaio mínimo de **3 meses** de suplementos nutricionais orais. A prova de que suplementos ou dialisado com aminoácidos mudem desfechos duros (morte, internamentos) continua limitada.
+- 🟡 **Nutrição + exercício é o par para a sarcopenia:** a revisão sobre sarcopenia em DP (Hu et al., *Kidney Med*, 2025) conclui que a suplementação nutricional e o exercício físico mostram benefício, mas faltam protocolos específicos para a DP — o diagnóstico é dificultado pela sobrecarga de volume, que falseia a massa muscular. O treino de força em doença renal está em `treino-forca-renal-idosos`.
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Dietistas renais relatam que o erro mais comum é a família cortar a proteína "para proteger os rins" — o reflexo da fase pré-diálise — quando em DP o problema é o oposto: o doente perde proteína para o saco e come menos porque a barriga cheia de líquido e a glicose absorvida tiram o apetite. Isto é prática profissional, não resultado de ensaio directo.
+
+**Limites desta ficha:** quase não há dados de alta qualidade específicos para idosos frágeis em DP — a maioria das recomendações extrapola-se de adultos em DP em geral [EXTRAPOLAÇÃO]; a absorção de glicose varia muito entre doentes; a albumina não mede a ingestão. Esta ficha é só DIÁLISE PERITONEAL: a hemodiálise está em `nutri-proteina-energia-dialise-idosos` e `nutri-proteina-rins-dialise-idosos`.
+
+**Fontes:**
+- Ikizler TA et al. KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update. *Am J Kidney Dis* 2020;76(3 Suppl 1):S1–S107 (DP: proteína 1,0–1,2 g/kg de peso ideal/dia; energia 25–35 kcal/kg/dia; energia da glicose conta no total; rastreio bianual; 3 meses de suplementos orais).
+- KDOQI Clinical Practice Guidelines for Nutrition in Chronic Renal Failure, 2000 (perdas de proteína 5–15 g/24 h; aminoácidos ~3 g/dia; muito maiores na peritonite; ≥1,2 g/kg/dia para balanço azotado neutro ou positivo).
+- Grodstein GP et al. Glucose absorption during continuous ambulatory peritoneal dialysis. *Kidney Int* 1981;19:564–567 (absorção líquida 182 ± 61 g/dia; 8,4 ± 2,8 kcal/kg/dia; 12–34% da energia total).
+- Recent advances in nutritional care in elderly patients on peritoneal dialysis. *Renal Replacement Therapy* 2026 (má nutrição em 30–50% dos doentes em DP; fragilidade, sarcopenia e inflamação crónica no idoso; poucos dados de alta qualidade específicos para idosos frágeis em DP).
+- Davenport A. Comparison of frailty, sarcopenia and protein energy wasting in a contemporary peritoneal dialysis cohort. *Perit Dial Int* 2022 (n=368, idade média 60,9 anos; fragilidade 19,3%; sarcopenia 17,7%).
+- Shaaker H et al. The effect of comorbidity and frailty on dietary intake and protein losses in end-stage kidney disease patients undergoing peritoneal dialysis. *Sci Rep* 2026 (n=42, idade média 62 anos; desnutrição 43%).
+- Hu X et al. Sarcopenia in peritoneal dialysis: prevalence, pathophysiology, and management strategies. *Kidney Med* 2025;7(5):100989 (sarcopenia prevalente em DP; nutrição e exercício com benefício; faltam critérios de diagnóstico específicos para a DP).
