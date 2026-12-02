@@ -5445,8 +5445,15 @@ async function admGatherMetrics() {
     try {
       try{ await d1EnsureSchema(); }catch(_){}
       const tables = ['shared_summaries', 'shared_flashcards', 'user_courses', 'materials_meta', 'user_watched', 'user_history_events', 'history_migrations', 'lessons']; // ★ v2.15.43 (diagnóstico 3): lessons por ÚLTIMO — a sua leitura é a mais cara e já não envenena os outros contadores
+      // ★ v2.15.104: contagens pela manifest do fallback primeiro
+      //   (as linhas por tabela já lá estão — COUNT(*) na lessons
+      //   varre 77 mil linhas por chamada); D1 só p/ as ausentes.
+      let _man104 = null;
+      try { _man104 = await fallbackManifestLoad(); } catch (_) { _man104 = null; }
       for (const t of tables) {
         try {
+          const _ent104 = _man104 && _man104.tables ? _man104.tables[t] : null;
+          if (_ent104 && typeof _ent104.rows === 'number') { m.d1.counts[t] = _ent104.rows; m.d1.fallback = true; continue; }
           if(_qd61) throw new Error('D1 quota (carimbo .60)'); const r = await d1.prepare('SELECT COUNT(*) as c FROM ' + t).first();
           m.d1.counts[t] = r ? (r.c || 0) : 0;
         } catch (e) {
@@ -5491,10 +5498,14 @@ async function admGatherMetrics() {
       //   mantém o bruto por grafia (é o que o check 8 do
       //   v2.15.5-test-front.js cobre — a query continua a existir e a
       //   alimentar um campo real do snapshot).
+      // ★ v2.15.104: agregado → snapshot → D1 (a ordem estava
+      //   invertida: o GROUP BY de 77 mil linhas corria primeiro e
+      //   as fontes do Drive só apareciam quando o D1 falhava).
       try {
-        const lc = await d1.prepare('SELECT course_path, COUNT(*) AS n FROM lessons GROUP BY course_path ORDER BY n DESC LIMIT 10').all();
-        m.lessonsRowsByCourse = (lc.results || []).map(r => ({ course_path: r.course_path, n: r.n }));
-      } catch (_) { const _aggR = await loadLessonsTotals(); if (_aggR && _aggR.totals) { m.lessonsRowsByCourse = Object.keys(_aggR.totals).map(k => ({ course_path: k, n: Number(_aggR.totals[k].rows) || 0 })).sort((a, b) => b.n - a.n).slice(0, 10); m.d1.fallback = true; } else { const _s = await loadTableSnapshot('lessons'); if (_s) { const _g = {}; for (const row of _s) { const k = row.course_path || ''; _g[k] = (_g[k] || 0) + 1; } m.lessonsRowsByCourse = Object.keys(_g).map(k => ({ course_path: k, n: _g[k] })).sort((a, b) => b.n - a.n).slice(0, 10); m.d1.fallback = true; } else m.lessonsRowsByCourse = []; } }
+        const _aggR = await loadLessonsTotals();
+        if (_aggR && _aggR.totals) { m.lessonsRowsByCourse = Object.keys(_aggR.totals).map(k => ({ course_path: k, n: Number(_aggR.totals[k].rows) || 0 })).sort((a, b) => b.n - a.n).slice(0, 10); m.d1.fallback = true; }
+        else { const _s = await loadTableSnapshot('lessons'); if (_s) { const _g = {}; for (const row of _s) { const k = row.course_path || ''; _g[k] = (_g[k] || 0) + 1; } m.lessonsRowsByCourse = Object.keys(_g).map(k => ({ course_path: k, n: _g[k] })).sort((a, b) => b.n - a.n).slice(0, 10); m.d1.fallback = true; } else { const lc = await d1.prepare('SELECT course_path, COUNT(*) AS n FROM lessons GROUP BY course_path ORDER BY n DESC LIMIT 10').all(); m.lessonsRowsByCourse = (lc.results || []).map(r => ({ course_path: r.course_path, n: r.n })); } }
+      } catch (_) { m.lessonsRowsByCourse = []; }
       try {
         const _aggB = await loadLessonsTotals();
         if (_aggB) {
@@ -5504,9 +5515,9 @@ async function admGatherMetrics() {
         } else {
         const _bSets = {};
         const _bLines = {};
-        let _brows;
-        try { if(_qd61) throw new Error('D1 quota (carimbo .60)'); const _br = await d1.prepare('SELECT course_path, lesson_path, lesson_name, lesson_type FROM lessons').all(); _brows = _br.results || []; }
-        catch (_be) { _brows = await loadTableSnapshot('lessons'); if (!_brows) throw _be; m.d1.fallback = true; }
+        let _brows = await loadTableSnapshot('lessons');
+        if (_brows) { m.d1.fallback = true; }
+        else { if(_qd61) throw new Error('D1 quota (carimbo .60)'); const _br = await d1.prepare('SELECT course_path, lesson_path, lesson_name, lesson_type FROM lessons').all(); _brows = _br.results || []; }
         for (const row of _brows) {
           let _bk = null;
           try { _bk = (typeof lessonFolderKey === 'function') ? lessonFolderKey(row.lesson_path, row.course_path, row.lesson_type) : null; } catch (_) { _bk = null; }
@@ -17044,10 +17055,41 @@ async function fbFillMissingCourseTotals21586(d1, totals, courses, featured, quo
   };
   (courses || []).forEach(function(c){ consider(c && c.course_path); });
   (featured || []).forEach(function(f){ consider(f && f.course_path); });
+  // ★ v2.15.104: totais a partir do snapshot de lessons (Drive),
+  //   memo por isolate (TTL 10 min) — a mesma matemática do ramo de
+  //   fallback do unified. O LIKE '%...%' no D1 varre as 77 mil
+  //   linhas por padrão; só corre p/ cursos fora do snapshot.
+  let _snapTotals104 = null;
+  try {
+    const _memo104 = globalThis.__fbTotalsMemo104;
+    if (_memo104 && (Date.now() - _memo104.at) < 600000) { _snapTotals104 = _memo104.map; }
+    else {
+      const _srows104 = await loadTableSnapshot('lessons');
+      if (_srows104) {
+        const _sets104 = {};
+        for (const row of _srows104) {
+          let _fk104 = null;
+          try { _fk104 = (typeof lessonFolderKey === 'function') ? lessonFolderKey(row.lesson_path, row.course_path, row.lesson_type) : null; } catch (_) { _fk104 = null; }
+          if (!_fk104) continue;
+          let _ck104 = row.course_path;
+          try { if (typeof canonicalCoursePath === 'function') _ck104 = canonicalCoursePath(row.course_path) || row.course_path; } catch (_) {}
+          (_sets104[_ck104] = _sets104[_ck104] || new Set()).add(_fk104);
+        }
+        _snapTotals104 = {};
+        for (const _k104 in _sets104) _snapTotals104[_k104] = _sets104[_k104].size;
+        globalThis.__fbTotalsMemo104 = { at: Date.now(), map: _snapTotals104 };
+      }
+    }
+  } catch (_) { _snapTotals104 = null; }
   let filled = 0, n = 0;
   for(const entry of wanted){
     if(n++ >= 12) break;
     const ck = entry[0], spellings = entry[1];
+    if (_snapTotals104) {
+      let _hit104 = 0;
+      for (const sp of spellings) { if (_snapTotals104[sp]) { _hit104 = _snapTotals104[sp]; break; } }
+      if (_hit104) { totals[ck] = _hit104; filled++; continue; }
+    }
     try{
       const lastSeg = ck.split('/').filter(Boolean).pop() || '';
       if(!lastSeg) continue;
@@ -17111,8 +17153,11 @@ async function handleCoursesUnified(request){
   try{
     const _sets={};
     let _lrows=null;
-    try{ const r=await d1.prepare('SELECT course_path, lesson_path, lesson_name, lesson_type FROM lessons').all(); _lrows=r.results||[]; }
-    catch(_le){ _lrows=await loadTableSnapshot('lessons'); if(!_lrows) throw _le; _fbUsed=true; }
+    // ★ v2.15.104: snapshot primeiro (Drive, 0 linhas D1); o SELECT
+    //   completo do D1 (77 mil linhas) só se o snapshot faltar.
+    _lrows=await loadTableSnapshot('lessons');
+    if(_lrows){ _fbUsed=true; }
+    else { const r=await d1.prepare('SELECT course_path, lesson_path, lesson_name, lesson_type FROM lessons').all(); _lrows=r.results||[]; }
     for(const row of _lrows){
       let k=null;
       try{ k=(typeof lessonFolderKey==='function')?lessonFolderKey(row.lesson_path,row.course_path,row.lesson_type):null; }catch(_){ k=null; }
@@ -21700,11 +21745,20 @@ async function handleD1Status(request){
   if(!d1) return new Response(JSON.stringify({ok:false,error:'D1 not bound',backend:meggyD1Backend()}),{headers:cors});
   try{
     await d1EnsureSchema();
-    const lessonsCount = await d1.prepare('SELECT COUNT(*) as c FROM lessons').first();
-    const summariesCount = await d1.prepare('SELECT COUNT(*) as c FROM shared_summaries').first();
-    const flashcardsCount = await d1.prepare('SELECT COUNT(*) as c FROM shared_flashcards').first();
-    const userCoursesCount = await d1.prepare('SELECT COUNT(*) as c FROM user_courses').first();
-    const metaCount = await d1.prepare('SELECT COUNT(*) as c FROM materials_meta').first();
+    // ★ v2.15.104: contagens pela manifest do fallback primeiro
+    //   (COUNT(*) na lessons = 77 mil linhas por chamada de status);
+    //   D1 só para tabelas ausentes da manifest.
+    const _man104 = await fallbackManifestLoad().catch(function(){ return null; });
+    const _cnt104 = async function(t, sql) {
+      const _e104 = _man104 && _man104.tables ? _man104.tables[t] : null;
+      if (_e104 && typeof _e104.rows === 'number') return { c: _e104.rows };
+      return await d1.prepare(sql).first();
+    };
+    const lessonsCount = await _cnt104('lessons', 'SELECT COUNT(*) as c FROM lessons');
+    const summariesCount = await _cnt104('shared_summaries', 'SELECT COUNT(*) as c FROM shared_summaries');
+    const flashcardsCount = await _cnt104('shared_flashcards', 'SELECT COUNT(*) as c FROM shared_flashcards');
+    const userCoursesCount = await _cnt104('user_courses', 'SELECT COUNT(*) as c FROM user_courses');
+    const metaCount = await _cnt104('materials_meta', 'SELECT COUNT(*) as c FROM materials_meta');
     return new Response(JSON.stringify({
       ok:true, backend: meggyD1Backend(),
       counts:{
