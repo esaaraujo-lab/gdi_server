@@ -1,0 +1,33 @@
+---
+id: sup-omega3-humor-depressao-idosos
+temas: [ómega-3 depressão idosos, ómega-3 humor idosos, EPA depressão idoso, ómega-3 depressão tardia, óleo peixe humor, ómega-3 sintomas depressivos]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-12-02
+tipo: suplemento — informação geral, nunca prescrição nem recomendação pessoal
+---
+
+# Ómega-3 e humor em idosos — o EPA tem um benefício pequeno a moderado na depressão instalada, mas não previne a depressão; o DHA sozinho não mostrou efeito
+
+**Pergunta-tipo:** "Ómega-3 ajuda a depressão?" / "Óleo de peixe melhora o humor aos 70 anos?" / "EPA ou DHA para a depressão?" / "Ómega-3 previne a depressão?"
+
+**Resposta baseada em evidência:**
+
+- ❌ **Não previne a depressão:** a revisão Cochrane de prevenção (Deane et al., *Br J Psychiatry*, 2021; 31 ensaios, n=41.470) concluiu que aumentar o ómega-3 de cadeia longa tem **pouco ou nenhum efeito** no risco de sintomas depressivos (risco relativo **1,01**, IC 95% 0,92–1,10; dose mediana 0,95 g/dia, 12 meses). O ensaio VITAL-DEP (Okereke et al., *JAMA*, 2021; n=18.353, 1 g/dia, mediana de 5,3 anos) também **não encontrou benefício** na prevenção da depressão. Quem toma óleo de peixe "para não ficar deprimido" está a tomar uma dose sem prova de prevenção — o mesmo padrão da cognição (ver `sup-omega3-cognicao-idosos`).
+- 🟡 **Em idosos com depressão, o efeito existe — pequeno e dependente da dose:** a meta-análise dedicada a idosos (Bai et al., *J Affect Disord*, 2018; 9 ensaios, ≥60 anos) encontrou um efeito global **não significativo** (d **−0,20**, −0,46 a 0,06) — mas nas intervenções com **mais de 1,5 g/dia** de ómega-3 o efeito foi significativo (d **−0,43**, −0,82 a −0,04). Uma meta-análise anterior em idosos com mais de 65 anos (6 estudos, n=4.605, idade média 77 anos, dose média 1,3 g/dia) separou os grupos: em idosos **sem depressão** não houve efeito no humor (g de Hedges **0,12**, não significativo); em idosos **com depressão ligeira a moderada** o efeito foi grande (g **−0,94**, −1,37 a −0,50) — mas vem de poucos estudos pequenos e heterogéneos, por isso o número exacto não é fiável. A leitura honesta: o benefício, se existe, está em quem já está deprimido — não em quem está bem.
+- 🟡 **EPA sim, DHA não — e a dose não é "quanto mais, melhor":** a meta-análise de Liao et al. (*Transl Psychiatry*, 2019; 26 ensaios duplo-cegos com placebo, n=2.160, todas as idades) encontrou um benefício global pequeno (SMD **−0,28**, p=0,004), concentrado nas formulações de **EPA puro** (SMD −0,50 com ≤1 g/dia de EPA) e de **EPA maioritário (≥60% de EPA)** (SMD −1,03 com ≤1 g/dia) — enquanto as formulações de **DHA puro ou maioritário não mostraram benefício**. [EXTRAPOLAÇÃO] Estes números são de todas as idades, não só de idosos — aplicam-se aos idosos com cautela, mas a direcção é a mesma que se vê nas meta-análises de idosos. A mensagem prática: um óleo de peixe rico em DHA e pobre em EPA é o que menos prova tem para o humor.
+- 🟡 **Na demência e no défice cognitivo leve, o sinal é fraco e preliminar:** a meta-análise de 2024 em doentes com demência (*J Clin Med*, 2023;12(5):536; 5 estudos, n=517) encontrou apenas uma tendência não significativa nos sintomas depressivos (SMD **0,15**, p=0,141). Nos subgrupos, o DHA reduziu os sintomas (SMD −0,25, p=0,039) e o EPA em dose baixa também (SMD −0,95, p=0,001), com a melhoria mais marcada no défice cognitivo leve (SMD −0,93, p<0,001) — mas são subgrupos de 5 estudos pequenos, por isso é um sinal, não uma prova. Ver `sup-omega3-cognicao-idosos` para a cognição neste mesmo grupo.
+- 🟡 **Adjuvante, nunca substituto do tratamento:** a depressão tem tratamento com prova — psicoterapia e antidepressivos — e o ómega-3, quando muito, é um adjuvante. Os ensaios positivos testaram-no **junto** ao tratamento habitual ou em depressão ligeira a moderada, nunca como alternativa a procurar ajuda. Quem se sente triste de forma persistente, com perda de interesse ou de sono, deve falar com o médico — a depressão em idosos cruza-se com a solidão (ver `vovo-solidao-intervencoes`) e com a doença física, e tem tratamento. Segurança: o ómega-3 em dose alta aumenta a fibrilhação auricular (+11% por grama extra por dia, ver `sup-omega3-cardiovascular-idosos`) e pode aumentar o tempo de hemorragia — quem toma anticoagulante deve avisar o médico.
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Médicos relatam que a pergunta "o óleo de peixe ajuda o meu humor?" é comum em idosos que já tomam o suplemento para o coração — e que a resposta honesta desilude quem esperava um antidepressivo natural: o efeito, quando existe, é pequeno, demora 8 a 12 semanas a aparecer e depende de a formulação ser rica em EPA. Isto é prática profissional, não resultado de ensaio directo.
+
+**Limites desta ficha:** os ensaios específicos em idosos são poucos e pequenos; a heterogeneidade é alta (I²=75% na meta-análise de Liao); as doses e as proporções EPA/DHA variam muito; a meta-análise de 2024 em demência tem só 5 estudos; falta um grande ensaio em idosos deprimidos com formulação de EPA definida. Esta ficha é o recorte do humor e da depressão: a cognição está em `sup-omega3-cognicao-idosos`, o coração em `sup-omega3-cardiovascular-idosos` e o panorama do ómega-3 em `sup-omega3-evidencia`.
+
+**Fontes:**
+- Bai ZG et al. Omega-3 polyunsaturated fatty acids and reduction of depressive symptoms in older adults: a systematic review and meta-analysis. *J Affect Disord* 2018 (9 ensaios, ≥60 anos; efeito global d=−0,20, NS; >1,5 g/dia d=−0,43, significativo).
+- Meta-análise de 2018 em idosos com mais de 65 anos (6 estudos, n=4.605, idade média 77 anos, dose média 1,3 g/dia): sem depressão g=0,12, NS; com depressão ligeira a moderada g=−0,94 — lida via resumo.
+- Liao Y et al. Efficacy of omega-3 PUFAs in depression: a meta-analysis. *Transl Psychiatry* 2019;9:190 (26 ensaios, n=2.160; SMD global −0,28; EPA puro ≤1 g/dia −0,50; EPA ≥60% −1,03; DHA sem benefício; I²=75%).
+- Deane KHO et al. Omega-3 and polyunsaturated fat for prevention of depression and anxiety symptoms: a systematic review and meta-analysis of randomised trials. *Br J Psychiatry* 2021;218(3) (31 ensaios, n=41.470; RR 1,01, 0,92–1,10; pouco ou nenhum efeito na prevenção).
+- Okereke OI et al. VITAL-DEP. *JAMA* 2021 (n=18.353; 1 g/dia, mediana de 5,3 anos; sem benefício na prevenção da depressão nem na melhoria do humor).
+- Omega-3 fatty acids for depression in the elderly and patients with dementia: a systematic review and meta-analysis. *J Clin Med* 2023;12(5):536 (5 estudos, n=517; SMD 0,15, NS; DHA −0,25; EPA dose baixa −0,95; défice cognitivo leve −0,93).
