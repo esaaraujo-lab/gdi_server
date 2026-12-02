@@ -15756,7 +15756,23 @@ function planEditalExcerpt(text, cap){
     { re: /conte[uú]do\s+das\s+provas/i, section: 'conteúdo das provas' },
   ];
   let start = -1, section = null;
-  for (const m of markers){ const hit = full.match(m.re); if (hit && hit.index !== undefined){ start = hit.index; section = m.section; break; } }
+  // ★ v2.15.107: a PRIMEIRA ocorrência costuma ser uma menção de
+  //   passagem ("o conteúdo programático consta do anexo") e o
+  //   anexo verdadeiro está no fim. Escolher a janela com maior
+  //   densidade de termos de disciplinas; empate → a mais tardia.
+  {
+    const dens = /\bDireito\b|\bProcesso\b|Ética|Língua|Português|Matemática|Raciocínio|Constitucional|Administrativo|Penal|Civil|Trabalho|Tributário|Empresarial/g;
+    let bestScore = -1;
+    for (const m of markers){
+      const re = new RegExp(m.re.source, 'gi');
+      let hit;
+      while ((hit = re.exec(full)) !== null){
+        const win = full.slice(hit.index, hit.index + limit);
+        const score = (win.match(dens) || []).length;
+        if (score > bestScore || (score === bestScore && hit.index > start)){ bestScore = score; start = hit.index; section = m.section; }
+      }
+    }
+  }
   const excerpt = start >= 0 ? full.slice(start, start + limit) : full.slice(0, limit);
   return { excerpt, totalChars, usedChars: excerpt.length, truncated: true, section };
 }
@@ -17806,6 +17822,127 @@ function planHtmlToText(html){
   return t.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
 }
 
+// ★ v2.15.106: extracção de texto de PDF no servidor (streams
+//   FlateDecode; operadores Tj/TJ — os espaços são strings literais
+//   e os ajustes numéricos são só kerning). Devolve '' se não der.
+async function planPdfInflate106(bytes){
+  for (const fmt of ['deflate', 'deflate-raw']){
+    try {
+      const ds = new DecompressionStream(fmt);
+      const out = await new Response(new Blob([bytes]).stream().pipeThrough(ds)).arrayBuffer();
+      return new Uint8Array(out);
+    } catch (e) { /* tenta o próximo formato */ }
+  }
+  return null;
+}
+function planPdfLatin1106(bytes){
+  let s = '';
+  for (let i = 0; i < bytes.length; i += 32768) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 32768));
+  return s;
+}
+function planPdfLiteral106(s, i){
+  let depth = 1, j = i + 1, buf = '';
+  while (j < s.length && depth > 0){
+    const ch = s[j];
+    if (ch === '\\'){
+      const nx = s[j + 1];
+      if (nx === 'n'){ buf += '\n'; j += 2; }
+      else if (nx === 'r'){ buf += '\r'; j += 2; }
+      else if (nx === 't'){ buf += '\t'; j += 2; }
+      else if (nx === '(' || nx === ')' || nx === '\\'){ buf += nx; j += 2; }
+      else if (nx >= '0' && nx <= '7'){
+        let oct = '', k = j + 1;
+        while (k < s.length && oct.length < 3 && s[k] >= '0' && s[k] <= '7'){ oct += s[k]; k++; }
+        buf += String.fromCharCode(parseInt(oct, 8)); j = k;
+      }
+      else if (nx === '\n'){ j += 2; }
+      else if (nx === '\r'){ j += 2; if (s[j] === '\n') j++; }
+      else { buf += nx; j += 2; }
+    }
+    else if (ch === '('){ depth++; buf += ch; j++; }
+    else if (ch === ')'){ depth--; if (depth > 0) buf += ch; j++; }
+    else { buf += ch; j++; }
+  }
+  if (buf.length >= 2 && buf.charCodeAt(0) === 0xFE && buf.charCodeAt(1) === 0xFF){
+    let u = '';
+    for (let k = 2; k + 1 < buf.length; k += 2) u += String.fromCharCode((buf.charCodeAt(k) << 8) | buf.charCodeAt(k + 1));
+    return [u, j];
+  }
+  return [buf, j];
+}
+function planPdfHex106(s, i){
+  let j = i + 1, hex = '';
+  while (j < s.length && s[j] !== '>'){ if (!/\s/.test(s[j])) hex += s[j]; j++; }
+  if (hex.length % 2) hex += '0';
+  const bytes = [];
+  for (let k = 0; k < hex.length; k += 2) bytes.push(parseInt(hex.substr(k, 2), 16));
+  if (bytes.length >= 2 && bytes[0] === 0xFE && bytes[1] === 0xFF){
+    let buf = '';
+    for (let k = 2; k + 1 < bytes.length; k += 2) buf += String.fromCharCode((bytes[k] << 8) | bytes[k + 1]);
+    return [buf, j + 1];
+  }
+  let buf = '';
+  for (const b of bytes) buf += String.fromCharCode(b);
+  return [buf, j + 1];
+}
+function planPdfContentText106(content){
+  let out = '', i = 0;
+  const n = content.length;
+  while (i < n){
+    const ch = content[i];
+    if (ch === '('){ const r = planPdfLiteral106(content, i); out += r[0]; i = r[1]; }
+    else if (ch === '<' && content[i + 1] !== '<'){ const r = planPdfHex106(content, i); out += r[0]; i = r[1]; }
+    else if (ch === 'T' && (content[i + 1] === 'd' || content[i + 1] === 'D' || content[i + 1] === '*')){ out += '\n'; i += 2; }
+    else i++;
+  }
+  return out;
+}
+async function planPdfToText(buf){
+  try {
+    const bytes = new Uint8Array(buf);
+    const s = planPdfLatin1106(bytes);
+    let out = '', idx = 0, streams = 0;
+    while (streams < 60 && out.length < 130000){
+      const st = s.indexOf('stream', idx);
+      if (st < 0) break;
+      if (st >= 3 && s.slice(st - 3, st) === 'end'){ idx = st + 6; continue; }
+      let start = st + 6;
+      if (s[start] === '\r' && s[start + 1] === '\n') start += 2; else if (s[start] === '\n' || s[start] === '\r') start += 1;
+      const en = s.indexOf('endstream', start);
+      if (en < 0) break;
+      idx = en + 9; streams++;
+      // O DecompressionStream é estrito com o fim do stream: usar o
+      // /Length do dicionário quando existir e cortar o EOL final.
+      let raw = bytes.subarray(start, en);
+      const dict = s.slice(Math.max(0, st - 400), st);
+      const lm = /\/Length\s+(\d+)/.exec(dict);
+      if (lm){ const n = parseInt(lm[1], 10); if (n > 0 && n <= raw.length) raw = raw.subarray(0, n); }
+      while (raw.length && (raw[raw.length - 1] === 0x0A || raw[raw.length - 1] === 0x0D || raw[raw.length - 1] === 0x20)) raw = raw.subarray(0, raw.length - 1);
+      let content = null;
+      const dec = await planPdfInflate106(raw);
+      if (dec) content = planPdfLatin1106(dec);
+      else {
+        // Stream sem compressão: só vale se for quase todo texto
+        // imprimível (dado comprimido tem ~metade de bytes altos).
+        let printable = 0;
+        for (let k = 0; k < raw.length; k++){ const b = raw[k]; if ((b >= 0x20 && b <= 0x7E) || b === 0x0A || b === 0x0D || b === 0x09) printable++; }
+        if (raw.length && printable / raw.length >= 0.97){ const rawStr = planPdfLatin1106(raw); if (rawStr.includes('BT')) content = rawStr; }
+      }
+      if (content && content.includes('BT')) out += planPdfContentText106(content) + '\n';
+    }
+    return out.replace(/[\x00-\x08\x0B-\x1F\x7F]/g, ' ').replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+  } catch (e) { return ''; }
+}
+function planPdfReadable106(text){
+  const words = String(text || '').match(/[A-Za-zÀ-ÖØ-öø-ÿ]{3,}/g);
+  if (!words || words.length < 80) return false;
+  // Texto de verdade (PT) tem vogal na esmagadora maioria das
+  // palavras; lixo de bytes descodificados, não.
+  let withVowel = 0;
+  for (const w of words) if (/[aeiouáéíóúâêôãõà]/i.test(w)) withVowel++;
+  return withVowel / words.length >= 0.6;
+}
+
 // Busca o texto do edital numa URL pública. Devolve {ok, text, source, note}.
 // source: 'url' | 'url-falha'. Nunca lança (falha vira 'url-falha').
 async function planFetchEditalUrl(url){
@@ -17819,11 +17956,21 @@ async function planFetchEditalUrl(url){
     finally { clearTimeout(to); }
     if (!r || !r.ok) return { ok: false, source: 'url-falha', note: 'Não foi possível ler a página do edital na URL informada (HTTP ' + (r ? r.status : 'sem resposta') + ') — o plano foi gerado sem o edital.' };
     const ct = String((r.headers && r.headers.get('content-type')) || '');
-    if (/application\/pdf/i.test(ct)) return { ok: false, source: 'url-falha', note: 'A URL aponta para um PDF — baixe o arquivo e envie-o no formulário para a Meggy ler o edital.' };
+    const buf = await r.arrayBuffer();
+    if (buf.byteLength > 12 * 1024 * 1024) return { ok: false, source: 'url-falha', note: 'O arquivo do edital é grande demais para ler aqui — baixe o arquivo e envie-o no formulário para a Meggy ler o edital.' };
+    const head = new Uint8Array(buf.slice(0, 5));
+    const isPdf = /application\/pdf/i.test(ct) || (head[0] === 0x25 && head[1] === 0x50 && head[2] === 0x44 && head[3] === 0x46 && head[4] === 0x2D);
+    if (isPdf){
+      // ★ v2.15.106: PDF lido no servidor — antes era recusado e o
+      //   plano caía no perfil genérico da banca.
+      const pdfText = await planPdfToText(buf);
+      if (pdfText && pdfText.length >= 200 && planPdfReadable106(pdfText)) return { ok: true, text: pdfText.slice(0, 170000), source: 'url' };  // ★ v2.15.107: 80 mil cortava o anexo (começa ~101 mil neste edital)
+      return { ok: false, source: 'url-falha', note: 'A URL aponta para um PDF que não consegui ler aqui — baixe o arquivo e envie-o no formulário para a Meggy ler o edital.' };
+    }
     if (ct && !/text\/(html|plain)|application\/(xhtml\+xml|json)/i.test(ct)) return { ok: false, source: 'url-falha', note: 'A URL não trouxe uma página de texto legível — o plano foi gerado sem o edital.' };
-    const html = await r.text();
+    const html = new TextDecoder('utf-8', { fatal: false }).decode(buf);
     if (!html || html.length > 2 * 1024 * 1024) return { ok: false, source: 'url-falha', note: 'A página do edital é grande demais para ler aqui — cole o texto do edital ou envie o PDF.' };
-    const text = planHtmlToText(html).slice(0, 80000);
+    const text = planHtmlToText(html).slice(0, 170000);  // ★ v2.15.107: idem
     if (text.length < 200) return { ok: false, source: 'url-falha', note: 'A página do edital não trouxe texto suficiente para a Meggy ler — o plano foi gerado sem o edital.' };
     return { ok: true, text, source: 'url' };
   } catch (e) {
