@@ -2447,6 +2447,60 @@
               }
               return { nodes, links, centro, W: 1440, H: H + 80 };
             }
+
+            // ★ v2.15.102: janela separada / PDF do mapa — a
+            //   janela recebe o mesmo SVG (layout actual) com
+            //   zoom por roda e arrastar; o PDF sai pela
+            //   impressão (paisagem, sem a barra de botões).
+            function openMapWindow(autoPrint) {
+              if (!st.tree) return;
+              const L = layout(st.tree);
+              let inner = '';
+              for (const lk of L.links) {
+                const x1 = lk.p.cx + (lk.c.cx > lk.p.cx ? lk.p.w / 2 : -lk.p.w / 2);
+                const x2 = lk.c.cx + (lk.c.cx > lk.p.cx ? -lk.c.w / 2 : lk.c.w / 2);
+                const mx = (x1 + x2) / 2;
+                inner += '<path d="M ' + x1 + ' ' + lk.p.cy + ' C ' + mx + ' ' + lk.p.cy + ', ' + mx + ' ' + lk.c.cy + ', ' + x2 + ' ' + lk.c.cy + '" fill="none" stroke="hsl(' + lk.color + ',70%,62%)" stroke-width="2" opacity="0.75"/>';
+              }
+              const nodeSvg = (n, isCentro) => {
+                const fill = isCentro ? '#7c4dff' : 'hsla(' + n.color + ',70%,55%,0.16)';
+                const stroke = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',70%,62%)';
+                const tcol = isCentro ? '#fff' : '#e6edf3';
+                let t = '<g><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
+                n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
+                return t + '</g>';
+              };
+              for (const n of L.nodes) inner += nodeSvg(n, false);
+              inner += nodeSvg(L.centro, true);
+              const titulo = esc(st.tree.centro || 'Mapa Mental');
+              const html = '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa Mental — ' + titulo + '</title>' +
+                '<style>html,body{margin:0;height:100%;background:#0d1117;font-family:system-ui,sans-serif;overflow:hidden}' +
+                '.bar{display:flex;gap:8px;align-items:center;padding:10px 14px;color:#e6edf3}.bar b{font-size:15px}' +
+                '.bar button{background:#7c4dff;border:none;color:#fff;border-radius:8px;padding:7px 13px;cursor:pointer;font-size:13px;font-weight:600}' +
+                '.bar button.sec{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}' +
+                '#wrap{position:absolute;inset:52px 0 0 0;cursor:grab}' +
+                '@page{size:landscape;margin:8mm}' +
+                '@media print{html,body{background:#fff;overflow:visible}.bar{display:none}#wrap{position:static}svg{width:100%!important;height:auto!important}}' +
+                '</style></head><body>' +
+                '<div class="bar"><b>Mapa Mental — ' + titulo + '</b><span style="flex:1"></span>' +
+                '<button class="sec" id="bout" type="button">−</button><button class="sec" id="bin" type="button">+</button>' +
+                '<button id="bprint" type="button">Imprimir / Guardar PDF</button></div>' +
+                '<div id="wrap"><svg id="msvg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mg">' + inner + '</g></svg></div>' +
+                '<scr' + 'ipt>var sc=1,tx=0,ty=0,g=document.getElementById("mg"),w=document.getElementById("wrap");' +
+                'function ap(){g.setAttribute("transform","translate("+tx+","+ty+") scale("+sc+")");}' +
+                'document.getElementById("bin").onclick=function(){sc=Math.min(3,sc*1.2);ap();};' +
+                'document.getElementById("bout").onclick=function(){sc=Math.max(0.3,sc/1.2);ap();};' +
+                'document.getElementById("bprint").onclick=function(){window.print();};' +
+                'w.addEventListener("wheel",function(e){e.preventDefault();sc=Math.min(3,Math.max(0.3,sc*(e.deltaY<0?1.1:0.9)));ap();},{passive:false});' +
+                'var dr=null;w.addEventListener("pointerdown",function(e){dr={x:e.clientX,y:e.clientY,tx:tx,ty:ty};w.setPointerCapture(e.pointerId);});' +
+                'w.addEventListener("pointermove",function(e){if(!dr)return;tx=dr.tx+(e.clientX-dr.x);ty=dr.ty+(e.clientY-dr.y);ap();});' +
+                'w.addEventListener("pointerup",function(){dr=null;});' +
+                (autoPrint ? 'window.addEventListener("load",function(){setTimeout(function(){window.print();},350);});' : '') +
+                '</scr' + 'ipt></body></html>';
+              const w = window.open('', '_blank');
+              if (!w) { alert('O navegador bloqueou a janela. Permite pop-ups para este site e tenta outra vez.'); return; }
+              w.document.open(); w.document.write(html); w.document.close();
+            }
             function render() {
               const L = layout(st.tree);
               let s = '';
@@ -2476,6 +2530,8 @@
                 '<button id="mm-zin" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;">+</button>' +
                 '<button id="mm-zreset" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;">Recentrar</button>' +
                 '<button id="mm-regen" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;"><i class="bi bi-arrow-clockwise"></i> Regerar</button>' +
+                '<button id="mm-pop" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;"><i class="bi bi-box-arrow-up-right"></i> Janela separada</button>' +
+                '<button id="mm-pdf" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;"><i class="bi bi-file-earmark-pdf"></i> PDF</button>' +
                 '</div>' +
                 '<div id="mm-wrap" style="overflow:hidden;height:68vh;min-height:340px;touch-action:none;cursor:grab;">' +
                 '<svg id="mm-svg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mm-g" transform="translate(' + st.tx + ',' + st.ty + ') scale(' + st.scale + ')">' + s + '</g></svg></div>' +
@@ -2486,6 +2542,8 @@
               document.getElementById('mm-zout').onclick = () => { st.scale = Math.max(0.35, st.scale / 1.2); apply(); };
               document.getElementById('mm-zreset').onclick = () => { st.scale = 1; st.tx = 0; st.ty = 0; apply(); };
               document.getElementById('mm-regen').onclick = () => generate(true);
+              document.getElementById('mm-pop').onclick = () => openMapWindow(false);
+              document.getElementById('mm-pdf').onclick = () => openMapWindow(true);
               bodyEl.querySelectorAll('.mm-node').forEach(el => { el.addEventListener('click', () => { const k = el.getAttribute('data-key'); if (!k) return; if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); render(); }); });
               const wrapEl = document.getElementById('mm-wrap');
               let drag = null;
