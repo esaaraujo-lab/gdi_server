@@ -2370,13 +2370,13 @@
           //   evita duplicar se o catch rodar depois delas já criadas.
           function renderIsaTabs() {
             if (tabsEl.querySelector('.gdi-mat-isa')) return;
-            [{id:'isa-summary',icon:'bi-stars',label:'Resumo Meggy'},{id:'isa-questions',icon:'bi-patch-question',label:'Questões'},{id:'isa-mindmap',icon:'bi-capsule',label:'Pílulas'},{id:'isa-flashcards',icon:'bi-card-text',label:'Flashcards'}].forEach(it => {
+            [{id:'isa-summary',icon:'bi-stars',label:'Resumo Meggy'},{id:'isa-questions',icon:'bi-patch-question',label:'Questões'},{id:'isa-mindmap',icon:'bi-capsule',label:'Pílulas'},{id:'isa-flashcards',icon:'bi-card-text',label:'Flashcards'},{id:'isa-mapamental',icon:'bi-diagram-3',label:'Mapa Mental'}].forEach(it => {
               const tab = document.createElement('button');
               tab.className = 'gdi-mat-tab gdi-mat-isa';
               tab.style.cssText = 'display:inline-flex;flex-direction:row;align-items:center;gap:6px;padding:7px 12px;background:rgba(124,77,255,0.08);border:1px solid rgba(124,77,255,0.2);border-radius:999px;cursor:pointer;font-size:13px;font-weight:500;color:#a78bfa;font-family:inherit;transition:all 0.15s;white-space:nowrap;';
               tab.dataset.mat = it.id;
               tab.innerHTML = `<i class="bi ${it.icon}" style="font-size:16px;"></i><span style="font-size:13px;font-weight:600;">${it.label}</span>`;
-              tab.onclick = () => showISA(it.id);
+              tab.onclick = () => it.id === 'isa-mapamental' ? showMindMap108() : showISA(it.id);
               tabsEl.appendChild(tab);
             });
           }
@@ -2391,6 +2391,148 @@
           // loadMaterials (tabsEl/bodyEl/Shell/window/fetch). showMaterial
           // fica dentro do try (usa materials[i]; as abas dele são
           // criadas dentro do try).
+
+          // ★ v2.15.108 (F2): separador MAPA MENTAL — renderizador
+          //   SVG nosso (centro + ramos E/D + curvas; desenho
+          //   MAPA_MENTAL_DESIGN.md). Função IRMÃ do showISA,
+          //   declarada no nível do loadMaterials pelo mesmo
+          //   motivo do fix .6-resumo2 — o showISA não é tocado.
+          function showMindMap108() {
+            document.querySelectorAll('.gdi-mat-tab').forEach(t => { t.classList.remove('active'); t.removeAttribute('aria-current'); t.style.background = 'rgba(124,77,255,0.08)'; t.style.borderColor = 'rgba(124,77,255,0.2)'; t.style.color = '#a78bfa'; });
+            const activeTab = document.querySelector('.gdi-mat-tab[data-mat="isa-mapamental"]');
+            if (activeTab) { activeTab.classList.add('active'); activeTab.setAttribute('aria-current', 'true'); activeTab.style.background = '#7c4dff'; activeTab.style.borderColor = '#7c4dff'; activeTab.style.color = '#fff'; }
+            const _ol = resolveOpenLesson();
+            const lessonName = _ol.display || '';
+            const lessonPath = _ol.path || '';
+            const st = { tree: null, author: null, collapsed: new Set(), scale: 1, tx: 0, ty: 0 };
+            const HUES = [262, 200, 155, 20, 330, 95, 45, 285];
+            const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+            function wrap(s, per) {
+              const words = String(s || '').split(/\s+/).filter(Boolean); const lines = []; let cur = '';
+              for (const w of words) { const t = (cur + ' ' + w).trim(); if (t.length > per && cur) { lines.push(cur); cur = w; } else cur = t; }
+              if (cur) lines.push(cur);
+              return lines.slice(0, 3);
+            }
+            function layout(tree) {
+              const nodes = [], links = [];
+              const kidsOf = (n, key) => (n.filhos && !st.collapsed.has(key)) ? n.filhos : [];
+              function blockH(n, key) {
+                const kids = kidsOf(n, key);
+                if (!kids.length) return 42;
+                return Math.max(42, kids.reduce((a, k, i) => a + blockH(k, key + '.' + i), 0) + (kids.length - 1) * 12);
+              }
+              function place(n, side, level, yTop, color, key, parent) {
+                const lines = wrap(n.texto, 19);
+                const capW = level === 1 ? 185 : level === 2 ? 170 : 150;
+                const w = Math.max(80, Math.min(capW, Math.max.apply(null, lines.map(l => l.length)) * 7.2 + 24));
+                const h = Math.max(36, lines.length * 15 + 13);
+                const cx = 720 + side * (level * 185 + 55);
+                const node = { cx, cy: yTop + blockH(n, key) / 2, w, h, lines, color, key, hasKids: !!(n.filhos && n.filhos.length), collapsed: st.collapsed.has(key), side };
+                nodes.push(node);
+                if (parent) links.push({ p: parent, c: node, color });
+                let cy = yTop;
+                kidsOf(n, key).forEach((k, i) => { const kh = blockH(k, key + '.' + i); place(k, side, level + 1, cy, color, key + '.' + i, node); cy += kh + 12; });
+                return node;
+              }
+              const sides = { '-1': [], '1': [] };
+              (tree.ramos || []).forEach((r, i) => sides[i % 2 === 0 ? '-1' : '1'].push({ r, i }));
+              const totals = {};
+              for (const sd of ['-1', '1']) totals[sd] = sides[sd].reduce((a, e) => a + blockH(e.r, 'r' + e.i), 0) + Math.max(0, sides[sd].length - 1) * 26;
+              const H = Math.max(totals['-1'], totals['1'], 160);
+              const centroLines = wrap(tree.centro, 22);
+              const centro = { cx: 720, cy: H / 2 + 40, w: Math.max(120, Math.min(240, Math.max.apply(null, centroLines.map(l => l.length)) * 7.6 + 30)), h: Math.max(44, centroLines.length * 16 + 16), lines: centroLines };
+              for (const sd of ['-1', '1']) {
+                let y = 40 + (H - totals[sd]) / 2;
+                for (const e of sides[sd]) { const bh = blockH(e.r, 'r' + e.i); place(e.r, Number(sd), 1, y, HUES[e.i % HUES.length], 'r' + e.i, centro); y += bh + 26; }
+              }
+              return { nodes, links, centro, W: 1440, H: H + 80 };
+            }
+            function render() {
+              const L = layout(st.tree);
+              let s = '';
+              for (const lk of L.links) {
+                const x1 = lk.p.cx + lk.c.side * 0 + (lk.c.cx > lk.p.cx ? lk.p.w / 2 : -lk.p.w / 2);
+                const x2 = lk.c.cx + (lk.c.cx > lk.p.cx ? -lk.c.w / 2 : lk.c.w / 2);
+                const mx = (x1 + x2) / 2;
+                s += '<path d="M ' + x1 + ' ' + lk.p.cy + ' C ' + mx + ' ' + lk.p.cy + ', ' + mx + ' ' + lk.c.cy + ', ' + x2 + ' ' + lk.c.cy + '" fill="none" stroke="hsl(' + lk.color + ',70%,62%)" stroke-width="2" opacity="0.75"/>';
+              }
+              const nodeSvg = (n, isCentro) => {
+                const fill = isCentro ? '#7c4dff' : 'hsla(' + n.color + ',70%,55%,0.16)';
+                const stroke = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',70%,62%)';
+                const tcol = isCentro ? '#fff' : '#e6edf3';
+                let t = '<g class="' + (isCentro ? '' : 'mm-node') + '" data-key="' + esc(n.key || '') + '" style="' + (isCentro ? '' : 'cursor:pointer;') + '"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
+                n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
+                if (!isCentro && n.hasKids) t += '<text x="' + (n.cx + n.side * (n.w / 2 - 9)) + '" y="' + (n.cy - n.h / 2 + 13) + '" text-anchor="middle" font-size="10" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
+                return t + '</g>';
+              };
+              for (const n of L.nodes) s += nodeSvg(n, false);
+              s += nodeSvg(L.centro, true);
+              bodyEl.innerHTML =
+                '<div style="display:flex;align-items:center;gap:8px;padding:10px 12px;flex-wrap:wrap;">' +
+                '<span style="font-size:13px;font-weight:600;color:#e6edf3;"><i class="bi bi-diagram-3" style="color:#a78bfa;"></i> Mapa Mental</span>' +
+                (st.author ? '<span style="font-size:11.5px;color:#8b949e;">Gerado por: ' + esc(st.author) + '</span>' : '') +
+                '<span style="flex:1;"></span>' +
+                '<button id="mm-zout" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;">−</button>' +
+                '<button id="mm-zin" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;">+</button>' +
+                '<button id="mm-zreset" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;">Recentrar</button>' +
+                '<button id="mm-regen" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;"><i class="bi bi-arrow-clockwise"></i> Regerar</button>' +
+                '</div>' +
+                '<div id="mm-wrap" style="overflow:hidden;height:68vh;min-height:340px;touch-action:none;cursor:grab;">' +
+                '<svg id="mm-svg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mm-g" transform="translate(' + st.tx + ',' + st.ty + ') scale(' + st.scale + ')">' + s + '</g></svg></div>' +
+                '<div style="padding:6px 12px;font-size:11.5px;color:#8b949e;">Arrasta para mover · clica num ramo para recolher/expandir</div>';
+              const g = document.getElementById('mm-g');
+              const apply = () => { if (g) g.setAttribute('transform', 'translate(' + st.tx + ',' + st.ty + ') scale(' + st.scale + ')'); };
+              document.getElementById('mm-zin').onclick = () => { st.scale = Math.min(2.2, st.scale * 1.2); apply(); };
+              document.getElementById('mm-zout').onclick = () => { st.scale = Math.max(0.35, st.scale / 1.2); apply(); };
+              document.getElementById('mm-zreset').onclick = () => { st.scale = 1; st.tx = 0; st.ty = 0; apply(); };
+              document.getElementById('mm-regen').onclick = () => generate(true);
+              bodyEl.querySelectorAll('.mm-node').forEach(el => { el.addEventListener('click', () => { const k = el.getAttribute('data-key'); if (!k) return; if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); render(); }); });
+              const wrapEl = document.getElementById('mm-wrap');
+              let drag = null;
+              wrapEl.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, tx: st.tx, ty: st.ty }; wrapEl.setPointerCapture(e.pointerId); });
+              wrapEl.addEventListener('pointermove', (e) => { if (!drag) return; st.tx = drag.tx + (e.clientX - drag.x); st.ty = drag.ty + (e.clientY - drag.y); apply(); });
+              wrapEl.addEventListener('pointerup', () => { drag = null; });
+            }
+            async function generate() {
+              bodyEl.innerHTML = '<div style="padding:16px;color:#a78bfa;font-size:13px;">A Meggy está a gerar o mapa mental… (pode demorar até 1 minuto)</div>';
+              let sourceText = '';
+              try {
+                const files = await window.gdiListAllFiles(lessonPath, '');
+                const ext = (f) => (String((f && f.name) || '').split('.').pop() || '').toLowerCase();
+                const rk = (f) => { const e = ext(f); const tr = /transcri/i.test(f.name); if (tr && e === 'md') return 0; if (tr) return 1; if (e === 'md' || e === 'html') return 2; return 3; };
+                const texts = (files || []).filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
+                for (const f of texts.slice(0, 2)) {
+                  if (sourceText.length > 6000) break;
+                  if (!f.link) continue;
+                  try { const r = await fetch(f.link.startsWith('http') ? f.link : (window.location.origin + f.link)); if (r.ok) sourceText += '\n\n--- ' + f.name + ' ---\n' + (await r.text()).substring(0, 20000); } catch (_) {}
+                }
+                if (sourceText.trim().length < 200) {
+                  const pdf = (files || []).find(f => ext(f) === 'pdf');
+                  if (pdf && pdf.link && Shell._extractPdfText) { try { const t = await Shell._extractPdfText(pdf.link.startsWith('http') ? pdf.link : (window.location.origin + pdf.link)); if (t) sourceText = t.substring(0, 30000); } catch (_) {} }
+                }
+              } catch (_) {}
+              try {
+                const r = await fetch('/api/ai/mindmap/generate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName, coursePath: lessonPath, sourceText, force: true }) });
+                const d = await r.json();
+                if (d && d.ok && d.tree) { st.tree = d.tree; st.author = d.author || 'Meggy'; st.collapsed = new Set(); render(); return; }
+                bodyEl.innerHTML = '<div style="padding:16px;"><div style="color:#f0a35e;font-size:13px;margin-bottom:10px;">' + esc((d && d.error) || 'Não foi possível gerar o mapa agora.') + '</div><button id="mm-try" style="background:#7c4dff;border:none;color:#fff;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:13px;font-weight:600;">Tentar outra vez</button></div>';
+                document.getElementById('mm-try').onclick = () => generate();
+              } catch (_) {
+                bodyEl.innerHTML = '<div style="padding:16px;color:#f0a35e;font-size:13px;">Falha de rede ao gerar o mapa. Tenta outra vez.</div>';
+              }
+            }
+            (async function load() {
+              bodyEl.innerHTML = '<div style="padding:16px;color:#a78bfa;font-size:13px;">A carregar o mapa mental…</div>';
+              try {
+                const r = await fetch('/api/ai/mindmap?lessonName=' + encodeURIComponent(lessonName) + '&coursePath=' + encodeURIComponent(lessonPath));
+                const d = await r.json();
+                if (d && d.ok && d.maps && d.maps.length) { st.tree = d.maps[0].tree; st.author = d.maps[0].author; render(); return; }
+              } catch (_) {}
+              bodyEl.innerHTML = '<div style="padding:16px;"><div style="color:#e6edf3;font-size:13.5px;margin-bottom:6px;">Ainda não há mapa mental desta aula.</div><div style="color:#8b949e;font-size:12.5px;margin-bottom:12px;">A Meggy gera o mapa a partir do material da aula — e fica guardado para todos os alunos.</div><button id="mm-gen" style="background:#7c4dff;border:none;color:#fff;border-radius:8px;padding:9px 16px;cursor:pointer;font-size:13px;font-weight:600;"><i class="bi bi-diagram-3"></i> Gerar mapa mental</button></div>';
+              document.getElementById('mm-gen').onclick = () => generate();
+            })();
+          }
+
           function showISA(type) {
             document.querySelectorAll('.gdi-mat-tab').forEach(t => { t.classList.remove('active'); t.removeAttribute('aria-current'); t.style.background = 'rgba(124,77,255,0.08)'; t.style.borderColor = 'rgba(124,77,255,0.2)'; t.style.color = '#a78bfa'; });
             const activeTab = document.querySelector('.gdi-mat-tab[data-mat="' + type + '"]');
