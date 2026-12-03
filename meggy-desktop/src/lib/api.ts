@@ -102,6 +102,16 @@ export async function bankGet(path: string) {
   return invoke<Record<string, unknown>>("bank_get", { path });
 }
 
+// ═══ v1.9.14 — Mapa Mental (rotas do worker, via Rust com sessão) ═══
+
+export async function mindmapGet(path: string) {
+  return invoke<Record<string, any>>("mindmap_request", { method: "GET", path, body: null });
+}
+
+export async function mindmapPost(path: string, body: Record<string, unknown>) {
+  return invoke<Record<string, any>>("mindmap_request", { method: "POST", path, body });
+}
+
 export async function extractPdfText(url: string) {
   return invoke<string>("extract_pdf_text", { url });
 }
