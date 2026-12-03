@@ -2455,12 +2455,26 @@
             function openMapWindow(autoPrint) {
               if (!st.tree) return;
               const L = layout(st.tree);
-              let inner = '';
+              // ★ v2.15.104: DOIS SVGs gémeos — o do ecrã (tema
+              //   escuro) e o da impressão (paleta clara: texto
+              //   escuro legível em papel branco). Antes o PDF
+              //   saía com texto quase branco sobre branco.
+              let inner = '', innerP = '';
+              const nodeSvgP = (n, isCentro) => {
+                const fill = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',85%,90%)';
+                const stroke = isCentro ? '#5b21b6' : 'hsl(' + n.color + ',60%,42%)';
+                const tcol = isCentro ? '#ffffff' : '#152238';
+                let t = '<g><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2.2 : 1.8) + '"/>';
+                n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 600) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
+                return t + '</g>';
+              };
               for (const lk of L.links) {
                 const x1 = lk.p.cx + (lk.c.cx > lk.p.cx ? lk.p.w / 2 : -lk.p.w / 2);
                 const x2 = lk.c.cx + (lk.c.cx > lk.p.cx ? -lk.c.w / 2 : lk.c.w / 2);
                 const mx = (x1 + x2) / 2;
-                inner += '<path d="M ' + x1 + ' ' + lk.p.cy + ' C ' + mx + ' ' + lk.p.cy + ', ' + mx + ' ' + lk.c.cy + ', ' + x2 + ' ' + lk.c.cy + '" fill="none" stroke="hsl(' + lk.color + ',70%,62%)" stroke-width="2" opacity="0.75"/>';
+                const d = 'M ' + x1 + ' ' + lk.p.cy + ' C ' + mx + ' ' + lk.p.cy + ', ' + mx + ' ' + lk.c.cy + ', ' + x2 + ' ' + lk.c.cy;
+                inner += '<path d="' + d + '" fill="none" stroke="hsl(' + lk.color + ',70%,62%)" stroke-width="2" opacity="0.75"/>';
+                innerP += '<path d="' + d + '" fill="none" stroke="hsl(' + lk.color + ',60%,42%)" stroke-width="2.2"/>';
               }
               const nodeSvg = (n, isCentro) => {
                 const fill = isCentro ? '#7c4dff' : 'hsla(' + n.color + ',70%,55%,0.16)';
@@ -2470,22 +2484,23 @@
                 n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
                 return t + '</g>';
               };
-              for (const n of L.nodes) inner += nodeSvg(n, false);
+              for (const n of L.nodes) { inner += nodeSvg(n, false); innerP += nodeSvgP(n, false); }
               inner += nodeSvg(L.centro, true);
+              innerP += nodeSvgP(L.centro, true);
               const titulo = esc(st.tree.centro || 'Mapa Mental');
               const html = '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa Mental — ' + titulo + '</title>' +
                 '<style>html,body{margin:0;height:100%;background:#0d1117;font-family:system-ui,sans-serif;overflow:hidden}' +
                 '.bar{display:flex;gap:8px;align-items:center;padding:10px 14px;color:#e6edf3}.bar b{font-size:15px}' +
                 '.bar button{background:#7c4dff;border:none;color:#fff;border-radius:8px;padding:7px 13px;cursor:pointer;font-size:13px;font-weight:600}' +
                 '.bar button.sec{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}' +
-                '#wrap{position:absolute;inset:52px 0 0 0;cursor:grab}' +
+                '#wrap{position:absolute;inset:52px 0 0 0;cursor:grab}#msvgp{display:none}' +
                 '@page{size:landscape;margin:8mm}' +
-                '@media print{html,body{background:#fff;overflow:visible}.bar{display:none}#wrap{position:static}svg{width:100%!important;height:auto!important}}' +
+                '@media print{html,body{background:#fff;overflow:visible}.bar{display:none}#wrap{position:static}#msvg{display:none}#msvgp{display:block!important;width:100%;height:186mm}}' +
                 '</style></head><body>' +
                 '<div class="bar"><b>Mapa Mental — ' + titulo + '</b><span style="flex:1"></span>' +
                 '<button class="sec" id="bout" type="button">−</button><button class="sec" id="bin" type="button">+</button>' +
                 '<button id="bprint" type="button">Imprimir / Guardar PDF</button></div>' +
-                '<div id="wrap"><svg id="msvg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mg">' + inner + '</g></svg></div>' +
+                '<div id="wrap"><svg id="msvg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mg">' + inner + '</g></svg><svg id="msvgp" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g>' + innerP + '</g></svg></div>' +
                 '<scr' + 'ipt>var sc=1,tx=0,ty=0,g=document.getElementById("mg"),w=document.getElementById("wrap");' +
                 'function ap(){g.setAttribute("transform","translate("+tx+","+ty+") scale("+sc+")");}' +
                 'document.getElementById("bin").onclick=function(){sc=Math.min(3,sc*1.2);ap();};' +
