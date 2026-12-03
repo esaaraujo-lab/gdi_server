@@ -77,10 +77,11 @@
 > orforglipron — Comissão Europeia pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
 > Relatório de cobertura: `COBERTURA.md`.
 > ✻ = ficha nova da ronda diária de 2026-12-02 15:01 (rotação: força no Parkinson — dose e casa, força na espondiloartrite, equilíbrio com défice auditivo, manguito rotador — cirurgia vs. conservador, dor lombar — intervenções psicológicas, túnel do carpo em idosos, proteína/energia em diálise peritoneal, creatina e cognição na depressão, mediterrânica cardiovascular, vitamina D e DMO na deficiência, colagénio e osso pós-menopausa, ómega-3 e humor/depressão, calçado minimalista, solidão — voluntários de longo prazo, proteína por refeição em frágeis).
+> ✼ = ficha nova da ronda diária de 2026-12-03 15:01 (rotação: força no Parkinson — dose só de força, Parkinson em casa, equilíbrio com défice auditivo — ensaios a medir quedas, roturas maciças do manguito rotador, dor lombar — ACT e longo prazo, túnel do carpo — cirurgia vs. conservador em idosos, proteína em diálise peritoneal em frágeis, creatina e depressão tardia, mediterrânica e diabetes, cálcio+vitamina D combinados, colagénio e fracturas, ómega-3 e humor — metas em >65 anos, calçado de apoio vs. minimalista, solidão — COMPASS-HOA, proteína/refeição — ECR directo do limiar; actualizações: CagriSema/FDA — ainda sem decisão a 3 Dez 2026; orforglipron — Comissão Europeia pendente, NMPA da China aprovou a 12 Nov 2026; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
 
-versao: 15
-actualizado: 2026-12-02
-fichas: 248
+versao: 16
+actualizado: 2026-12-03
+fichas: 263
 
 ## Fichas
 
@@ -334,6 +335,21 @@ fichas: 248
 | vovo-proteina-refeicao-frageis.md | 60+ | vovo | proteína por refeição frágeis, proteína refeição idosos frágeis, limiar proteína refeição, proteína sarcopenia frágeis, distribuição proteína idosos, 0.4 g/kg proteína refeição ✻ |
 | vovo-quedas-calcado-minimalista.md | 60+ | vovo | calçado minimalista quedas, sapatos minimalistas idosos, calçado minimalista equilíbrio, barefoot idosos, sapatos sola fina quedas, calçado minimalista propriocepção ✻ |
 | vovo-solidao-voluntarios-longo-prazo.md | 60+ | vovo | solidão voluntários idosos, voluntariado solidão idosos, visitas voluntários solidão, telefone voluntários idosos, solidão seguimento 12 meses, befriending idosos ✻ |
+| corpo-dor-lombar-act-idosos.md | corpo/movimento | bibi, vovo | ACT dor lombar idosos, aceitação compromisso dor lombar, terapia aceitação dor crónica idosos, ACT exercício idosos lombar, dor lombar psicológica idosos ACT ✼ |
+| corpo-manguito-rotador-roturas-macicas.md | corpo/movimento | bibi, vovo | rotura maciça manguito rotador, rotura irreparável manguito, pseudoparalisia ombro, manguito rotador maciço cirurgia, ombro pseudoparalítico, reverse ombro rotura maciça ✼ |
+| corpo-tunel-carpo-cirurgia-conservador-idosos.md | corpo/movimento | bibi, vovo | túnel carpo cirurgia vs conservador idosos, operar túnel carpo idoso, tala vs cirurgia túnel carpo, injecção vs cirurgia túnel carpo, túnel carpo idosos tratamento ✼ |
+| nutri-creatina-depressao-tardia-idosos.md | nutrição | bibi, vovo | creatina depressão tardia, creatina depressão idosos, creatina humor idosos, creatina depressão velhice, creatina antidepressivo adjuvante ✼ |
+| nutri-mediterranica-diabetes-idosos.md | nutrição | bibi, vovo | mediterrânica diabetes idosos, dieta mediterrânica prevenir diabetes, PREDIMED diabetes subgrupo, azeite diabetes idosos, dieta mediterrânica diabetes tipo 2 idosos ✼ |
+| nutri-proteina-dialise-peritoneal-frageis-idosos.md | nutrição | bibi, vovo | diálise peritoneal idosos frágeis proteína, sarcopenia diálise peritoneal, fragilidade diálise peritoneal, proteína diálise peritoneal sarcopenia, nutrição diálise peritoneal idosos ✼ |
+| sup-calcio-vitamina-d-dmo-pos-menopausa.md | suplementos | bibi, vovo | cálcio vitamina D densidade óssea pós-menopausa, cálcio vitamina D fracturas, suplemento cálcio vitamina D osso, vitamina D cálcio osteoporose ✼ |
+| sup-colageno-osso-fracturas.md | suplementos | bibi, vovo | colagénio fracturas, colagénio osso fractura, colagénio prevenir fractura, colagénio osteoporose fracturas, péptidos colagénio fractura ✼ |
+| sup-omega3-humor-idosos-2018.md | suplementos | bibi, vovo | ómega-3 humor idosos 2018, ómega-3 depressão idosos meta-análise, EPA depressão idosos, ómega-3 depressão mais de 65 anos, peixe humor idoso ✼ |
+| treino-equilibrio-defice-auditivo-quedas-idosos.md | treino | bibi, vovo | audição quedas idosos, aparelho auditivo quedas, perda audição equilíbrio idosos, hearing aid falls elderly, audição e quedas, ACHIEVE quedas ✼ |
+| treino-forca-parkinson-dose-so-forca.md | treino | bibi, vovo | força Parkinson dose, dose treino força Parkinson, quanta força Parkinson, MET-min Parkinson força, treino resistência Parkinson dose óptima, potência Parkinson ✼ |
+| treino-parkinson-casa-idosos.md | treino | bibi, vovo | Parkinson treino em casa, exercício em casa Parkinson, fisioterapia em casa Parkinson, treino domicílio Parkinson, Park-in-Shape, telereabilitação Parkinson ✼ |
+| vovo-proteina-refeicao-ecr-limiar.md | 60+ | vovo | proteína refeição ECR idosos, distribuir proteína ensaio, proteína uniforme vs concentrada idosos, limiar proteína refeição ensaio, proteína por refeição músculo ensaio ✼ |
+| vovo-quedas-calcado-apoio-minimalista.md | 60+ | vovo | calçado apoio vs minimalista idosos, sapato apoio equilíbrio idosos, calçado minimalista vs convencional idosos, sapato seguro idosos equilíbrio, calçado suporte quedas idosos ✼ |
+| vovo-solidao-compass-hoa.md | 60+ | vovo | COMPASS-HOA solidão idosos, solidão idosos voluntários longo prazo, intervenção multinível solidão idosos, HEAL-HOA 12 meses, solidão idosos Hong Kong ✼ |
 
 ## Regras de uso (resumo — o desenho manda)
 
