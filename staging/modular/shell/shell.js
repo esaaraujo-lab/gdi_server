@@ -2454,39 +2454,129 @@
             //   impressão (paisagem, sem a barra de botões).
             function openMapWindow(autoPrint) {
               if (!st.tree) return;
-              const L = layout(st.tree);
-              // ★ v2.15.104: DOIS SVGs gémeos — o do ecrã (tema
-              //   escuro) e o da impressão (paleta clara: texto
-              //   escuro legível em papel branco). Antes o PDF
-              //   saía com texto quase branco sobre branco.
-              let inner = '', innerP = '';
-              const nodeSvgP = (n, isCentro) => {
-                const fill = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',85%,90%)';
-                const stroke = isCentro ? '#5b21b6' : 'hsl(' + n.color + ',60%,42%)';
-                const tcol = isCentro ? '#ffffff' : '#152238';
-                let t = '<g><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2.2 : 1.8) + '"/>';
-                n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 600) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
-                return t + '</g>';
-              };
-              for (const lk of L.links) {
-                const x1 = lk.p.cx + (lk.c.cx > lk.p.cx ? lk.p.w / 2 : -lk.p.w / 2);
-                const x2 = lk.c.cx + (lk.c.cx > lk.p.cx ? -lk.c.w / 2 : lk.c.w / 2);
-                const mx = (x1 + x2) / 2;
-                const d = 'M ' + x1 + ' ' + lk.p.cy + ' C ' + mx + ' ' + lk.p.cy + ', ' + mx + ' ' + lk.c.cy + ', ' + x2 + ' ' + lk.c.cy;
-                inner += '<path d="' + d + '" fill="none" stroke="hsl(' + lk.color + ',70%,62%)" stroke-width="2" opacity="0.75"/>';
-                innerP += '<path d="' + d + '" fill="none" stroke="hsl(' + lk.color + ',60%,42%)" stroke-width="2.2"/>';
+              // ★ v2.15.106: a janela separada ganha AS MESMAS
+              //   funções do separador (pedido do Elton): em vez
+              //   de um SVG estático, a janela recebe a árvore e
+              //   as funções reais (layout/wrap/esc/nodePathText
+              //   via toString) e renderiza lá dentro — recolhe/
+              //   expande na seta, clica no nó → explicação da
+              //   Meggy, zoom/arrastar e o PDF legível da .104.
+              function popupMain() {
+                st.tree = TREE; st.collapsed = new Set(COLL0);
+                var sc = 1, tx = 0, ty = 0;
+                var g = document.getElementById('mg'), gp = document.getElementById('mgp'), w = document.getElementById('wrap');
+                var svg = document.getElementById('msvg'), svgp = document.getElementById('msvgp');
+                function ap() { g.setAttribute('transform', 'translate(' + tx + ',' + ty + ') scale(' + sc + ')'); }
+                function nodeSvg(n, isCentro) {
+                  var fill = isCentro ? '#7c4dff' : 'hsla(' + n.color + ',70%,55%,0.16)';
+                  var stroke = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',70%,62%)';
+                  var tcol = isCentro ? '#fff' : '#e6edf3';
+                  var t = '<g class="' + (isCentro ? '' : 'mm-node') + '" data-key="' + esc(n.key || '') + '" style="' + (isCentro ? '' : 'cursor:pointer;') + '"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
+                  n.lines.forEach(function (ln, li) { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
+                  if (!isCentro && n.hasKids) t += '<text class="mm-tgl" x="' + (n.cx + n.side * (n.w / 2 - 10)) + '" y="' + (n.cy - n.h / 2 + 16) + '" text-anchor="middle" font-size="14" style="cursor:pointer" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
+                  return t + '</g>';
+                }
+                function nodeSvgP(n, isCentro) {
+                  var fill = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',85%,90%)';
+                  var stroke = isCentro ? '#5b21b6' : 'hsl(' + n.color + ',60%,42%)';
+                  var tcol = isCentro ? '#ffffff' : '#152238';
+                  var t = '<g><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2.2 : 1.8) + '"/>';
+                  n.lines.forEach(function (ln, li) { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 600) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
+                  return t + '</g>';
+                }
+                function buildInners() {
+                  var L = layout(st.tree);
+                  var inner = '', innerP = '';
+                  L.links.forEach(function (lk) {
+                    var x1 = lk.p.cx + (lk.c.cx > lk.p.cx ? lk.p.w / 2 : -lk.p.w / 2);
+                    var x2 = lk.c.cx + (lk.c.cx > lk.p.cx ? -lk.c.w / 2 : lk.c.w / 2);
+                    var mx = (x1 + x2) / 2;
+                    var d = 'M ' + x1 + ' ' + lk.p.cy + ' C ' + mx + ' ' + lk.p.cy + ', ' + mx + ' ' + lk.c.cy + ', ' + x2 + ' ' + lk.c.cy;
+                    inner += '<path d="' + d + '" fill="none" stroke="hsl(' + lk.color + ',70%,62%)" stroke-width="2" opacity="0.75"/>';
+                    innerP += '<path d="' + d + '" fill="none" stroke="hsl(' + lk.color + ',60%,42%)" stroke-width="2.2"/>';
+                  });
+                  L.nodes.forEach(function (n) { inner += nodeSvg(n, false); innerP += nodeSvgP(n, false); });
+                  inner += nodeSvg(L.centro, true);
+                  innerP += nodeSvgP(L.centro, true);
+                  svg.setAttribute('viewBox', '0 0 ' + L.W + ' ' + L.H);
+                  svgp.setAttribute('viewBox', '0 0 ' + L.W + ' ' + L.H);
+                  g.innerHTML = inner; gp.innerHTML = innerP;
+                  wire();
+                }
+                function wire() {
+                  var nodes = g.querySelectorAll('.mm-node');
+                  for (var i = 0; i < nodes.length; i++) {
+                    (function (el) {
+                      el.addEventListener('click', function (ev) {
+                        var k = el.getAttribute('data-key'); if (!k) return;
+                        if (ev.target && ev.target.classList && ev.target.classList.contains('mm-tgl')) { if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); buildInners(); return; }
+                        explainPop(k);
+                      });
+                    })(nodes[i]);
+                  }
+                }
+                var expSeq = 0;
+                function explainPop(key) {
+                  var info = nodePathText(key); if (!info) return;
+                  var panel = document.getElementById('mpanel');
+                  var seq = ++expSeq;
+                  var nodeKey = info.texts.join(' > ').slice(0, 320);
+                  panel.style.display = 'block';
+                  panel.innerHTML = '<div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;"><span style="font-size:13.5px;font-weight:700;color:#e6edf3;">' + esc(info.nodeText) + '</span><span style="flex:1;"></span><button id="mx" type="button" style="background:transparent;border:none;color:#8b949e;font-size:15px;cursor:pointer;line-height:1;">✕</button></div><div id="mbody" style="font-size:13px;line-height:1.6;">A Meggy está a explicar…</div>';
+                  document.getElementById('mx').onclick = function () { expSeq++; panel.style.display = 'none'; };
+                  function showNote(note) { if (seq !== expSeq) return; var b = document.getElementById('mbody'); if (!b) return; b.innerHTML = String(note.explanation || '').split('\n').map(function (s) { return s.trim(); }).filter(Boolean).map(function (p) { return '<p style="margin:0 0 6px;">' + esc(p) + '</p>'; }).join('') + '<div style="margin-top:6px;font-size:11.5px;color:#8b949e;">Explicação da Meggy · Gerado por: ' + esc(note.author || 'Aluno') + '</div>'; }
+                  function showErr(m) { if (seq !== expSeq) return; var b = document.getElementById('mbody'); if (!b) return; b.innerHTML = '<span style="color:#f0a35e;">' + esc(m) + '</span>'; }
+                  function gen() {
+                    var b = document.getElementById('mbody'); if (b && seq === expSeq) b.textContent = 'A gerar a explicação… (a primeira vez demora uns segundos)';
+                    return collectSrc().then(function (sourceText) {
+                      return fetch(ORG + '/api/ai/mindmap/explain', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName: LN.name, coursePath: LN.path, nodeKey: nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText: sourceText }) })
+                        .then(function (r) { return r.json(); })
+                        .then(function (d) { if (d && d.ok && d.note) showNote(d.note); else showErr((d && d.error) || 'Não foi possível gerar a explicação agora.'); });
+                    }).catch(function () { showErr('Falha de rede ao gerar a explicação.'); });
+                  }
+                  fetch(ORG + '/api/ai/mindmap/explain?lessonName=' + encodeURIComponent(LN.name) + '&coursePath=' + encodeURIComponent(LN.path) + '&nodeKey=' + encodeURIComponent(nodeKey), { credentials: 'include' })
+                    .then(function (r) { return r.json(); })
+                    .then(function (d) { if (d && d.ok && d.note) { showNote(d.note); return null; } return gen(); })
+                    .catch(function () { return gen(); });
+                }
+                function collectSrc() {
+                  var OP = window.opener;
+                  if (!OP || typeof OP.gdiListAllFiles !== 'function') return Promise.resolve('');
+                  var ext = function (f) { return (String((f && f.name) || '').split('.').pop() || '').toLowerCase(); };
+                  var abs = function (l) { return l && (l.indexOf('http') === 0 ? l : ORG + l); };
+                  var out = '';
+                  function readTxt(f) { if (!f.link) return Promise.resolve(''); return fetch(abs(f.link)).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) { return String(t || '').substring(0, 20000); }).catch(function () { return ''; }); }
+                  function readPdf(f) { if (!f.link || !OP.Shell || !OP.Shell._extractPdfText) return Promise.resolve(''); return OP.Shell._extractPdfText(abs(f.link)).then(function (t) { return t ? String(t).substring(0, 30000) : ''; }).catch(function () { return ''; }); }
+                  return OP.gdiListAllFiles(LN.path, '').then(function (files) {
+                    files = files || [];
+                    var chain = Promise.resolve();
+                    files.filter(function (f) { return ['md', 'txt', 'html'].indexOf(ext(f)) >= 0; }).slice(0, 3).forEach(function (f) { chain = chain.then(function () { if (out.length >= 6000) return null; return readTxt(f).then(function (t) { if (t) out += '\n\n--- ' + f.name + ' ---\n' + t; }); }); });
+                    return chain.then(function () {
+                      if (out.trim().length >= 200) return out;
+                      var c2 = Promise.resolve();
+                      files.filter(function (f) { return ext(f) === 'pdf'; }).slice(0, 3).forEach(function (f) { c2 = c2.then(function () { if (out.trim().length >= 200) return null; return readPdf(f).then(function (t) { if (t) out += '\n\n--- ' + f.name + ' ---\n' + t; }); }); });
+                      return c2.then(function () {
+                        if (out.trim().length >= 200) return out;
+                        return fetch(ORG + '/api/ai/shared-summaries?lesson=' + encodeURIComponent(LN.name), { credentials: 'include' }).then(function (r) { return r.json(); }).then(function (d) { var s = d && d.summaries && d.summaries[0] && d.summaries[0].summary; if (s && String(s).trim().length >= 200) out = String(s).substring(0, 30000); return out; }).catch(function () { return out; });
+                      });
+                    });
+                  }).catch(function () { return out; });
+                }
+                document.getElementById('bin').onclick = function () { sc = Math.min(3, sc * 1.2); ap(); };
+                document.getElementById('bout').onclick = function () { sc = Math.max(0.3, sc / 1.2); ap(); };
+                document.getElementById('bprint').onclick = function () { window.print(); };
+                w.addEventListener('wheel', function (e) { e.preventDefault(); sc = Math.min(3, Math.max(0.3, sc * (e.deltaY < 0 ? 1.1 : 0.9))); ap(); }, { passive: false });
+                var dr = null;
+                w.addEventListener('pointerdown', function (e) { if (e.target && e.target.closest && e.target.closest('.mm-node')) return; dr = { x: e.clientX, y: e.clientY, tx: tx, ty: ty }; w.setPointerCapture(e.pointerId); });
+                w.addEventListener('pointermove', function (e) { if (!dr) return; tx = dr.tx + (e.clientX - dr.x); ty = dr.ty + (e.clientY - dr.y); ap(); });
+                w.addEventListener('pointerup', function () { dr = null; });
+                buildInners(); ap();
+                if (AUTOP) window.addEventListener('load', function () { setTimeout(function () { window.print(); }, 350); });
               }
-              const nodeSvg = (n, isCentro) => {
-                const fill = isCentro ? '#7c4dff' : 'hsla(' + n.color + ',70%,55%,0.16)';
-                const stroke = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',70%,62%)';
-                const tcol = isCentro ? '#fff' : '#e6edf3';
-                let t = '<g><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
-                n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
-                return t + '</g>';
-              };
-              for (const n of L.nodes) { inner += nodeSvg(n, false); innerP += nodeSvgP(n, false); }
-              inner += nodeSvg(L.centro, true);
-              innerP += nodeSvgP(L.centro, true);
+              const treeJson = JSON.stringify(st.tree).replace(/<\//g, '<\\/');
+              const helpers = 'var HUES = ' + JSON.stringify(HUES) + ';\nvar st = { tree: null, collapsed: new Set() };\nvar esc = ' + esc.toString() + ';\n' + wrap.toString() + '\n' + layout.toString() + '\n' + nodePathText.toString() + '\n';
+              const dados = 'var TREE = ' + treeJson + ';\nvar LN = ' + JSON.stringify({ name: lessonName, path: lessonPath }) + ';\nvar ORG = ' + JSON.stringify(window.location.origin) + ';\nvar COLL0 = ' + JSON.stringify(Array.from(st.collapsed)) + ';\nvar AUTOP = ' + (autoPrint ? 'true' : 'false') + ';\n';
+              const scriptText = helpers + dados + '(' + popupMain.toString() + ')();';
               const titulo = esc(st.tree.centro || 'Mapa Mental');
               const html = '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa Mental — ' + titulo + '</title>' +
                 '<style>html,body{margin:0;height:100%;background:#0d1117;font-family:system-ui,sans-serif;overflow:hidden}' +
@@ -2494,24 +2584,16 @@
                 '.bar button{background:#7c4dff;border:none;color:#fff;border-radius:8px;padding:7px 13px;cursor:pointer;font-size:13px;font-weight:600}' +
                 '.bar button.sec{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}' +
                 '#wrap{position:absolute;inset:52px 0 0 0;cursor:grab}#msvgp{display:none}' +
+                '#mpanel{display:none;position:absolute;top:56px;left:12px;right:12px;z-index:5;background:#141b26;border:1px solid rgba(124,77,255,.45);border-radius:12px;padding:12px 14px;color:#c9d4e3;box-shadow:0 8px 30px rgba(0,0,0,.5)}' +
                 '@page{size:landscape;margin:8mm}' +
-                '@media print{html,body{background:#fff;overflow:visible}.bar{display:none}#wrap{position:static}#msvg{display:none}#msvgp{display:block!important;width:100%;height:186mm}}' +
+                '@media print{html,body{background:#fff;overflow:visible}.bar{display:none}#mpanel{display:none!important}#wrap{position:static}#msvg{display:none}#msvgp{display:block!important;width:100%;height:186mm}}' +
                 '</style></head><body>' +
                 '<div class="bar"><b>Mapa Mental — ' + titulo + '</b><span style="flex:1"></span>' +
                 '<button class="sec" id="bout" type="button">−</button><button class="sec" id="bin" type="button">+</button>' +
                 '<button id="bprint" type="button">Imprimir / Guardar PDF</button></div>' +
-                '<div id="wrap"><svg id="msvg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mg">' + inner + '</g></svg><svg id="msvgp" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g>' + innerP + '</g></svg></div>' +
-                '<scr' + 'ipt>var sc=1,tx=0,ty=0,g=document.getElementById("mg"),w=document.getElementById("wrap");' +
-                'function ap(){g.setAttribute("transform","translate("+tx+","+ty+") scale("+sc+")");}' +
-                'document.getElementById("bin").onclick=function(){sc=Math.min(3,sc*1.2);ap();};' +
-                'document.getElementById("bout").onclick=function(){sc=Math.max(0.3,sc/1.2);ap();};' +
-                'document.getElementById("bprint").onclick=function(){window.print();};' +
-                'w.addEventListener("wheel",function(e){e.preventDefault();sc=Math.min(3,Math.max(0.3,sc*(e.deltaY<0?1.1:0.9)));ap();},{passive:false});' +
-                'var dr=null;w.addEventListener("pointerdown",function(e){dr={x:e.clientX,y:e.clientY,tx:tx,ty:ty};w.setPointerCapture(e.pointerId);});' +
-                'w.addEventListener("pointermove",function(e){if(!dr)return;tx=dr.tx+(e.clientX-dr.x);ty=dr.ty+(e.clientY-dr.y);ap();});' +
-                'w.addEventListener("pointerup",function(){dr=null;});' +
-                (autoPrint ? 'window.addEventListener("load",function(){setTimeout(function(){window.print();},350);});' : '') +
-                '</scr' + 'ipt></body></html>';
+                '<div id="mpanel"></div>' +
+                '<div id="wrap"><svg id="msvg" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"><g id="mg"></g></svg><svg id="msvgp" preserveAspectRatio="xMidYMid meet"><g id="mgp"></g></svg></div>' +
+                '<scr' + 'ipt>' + scriptText + '</scr' + 'ipt></body></html>';
               const w = window.open('', '_blank');
               if (!w) { alert('O navegador bloqueou a janela. Permite pop-ups para este site e tenta outra vez.'); return; }
               w.document.open(); w.document.write(html); w.document.close();
@@ -2531,7 +2613,7 @@
                 const tcol = isCentro ? '#fff' : '#e6edf3';
                 let t = '<g class="' + (isCentro ? '' : 'mm-node') + '" data-key="' + esc(n.key || '') + '" style="' + (isCentro ? '' : 'cursor:pointer;') + '"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
                 n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
-                if (!isCentro && n.hasKids) t += '<text class="mm-tgl" x="' + (n.cx + n.side * (n.w / 2 - 9)) + '" y="' + (n.cy - n.h / 2 + 13) + '" text-anchor="middle" font-size="10" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
+                if (!isCentro && n.hasKids) t += '<text class="mm-tgl" x="' + (n.cx + n.side * (n.w / 2 - 10)) + '" y="' + (n.cy - n.h / 2 + 16) + '" text-anchor="middle" font-size="14" style="cursor:pointer" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
                 return t + '</g>';
               };
               for (const n of L.nodes) s += nodeSvg(n, false);
