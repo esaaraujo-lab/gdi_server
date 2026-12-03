@@ -1646,6 +1646,8 @@ async function d1EnsureSchema(force21559){
     `CREATE INDEX IF NOT EXISTS idx_lessons_course_path ON lessons(course_path)`,
     `CREATE UNIQUE INDEX IF NOT EXISTS idx_lessons_course_lesson ON lessons(course_path, lesson_path)`,
     `CREATE TABLE IF NOT EXISTS shared_summaries (id INTEGER PRIMARY KEY AUTOINCREMENT, lesson_name TEXT NOT NULL, summary TEXT NOT NULL, questions TEXT, mindmap TEXT, author TEXT NOT NULL, course_path TEXT, date INTEGER NOT NULL, UNIQUE(lesson_name, author))`,
+    `CREATE TABLE IF NOT EXISTS shared_mindmaps (id INTEGER PRIMARY KEY AUTOINCREMENT, lesson_name TEXT NOT NULL, course_path TEXT, tree TEXT NOT NULL, author TEXT NOT NULL, date INTEGER NOT NULL, UNIQUE(lesson_name, author))`,
+    `CREATE INDEX IF NOT EXISTS idx_sm_lesson_name ON shared_mindmaps(lesson_name)`,
     `CREATE INDEX IF NOT EXISTS idx_ss_lesson_name ON shared_summaries(lesson_name)`,
     `CREATE INDEX IF NOT EXISTS idx_ss_author ON shared_summaries(author)`,
     `CREATE INDEX IF NOT EXISTS idx_ss_date ON shared_summaries(date DESC)`,
@@ -3296,6 +3298,182 @@ async function handleSharedSummariesGet(request, url){
 // ★ v2.15.35-R14D: núcleo da gravação no pool partilhado (D1
 //   shared_summaries), extraído de handleSharedSummariesSave SEM
 //   mudar comportamento. O ramo /api/ai (aula aberta) reutiliza-o.
+
+// ════════════════════════════════════════════════════════════════
+// ★ v2.15.108: MAPA MENTAL da aula — árvore JSON partilhada
+//   (desenho: apk-redesign/MAPA_MENTAL_DESIGN.md, estilo do mapa
+//   do Papa Concursos com motor nosso). A coluna mindmap de
+//   shared_summaries é as PÍLULAS desde a .91 — NÃO é esta
+//   tabela. Árvore: {centro, ramos:[{texto, filhos:[...]}]}.
+// ════════════════════════════════════════════════════════════════
+function mindmapValidateTree108(raw){
+  let t = raw;
+  if (typeof t === 'string'){ try { t = JSON.parse(t); } catch (_) { return null; } }
+  if (!t || typeof t !== 'object') return null;
+  const centro = String(t.centro || '').trim().slice(0, 120);
+  if (centro.length < 2) return null;
+  if (!Array.isArray(t.ramos)) return null;
+  let total = 0;
+  const normNode = function(n, depth){
+    if (!n || typeof n !== 'object') return null;
+    const texto = String(n.texto || '').trim().slice(0, 60);
+    if (!texto) return null;
+    total++;
+    if (total > 60) return null;
+    const out = { texto };
+    if (depth < 3){
+      const kids = Array.isArray(n.filhos) ? n.filhos : [];
+      const seen = new Set(); const filhos = [];
+      for (const k of kids){
+        const kn = normNode(k, depth + 1);
+        if (!kn) continue;
+        const key = kn.texto.toLowerCase();
+        if (seen.has(key)) continue;
+        seen.add(key); filhos.push(kn);
+        if (filhos.length >= 10) break;
+      }
+      if (filhos.length) out.filhos = filhos;
+    }
+    return out;
+  };
+  const seenR = new Set(); const ramos = [];
+  for (const r of t.ramos){
+    const rn = normNode(r, 1);
+    if (!rn) continue;
+    const key = rn.texto.toLowerCase();
+    if (seenR.has(key)) continue;
+    seenR.add(key); ramos.push(rn);
+    if (ramos.length >= 8) break;
+  }
+  if (ramos.length < 3) return null;
+  if (total > 60) return null;
+  return { centro, ramos };
+}
+
+function mindmapExtractJson108(text){
+  if (!text) return null;
+  const s = String(text).replace(/```(?:json)?\s*/gi, '').replace(/```/g, '');
+  const a = s.indexOf('{'); const b = s.lastIndexOf('}');
+  if (a < 0 || b <= a) return null;
+  try { return JSON.parse(s.slice(a, b + 1)); } catch (_) { return null; }
+}
+
+async function mindmapSaveInternal108(user, body){
+  const tree = mindmapValidateTree108(body && body.tree);
+  const lessonName = String((body && body.lessonName) || '').trim();
+  if (!tree || !lessonName) return { ok: false, error: 'invalid-tree' };
+  const now = Date.now();
+  const row = { lesson_name: lessonName, course_path: (body && body.coursePath) || null, tree: JSON.stringify(tree), author: user, date: now };
+  const ops = [
+    { id: fbOpId(), ts: now, table: 'shared_mindmaps', action: 'delete', key: { lesson_name: lessonName, author: user } },
+    { id: fbOpId(), ts: now, table: 'shared_mindmaps', action: 'insert', key: { lesson_name: lessonName, author: user }, row },
+  ];
+  const _d1 = meggyD1Binding();
+  if (_d1){
+    try {
+      await d1EnsureSchema();
+      await _d1.prepare('DELETE FROM shared_mindmaps WHERE lesson_name = ? AND author = ?').bind(lessonName, user).run();
+      await _d1.prepare('INSERT OR REPLACE INTO shared_mindmaps (lesson_name, course_path, tree, author, date) VALUES (?,?,?,?,?)').bind(row.lesson_name, row.course_path, row.tree, user, now).run();
+      try { await d1PeerMirrorOps21563(ops); } catch (_) {}
+      return { ok: true };
+    } catch (e) { console.warn('[v2.15.108] mindmap save D1 falhou:', e.message); }
+  }
+  try { await fbJournalAppend(ops); try { await d1PeerMirrorOps21563(ops); } catch (_) {} return { ok: true, fallback: true }; } catch (_) {}
+  return { ok: false, error: 'save-failed' };
+}
+
+async function mindmapLoadShared108(lessonName, coursePath){
+  let rows = null, fallback = false;
+  const _d1 = meggyD1Binding();
+  if (_d1){
+    try {
+      const r = await _d1.prepare('SELECT lesson_name, course_path, tree, author, date FROM shared_mindmaps WHERE lesson_name = ? ORDER BY date DESC LIMIT 5').bind(lessonName).all();
+      rows = (r && r.results) || [];
+      try { const ops = await fbJournalOpsForTable('shared_mindmaps'); if (ops.length) rows = await fbMergeTableRows('shared_mindmaps', rows); } catch (_) {}
+    } catch (_) { rows = null; }
+  }
+  if (!rows){
+    fallback = true;
+    const snap = await loadTableSnapshot('shared_mindmaps');
+    rows = (snap || []).filter(function(r){ return r.lesson_name === lessonName; });
+    try { const ops = await fbJournalOpsForTable('shared_mindmaps'); if (ops.length) rows = await fbMergeTableRows('shared_mindmaps', rows); } catch (_) {}
+  }
+  if (coursePath) rows = rows.filter(function(r){ return !r.course_path || r.course_path === coursePath; });
+  rows.sort(function(a, b){ return (b.date || 0) - (a.date || 0); });
+  const maps = [];
+  for (const r of rows.slice(0, 5)){
+    const tree = mindmapValidateTree108(r.tree);
+    if (tree) maps.push({ tree, author: qbAuthorRole21563(r.author), date: r.date || 0, coursePath: r.course_path || null });
+  }
+  return { maps, fallback };
+}
+
+async function mindmapLoadSharedCheap108(lessonName, coursePath){
+  // Só um SELECT ao D1 — sem ensure, sem journal, sem snapshot.
+  // Usado ANTES da chamada de IA no generate: o load completo
+  // gastava o orçamento de subrequests e a IA nem era tentada.
+  const _d1 = meggyD1Binding();
+  if (!_d1) return [];
+  try {
+    const r = await _d1.prepare('SELECT lesson_name, course_path, tree, author, date FROM shared_mindmaps WHERE lesson_name = ? ORDER BY date DESC LIMIT 5').bind(lessonName).all();
+    let rows = (r && r.results) || [];
+    if (coursePath) rows = rows.filter(function(x){ return !x.course_path || x.course_path === coursePath; });
+    const maps = [];
+    for (const row of rows){
+      const tree = mindmapValidateTree108(row.tree);
+      if (tree) maps.push({ tree, author: qbAuthorRole21563(row.author), date: row.date || 0, coursePath: row.course_path || null });
+    }
+    return maps;
+  } catch (_) { return []; }
+}
+
+async function handleMindmapGet108(request, url){
+  const user = await gdiSessionUser(request);
+  if (!user) return new Response(JSON.stringify({ ok: false, error: 'auth' }), { status: 401, headers: CORS_JSON });
+  const lessonName = String(url.searchParams.get('lessonName') || '').trim();
+  if (!lessonName) return new Response(JSON.stringify({ ok: false, error: 'lessonName obrigatório' }), { status: 400, headers: CORS_JSON });
+  const coursePath = String(url.searchParams.get('coursePath') || '').trim() || null;
+  const { maps, fallback } = await mindmapLoadShared108(lessonName, coursePath);
+  return new Response(JSON.stringify({ ok: true, maps, fallback: fallback || undefined }), { headers: CORS_JSON });
+}
+
+async function handleMindmapSave108(request){
+  const user = await gdiSessionUser(request);
+  if (!user) return new Response(JSON.stringify({ ok: false, error: 'auth' }), { status: 401, headers: CORS_JSON });
+  let body;
+  try { body = await request.json(); } catch (_) { return new Response(JSON.stringify({ ok: false, error: 'invalid json' }), { status: 400, headers: CORS_JSON }); }
+  const r = await mindmapSaveInternal108(user, body);
+  if (!r.ok) return new Response(JSON.stringify({ ok: false, error: r.error || 'save-failed' }), { status: 400, headers: CORS_JSON });
+  return new Response(JSON.stringify({ ok: true, fallback: r.fallback || undefined }), { headers: CORS_JSON });
+}
+
+async function handleMindmapGenerate108(request){
+  const user = await gdiSessionUser(request);
+  if (!user) return new Response(JSON.stringify({ ok: false, error: 'auth' }), { status: 401, headers: CORS_JSON });
+  let body;
+  try { body = await request.json(); } catch (_) { return new Response(JSON.stringify({ ok: false, error: 'invalid json' }), { status: 400, headers: CORS_JSON }); }
+  const lessonName = String(body.lessonName || '').trim();
+  if (!lessonName) return new Response(JSON.stringify({ ok: false, error: 'lessonName obrigatório' }), { status: 400, headers: CORS_JSON });
+  const coursePath = String(body.coursePath || '').trim() || null;
+  if (!body.force){
+    const existingMaps = await mindmapLoadSharedCheap108(lessonName, coursePath);
+    if (existingMaps.length) return new Response(JSON.stringify({ ok: true, tree: existingMaps[0].tree, existing: true, author: existingMaps[0].author }), { headers: CORS_JSON });
+  }
+  const sourceText = String(body.sourceText || '').slice(0, 30000);
+  if (sourceText.trim().length < 200) return new Response(JSON.stringify({ ok: false, error: 'Sem material da aula para gerar o mapa (mínimo 200 caracteres).' }), { status: 400, headers: CORS_JSON });
+  const prompt = 'Você é a Meggy, tutora de estudos. Monte o MAPA MENTAL da aula "' + lessonName + '" a partir do material abaixo e devolva APENAS um JSON (sem comentários, sem markdown) neste formato exacto:\n{"centro":"' + lessonName.slice(0, 80) + '","ramos":[{"texto":"Ramo principal","filhos":[{"texto":"Subtópico","filhos":[{"texto":"Detalhe"}]}]}]}\n\nREGRAS:\n- 5 a 7 ramos principais, no máximo 3 níveis, no máximo 40 nós no total, até 5 filhos por ramo.\n- texto de cada nó: curto, no máximo 5 palavras, o conceito essencial.\n- SÓ o que está no material — nunca invente conteúdo fora do texto.\n- Ordene os ramos pela importância no material.\n\nMATERIAL DA AULA:\n' + sourceText;
+  let aiResp = await callUnifiedAi([{ role: 'user', content: prompt }], request, { timeout: 90000, maxTokens: 8192 });
+  let tree = aiResp && aiResp.ok ? mindmapValidateTree108(mindmapExtractJson108(aiResp.response)) : null;
+  if (!tree){
+    const retryPrompt = 'A resposta anterior não era um JSON válido de mapa mental. Responda APENAS com o JSON completo no formato {"centro":"...","ramos":[{"texto":"...","filhos":[{"texto":"..."}]}]}, 5 ramos, máximo 3 níveis, máximo 30 nós, textos curtos (máx 5 palavras), só com o conteúdo do material.\n\nMATERIAL:\n' + sourceText.slice(0, 15000);
+    const r = await callUnifiedAi([{ role: 'user', content: retryPrompt }], request, { timeout: 90000, maxTokens: 8192, skipModels: [planAiModelId(aiResp && aiResp.model)] });
+    if (r && r.ok){ aiResp = r; tree = mindmapValidateTree108(mindmapExtractJson108(r.response)); }
+  }
+  if (!tree) return new Response(JSON.stringify({ ok: false, error: 'A Meggy não conseguiu gerar o mapa agora. Tenta outra vez.' }), { headers: CORS_JSON });
+  const saved = await mindmapSaveInternal108(user, { lessonName, coursePath, tree });
+  return new Response(JSON.stringify({ ok: true, tree, model: (aiResp && aiResp.model) || null, saved: saved.ok, fallback: saved.fallback || undefined }), { headers: CORS_JSON });
+}
+
 async function sharedSummarySaveInternal(user, body){
   // ★ v2.15.29-C: CORTE D1 — escrita SÓ no D1 (sem Drive, sem lock de RMW
   //   do arquivo — o upsert é atômico por (lesson_name, author)).
@@ -6089,7 +6267,7 @@ async function scanFallbackSave(request){
 //   null => o handler devolve o erro original do D1. Escritas
 //   NUNCA usam snapshots. Cache em memória com TTL de 60s.
 // ════════════════════════════════════════════════════════════════
-const FALLBACK_TABLES = ['admin_drives','banca_profiles','concurso_disciplinas','concurso_errors','concurso_lessons','concurso_sources','concursos','featured_courses','generation_queue','history_migrations','lessons','materials_meta','scan_status','shared_flashcards','shared_summaries','study_plans','user_courses','user_history_events','user_state_kv','user_watched','users'];
+const FALLBACK_TABLES = ['admin_drives','banca_profiles','concurso_disciplinas','concurso_errors','concurso_lessons','concurso_sources','concursos','featured_courses','generation_queue','history_migrations','lessons','materials_meta','scan_status','shared_flashcards','shared_mindmaps','shared_summaries','study_plans','user_courses','user_history_events','user_state_kv','user_watched','users'];
 function fallbackSnapshotNameOk(name){
   if(FALLBACK_SNAPSHOT_NAMES.indexOf(name) >= 0) return true;
   if(name === 'manifest.json') return true;
@@ -12051,6 +12229,10 @@ self.addEventListener('fetch',function(e){
   if (path === '/api/ai/shared-summaries' && request.method === 'GET') return handleSharedSummariesGet(request, url);
   if (path === '/api/ai/shared-summaries' && request.method === 'POST') return fbSharedSummariesSave(request);
   if (path === '/api/ai/shared-summaries' && request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST,GET,OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' } });  // ★ v1.0.102 FIX (Agent 15 Bug 15-10): adicionado Max-Age para cache de preflight
+  if (path === '/api/ai/mindmap' && request.method === 'GET') return handleMindmapGet108(request, url);
+  if (path === '/api/ai/mindmap' && request.method === 'POST') return handleMindmapSave108(request);
+  if (path === '/api/ai/mindmap/generate' && request.method === 'POST') return handleMindmapGenerate108(request);
+  if (path === '/api/ai/mindmap' && request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST,GET,OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' } });
   // ★ NOVAS ROTAS: redação + flashcards compartilhados + ensaio MD
   if (path === '/api/ai/redacao' && request.method === 'POST') return handleRedacaoCorrect(request);
   if (path === '/api/ai/redacao' && request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST,OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Max-Age': '86400' } });  // ★ v1.0.102 FIX (Agent 15 Bug 15-10): adicionado Max-Age para cache de preflight
