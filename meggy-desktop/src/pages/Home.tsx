@@ -24,6 +24,7 @@ import {
 import AIInstallPopup from "../components/AIInstallPopup";
 import LlamaManager from "../components/LlamaManager";
 import MeggyChat from "../components/MeggyChat";
+import MindMapPanel from "../components/MindMapPanel";
 import { llamaChat as llamaLocalChat, llamaStatus, llamaStart, getLlamaModel } from "../lib/llama-bridge";
 
 interface Drive { index: number; name: string; }
@@ -2302,6 +2303,7 @@ function PlayerView({
     { id: "questions" as const, label: "Questões", icon: "❓" },
     { id: "mindmap" as const, label: "Pílulas", icon: "💊" },
     { id: "flashcards" as const, label: "Flashcards", icon: "🃏" },
+    { id: "mapamental" as const, label: "Mapa Mental", icon: "🗺️" },
   ];
 
   return (
@@ -2640,7 +2642,15 @@ function PlayerView({
             {isaTabs.map(t => (
               <button
                 key={t.id}
-                onClick={() => showISA(t.id)}
+                onClick={() => {
+                  if (t.id === "mapamental") {
+                    setActiveTab({ kind: "isa", id: "mapamental" });
+                    setIsaError(null);
+                    setIsaWarning(null);
+                  } else {
+                    showISA(t.id as "summary" | "questions" | "mindmap" | "flashcards");
+                  }
+                }}
                 style={isaTabStyle(activeTab.kind === "isa" && activeTab.id === t.id)}
               >
                 <span style={{ fontSize: "16px" }}>{t.icon}</span>
@@ -2699,7 +2709,16 @@ function PlayerView({
                 content={materialContent[parseInt(activeTab.id)]}
               />
             )}
-            {activeTab.kind === "isa" && (
+            {activeTab.kind === "isa" && activeTab.id === "mapamental" && currentFile && (
+              <MindMapPanel
+                key={lessonPathOf(currentFile, currentFolderPath)}
+                lessonName={currentFile.name}
+                coursePath={lessonPathOf(currentFile, currentFolderPath)}
+                driveIndex={drive.index}
+                folderPath={currentFolderPath}
+              />
+            )}
+            {activeTab.kind === "isa" && activeTab.id !== "mapamental" && (
               <ISAPanel
                 type={activeTab.id as "summary" | "questions" | "mindmap" | "flashcards"}
                 cache={isaCache}
