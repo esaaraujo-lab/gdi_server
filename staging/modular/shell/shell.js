@@ -2452,7 +2452,7 @@
               for (const sd of ['-1', '1']) totals[sd] = sides[sd].reduce((a, e) => a + blockH(e.r, 'r' + e.i), 0) + Math.max(0, sides[sd].length - 1) * 26;
               const H = Math.max(totals['-1'], totals['1'], 160);
               const centroLines = wrap(cleanCentro(tree.centro), 22);
-              const centro = { cx: 720, cy: H / 2 + 40, w: Math.max(120, Math.min(240, Math.max.apply(null, centroLines.map(l => l.length)) * 7.6 + 30)), h: Math.max(44, centroLines.length * 16 + 16), lines: centroLines };
+              const centro = { key: 'c', cx: 720, cy: H / 2 + 40, w: Math.max(120, Math.min(240, Math.max.apply(null, centroLines.map(l => l.length)) * 7.6 + 30)), h: Math.max(44, centroLines.length * 16 + 16), lines: centroLines };
               for (const sd of ['-1', '1']) {
                 let y = 40 + (H - totals[sd]) / 2;
                 for (const e of sides[sd]) { const bh = blockH(e.r, 'r' + e.i); place(e.r, Number(sd), 1, y, HUES[e.i % HUES.length], 'r' + e.i, centro); y += bh + 26; }
@@ -2483,7 +2483,7 @@
                   var fill = isCentro ? '#7c4dff' : 'hsla(' + n.color + ',70%,55%,0.16)';
                   var stroke = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',70%,62%)';
                   var tcol = isCentro ? '#fff' : '#e6edf3';
-                  var t = '<g class="' + (isCentro ? '' : 'mm-node') + '" data-key="' + esc(n.key || '') + '" style="' + (isCentro ? '' : 'cursor:pointer;') + '"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
+                  var t = '<g class="mm-node" data-key="' + esc(n.key || '') + '" style="cursor:pointer;"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
                   n.lines.forEach(function (ln, li) { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
                   if (!isCentro && n.hasKids) t += '<text class="mm-tgl" x="' + (n.cx + n.side * (n.w / 2 - 10)) + '" y="' + (n.cy - n.h / 2 + 16) + '" text-anchor="middle" font-size="14" style="cursor:pointer" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
                   return t + '</g>';
@@ -2528,6 +2528,8 @@
                         var k = el.getAttribute('data-key'); if (!k) return;
                         if (ev.target && ev.target.classList && ev.target.classList.contains('mm-tgl')) { if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); buildInners(); return; }
                         explainPop(k);
+                        if (k === 'c') generateBatchPop(null, 'todo o mapa');
+                        else if (/^r\d+$/.test(k)) { var infB = nodePathText(k); generateBatchPop(k, 'o ramo "' + (infB ? infB.nodeText : '') + '"'); }
                       });
                     })(nodes[i]);
                   }
@@ -2535,12 +2537,13 @@
                 var expSeq = 0;
                 function explainPop(key) {
                   var info = nodePathText(key); if (!info) return;
+                  panelKeyPop = key;
                   var panel = document.getElementById('mpanel');
                   var seq = ++expSeq;
                   var nodeKey = info.texts.join(' > ').slice(0, 320);
                   panel.style.display = 'block';
                   panel.innerHTML = '<div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;"><span style="font-size:13.5px;font-weight:700;color:#e6edf3;">' + esc(info.nodeText) + '</span><span style="flex:1;"></span><button id="mx" type="button" style="background:transparent;border:none;color:#8b949e;font-size:15px;cursor:pointer;line-height:1;">✕</button></div><div id="mbody" style="font-size:13px;line-height:1.6;">A Meggy está a explicar…</div>';
-                  document.getElementById('mx').onclick = function () { expSeq++; panel.style.display = 'none'; };
+                  document.getElementById('mx').onclick = function () { expSeq++; panelKeyPop = null; panel.style.display = 'none'; };
                   function showNote(note) { if (seq !== expSeq) return; var b = document.getElementById('mbody'); if (!b) return; b.innerHTML = String(note.explanation || '').split('\n').map(function (s) { return s.trim(); }).filter(Boolean).map(function (p) { return '<p style="margin:0 0 6px;">' + esc(p) + '</p>'; }).join('') + '<div style="margin-top:6px;font-size:11.5px;color:#8b949e;">Explicação da Meggy · Gerado por: ' + esc(note.author || 'Aluno') + '</div>'; }
                   function showErr(m) { if (seq !== expSeq) return; var b = document.getElementById('mbody'); if (!b) return; b.innerHTML = '<span style="color:#f0a35e;">' + esc(m) + '</span>'; }
                   function gen() {
@@ -2555,6 +2558,49 @@
                     .then(function (r) { return r.json(); })
                     .then(function (d) { if (d && d.ok && d.note) { showNote(d.note); return null; } return gen(); })
                     .catch(function () { return gen(); });
+                }
+                var panelKeyPop = null;
+                var batchOn = false;
+                function subtreeKeysPop(rootKey) {
+                  var out = [];
+                  function walk(node, key) { out.push(key); (node.filhos || []).forEach(function (f, j) { walk(f, key + '.' + j); }); }
+                  if (!st.tree) return out;
+                  if (!rootKey) { (st.tree.ramos || []).forEach(function (r, i) { walk(r, 'r' + i); }); return out; }
+                  var parts = rootKey.slice(1).split('.').map(Number);
+                  var node = (st.tree.ramos || [])[parts[0]];
+                  for (var i = 1; i < parts.length; i++) { node = node && (node.filhos || [])[parts[i]]; }
+                  if (node) walk(node, rootKey);
+                  return out;
+                }
+                function batchStatusPop(txt) { var el = document.getElementById('mbatch'); if (!el) return; if (!txt) { el.style.display = 'none'; return; } el.style.display = 'block'; el.textContent = txt; }
+                function ensureNotePop(key, sourceText) {
+                  var info = nodePathText(key); if (!info) return Promise.resolve('fail');
+                  var nodeKey = info.texts.join(' > ').slice(0, 320);
+                  return fetch(ORG + '/api/ai/mindmap/explain?lessonName=' + encodeURIComponent(LN.name) + '&coursePath=' + encodeURIComponent(LN.path) + '&nodeKey=' + encodeURIComponent(nodeKey), { credentials: 'include' }).then(function (r) { return r.json(); }).then(function (d) {
+                    if (d && d.ok && d.note) return 'have';
+                    return fetch(ORG + '/api/ai/mindmap/explain', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName: LN.name, coursePath: LN.path, nodeKey: nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText: sourceText }) }).then(function (r) { return r.json(); }).then(function (d2) { return (d2 && d2.ok && d2.note) ? 'made' : 'fail'; });
+                  }).catch(function () { return 'fail'; });
+                }
+                function generateBatchPop(rootKey, label) {
+                  if (batchOn) { batchStatusPop('Já estou a gerar explicações — espera que termine…'); return; }
+                  var keys = subtreeKeysPop(rootKey);
+                  if (!keys.length) return;
+                  batchOn = true;
+                  var made = 0, have = 0, fail = 0;
+                  batchStatusPop('A preparar o material da aula…');
+                  collectSrc().then(function (sourceText) {
+                    var chain = Promise.resolve();
+                    keys.forEach(function (k, i) {
+                      chain = chain.then(function () {
+                        batchStatusPop('A gerar as explicações de ' + label + ': ' + (i + 1) + '/' + keys.length + '…');
+                        return ensureNotePop(k, sourceText).then(function (res) { if (res === 'made') made++; else if (res === 'have') have++; else fail++; if (panelKeyPop === k && res === 'made') explainPop(k); });
+                      });
+                    });
+                    return chain;
+                  }).then(function () {
+                    batchOn = false;
+                    batchStatusPop('✓ Explicações de ' + label + ' prontas: ' + made + ' nova(s)' + (have ? ', ' + have + ' já existia(m)' : '') + (fail ? ' · ' + fail + ' falharam — clica outra vez para repetir as que faltam.' : '.'));
+                  }).catch(function () { batchOn = false; });
                 }
                 function collectSrc() {
                   var OP = window.opener;
@@ -2602,13 +2648,14 @@
                 '.bar button.sec{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}' +
                 '#wrap{position:absolute;inset:52px 0 0 0;cursor:grab}#msvgp{display:none}' +
                 '#mpanel{display:none;position:absolute;top:56px;left:12px;right:12px;z-index:5;background:#141b26;border:1px solid rgba(124,77,255,.45);border-radius:12px;padding:12px 14px;color:#c9d4e3;box-shadow:0 8px 30px rgba(0,0,0,.5)}' +
+                '#mbatch{display:none;position:absolute;left:12px;right:12px;bottom:12px;z-index:6;background:#1b1430;border:1px solid rgba(124,77,255,.45);border-radius:12px;padding:9px 14px;color:#c9d4e3;font-size:12.5px}' +
                 '@page{size:landscape;margin:6mm}' +
-                '@media print{html,body{background:#fff;overflow:visible;height:100%}.bar{display:none}#mpanel{display:none!important}#wrap{position:static;height:100%}#msvg{display:none}#msvgp{display:block!important;width:100%;height:100%}}' +
+                '@media print{html,body{background:#fff;overflow:visible;height:100%}.bar{display:none}#mpanel{display:none!important}#mbatch{display:none!important}#wrap{position:static;height:100%}#msvg{display:none}#msvgp{display:block!important;width:100%;height:100%}}' +
                 '</style></head><body>' +
                 '<div class="bar"><b>Mapa Mental — ' + titulo + '</b><span style="flex:1"></span>' +
                 '<button class="sec" id="bout" type="button">−</button><button class="sec" id="bin" type="button">+</button>' +
                 '<button id="bprint" type="button">Imprimir / Guardar PDF</button></div>' +
-                '<div id="mpanel"></div>' +
+                '<div id="mpanel"></div><div id="mbatch"></div>' +
                 '<div id="wrap"><svg id="msvg" width="100%" height="100%" preserveAspectRatio="xMidYMid meet"><g id="mg"></g></svg><svg id="msvgp" preserveAspectRatio="xMidYMid meet"><g id="mgp"></g></svg></div>' +
                 '<scr' + 'ipt>' + scriptText + '</scr' + 'ipt></body></html>';
               const w = window.open('', '_blank');
@@ -2628,7 +2675,7 @@
                 const fill = isCentro ? '#7c4dff' : 'hsla(' + n.color + ',70%,55%,0.16)';
                 const stroke = isCentro ? '#7c4dff' : 'hsl(' + n.color + ',70%,62%)';
                 const tcol = isCentro ? '#fff' : '#e6edf3';
-                let t = '<g class="' + (isCentro ? '' : 'mm-node') + '" data-key="' + esc(n.key || '') + '" style="' + (isCentro ? '' : 'cursor:pointer;') + '"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
+                let t = '<g class="mm-node" data-key="' + esc(n.key || '') + '" style="cursor:pointer;"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
                 n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
                 if (!isCentro && n.hasKids) t += '<text class="mm-tgl" x="' + (n.cx + n.side * (n.w / 2 - 10)) + '" y="' + (n.cy - n.h / 2 + 16) + '" text-anchor="middle" font-size="14" style="cursor:pointer" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
                 return t + '</g>';
@@ -2648,9 +2695,10 @@
                 '<button id="mm-pdf" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;"><i class="bi bi-file-earmark-pdf"></i> PDF</button>' +
                 '</div>' +
                 '<div id="mm-panel" style="display:none;margin:0 12px 10px;padding:12px 14px;background:rgba(124,77,255,.07);border:1px solid rgba(124,77,255,.35);border-radius:12px;"></div>' +
+                '<div id="mm-batch" style="display:none;margin:0 12px 10px;padding:9px 14px;background:rgba(124,77,255,.10);border:1px solid rgba(124,77,255,.35);border-radius:12px;font-size:12.5px;color:#c9d4e3;"></div>' +
                 '<div id="mm-wrap" style="overflow:hidden;height:68vh;min-height:340px;touch-action:none;cursor:grab;">' +
                 '<svg id="mm-svg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mm-g" transform="translate(' + st.tx + ',' + st.ty + ') scale(' + st.scale + ')">' + s + '</g></svg></div>' +
-                '<div style="padding:6px 12px;font-size:11.5px;color:#8b949e;">Arrasta para mover · clica num nó e a Meggy explica · na seta ▸/▾ recolhes ou expandes o ramo</div>';
+                '<div style="padding:6px 12px;font-size:11.5px;color:#8b949e;">Arrasta para mover · clica num nó e a Meggy explica · num ramo gera o ramo todo · no centro gera tudo · na seta ▸/▾ recolhes ou expandes</div>';
               const g = document.getElementById('mm-g');
               const apply = () => { if (g) g.setAttribute('transform', 'translate(' + st.tx + ',' + st.ty + ') scale(' + st.scale + ')'); };
               document.getElementById('mm-zin').onclick = () => { st.scale = Math.min(2.2, st.scale * 1.2); apply(); };
@@ -2659,7 +2707,7 @@
               document.getElementById('mm-regen').onclick = () => generate(true);
               document.getElementById('mm-pop').onclick = () => openMapWindow(false);
               document.getElementById('mm-pdf').onclick = () => openMapWindow(true);
-              bodyEl.querySelectorAll('.mm-node').forEach(el => { el.addEventListener('click', (ev) => { const k = el.getAttribute('data-key'); if (!k) return; if (ev.target && ev.target.classList && ev.target.classList.contains('mm-tgl')) { if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); render(); return; } explainNode(k); }); });
+              bodyEl.querySelectorAll('.mm-node').forEach(el => { el.addEventListener('click', (ev) => { const k = el.getAttribute('data-key'); if (!k) return; if (ev.target && ev.target.classList && ev.target.classList.contains('mm-tgl')) { if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); render(); return; } explainNode(k); if (k === 'c') generateBatch(null, 'todo o mapa'); else if (/^r\d+$/.test(k)) { const inf109 = nodePathText(k); generateBatch(k, 'o ramo "' + (inf109 ? inf109.nodeText : '') + '"'); } }); });
               const wrapEl = document.getElementById('mm-wrap');
               let drag = null;
               wrapEl.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, tx: st.tx, ty: st.ty }; wrapEl.setPointerCapture(e.pointerId); });
@@ -2719,11 +2767,12 @@
               if (!panel || !st.tree) return;
               const info = nodePathText(key);
               if (!info) return;
+              st.panelKey = key;
               const seq = ++_expSeq;
               const nodeKey = info.texts.join(' > ').slice(0, 320);
               panel.style.display = 'block';
               panel.innerHTML = '<div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;"><span style="font-size:13.5px;font-weight:700;color:#e6edf3;">' + esc(info.nodeText) + '</span><span style="flex:1;"></span><button id="mm-exp-x" type="button" style="background:transparent;border:none;color:#8b949e;font-size:15px;cursor:pointer;line-height:1;">✕</button></div><div id="mm-exp-body" style="font-size:13px;line-height:1.6;color:#c9d4e3;">A Meggy está a explicar…</div>';
-              document.getElementById('mm-exp-x').onclick = () => { _expSeq++; panel.style.display = 'none'; };
+              document.getElementById('mm-exp-x').onclick = () => { _expSeq++; st.panelKey = null; panel.style.display = 'none'; };
               const body = () => document.getElementById('mm-exp-body');
               const showNote = (note) => { if (seq !== _expSeq) return; const b = body(); if (!b) return; b.innerHTML = String(note.explanation || '').split('\n').map(s => s.trim()).filter(Boolean).map(p => '<p style="margin:0 0 6px;">' + esc(p) + '</p>').join('') + '<div style="margin-top:6px;font-size:11.5px;color:#8b949e;">Explicação da Meggy · Gerado por: ' + esc(note.author || 'Aluno') + '</div>'; };
               const showErr = (msg) => { if (seq !== _expSeq) return; const b = body(); if (!b) return; b.innerHTML = '<span style="color:#f0a35e;">' + esc(msg) + '</span> <button id="mm-exp-try" type="button" style="background:#7c4dff;border:none;color:#fff;border-radius:7px;padding:4px 10px;cursor:pointer;font-size:12px;font-weight:600;margin-left:6px;">Tentar outra vez</button>'; const bt = document.getElementById('mm-exp-try'); if (bt) bt.onclick = () => explainNode(key); };
@@ -2742,6 +2791,49 @@
                 if (d2 && d2.ok && d2.note) showNote(d2.note);
                 else showErr((d2 && d2.error) || 'Não foi possível gerar a explicação agora.');
               } catch (_) { showErr('Falha de rede ao gerar a explicação.'); }
+            }
+            // ★ v2.15.109: geração em lote — clicar num RAMO gera
+            //   as explicações de todos os nós desse ramo; no
+            //   CENTRO, as do mapa inteiro (Elton 2026-12-03).
+            //   Sequencial; o GET salta as que já existem (sem IA).
+            function subtreeKeys(rootKey) {
+              const out = [];
+              const walk = (node, key) => { out.push(key); (node.filhos || []).forEach((f, j) => walk(f, key + '.' + j)); };
+              if (!st.tree) return out;
+              if (!rootKey) { (st.tree.ramos || []).forEach((r, i) => walk(r, 'r' + i)); return out; }
+              const parts = rootKey.slice(1).split('.').map(Number);
+              let node = (st.tree.ramos || [])[parts[0]];
+              for (let i = 1; i < parts.length; i++) { node = node && (node.filhos || [])[parts[i]]; }
+              if (node) walk(node, rootKey);
+              return out;
+            }
+            let _batchOn = false;
+            function batchStatus(txt) { const el = document.getElementById('mm-batch'); if (!el) return; if (!txt) { el.style.display = 'none'; return; } el.style.display = 'block'; el.textContent = txt; }
+            async function ensureNote(key, sourceText) {
+              const info = nodePathText(key); if (!info) return 'fail';
+              const nodeKey = info.texts.join(' > ').slice(0, 320);
+              try { const r = await fetch('/api/ai/mindmap/explain?lessonName=' + encodeURIComponent(lessonName) + '&coursePath=' + encodeURIComponent(lessonPath) + '&nodeKey=' + encodeURIComponent(nodeKey)); const d = await r.json(); if (d && d.ok && d.note) return 'have'; } catch (_) {}
+              try { const r2 = await fetch('/api/ai/mindmap/explain', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName, coursePath: lessonPath, nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText }) }); const d2 = await r2.json(); if (d2 && d2.ok && d2.note) return 'made'; } catch (_) {}
+              return 'fail';
+            }
+            async function generateBatch(rootKey, label) {
+              if (!st.tree) return;
+              if (_batchOn) { batchStatus('Já estou a gerar explicações — espera que termine…'); return; }
+              const keys = subtreeKeys(rootKey);
+              if (!keys.length) return;
+              _batchOn = true;
+              let made = 0, have = 0, fail = 0;
+              batchStatus('A preparar o material da aula…');
+              let sourceText = '';
+              try { sourceText = await collectSource105(); } catch (_) {}
+              for (let i = 0; i < keys.length; i++) {
+                batchStatus('A gerar as explicações de ' + label + ': ' + (i + 1) + '/' + keys.length + '…');
+                const res = await ensureNote(keys[i], sourceText);
+                if (res === 'made') made++; else if (res === 'have') have++; else fail++;
+                if (st.panelKey === keys[i] && res === 'made') explainNode(keys[i]);
+              }
+              _batchOn = false;
+              batchStatus('✓ Explicações de ' + label + ' prontas: ' + made + ' nova(s)' + (have ? ', ' + have + ' já existia(m)' : '') + (fail ? ' · ' + fail + ' falharam — clica outra vez para repetir as que faltam.' : '.'));
             }
             async function generate() {
               bodyEl.innerHTML = '<div style="padding:16px;color:#a78bfa;font-size:13px;">A Meggy está a gerar o mapa mental… (pode demorar até 1 minuto)</div>';
