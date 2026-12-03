@@ -3520,7 +3520,10 @@ async function mindmapNoteLoad109(lessonName, nodeKey, cheap){
     try {
       const r = await _d1.prepare('SELECT lesson_name, course_path, node_key, node_text, explanation, author, date FROM shared_mindmap_notes WHERE lesson_name = ? AND node_key = ? LIMIT 1').bind(lessonName, nodeKey).all();
       row = (r && r.results && r.results[0]) || null;
-      if (!cheap) { try { const ops = await fbJournalOpsForTable('shared_mindmap_notes'); if (ops.length){ const merged = await fbMergeTableRows('shared_mindmap_notes', row ? [row] : []); row = merged.find(function(x){ return x.lesson_name === lessonName && x.node_key === nodeKey; }) || row; } } catch (_) {} }
+      // ★ v2.15.110: fundir o journal SÓ quando o D1 não tem a
+      //   nota — com a linha presente, a fusão era um custo
+      //   lento (canal Drive) em todas as leituras.
+      if (!cheap && !row) { try { const ops = await fbJournalOpsForTable('shared_mindmap_notes'); if (ops.length){ const merged = await fbMergeTableRows('shared_mindmap_notes', []); row = merged.find(function(x){ return x.lesson_name === lessonName && x.node_key === nodeKey; }) || null; } } catch (_) {} }
     } catch (_) { row = null; }
   }
   if (!row && !cheap){
