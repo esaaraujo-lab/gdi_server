@@ -2531,7 +2531,7 @@
                 const tcol = isCentro ? '#fff' : '#e6edf3';
                 let t = '<g class="' + (isCentro ? '' : 'mm-node') + '" data-key="' + esc(n.key || '') + '" style="' + (isCentro ? '' : 'cursor:pointer;') + '"><rect x="' + (n.cx - n.w / 2) + '" y="' + (n.cy - n.h / 2) + '" width="' + n.w + '" height="' + n.h + '" rx="11" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (isCentro ? 2 : 1.4) + '"/>';
                 n.lines.forEach((ln, li) => { t += '<text x="' + n.cx + '" y="' + (n.cy + (li - (n.lines.length - 1) / 2) * 15 + 4.5) + '" text-anchor="middle" font-size="' + (isCentro ? 13.5 : 12.5) + '" font-weight="' + (isCentro ? 700 : 500) + '" fill="' + tcol + '">' + esc(ln) + '</text>'; });
-                if (!isCentro && n.hasKids) t += '<text x="' + (n.cx + n.side * (n.w / 2 - 9)) + '" y="' + (n.cy - n.h / 2 + 13) + '" text-anchor="middle" font-size="10" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
+                if (!isCentro && n.hasKids) t += '<text class="mm-tgl" x="' + (n.cx + n.side * (n.w / 2 - 9)) + '" y="' + (n.cy - n.h / 2 + 13) + '" text-anchor="middle" font-size="10" fill="hsl(' + n.color + ',70%,70%)">' + (n.collapsed ? '▸' : '▾') + '</text>';
                 return t + '</g>';
               };
               for (const n of L.nodes) s += nodeSvg(n, false);
@@ -2548,9 +2548,10 @@
                 '<button id="mm-pop" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;"><i class="bi bi-box-arrow-up-right"></i> Janela separada</button>' +
                 '<button id="mm-pdf" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e6edf3;border-radius:8px;padding:5px 10px;cursor:pointer;font-size:12px;"><i class="bi bi-file-earmark-pdf"></i> PDF</button>' +
                 '</div>' +
+                '<div id="mm-panel" style="display:none;margin:0 12px 10px;padding:12px 14px;background:rgba(124,77,255,.07);border:1px solid rgba(124,77,255,.35);border-radius:12px;"></div>' +
                 '<div id="mm-wrap" style="overflow:hidden;height:68vh;min-height:340px;touch-action:none;cursor:grab;">' +
                 '<svg id="mm-svg" width="100%" height="100%" viewBox="0 0 ' + L.W + ' ' + L.H + '" preserveAspectRatio="xMidYMid meet"><g id="mm-g" transform="translate(' + st.tx + ',' + st.ty + ') scale(' + st.scale + ')">' + s + '</g></svg></div>' +
-                '<div style="padding:6px 12px;font-size:11.5px;color:#8b949e;">Arrasta para mover · clica num ramo para recolher/expandir</div>';
+                '<div style="padding:6px 12px;font-size:11.5px;color:#8b949e;">Arrasta para mover · clica num nó e a Meggy explica · na seta ▸/▾ recolhes ou expandes o ramo</div>';
               const g = document.getElementById('mm-g');
               const apply = () => { if (g) g.setAttribute('transform', 'translate(' + st.tx + ',' + st.ty + ') scale(' + st.scale + ')'); };
               document.getElementById('mm-zin').onclick = () => { st.scale = Math.min(2.2, st.scale * 1.2); apply(); };
@@ -2559,12 +2560,89 @@
               document.getElementById('mm-regen').onclick = () => generate(true);
               document.getElementById('mm-pop').onclick = () => openMapWindow(false);
               document.getElementById('mm-pdf').onclick = () => openMapWindow(true);
-              bodyEl.querySelectorAll('.mm-node').forEach(el => { el.addEventListener('click', () => { const k = el.getAttribute('data-key'); if (!k) return; if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); render(); }); });
+              bodyEl.querySelectorAll('.mm-node').forEach(el => { el.addEventListener('click', (ev) => { const k = el.getAttribute('data-key'); if (!k) return; if (ev.target && ev.target.classList && ev.target.classList.contains('mm-tgl')) { if (st.collapsed.has(k)) st.collapsed.delete(k); else st.collapsed.add(k); render(); return; } explainNode(k); }); });
               const wrapEl = document.getElementById('mm-wrap');
               let drag = null;
               wrapEl.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, tx: st.tx, ty: st.ty }; wrapEl.setPointerCapture(e.pointerId); });
               wrapEl.addEventListener('pointermove', (e) => { if (!drag) return; st.tx = drag.tx + (e.clientX - drag.x); st.ty = drag.ty + (e.clientY - drag.y); apply(); });
               wrapEl.addEventListener('pointerup', () => { drag = null; });
+            }
+            // ★ v2.15.105: explicação ao clicar no nó (worker .109).
+            function nodePathText(key) {
+              if (!st.tree || !key || key[0] !== 'r') return null;
+              const parts = key.slice(1).split('.').map(Number);
+              let node = (st.tree.ramos || [])[parts[0]];
+              if (!node) return null;
+              const texts = [st.tree.centro, node.texto];
+              for (let i = 1; i < parts.length; i++) { node = (node.filhos || [])[parts[i]]; if (!node) return null; texts.push(node.texto); }
+              return { texts, nodeText: node.texto };
+            }
+            let _mmSrcCache = null;
+            async function collectSource105() {
+              if (_mmSrcCache !== null) return _mmSrcCache;
+              let sourceText = '';
+              try {
+                const ext = (f) => (String((f && f.name) || '').split('.').pop() || '').toLowerCase();
+                const rk = (f) => { const e = ext(f); const tr = /transcri/i.test(f.name); if (tr && e === 'md') return 0; if (tr) return 1; if (e === 'md' || e === 'html') return 2; return 3; };
+                const abs = (l) => l && (l.startsWith('http') ? l : (window.location.origin + l));
+                const readTxt = async (f) => { if (!f.link) return ''; try { const r = await fetch(abs(f.link)); if (r.ok) return (await r.text()).substring(0, 20000); } catch (_) {} return ''; };
+                const readPdf = async (f) => { if (!f.link || !Shell._extractPdfText) return ''; try { const t = await Shell._extractPdfText(abs(f.link)); return t ? String(t).substring(0, 30000) : ''; } catch (_) {} return ''; };
+                let files = [];
+                try { files = await window.gdiListAllFiles(lessonPath, '') || []; } catch (_) {}
+                const textsHere = files.filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
+                for (const f of textsHere.slice(0, 3)) { if (sourceText.length >= 6000) break; const t = await readTxt(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; }
+                let subPdfs = [];
+                if (sourceText.trim().length < 200) {
+                  const subs = files.filter(f => f.mimeType === 'application/vnd.google-apps.folder').slice(0, 5);
+                  for (const sf of subs) {
+                    let subFiles = [];
+                    try { subFiles = await window.gdiListAllFiles(lessonPath + encodeURIComponent(sf.name) + '/', '') || []; } catch (_) {}
+                    const stx = subFiles.filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
+                    for (const f of stx.slice(0, 3)) { const t = await readTxt(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; }
+                    subPdfs = subPdfs.concat(subFiles.filter(f => ext(f) === 'pdf'));
+                    if (sourceText.trim().length >= 200) break;
+                  }
+                }
+                if (sourceText.trim().length < 200) {
+                  const pdfs = files.filter(f => ext(f) === 'pdf').concat(subPdfs);
+                  for (const f of pdfs.slice(0, 3)) { const t = await readPdf(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; if (sourceText.trim().length >= 200) break; }
+                }
+                if (sourceText.trim().length < 200) {
+                  try { const r = await fetch('/api/ai/shared-summaries?lesson=' + encodeURIComponent(lessonName)); const d = await r.json(); const s = d && d.summaries && d.summaries[0] && d.summaries[0].summary; if (s && String(s).trim().length >= 200) sourceText = String(s).substring(0, 30000); } catch (_) {}
+                }
+              } catch (_) {}
+              _mmSrcCache = sourceText;
+              return sourceText;
+            }
+            let _expSeq = 0;
+            async function explainNode(key) {
+              const panel = document.getElementById('mm-panel');
+              if (!panel || !st.tree) return;
+              const info = nodePathText(key);
+              if (!info) return;
+              const seq = ++_expSeq;
+              const nodeKey = info.texts.join(' > ').slice(0, 320);
+              panel.style.display = 'block';
+              panel.innerHTML = '<div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;"><span style="font-size:13.5px;font-weight:700;color:#e6edf3;">' + esc(info.nodeText) + '</span><span style="flex:1;"></span><button id="mm-exp-x" type="button" style="background:transparent;border:none;color:#8b949e;font-size:15px;cursor:pointer;line-height:1;">✕</button></div><div id="mm-exp-body" style="font-size:13px;line-height:1.6;color:#c9d4e3;">A Meggy está a explicar…</div>';
+              document.getElementById('mm-exp-x').onclick = () => { _expSeq++; panel.style.display = 'none'; };
+              const body = () => document.getElementById('mm-exp-body');
+              const showNote = (note) => { if (seq !== _expSeq) return; const b = body(); if (!b) return; b.innerHTML = String(note.explanation || '').split('\n').map(s => s.trim()).filter(Boolean).map(p => '<p style="margin:0 0 6px;">' + esc(p) + '</p>').join('') + '<div style="margin-top:6px;font-size:11.5px;color:#8b949e;">Explicação da Meggy · Gerado por: ' + esc(note.author || 'Aluno') + '</div>'; };
+              const showErr = (msg) => { if (seq !== _expSeq) return; const b = body(); if (!b) return; b.innerHTML = '<span style="color:#f0a35e;">' + esc(msg) + '</span> <button id="mm-exp-try" type="button" style="background:#7c4dff;border:none;color:#fff;border-radius:7px;padding:4px 10px;cursor:pointer;font-size:12px;font-weight:600;margin-left:6px;">Tentar outra vez</button>'; const bt = document.getElementById('mm-exp-try'); if (bt) bt.onclick = () => explainNode(key); };
+              try {
+                const r = await fetch('/api/ai/mindmap/explain?lessonName=' + encodeURIComponent(lessonName) + '&coursePath=' + encodeURIComponent(lessonPath) + '&nodeKey=' + encodeURIComponent(nodeKey));
+                const d = await r.json();
+                if (d && d.ok && d.note) { showNote(d.note); return; }
+              } catch (_) {}
+              if (seq !== _expSeq) return;
+              const b0 = body(); if (b0) b0.textContent = 'A gerar a explicação… (a primeira vez demora uns segundos)';
+              let sourceText = '';
+              try { sourceText = await collectSource105(); } catch (_) {}
+              try {
+                const r2 = await fetch('/api/ai/mindmap/explain', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName, coursePath: lessonPath, nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText }) });
+                const d2 = await r2.json();
+                if (d2 && d2.ok && d2.note) showNote(d2.note);
+                else showErr((d2 && d2.error) || 'Não foi possível gerar a explicação agora.');
+              } catch (_) { showErr('Falha de rede ao gerar a explicação.'); }
             }
             async function generate() {
               bodyEl.innerHTML = '<div style="padding:16px;color:#a78bfa;font-size:13px;">A Meggy está a gerar o mapa mental… (pode demorar até 1 minuto)</div>';
