@@ -2511,7 +2511,12 @@
                   inner += nodeSvg(L.centro, true);
                   innerP += nodeSvgP(L.centro, true);
                   svg.setAttribute('viewBox', '0 0 ' + L.W + ' ' + L.H);
-                  svgp.setAttribute('viewBox', '0 0 ' + L.W + ' ' + L.H);
+                  // ★ v2.15.108: impressão com a caixa apertada do
+                  //   conteúdo — o mapa enche a folha em vez de
+                  //   ficar pequeno no meio dela.
+                  var bx0 = 1e9, by0 = 1e9, bx1 = -1e9, by1 = -1e9;
+                  L.nodes.concat([L.centro]).forEach(function (n) { bx0 = Math.min(bx0, n.cx - n.w / 2); bx1 = Math.max(bx1, n.cx + n.w / 2); by0 = Math.min(by0, n.cy - n.h / 2); by1 = Math.max(by1, n.cy + n.h / 2); });
+                  svgp.setAttribute('viewBox', (bx0 - 24) + ' ' + (by0 - 24) + ' ' + (bx1 - bx0 + 48) + ' ' + (by1 - by0 + 48));
                   g.innerHTML = inner; gp.innerHTML = innerP;
                   wire();
                 }
@@ -2597,8 +2602,8 @@
                 '.bar button.sec{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}' +
                 '#wrap{position:absolute;inset:52px 0 0 0;cursor:grab}#msvgp{display:none}' +
                 '#mpanel{display:none;position:absolute;top:56px;left:12px;right:12px;z-index:5;background:#141b26;border:1px solid rgba(124,77,255,.45);border-radius:12px;padding:12px 14px;color:#c9d4e3;box-shadow:0 8px 30px rgba(0,0,0,.5)}' +
-                '@page{size:landscape;margin:8mm}' +
-                '@media print{html,body{background:#fff;overflow:visible}.bar{display:none}#mpanel{display:none!important}#wrap{position:static}#msvg{display:none}#msvgp{display:block!important;width:100%;height:186mm}}' +
+                '@page{size:landscape;margin:6mm}' +
+                '@media print{html,body{background:#fff;overflow:visible;height:100%}.bar{display:none}#mpanel{display:none!important}#wrap{position:static;height:100%}#msvg{display:none}#msvgp{display:block!important;width:100%;height:100%}}' +
                 '</style></head><body>' +
                 '<div class="bar"><b>Mapa Mental — ' + titulo + '</b><span style="flex:1"></span>' +
                 '<button class="sec" id="bout" type="button">−</button><button class="sec" id="bin" type="button">+</button>' +
