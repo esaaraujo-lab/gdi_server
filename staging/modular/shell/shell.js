@@ -2413,6 +2413,18 @@
               if (cur) lines.push(cur);
               return lines.slice(0, 3);
             }
+            function cleanCentro(s) {
+              // ★ v2.15.107: título do mapa = só o nome da aula,
+              //   sem a cauda do ficheiro (" - 001 - aula.mp4").
+              let t = String(s || '').trim().replace(/\.(mp4|mkv|avi|mov|webm|mp3|m4a|wav)$/i, '');
+              const genericas = { aula: 1, video: 1, 'vídeo': 1, parte: 1, ep: 1, episodio: 1, 'episódio': 1 };
+              const parts = t.split(/\s+-\s+/);
+              while (parts.length > 1) {
+                const last = parts[parts.length - 1].trim();
+                if (/^\d+$/.test(last) || genericas[last.toLowerCase()]) parts.pop(); else break;
+              }
+              return parts.join(' - ').trim() || t;
+            }
             function layout(tree) {
               const nodes = [], links = [];
               const kidsOf = (n, key) => (n.filhos && !st.collapsed.has(key)) ? n.filhos : [];
@@ -2439,7 +2451,7 @@
               const totals = {};
               for (const sd of ['-1', '1']) totals[sd] = sides[sd].reduce((a, e) => a + blockH(e.r, 'r' + e.i), 0) + Math.max(0, sides[sd].length - 1) * 26;
               const H = Math.max(totals['-1'], totals['1'], 160);
-              const centroLines = wrap(tree.centro, 22);
+              const centroLines = wrap(cleanCentro(tree.centro), 22);
               const centro = { cx: 720, cy: H / 2 + 40, w: Math.max(120, Math.min(240, Math.max.apply(null, centroLines.map(l => l.length)) * 7.6 + 30)), h: Math.max(44, centroLines.length * 16 + 16), lines: centroLines };
               for (const sd of ['-1', '1']) {
                 let y = 40 + (H - totals[sd]) / 2;
@@ -2574,10 +2586,10 @@
                 if (AUTOP) window.addEventListener('load', function () { setTimeout(function () { window.print(); }, 350); });
               }
               const treeJson = JSON.stringify(st.tree).replace(/<\//g, '<\\/');
-              const helpers = 'var HUES = ' + JSON.stringify(HUES) + ';\nvar st = { tree: null, collapsed: new Set() };\nvar esc = ' + esc.toString() + ';\n' + wrap.toString() + '\n' + layout.toString() + '\n' + nodePathText.toString() + '\n';
+              const helpers = 'var HUES = ' + JSON.stringify(HUES) + ';\nvar st = { tree: null, collapsed: new Set() };\nvar esc = ' + esc.toString() + ';\n' + wrap.toString() + '\n' + cleanCentro.toString() + '\n' + layout.toString() + '\n' + nodePathText.toString() + '\n';
               const dados = 'var TREE = ' + treeJson + ';\nvar LN = ' + JSON.stringify({ name: lessonName, path: lessonPath }) + ';\nvar ORG = ' + JSON.stringify(window.location.origin) + ';\nvar COLL0 = ' + JSON.stringify(Array.from(st.collapsed)) + ';\nvar AUTOP = ' + (autoPrint ? 'true' : 'false') + ';\n';
               const scriptText = helpers + dados + '(' + popupMain.toString() + ')();';
-              const titulo = esc(st.tree.centro || 'Mapa Mental');
+              const titulo = esc(cleanCentro(st.tree.centro) || 'Mapa Mental');
               const html = '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa Mental — ' + titulo + '</title>' +
                 '<style>html,body{margin:0;height:100%;background:#0d1117;font-family:system-ui,sans-serif;overflow:hidden}' +
                 '.bar{display:flex;gap:8px;align-items:center;padding:10px 14px;color:#e6edf3}.bar b{font-size:15px}' +
