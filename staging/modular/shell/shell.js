@@ -2553,22 +2553,51 @@
             }
             async function generate() {
               bodyEl.innerHTML = '<div style="padding:16px;color:#a78bfa;font-size:13px;">A Meggy está a gerar o mapa mental… (pode demorar até 1 minuto)</div>';
+              // ★ v2.15.103: a fonte segue a MESMA ordem da montagem
+              //   do Resumo (a curta falhava em aulas só com PDF,
+              //   sobretudo com o PDF em subpasta): textos da pasta →
+              //   textos das subpastas → PDFs da pasta → PDFs das
+              //   subpastas → resumo já gerado da aula.
               let sourceText = '';
+              let _pdfSeen = 0;
               try {
-                const files = await window.gdiListAllFiles(lessonPath, '');
                 const ext = (f) => (String((f && f.name) || '').split('.').pop() || '').toLowerCase();
                 const rk = (f) => { const e = ext(f); const tr = /transcri/i.test(f.name); if (tr && e === 'md') return 0; if (tr) return 1; if (e === 'md' || e === 'html') return 2; return 3; };
-                const texts = (files || []).filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
-                for (const f of texts.slice(0, 2)) {
-                  if (sourceText.length > 6000) break;
-                  if (!f.link) continue;
-                  try { const r = await fetch(f.link.startsWith('http') ? f.link : (window.location.origin + f.link)); if (r.ok) sourceText += '\n\n--- ' + f.name + ' ---\n' + (await r.text()).substring(0, 20000); } catch (_) {}
+                const abs = (l) => l && (l.startsWith('http') ? l : (window.location.origin + l));
+                const readTxt = async (f) => { if (!f.link) return ''; try { const r = await fetch(abs(f.link)); if (r.ok) return (await r.text()).substring(0, 20000); } catch (_) {} return ''; };
+                const readPdf = async (f) => { _pdfSeen++; if (!f.link || !Shell._extractPdfText) return ''; try { const t = await Shell._extractPdfText(abs(f.link)); return t ? String(t).substring(0, 30000) : ''; } catch (_) {} return ''; };
+                let files = [];
+                try { files = await window.gdiListAllFiles(lessonPath, '') || []; } catch (_) {}
+                const textsHere = files.filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
+                for (const f of textsHere.slice(0, 3)) { if (sourceText.length >= 6000) break; const t = await readTxt(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; }
+                let subPdfs = [];
+                if (sourceText.trim().length < 200) {
+                  const subs = files.filter(f => f.mimeType === 'application/vnd.google-apps.folder').slice(0, 5);
+                  for (const sf of subs) {
+                    let subFiles = [];
+                    try { subFiles = await window.gdiListAllFiles(lessonPath + encodeURIComponent(sf.name) + '/', '') || []; } catch (_) {}
+                    const stx = subFiles.filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
+                    for (const f of stx.slice(0, 3)) { const t = await readTxt(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; }
+                    subPdfs = subPdfs.concat(subFiles.filter(f => ext(f) === 'pdf'));
+                    if (sourceText.trim().length >= 200) break;
+                  }
                 }
                 if (sourceText.trim().length < 200) {
-                  const pdf = (files || []).find(f => ext(f) === 'pdf');
-                  if (pdf && pdf.link && Shell._extractPdfText) { try { const t = await Shell._extractPdfText(pdf.link.startsWith('http') ? pdf.link : (window.location.origin + pdf.link)); if (t) sourceText = t.substring(0, 30000); } catch (_) {} }
+                  const pdfs = files.filter(f => ext(f) === 'pdf').concat(subPdfs);
+                  for (const f of pdfs.slice(0, 3)) { const t = await readPdf(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; if (sourceText.trim().length >= 200) break; }
+                }
+                if (sourceText.trim().length < 200) {
+                  try { const r = await fetch('/api/ai/shared-summaries?lesson=' + encodeURIComponent(lessonName)); const d = await r.json(); const s = d && d.summaries && d.summaries[0] && d.summaries[0].summary; if (s && String(s).trim().length >= 200) sourceText = String(s).substring(0, 30000); } catch (_) {}
                 }
               } catch (_) {}
+              if (sourceText.trim().length < 200) {
+                const msg = _pdfSeen > 0
+                  ? 'Encontrei PDF(s) nesta aula, mas não consegui extrair texto deles — provavelmente são PDFs de imagem (escaneados), sem texto legível. O mapa nasce do texto da aula: a transcrição, um material em MD/TXT, um PDF com texto, ou o Resumo Meggy já gerado.'
+                  : 'Não encontrei material legível nesta aula (nem textos, nem PDF com texto, nem um resumo já gerado). Gera primeiro o Resumo Meggy desta aula e tenta outra vez — o mapa pode nascer do resumo.';
+                bodyEl.innerHTML = '<div style="padding:16px;"><div style="color:#f0a35e;font-size:13px;line-height:1.55;margin-bottom:10px;">' + esc(msg) + '</div><button id="mm-try" style="background:#7c4dff;border:none;color:#fff;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:13px;font-weight:600;">Tentar outra vez</button></div>';
+                document.getElementById('mm-try').onclick = () => generate();
+                return;
+              }
               try {
                 const r = await fetch('/api/ai/mindmap/generate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName, coursePath: lessonPath, sourceText, force: true }) });
                 const d = await r.json();
