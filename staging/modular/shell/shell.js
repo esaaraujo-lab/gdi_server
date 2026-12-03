@@ -2574,7 +2574,11 @@
             //   materiais fica ABAIXO da dobra — clicar na aba mostrava o
             //   spinner/resultado fora da tela ("quando clico nada
             //   acontece"). Rolar o painel para a vista ao clicar.
-            try { const _mb = document.getElementById('gdi-mat-body'); if (_mb && _mb.scrollIntoView) _mb.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
+            // ★ v2.15.101: rolar as ABAS (topo do painel), NÃO o corpo —
+            //   rolar o corpo com block:'start' empurrava as abas para
+            //   fora da tela no desktop (queixa do Elton 2026-12-03:
+            //   "gero o resumo e os botões de materiais somem").
+            try { const _mb = document.getElementById('gdi-mat-tabs'); if (_mb && _mb.scrollIntoView) _mb.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
 
             // ★ Loading UI (replica de produção: pink spinner + "Não feche esta aba")
             function setLoading(msg) {
@@ -3469,7 +3473,9 @@
                 // ★ v2.15.6-resumo: o resultado pode demorar 30-60s — o
                 //   usuário pode ter rolado para outro lugar; traz o
                 //   painel de volta para a vista ao renderizar.
-                try { if (bodyEl && bodyEl.scrollIntoView) bodyEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
+                // ★ v2.15.101: idem — abas para a vista, não o corpo
+                //   (o corpo rolado escondia as abas no desktop).
+                try { if (tabsEl && tabsEl.scrollIntoView) tabsEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (_) {}
               } catch (e) {
                 console.error('[Shell] showISA:', e);
                 // ★ v2.15.6-resumo: "Tentar novamente" re-clica a aba ISA
