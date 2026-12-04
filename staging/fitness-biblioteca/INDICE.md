@@ -60,6 +60,7 @@
 > e calçado, solidão e actividade física, nutrição e cicatrização; actualizações:
 > CagriSema/FDA — ainda sem decisão a 29 Nov 2026; orforglipron — Comissão Europeia
 > pendente; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
+> ✽ = ficha nova da ronda diária de 2026-12-04 15:01 (rotação: força no Parkinson — dose por estádio e em >80 anos, força na demência, equilíbrio com défice auditivo — treino de função executiva, manguito rotador — ECR de nível I, dor lombar — ACT longo prazo, túnel do carpo — injecção vs. tala, proteína+treino em diálise peritoneal frágil, creatina/depressão tardia — ensaios a decorrer, mediterrânica/diabetes por etnias, vitamina D/DMO na deficiência verdadeira, vitamina K2 e osso, ómega-3/humor na depressão tardia, calçado — ensaios com poder, solidão intergeracional, proteína/refeição em frágeis — ECR; actualizações: CagriSema/FDA — ainda sem decisão a 4 Dez 2026; orforglipron — Comissão Europeia pendente, NICE previsto 27 jan 2027; TRIUMPH-3 e TRANSCEND-T2D-2 sem artigo).
 > ❖ = ficha nova da ronda diária de 2026-11-30 15:01 (rotação: força pós-AVC,
 > força na DPOC, equilíbrio na neuropatia diabética, tendinopatia patelar, dor
 > lombar em corredores, desfiladeiro torácico, proteína em diálise, creatina em
@@ -350,6 +351,21 @@ fichas: 263
 | vovo-proteina-refeicao-ecr-limiar.md | 60+ | vovo | proteína refeição ECR idosos, distribuir proteína ensaio, proteína uniforme vs concentrada idosos, limiar proteína refeição ensaio, proteína por refeição músculo ensaio ✼ |
 | vovo-quedas-calcado-apoio-minimalista.md | 60+ | vovo | calçado apoio vs minimalista idosos, sapato apoio equilíbrio idosos, calçado minimalista vs convencional idosos, sapato seguro idosos equilíbrio, calçado suporte quedas idosos ✼ |
 | vovo-solidao-compass-hoa.md | 60+ | vovo | COMPASS-HOA solidão idosos, solidão idosos voluntários longo prazo, intervenção multinível solidão idosos, HEAL-HOA 12 meses, solidão idosos Hong Kong ✼ |
+| corpo-dor-lombar-act-longo-prazo.md | corpo/movimento | bibi, vovo | ACT dor lombar longo prazo, aceitação compromisso dor lombar 12 meses, ACT dor crónica seguimento, terapia aceitação dor lombar adultos, ACT vs TCC dor lombar ✽ |
+| corpo-manguito-rotador-roturas-macicas-ecr-nivel-i.md | corpo/movimento | bibi, vovo | manguito rotador rotura maciça ECR, rotura irreparável ombro ensaio clínico, reconstrução capsular superior vs prótese reversa, prótese reversa ombro ensaio, rotura maciça ombro nível I ✽ |
+| corpo-tunel-carpo-injeccao-tala.md | corpo/movimento | bibi, vovo | túnel carpo injecção vs tala, injecção corticosteróide túnel carpo idosos, tala punho túnel carpo eficácia, injecção túnel carpo dor, túnel carpo tratamento conservador injecção ✽ |
+| nutri-creatina-depressao-tardia-ensaios.md | nutrição | bibi, vovo | creatina depressão tardia ensaios, creatina humor idosos ensaio, creatina depressão idosos 75 anos, MENOCOG creatina, creatina depressão tardia 2026 ✽ |
+| nutri-mediterranica-diabetes-etnias.md | nutrição | bibi, vovo | mediterrânica diabetes etnias, dieta mediterrânica diabetes asiáticos africanos, mediterrânica diabetes não europeus, dieta mediterrânica diabetes prevenção etnia, PREDIMED diabetes etnias ✽ |
+| nutri-proteina-treino-dialise-peritoneal-frageis.md | nutrição | bibi, vovo | proteína treino diálise peritoneal frágeis, proteína exercício diálise idosos, sarcopenia diálise peritoneal, proteína diálise peritoneal treino força, nutrição diálise peritoneal frágeis ✽ |
+| sup-omega3-humor-depressao-tardia.md | suplementos | bibi, vovo | ómega-3 humor depressão tardia, ómega-3 depressão idosos ensaio, EPA depressão tardia recorrência, ómega-3 depressão idosos deprimidos, óleo peixe depressão tardia ✽ |
+| sup-vitamina-d-dmo-deficiencia-verdadeira.md | suplementos | bibi, vovo | vitamina D DMO deficiência verdadeira, vitamina D osso 25(OH)D baixo, vitamina D densidade óssea deficientes, VDOP vitamina D osso, vitamina D fractura deficiência grave ✽ |
+| sup-vitamina-k2-osso-idosos.md | suplementos | bibi, vovo | vitamina K2 osso idosos, MK-7 densidade óssea, vitamina K2 fracturas, menaquinona osso pós-menopausa, vitamina K2 osteoporose ✽ |
+| treino-equilibrio-defice-auditivo-funcao-executiva.md | treino | bibi, vovo | equilíbrio défice auditivo treino, função executiva audição equilíbrio idosos, treino cognitivo equilíbrio surdez, dupla tarefa audição equilíbrio idosos, aparelho auditivo treino equilíbrio ✽ |
+| treino-forca-demencia-idosos.md | treino | bibi, vovo | força demência idosos, treino força Alzheimer, musculação demência, força declínio cognitivo idosos, treino resistência demência ✽ |
+| treino-forca-parkinson-estadio-idosos.md | treino | bibi, vovo | força Parkinson estádio, treino força Parkinson Hoehn Yahr, Parkinson estádio 1 2 3 4 força, Parkinson idosos muito idosos força, dose força Parkinson estádio ✽ |
+| vovo-proteina-refeicao-frageis-ecr.md | 60+ | vovo | proteína refeição frágeis ECR, proteína por refeição idosos frágeis ensaio, limiar proteína refeição frágeis, proteína distribuída refeições frágeis, pulse feeding proteína idosos ✽ |
+| vovo-quedas-calcado-ensaios-poder.md | 60+ | vovo | calçado quedas ensaio poder, sapatos quedas idosos ensaio grande, podologia quedas idosos, palmilhas ortoses quedas idosos, calçado prevenção quedas ensaio ✽ |
+| vovo-solidao-intergeracional.md | 60+ | vovo | solidão intergeracional idosos, programa intergeracional solidão, solidão idosos jovens voluntários, solidão idosos tecnologia família, HOW R U solidão idosos ✽ |
 
 ## Regras de uso (resumo — o desenho manda)
 
