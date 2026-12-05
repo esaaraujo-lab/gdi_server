@@ -34,6 +34,47 @@ livro a livro ramificadas; vestibulares ENEM e
 Fuvest/Unicamp/Unesp/UERJ; súmulas STF/STJ e TST/TSE/TCU+temas.
 DESENHADO, POR IMPLEMENTAR: worker .112 (runtime da base).
 
+## 2B. Trilhas paralelas — leis, jurisprudência e doutrinas
+
+A base NÃO é só provas. Quatro trilhas correm em paralelo e
+alimentam-se umas às outras (o assunto liga as quatro):
+
+**Trilha B — LEIS** (`staging/leis/`): índice master das leis
+federais (58 confirmadas) + exemplos. Por fazer: verificação de
+vigência lei a lei no Planalto (fila em VIGENCIA.md, começa pelos
+pares 8.666↔14.133, CPC/1973↔CPC/2015, 8.429↔14.230); catálogos
+estaduais/municipais; as 3 leis não localizadas. O aviso de lei
+revogada entra no material do aluno via worker .112.
+
+**Trilha C — JURISPRUDÊNCIA** (`staging/jurisprudencia/`):
+- Julgados: amostra Damásio (10, licitações) no repo; crescer por
+  disciplina via scraper Damásio + SCON oficial (skill
+  stj-jurisprudencia) — meta: cada disciplina do núcleo (Adm,
+  Const, Civil, Proc Civil, Penal, Proc Penal, Tributário,
+  Trabalho) com julgados recentes comentados.
+- Súmulas (estado 2026-12-05): **STJ COMPLETO — 676 verbetes**
+  por disciplina, 29 canceladas marcadas; **STF vinculantes
+  completas** (62 textos; nº 30 pendente de publicação na fonte;
+  nº 9 cancelada); **TCU completo (296)**; TSE parcial; TST em
+  lacuna; **STF comuns (736) em lacuna** (portal oficial não
+  responde às ferramentas — rota: browser com sessão).
+- Temas: repercussão geral STF e repetitivos STJ com tese —
+  recolha em curso; meta: todos os temas com tese das
+  disciplinas do núcleo.
+- Acórdãos e inovações: a varredura diária regista julgados
+  novos relevantes (informativos STF/STJ) por disciplina.
+
+**Trilha D — DOUTRINAS** (`staging/doutrinas/`): pipeline livro
+a livro (converter → apagar PDF → ramificar por capítulos →
+commitar → próximo). Fonte: pasta do Drive (12 disciplinas).
+Estado: conversão em curso na estrutura ramificada nova.
+Meta: esgotar a pasta; livros sem texto → fila de OCR.
+
+**Ligação entre trilhas**: o INDICE de cada assunto aponta para
+provas/questões (Trilha A), leis vigentes (B), julgados/súmulas/
+temas (C) e capítulos de doutrina (D) — é essa teia que a .112
+serve à Meggy.
+
 ## 3. Cobertura alvo — TODAS as bancas, TODOS os tribunais
 
 **Bancas** (perfil + provas das maiores e mais recentes):
@@ -140,6 +181,15 @@ doutrinas a converter até esgotar a pasta do Drive. *Sem fim:
 - Mackenzie: % da Bolsa Mérito por documento oficial;
   classificação de assuntos das questões 2027/1.
 - Questões OAB ed. 39/40/44: itens em falta acima.
+- ENAM: provas das 6 edições no portal FGV Conhecimento,
+  inacessível desta VM (403, como o oab.fgv.br) — recolha pela
+  sessão do browser; entrou só o gabarito definitivo da 4ª ed.
+  (via ENFAM). 6ª ed.: gabarito definitivo previsto 11/01/2027.
+- STF súmulas comuns (736): portal oficial não responde às
+  ferramentas automáticas — rota: browser com sessão ou PDF
+  oficial consolidado.
+- TST súmulas/OJs e TSE (completar): registados no INDICE das
+  súmulas com a razão de cada lacuna.
 
 ## 7. Cadência
 
