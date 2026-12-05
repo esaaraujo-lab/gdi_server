@@ -112,6 +112,20 @@ export async function mindmapPost(path: string, body: Record<string, unknown>) {
   return invoke<Record<string, any>>("mindmap_request", { method: "POST", path, body });
 }
 
+// ═══ v1.9.18 — Plano de Estudos (rotas do worker, via Rust com sessão) ═══
+
+export async function planGet(path: string) {
+  return invoke<Record<string, any>>("plan_request", { method: "GET", path, body: null });
+}
+
+export async function planPost(path: string, body: Record<string, unknown>) {
+  return invoke<Record<string, any>>("plan_request", { method: "POST", path, body });
+}
+
+export async function planDelete(path: string) {
+  return invoke<Record<string, any>>("plan_request", { method: "DELETE", path, body: null });
+}
+
 export async function extractPdfText(url: string) {
   return invoke<string>("extract_pdf_text", { url });
 }
