@@ -25,7 +25,7 @@ import AIInstallPopup from "../components/AIInstallPopup";
 import LlamaManager from "../components/LlamaManager";
 import MeggyChat from "../components/MeggyChat";
 import MindMapPanel from "../components/MindMapPanel";
-import { llamaChat as llamaLocalChat, llamaStatus, llamaStart, getLlamaModel } from "../lib/llama-bridge";
+import { llamaChat as llamaLocalChat, llamaStatus, llamaStart, getLlamaModel, llamaBinaryExists, llamaDownloadBinary, llamaModels, llamaDownloadModel, llamaListModels, setLlamaModel } from "../lib/llama-bridge";
 
 interface Drive { index: number; name: string; }
 interface FileItem { name: string; mime_type: string; id: string; link: string | null; size: number; }
@@ -340,37 +340,75 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
   const [showMeggyChat, setShowMeggyChat] = useState<boolean>(false);
   // ★ v1.9.11: aviso visível quando o padrão llama não arranca e o app cai p/ a nuvem.
   const [aiFallbackNotice, setAiFallbackNotice] = useState<string | null>(null);
+  // ★ v1.9.16: progresso da preparação automática da IA local (llama).
+  const [llamaSetupMsg, setLlamaSetupMsg] = useState<string | null>(null);
 
   // Show the install popup on first launch (if not dismissed).
   useEffect(() => {
     // ★ v1.9.11: com o padrão llama já escolhido, o popup do WebLLM não volta a aparecer.
-    if (!isPopupDismissed() && !hasLocalAIConfigured() && getDefaultAiMode() !== "llama") {
+    // ★ v1.9.16: sem padrão guardado, a IA local (llama) prepara-se sozinha
+    // no arranque — o popup do WebLLM também não aparece nesse caso.
+    if (!isPopupDismissed() && !hasLocalAIConfigured() && getDefaultAiMode() !== "llama" && getDefaultAiMode() !== null) {
       setShowAIPopup(true);
     }
     // Refresh localAiReady whenever popup closes (user may have chosen a model).
   }, []);
 
-  // ★ v1.9.11: padrão local (llama) — no arranque, se o servidor ainda não
-  // estiver a correr, tenta arrancá-lo com o modelo guardado; se falhar, cai
-  // para a nuvem com aviso visível — nunca fica pendurado (o MeggyChat já
-  // tem fallback p/ a nuvem quando o motor local falha).
+  // ★ v1.9.16: IA local (llama) 100% automática — sem gestor, sem cliques
+  // (ordem do Elton 2026-12-04: "o sistema tem que arrancar sozinho; se não
+  // tiver, baixa o modelo de maior tamanho, instala e já ativa o modelo").
+  // No arranque, com o padrão llama OU sem padrão guardado, a app trata de
+  // tudo: descarrega o binário se faltar, descarrega o MAIOR modelo do
+  // catálogo se não houver nenhum utilizável, arranca o servidor e activa
+  // o modo local. Durante a preparação a Meggy responde pela nuvem; quando
+  // o servidor fica pronto, o modo muda sozinho para llama. Se falhar
+  // (rede/disco), cai para a nuvem com aviso — nunca fica pendurado.
+  // (A v1.9.11 só arrancava com um modelo já guardado à mão no gestor —
+  // sem ele, dava erro e pedia intervenção manual.)
+  const llamaProvisionStarted = useRef(false);
   useEffect(() => {
-    if (getDefaultAiMode() !== "llama") return;
+    const def = getDefaultAiMode();
+    if (def && def !== "llama") return;
+    if (llamaProvisionStarted.current) return;
+    llamaProvisionStarted.current = true;
     let alive = true;
     (async () => {
       try {
         const st = await llamaStatus();
         if (!alive) return;
-        if (st.running) { setLlamaReady(true); return; }
+        if (st.running) { setLlamaReady(true); setAiMode("llama"); return; }
+        if (!(await llamaBinaryExists())) {
+          setLlamaSetupMsg("A preparar a IA local: a descarregar o motor (llama.cpp)…");
+          await llamaDownloadBinary();
+          if (!alive) return;
+        }
+        const downloaded = await llamaListModels().catch(() => [] as string[]);
+        const catalog = await llamaModels();
         const saved = getLlamaModel();
-        if (!saved || !st.models_dir) throw new Error("sem modelo llama guardado");
-        await llamaStart(`${st.models_dir}/${saved.filename}`, saved.gpuLayers);
+        let model = saved && downloaded.includes(saved.filename)
+          ? catalog.find((m) => m.filename === saved.filename)
+          : undefined;
+        if (!model) model = [...catalog].sort((a, b) => b.size_mb - a.size_mb)[0];
+        if (!model) throw new Error("catálogo de modelos vazio");
+        const gpuLayers = saved && saved.filename === model.filename ? saved.gpuLayers : model.recommended_gpu_layers;
+        if (!downloaded.includes(model.filename)) {
+          setLlamaSetupMsg(`A preparar a IA local: a descarregar o modelo ${model.label} (~${(model.size_mb / 1000).toFixed(1).replace(".", ",")} GB) — podes continuar a usar a app; a Meggy responde pela nuvem entretanto.`);
+          await llamaDownloadModel(model.url, model.filename, model.size_mb);
+          if (!alive) return;
+        }
+        setLlamaSetupMsg("A preparar a IA local: a arrancar o servidor…");
+        await llamaStart(`${st.models_dir}/${model.filename}`, gpuLayers);
         if (!alive) return;
+        setLlamaModel(model.filename, gpuLayers);
+        if (!getDefaultAiMode()) setDefaultAiMode("llama");
+        setAiMode("llama");
         setLlamaReady(true);
+        setLlamaSetupMsg(null);
       } catch (e) {
         if (!alive) return;
+        setLlamaSetupMsg(null);
         setAiMode("cloud");
-        setAiFallbackNotice("O servidor local de IA (llama.cpp) não arrancou — a Meggy está a responder pela IA da Nuvem. Abre o gestor de IA (⚙️) para tentar de novo.");
+        setAiFallbackNotice("A IA local (llama.cpp) não ficou pronta — a Meggy está a responder pela IA da Nuvem. Verifica a ligação à internet e o espaço em disco e reabre a app para tentar de novo.");
       }
     })();
     return () => { alive = false; };
@@ -1087,6 +1125,18 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
               </div>
             )}
 
+            {/* ★ v1.9.16: progresso da preparação automática da IA local. */}
+            {llamaSetupMsg && (
+              <div style={{
+                background: "rgba(88,166,255,0.10)",
+                border: "1px solid rgba(88,166,255,0.35)",
+                borderRadius: "14px", padding: "14px 20px", marginBottom: "24px",
+                display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap",
+              }}>
+                <span style={{ color: "#58a6ff", fontWeight: 600, fontSize: "13px" }}>🐩 {llamaSetupMsg}</span>
+              </div>
+            )}
+
             {/* ── Hero / Welcome ── */}
             <div style={{
               background: "linear-gradient(135deg, rgba(255,139,159,0.12), rgba(192,38,211,0.08))",
@@ -1734,8 +1784,12 @@ function PlayerView({
       let start = 0;
       try {
         const state = await getUserState();
-        const resume = ((state as Record<string, unknown>)?.resume as Record<string, number>) || {};
-        start = resume[currentFile.link!] || 0;
+        const resume = ((state as Record<string, unknown>)?.resume as Record<string, unknown>) || {};
+        // ★ v1.9.16: mesma leitura dos cartões e do <video> — por CAMINHO
+        // primeiro (é a chave que a app e o site gravam) e normalizada
+        // (o site grava {t}; sem isto o mpv arrancava do zero ou falhava
+        // ao receber o objecto onde esperava um número).
+        start = resumeSeconds(resume[lessonPathOf(currentFile, currentFolderPath)] ?? resume[currentFile.link!]);
         if (start <= 5) start = 0;
       } catch (_) { /* sem posição guardada — começa do início */ }
       if (cancelled) return;
