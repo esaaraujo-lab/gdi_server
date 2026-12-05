@@ -2250,6 +2250,36 @@
           }
           return { item: null, bare: name || '', display: name || '', folderSeg: '', path: folderPath || '' };
         }
+        // ★ v2.15.110 (bug do Elton 2026-12-05): TRANSCRIÇÃO É DA AULA.
+        //   Numa pasta com 1 transcrição por aula (ex.: Atualidades —
+        //   27 vídeos + 27 '- transcricao.md' na MESMA pasta), o painel
+        //   mostrava TODAS as transcrições como abas da aula aberta e a
+        //   geração (resumo/questões/mapa) lia as 3 primeiras da lista —
+        //   quase sempre de OUTRAS aulas. Regra: ficheiro de transcrição
+        //   só entra se o nome (sem extensão e sem o marcador de
+        //   transcrição) for IGUAL ao nome do vídeo da aula, comparados
+        //   normalizados (sem acentos/caixa/pontuação). Se NENHUMA
+        //   transcrição da pasta casar com a aula (transcrição genérica
+        //   ou partilhada da pasta), mantém-se o comportamento anterior.
+        function _stem215110(s) {
+          let t = String(s || '');
+          try { t = decodeURIComponent(t); } catch (_) {}
+          return t.replace(/\.[^.]+$/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        }
+        function _isTransc215110(f) {
+          const n = String((f && f.name) || '');
+          const e = (n.split('.').pop() || '').toLowerCase();
+          const plain = n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+          return plain.includes('transcri') || e === 'txt';
+        }
+        function _ownTranscOnly215110(list, lessonBare) {
+          if (!Array.isArray(list) || !list.length || !lessonBare) return list;
+          const ls = _stem215110(lessonBare);
+          if (!ls) return list;
+          const own = list.filter(f => _isTransc215110(f) && _stem215110(f.name).replace('transcricao', '').replace('transcript', '') === ls);
+          if (!own.length) return list;
+          return list.filter(f => !_isTransc215110(f) || own.indexOf(f) >= 0);
+        }
         // ★ Interfolder — com finalizeNames
         document.getElementById('gdi-interfolder-btn').onclick = async () => {
           const btn = document.getElementById('gdi-interfolder-btn');
@@ -2612,6 +2642,8 @@
                   function readPdf(f) { if (!f.link || !OP.Shell || !OP.Shell._extractPdfText) return Promise.resolve(''); return OP.Shell._extractPdfText(abs(f.link)).then(function (t) { return t ? String(t).substring(0, 30000) : ''; }).catch(function () { return ''; }); }
                   return OP.gdiListAllFiles(LN.path, '').then(function (files) {
                     files = files || [];
+                    // ★ v2.15.110: só a transcrição DESTA aula (stem igual ao do vídeo).
+                    (function () { var st = function (s) { var t = String(s || ''); try { t = decodeURIComponent(t); } catch (e) {} return t.replace(/\.[^.]+$/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, ''); }; var ls = st(LN.bare || LN.name); if (!ls) return; var isTr = function (f) { var n = String((f && f.name) || ''); var p = n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); return p.indexOf('transcri') >= 0 || (n.split('.').pop() || '').toLowerCase() === 'txt'; }; var own = files.filter(function (f) { return isTr(f) && st(f.name).replace('transcricao', '').replace('transcript', '') === ls; }); if (own.length) files = files.filter(function (f) { return !isTr(f) || own.indexOf(f) >= 0; }); })();
                     var chain = Promise.resolve();
                     files.filter(function (f) { return ['md', 'txt', 'html'].indexOf(ext(f)) >= 0; }).slice(0, 3).forEach(function (f) { chain = chain.then(function () { if (out.length >= 6000) return null; return readTxt(f).then(function (t) { if (t) out += '\n\n--- ' + f.name + ' ---\n' + t; }); }); });
                     return chain.then(function () {
@@ -2638,7 +2670,7 @@
               }
               const treeJson = JSON.stringify(st.tree).replace(/<\//g, '<\\/');
               const helpers = 'var HUES = ' + JSON.stringify(HUES) + ';\nvar st = { tree: null, collapsed: new Set() };\nvar esc = ' + esc.toString() + ';\n' + wrap.toString() + '\n' + cleanCentro.toString() + '\n' + layout.toString() + '\n' + nodePathText.toString() + '\n';
-              const dados = 'var TREE = ' + treeJson + ';\nvar LN = ' + JSON.stringify({ name: lessonName, path: lessonPath }) + ';\nvar ORG = ' + JSON.stringify(window.location.origin) + ';\nvar COLL0 = ' + JSON.stringify(Array.from(st.collapsed)) + ';\nvar AUTOP = ' + (autoPrint ? 'true' : 'false') + ';\n';
+              const dados = 'var TREE = ' + treeJson + ';\nvar LN = ' + JSON.stringify({ name: lessonName, path: lessonPath, bare: _ol.bare || '' }) + ';\nvar ORG = ' + JSON.stringify(window.location.origin) + ';\nvar COLL0 = ' + JSON.stringify(Array.from(st.collapsed)) + ';\nvar AUTOP = ' + (autoPrint ? 'true' : 'false') + ';\n';
               const scriptText = helpers + dados + '(' + popupMain.toString() + ')();';
               const titulo = esc(cleanCentro(st.tree.centro) || 'Mapa Mental');
               const html = '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Mapa Mental — ' + titulo + '</title>' +
@@ -2736,6 +2768,7 @@
                 const readPdf = async (f) => { if (!f.link || !Shell._extractPdfText) return ''; try { const t = await Shell._extractPdfText(abs(f.link)); return t ? String(t).substring(0, 30000) : ''; } catch (_) {} return ''; };
                 let files = [];
                 try { files = await window.gdiListAllFiles(lessonPath, '') || []; } catch (_) {}
+                files = _ownTranscOnly215110(files, (_ol && _ol.bare) || lessonName); // ★ v2.15.110: idem no mapa
                 const textsHere = files.filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
                 for (const f of textsHere.slice(0, 3)) { if (sourceText.length >= 6000) break; const t = await readTxt(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; }
                 let subPdfs = [];
@@ -2852,6 +2885,7 @@
                 const readPdf = async (f) => { _pdfSeen++; if (!f.link || !Shell._extractPdfText) return ''; try { const t = await Shell._extractPdfText(abs(f.link)); return t ? String(t).substring(0, 30000) : ''; } catch (_) {} return ''; };
                 let files = [];
                 try { files = await window.gdiListAllFiles(lessonPath, '') || []; } catch (_) {}
+                files = _ownTranscOnly215110(files, (_ol && _ol.bare) || lessonName); // ★ v2.15.110: idem no mapa
                 const textsHere = files.filter(f => ['md', 'txt', 'html'].includes(ext(f))).sort((a, b) => rk(a) - rk(b));
                 for (const f of textsHere.slice(0, 3)) { if (sourceText.length >= 6000) break; const t = await readTxt(f); if (t) sourceText += '\n\n--- ' + f.name + ' ---\n' + t; }
                 let subPdfs = [];
@@ -3226,7 +3260,7 @@
                   if (window.gdiListAllFiles && lessonPath) {
                     const _listed = await _listLessonFiles(lessonPath); // ★ v2.15.13-D3b
                     if (!_listed.ok) _materialListFailed = true;
-                    const files = _listed.files;
+                    const files = _ownTranscOnly215110(_listed.files, _bareLessonName || lessonName); // ★ v2.15.110: a geração lê só a transcrição DESTA aula
                     materialsList = files.filter(f => {
                       const ext = (f.name.split('.').pop() || '').toLowerCase();
                       return ext === 'pdf' || ext === 'md' || ext === 'txt' || ext === 'html';
@@ -3951,6 +3985,8 @@
               if (!_collected.found.length && _collected.failed) throw new Error('listagem de materiais falhou — ' + (_collected.why || 'motivo desconhecido'));
             }
             let found = _collected.found;
+            // ★ v2.15.110: no painel só entra a transcrição DESTA aula.
+            try { const _ol110 = resolveOpenLesson(); found = _ownTranscOnly215110(found, (_ol110 && (_ol110.bare || _ol110.display)) || ''); } catch (_) {}
             // ★ Dedup por nome similar (STAGING FIX).
             // Normalização: lowercase + remove tudo que não é letra a-z
             //   (isso remove dígitos, espaços, hífens, prefixes tipo "1 - ", "2 - ", acentos).
