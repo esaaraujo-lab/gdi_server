@@ -25,6 +25,7 @@ import AIInstallPopup from "../components/AIInstallPopup";
 import LlamaManager from "../components/LlamaManager";
 import MeggyChat from "../components/MeggyChat";
 import MindMapPanel from "../components/MindMapPanel";
+import { ownTranscOnly } from "../lib/transc";
 import PlansPanel from "../components/PlansPanel";
 import { llamaChat as llamaLocalChat, llamaStatus, llamaStart, getLlamaModel, llamaBinaryExists, llamaDownloadBinary, llamaModels, llamaDownloadModel, llamaListModels, setLlamaModel } from "../lib/llama-bridge";
 
@@ -1541,6 +1542,8 @@ function PlayerView({
   const loadMaterialsReqIdRef = useRef<number>(0);
 
   const currentFile = playlist[idx];
+  // ★ v1.9.20: materiais visíveis — de transcrições, só a DESTA aula (lib/transc).
+  const visibleMaterials = ownTranscOnly(materials, currentFile?.name || "");
   const videoSrc = currentFile?.link ? `${BASE_URL}${currentFile.link}` : "";
   // ★ v1.9.11: fonte local — ao abrir o player, download_status decide:
   // com ficheiro baixado, o <video> usa convertFileSrc(path) e o mpv o
@@ -2094,6 +2097,8 @@ function PlayerView({
           return lowName.includes("transcri") || ext === "txt" || ext === "md";
         };
         let searchFiles = here.filter(isTransc);
+        // ★ v1.9.20: a geração lê só a transcrição DESTA aula.
+        searchFiles = ownTranscOnly(searchFiles, currentFile?.name || "");
         // ★ Buscar transcrição em subpastas (especialmente "material")
         if (!searchFiles.length) {
           const subs = here.filter(f => f.mime_type === "application/vnd.google-apps.folder").slice(0, 5);
@@ -2339,7 +2344,7 @@ function PlayerView({
   // ─── Material tab click ───
   function showMaterial(i: number) {
     setActiveTab({ kind: "file", id: String(i) });
-    const m = materials[i];
+    const m = visibleMaterials[i];
     if (!m) return;
     const ext = (m.name.split(".").pop() || "").toLowerCase();
     if ((ext === "md" || ext === "txt" || ext === "html") && m.link && materialContent[i] === undefined) {
@@ -2368,7 +2373,7 @@ function PlayerView({
 
   // Build material tabs
   let materialCounter = 0;
-  const fileTabs = materials.map((m, i) => {
+  const fileTabs = visibleMaterials.map((m, i) => {
     const ext = (m.name.split(".").pop() || "").toLowerCase();
     const lowName = m.name.toLowerCase();
     const isTransc = lowName.includes("transcri") || ext === "txt";
@@ -2750,7 +2755,7 @@ function PlayerView({
           <div style={{ fontSize: "11px", color: "var(--text-muted)", padding: "2px 0", display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
             <strong style={{ color: "var(--pink)" }}>📚 Materiais da aula</strong>
             <span>
-              {materialsLoading ? "buscando…" : materials.length > 0 ? `${materials.length} material(is)` : "sem material"}
+              {materialsLoading ? "buscando…" : visibleMaterials.length > 0 ? `${visibleMaterials.length} material(is)` : "sem material"}
             </span>
             {/* ★ v1.5.0: AI source badge */}
             {aiSource && (
@@ -2793,7 +2798,7 @@ function PlayerView({
           }}>
             {activeTab.kind === "file" && (
               <MaterialViewer
-                file={materials[parseInt(activeTab.id)]}
+                file={visibleMaterials[parseInt(activeTab.id)]}
                 content={materialContent[parseInt(activeTab.id)]}
               />
             )}
