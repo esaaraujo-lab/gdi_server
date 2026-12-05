@@ -52,8 +52,8 @@ export async function llamaModels(): Promise<GgufModel[]> {
   return invoke<GgufModel[]>("llama_models");
 }
 
-export async function llamaDownloadModel(modelUrl: string, filename: string): Promise<string> {
-  return invoke<string>("llama_download_model", { modelUrl, filename });
+export async function llamaDownloadModel(modelUrl: string, filename: string, expectedMb?: number): Promise<string> {
+  return invoke<string>("llama_download_model", { modelUrl, filename, expectedMb: expectedMb ?? null });
 }
 
 export async function llamaStart(modelPath: string, gpuLayers: number): Promise<string> {
