@@ -290,21 +290,41 @@ pub async fn llama_models() -> Result<Vec<GgufModel>, String> {
 }
 
 /// Download a .gguf model file
+/// ★ v1.9.16: `expected_mb` (tamanho do catálogo) distingue um modelo
+/// completo de um download interrompido: antes, QUALQUER ficheiro
+/// existente era dado como bom — um download cortado a meio deixava um
+/// .gguf truncado no disco e o llama_start falhava sempre a carregá-lo.
+/// Agora: completo (≥97% do esperado) → usa; resto de erro (<50 MB) →
+/// apaga; parcial → o curl retoma (-C -) até completar. E -f como no
+/// binário (um 404 já não grava a página de erro como se fosse modelo).
 #[tauri::command]
-pub async fn llama_download_model(model_url: String, filename: String, app: tauri::AppHandle) -> Result<String, String> {
+pub async fn llama_download_model(model_url: String, filename: String, expected_mb: Option<u64>, app: tauri::AppHandle) -> Result<String, String> {
     let app_dir = app.path().app_data_dir().map_err(|e| e.to_string())?;
     let models_dir = app_dir.join("llama").join("models");
     std::fs::create_dir_all(&models_dir).map_err(|e| e.to_string())?;
     let model_path = models_dir.join(&filename);
 
+    let expected_bytes = expected_mb.map(|mb| mb * 1_000_000);
     if model_path.exists() {
-        return Ok(model_path.to_string_lossy().to_string());
+        let size = std::fs::metadata(&model_path).map(|m| m.len()).unwrap_or(0);
+        if let Some(exp) = expected_bytes {
+            if size >= exp * 97 / 100 {
+                return Ok(model_path.to_string_lossy().to_string());
+            }
+            if size < 50_000_000 {
+                // Página de erro ou resto inútil — não dá para retomar.
+                let _ = std::fs::remove_file(&model_path);
+            }
+        } else {
+            return Ok(model_path.to_string_lossy().to_string());
+        }
     }
 
     // Download via curl with resume support
     // ★ v1.9.11: sem janela de consola no Windows.
     let mut curl_cmd = Command::new("curl");
     curl_cmd.args(&[
+        "-f",
         "-L",
         "-o",
         model_path.to_str().unwrap(),
@@ -319,8 +339,17 @@ pub async fn llama_download_model(model_url: String, filename: String, app: taur
         .map_err(|e| format!("curl failed: {}", e))?;
 
     if !status.success() {
-        let _ = std::fs::remove_file(&model_path);
         return Err(format!("Download failed: {}", status));
+    }
+
+    if let Some(exp) = expected_bytes {
+        let size = std::fs::metadata(&model_path).map(|m| m.len()).unwrap_or(0);
+        if size < exp * 97 / 100 {
+            return Err(format!(
+                "Download incompleto: {} de {} bytes esperados. Reabra a app para retomar.",
+                size, exp
+            ));
+        }
     }
 
     Ok(model_path.to_string_lossy().to_string())
