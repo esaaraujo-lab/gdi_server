@@ -1,7 +1,7 @@
 # Registo — Provas Cebraspe (Cespe) descarregadas e convertidas
 
 Base de bancas da Meggy · Pasta: `bancas-db/provas/cebraspe-concursos/`
-Ronda: 2026-12-05 · Banca: **CEBRASPE** · Total: **8 provas/cargos** (29 ficheiros MD)
+Rondas: 1 e 2 (2026-12-05) · Banca: **CEBRASPE** · Total: **11 provas/cargos** (36 ficheiros MD)
 
 ## Método (notas para rondas futuras)
 
@@ -39,20 +39,20 @@ Ronda: 2026-12-05 · Banca: **CEBRASPE** · Total: **8 provas/cargos** (29 fiche
 - Estrutura: Agente/Escrivão/Papiloscopista partilham o Bloco I (itens 1–60, conhecimentos básicos) e o Bloco II (itens 61–96, conhecimentos gerais); Bloco III específico por cargo (itens 97–120). Delegado: caderno único de 120 itens específicos.
 - URLs (cdn.cebraspe.org.br/concursos/PF_25/arquivos/):
   - Provas: `106_PF_CB2_01.PDF` (Bloco I) · `106_PF_CG1_01.PDF` (Bloco II) · `106_PF_016_01.PDF` (Agente) · `106_PF_015_01.PDF` (Escrivão) · `106_PF_001_01.PDF` (Delegado)
-  - Gabaritos (nome-hash, 1 página cada, pasta `pf_25/arquivos/`): Bloco I `D0F881898A969B6733B878291FC1201E6CFE079281391E04B7EE322628BC888C.pdf` · Bloco II `A78F5BA07173AF0B8A5E611A1D7AAB166B7BD473E5D7AC2220F0F1B7DDB641E9.pdf` · Agente `CDC24D454696C9FE260E6C50FE758707F322649AEE24B6FB664FDDA10E307BCF.pdf` · Escrivão `570C8865F7DDA1651ED10E330A6297A95466A2393EEEC633290FE754912D6143.pdf`
-- MDs: `pf-agente-2025-bloco1.md` (20.995 B) · `pf-agente-2025-bloco2.md` (9.710 B) · `pf-agente-2025-ce.md` (5.698 B) · `pf-escrivao-2025-ce.md` (4.627 B) · `pf-delegado-2025.md` (36.373 B) · gabaritos: `pf-agente-2025-gabarito-bloco1.md` (2.311 B) · `pf-agente-2025-gabarito-bloco2.md` (2.240 B) · `pf-agente-2025-gabarito-ce.md` (2.223 B) · `pf-escrivao-2025-gabarito-ce.md` (2.226 B)
-- PDFs apagados: **sim** (9/9)
-- ⚠️ **Falta:** o gabarito definitivo do **Delegado** (código 106_PF_001) não foi localizado — a folha de gabaritos é nome-hash e o padrão `GAB_DEFINITIVO_106_PF_...` devolve 404. Registado como em falta; a prova do Delegado está completa.
+  - Gabaritos (nome-hash, 1 página cada, pasta `pf_25/arquivos/`): Bloco I `D0F881898A969B6733B878291FC1201E6CFE079281391E04B7EE322628BC888C.pdf` · Bloco II `A78F5BA07173AF0B8A5E611A1D7AAB166B7BD473E5D7AC2220F0F1B7DDB641E9.pdf` · Agente `CDC24D454696C9FE260E6C50FE758707F322649AEE24B6FB664FDDA10E307BCF.pdf` · Escrivão `570C8865F7DDA1651ED10E330A6297A95466A2393EEEC633290FE754912D6143.pdf` · **Delegado `D202E48A0B1EBF5039E398F0B49D0186DD625DFF53498E36EE4D88DE4501E3A8.pdf`** (localizado na ronda 2 via indexação da folha `106_PF_25_GabaritosDefinitivos.xlsm` — o conteúdo indexado da folha do Cargo 1 identificou o PDF)
+- MDs: `pf-agente-2025-bloco1.md` (20.995 B) · `pf-agente-2025-bloco2.md` (9.710 B) · `pf-agente-2025-ce.md` (5.698 B) · `pf-escrivao-2025-ce.md` (4.627 B) · `pf-delegado-2025.md` (36.373 B) · gabaritos: `pf-agente-2025-gabarito-bloco1.md` (2.311 B) · `pf-agente-2025-gabarito-bloco2.md` (2.240 B) · `pf-agente-2025-gabarito-ce.md` (2.223 B) · `pf-escrivao-2025-gabarito-ce.md` (2.226 B) · `pf-delegado-2025-gabarito.md` (2.558 B, ronda 2 — itens 1–120 conferidos com a folha oficial)
+- PDFs apagados: **sim** (10/10)
+- ✅ **Fechado na ronda 2:** o gabarito definitivo do **Delegado** (106_PF_001) — ver secção Ronda 2.
 
 ## 4. Banco Central 2024 — Analista (Área 1: Economia e Finanças)
 
 - Edital nº 8 – BCB, de 29/05/2024 · Aplicação: 4/8/2024
-- Estrutura: **120 itens** certo/errado. CB (itens 1–50, comum aos dois cargos), CE (itens 51–120) por área. Convertido o cargo 1 (Economia e Finanças); o cargo 2 (TI, `959_BCB_002_01`) existe no CDN mas ficou fora do orçamento desta ronda.
+- Estrutura: **120 itens** certo/errado. CB (itens 1–50, comum aos dois cargos), CE (itens 51–120) por área. Cargo 1 (Economia e Finanças) convertido na ronda 1; **cargo 2 (TI) convertido na ronda 2**.
 - URLs (cdn.cebraspe.org.br/concursos/BCB_24/arquivos/):
-  - Provas: `959_BCB_CB1_01.PDF` · `959_BCB_001_01.PDF`
-  - Gabaritos: `GAB_DEFINITIVO_959_BCB_CB1_01.PDF` · `GAB_DEFINITIVO_959_BCB_001_01.PDF`
-- MDs: `bcb-analista-2024-cb.md` (18.908 B) · `bcb-analista-economia-2024-ce.md` (19.626 B) · `bcb-analista-2024-gabarito-cb.md` (2.411 B) · `bcb-analista-economia-2024-gabarito-ce.md` (2.526 B)
-- PDFs apagados: **sim** (4/4)
+  - Provas: `959_BCB_CB1_01.PDF` · `959_BCB_001_01.PDF` · `959_BCB_002_01.PDF` (TI, ronda 2)
+  - Gabaritos: `GAB_DEFINITIVO_959_BCB_CB1_01.PDF` · `GAB_DEFINITIVO_959_BCB_001_01.PDF` · `GAB_DEFINITIVO_959_BCB_002_01.PDF` (TI, ronda 2)
+- MDs: `bcb-analista-2024-cb.md` (18.908 B) · `bcb-analista-economia-2024-ce.md` (19.626 B) · `bcb-analista-2024-gabarito-cb.md` (2.411 B) · `bcb-analista-economia-2024-gabarito-ce.md` (2.526 B) · `bcb-analista-ti-2024-ce.md` (18.231 B, ronda 2 — itens 51–120, Ciência de Dados/Segurança/Gestão de TI) · `bcb-analista-ti-2024-gabarito-ce.md` (2.528 B, ronda 2)
+- PDFs apagados: **sim** (6/6)
 
 ## 5. PRF 2021 — Policial Rodoviário Federal
 
@@ -77,15 +77,50 @@ Ronda: 2026-12-05 · Banca: **CEBRASPE** · Total: **8 provas/cargos** (29 fiche
 
 ---
 
-## Resumo da ronda
+## Ronda 2 — fecho das lacunas da ronda 1 (2026-12-05)
+
+Método adicional desta ronda: os PDFs nome-hash do CDN foram localizados através do conteúdo indexado pelos motores de busca das folhas `*_GabaritosDefinitivos.xlsm` (cada folha indexada identifica o caderno a que pertence) e confirmados por descarga (200 + PDF real + conteúdo conferido). Conversão sempre com `--engine liteparse`.
+
+### 7. Polícia Federal 2021 — Agente de Polícia Federal (série histórica)
+
+- Edital nº 1 – DGP/PF, de 15/01/2021 · Aplicação: 23/05/2021
+- Estrutura: **120 itens** certo/errado (Bloco I, Bloco II, Bloco III) + prova discursiva (`577_PF_DISC_01`), tudo no mesmo caderno (tarde).
+- URLs (cdn.cebraspe.org.br/concursos/pf_21/arquivos/):
+  - Prova: `CARGO_2_AGENTE_DE_POLCIA_FEDERAL.PDF` (grafia "POLCIA" é do nome oficial do ficheiro)
+  - Gabarito: `GAB_DEFINITIVO_MATRIZ_577_PF_002_00.PDF` (matriz do cargo 2)
+- MDs: `pf-agente-2021.md` (38.698 B — Blocos I–III + discursiva e rascunho, cobertura completa) · `pf-agente-2021-gabarito.md` (3.535 B — itens 1–120)
+- PDFs apagados: **sim** (2/2)
+- Nota: os nomes legíveis por código (`577_PF_002_00.PDF`, `_01`, `_03`) devolvem 404 — nesta edição o Cebraspe publicou a prova com nome descritivo do cargo e o gabarito com o nome da matriz.
+
+### 8. TCU AUFC 2025/2026 — Auditor Federal de Controle Externo (Auditoria de TI)
+
+- Edital nº 1 – TCU/AUFC, de 24/10/2025 · Aplicação: 22/02/2026 · 20 vagas
+- Estrutura: **200 itens** certo/errado — CB (itens 1–100, caderno `142_TCUAUFC_CB1_01`) + CE (itens 101–200, caderno `142_TCUAUFC_001_01`) + prova discursiva.
+- URLs:
+  - Prova CE (nome-hash, CDN oficial `tcu_25_aufc/arquivos/`): `9546624AF77A5D0A72692C2ACF3725FAF5033C9A8889BFC43D6665194D880172.pdf` (documento "142_TCUAUFC_001_01")
+  - Gabarito CE: espelho QConcursos da folha oficial `142_TCUAUFC_GabaritosDefinitivos.xlsm` — `arquivos.qconcursos.com/prova/arquivo_gabarito/146630/cespe-cebraspe-2026-tcu-auditor-federal-de-controle-externo-area-de-controle-externo-orientacao-auditoria-de-tecnologia-da-informacao-gabarito.pdf`
+- MDs: `tcu-auditor-2026-ce.md` (30.618 B — itens 101–200 conferidos) · `tcu-auditor-2026-gabarito-ce.md` (2.449 B — itens 101–200)
+- PDFs apagados: **sim** (2/2)
+- ⚠️ **Em aberto — caderno CB (itens 1–100) e respectivo gabarito definitivo:** o Cebraspe divulgou cadernos e gabaritos deste concurso por **consulta individual no portal** (com login), e o PDF oficial do CB não ficou indexado publicamente (o do CE ficou). A única cópia pública localizada do caderno CB é uma **fotografia do caderno de um candidato** (Gran Cursos, `blog-static.infra.grancursosonline.com.br/.../concurso-TCU-auditor-federal.pdf`): convertida por OCR rendeu ~26 KB, mas com qualidade degradada, cauda não verificável item a item e dados pessoais do candidato na capa (nº de inscrição/sala) — **não incorporada** por não passar a verificação de cobertura/qualidade desta base. O gabarito definitivo do CB (folha `142_TCUAUFC_CB1_01` da mesma `.xlsm`) também não foi localizado em PDF público; o site Quizinho reproduz os 200 itens com gabarito em HTML (fonte anotada para ronda futura, fora do método PDF→MD).
+
+### Fechos da ronda 2 (detalhe nas secções 3 e 4)
+
+- **Gabarito do Delegado PF 2025** ✅ — PDF nome-hash oficial localizado e convertido: `pf-delegado-2025-gabarito.md` (2.558 B).
+- **BCB Analista TI (cargo 2) 2024** ✅ — prova CE + gabarito CE do CDN oficial: `bcb-analista-ti-2024-ce.md` (18.231 B) · `bcb-analista-ti-2024-gabarito-ce.md` (2.528 B). O CB é comum aos dois cargos e já estava na base (ronda 1).
+
+---
+
+## Resumo das rondas
 
 | Concurso | Edição | Cargos cobertos | MDs | PDFs apagados |
 |---|---|---|---|---|
 | INSS | 2022 | Técnico do Seguro Social | 4 | sim |
 | TSE Unificado (CPNUJE) | 2024 | Técnico Judiciário – Adm. | 4 | sim |
-| Polícia Federal | 2025 | Agente, Escrivão, Delegado | 9 | sim |
-| Banco Central | 2024 | Analista – Economia e Finanças | 4 | sim |
+| Polícia Federal | 2025 | Agente, Escrivão, Delegado | 10 | sim |
+| Banco Central | 2024 | Analista – Economia/Finanças e TI | 6 | sim |
 | PRF | 2021 | Policial Rodoviário Federal | 4 | sim |
 | TCU (TEFC) | 2025 | Técnico Federal de Controle Externo | 3 | sim |
+| Polícia Federal | 2021 | Agente (série histórica) | 2 | sim |
+| TCU (AUFC) | 2025/2026 | Auditor – Auditoria de TI (só CE) | 2 | sim |
 
-**Falhas/lacunas:** gabarito do Delegado PF 2025 não localizado (folha nome-hash); BCB Analista TI e TCU AUFC 2025/2026 identificados mas fora do orçamento de ~10 provas desta ronda.
+**Falhas/lacunas restantes:** apenas o caderno CB do TCU AUFC 2025/2026 (prova itens 1–100 + gabarito definitivo) — divulgação oficial por consulta individual no portal Cebraspe; única cópia pública é fotografia de caderno de candidato (OCR degradado, com dados pessoais), não incorporada. Ver secção 8.
