@@ -9,6 +9,7 @@
 // ═══════════════════════════════════════════════════════════════
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { listFolder, fetchText, extractPdfText, mindmapGet, mindmapPost } from "../lib/api";
+import { ownTranscOnly } from "../lib/transc";
 
 type MMNode = { texto: string; filhos?: MMNode[] };
 type MMTree = { centro: string; ramos: MMNode[] };
@@ -154,7 +155,7 @@ export default function MindMapPanel({ lessonName, coursePath, driveIndex, folde
     };
     const abs = (l: string) => (l.startsWith("http") ? l : BASE_URL + l);
     try {
-      const files = (await listFolder(driveIndex, folderPath)) || [];
+      const files = ownTranscOnly((await listFolder(driveIndex, folderPath)) || [], lessonName); // ★ v1.9.20: só a transcrição DESTA aula
       const textsHere = files.filter(f => ["md", "txt", "html"].includes(ext(f.name))).sort((a, b) => rk(a.name) - rk(b.name));
       for (const f of textsHere.slice(0, 3)) {
         if (out.length >= 6000) break;
