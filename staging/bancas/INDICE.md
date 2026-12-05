@@ -1,0 +1,70 @@
+# Base de Skills de Bancas — ÍNDICE MASTER
+
+Base de conhecimento da Meggy sobre **o que cai em cada prova**, organizada
+por **banca × tipo × exame/concurso**. Fonte única de verdade: estes
+ficheiros. O worker semeia os perfis de incidência a partir daqui
+(`BANCA_PROFILES_SEED` / tabela `banca_profiles` do D1) — em caso de
+divergência, vale este índice e os ficheiros ligados.
+
+## Como a Meggy usa esta base (regra do plano)
+
+1. Lê o **edital** (URL, PDF ou texto): extrai a **data da prova** e o
+   **conteúdo programático** (as disciplinas do anexo).
+2. Identifica **banca + exame** pelos sinais do edital (ver tabela de
+   roteamento) e abre o ficheiro do exame.
+3. Gera o plano **só com as disciplinas do edital**; o ficheiro do exame
+   entra com os **pesos** (nº de questões) e os **tópicos que mais caem**.
+   Disciplina fora do edital NUNCA entra no plano.
+4. Sem ficheiro do exame, usa o **perfil geral da banca** (ponto de
+   partida, incidência genérica) — e o plano diz isso na nota.
+
+## Roteamento — sinais do edital → ficheiro
+
+| Sinais no edital / nome do concurso | Banca | Exame | Ficheiro |
+|---|---|---|---|
+| "Exame de Ordem Unificado", "Ordem dos Advogados do Brasil", "OAB" | FGV | OAB 1ª fase | [fgv/oab-primeira-fase.md](fgv/oab-primeira-fase.md) |
+| "Exame de Ordem", 2ª fase / prova prático-profissional, área escolhida | FGV | OAB 2ª fase | [fgv/oab-segunda-fase.md](fgv/oab-segunda-fase.md) |
+| "Exame Nacional da Magistratura", "ENAM", "ENFAM" | FGV | ENAM | [fgv/enam.md](fgv/enam.md) |
+| Outro concurso FGV (fiscal, tribunais, bancário…) | FGV | — (perfil geral) | [fgv/perfil-geral.md](fgv/perfil-geral.md) |
+| Concurso Cebraspe (certo/errado) | Cebraspe | — (perfil geral) | [cebraspe/perfil-geral.md](cebraspe/perfil-geral.md) |
+| Direito Administrativo em concurso Cebraspe | Cebraspe | incidência por disciplina | [cebraspe/direito-administrativo.md](cebraspe/direito-administrativo.md) |
+| Concurso FCC | FCC | — (perfil geral) | [fcc/perfil-geral.md](fcc/perfil-geral.md) |
+| Concurso Vunesp | Vunesp | — (perfil geral) | [vunesp/perfil-geral.md](vunesp/perfil-geral.md) |
+| Concurso IBFC | IBFC | — (perfil geral) | [ibfc/perfil-geral.md](ibfc/perfil-geral.md) |
+| ENEM / vestibular | — | usar as skills de ENEM/vestibulares da plataforma | — |
+
+## Provas reais e skills de questões (ordem do Elton, 2026-12-05)
+
+- As **provas e os gabaritos** de cada exame/concurso são descarregados
+  para `provas/<banca>-<exame>/`, convertidos para MD com o conversor
+  da casa (`scanner-externo/pdf2md.py`) e **o PDF é APAGADO** depois
+  da conversão verificada — o MD é o artefacto de trabalho.
+- De cada prova convertida extraem-se as **questões reais com o
+  gabarito**, separadas por **disciplina → assunto**, para
+  `questoes/<banca>/<exame>/<disciplina>.md` (um ficheiro por
+  disciplina, secções por assunto; cada questão com enunciado,
+  alternativas, resposta certa e proveniência: exame, edição, nº).
+- **Regra de geração da Meggy:** ao gerar questões de uma matéria, a
+  Meggy usa as duas fontes — as questões **reais de prova** destas
+  skills (quando existirem para a disciplina/assunto) e as questões
+  que extrai do **material da aula** (transcrição/MD). As reais entram
+  no banco marcadas como reais, com a proveniência; nunca se inventa
+  gabarito: questão sem gabarito confirmado não entra.
+
+## Tipos cobertos
+
+- **exame** — provas de habilitação profissional (OAB, ENAM): grelha de
+  questões fixa por edital, igual em todas as edições.
+- **concurso** — concursos públicos por área (fiscal, policial, tribunais,
+  bancário, saúde, magistério): incidência medida em provas anteriores da
+  banca na área; o perfil geral é o ponto de partida.
+- **vestibular** — ENEM e vestibulares: skills próprias fora desta base.
+
+## Estado da base
+
+- FGV-OAB 1ª fase: **completo** (grelha das últimas 10 edições + temas).
+- FGV-OAB 2ª fase: resumo + apontador para a skill completa.
+- FGV-ENAM: **completo** (grelha fixa do edital, 8 disciplinas).
+- Cebraspe — Direito Administrativo: **completo** (levantamento contado).
+- Perfis gerais (5 bancas): semeados em 2026-11-13; ponto de partida —
+  crescem exame a exame, como a biblioteca fitness.
