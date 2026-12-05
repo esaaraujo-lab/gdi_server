@@ -68,3 +68,24 @@ divergência, vale este índice e os ficheiros ligados.
 - Cebraspe — Direito Administrativo: **completo** (levantamento contado).
 - Perfis gerais (5 bancas): semeados em 2026-11-13; ponto de partida —
   crescem exame a exame, como a biblioteca fitness.
+
+## Arquitectura em árvore e fontes (ordem do Elton 2026-12-05)
+
+Master → sub-master por banca → concurso → disciplinas → assuntos
+mais cobrados. Questões de um assunto podem vir de vários concursos
+do MESMO nível/dificuldade e de bancas diferentes que já tenham
+organizado o mesmo concurso/cargo (proveniência registada por
+questão). Fontes de cada assunto: questões cobradas (esta base),
+julgados/jurisprudência (staging/jurisprudencia/), doutrina
+(staging/doutrinas/) e leis (staging/leis/, com vigência).
+Varredura diária automática procura materiais novos e incrementa
+a base.
+
+## Vestibulares (ordem do Elton 2026-12-05)
+
+Ramo `vestibulares/<inst>.md` + `provas/vestibulares/<inst>/`:
+ENEM (10 edições, incidência por área/disciplina/assunto),
+Fuvest/USP, Unicamp, Unesp, UERJ (10 edições cada) e particulares
+com bolsas gratuitas (perfil inclui o programa de bolsas com
+fonte oficial). Mesma técnica dos concursos: o que é mais
+cobrado, contado das provas reais.
