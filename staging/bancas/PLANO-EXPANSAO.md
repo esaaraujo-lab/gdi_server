@@ -107,6 +107,40 @@ as existentes):
 convertidas → questões separadas por disciplina/assunto →
 incidência contada → ligação a súmulas/julgados/doutrina do tema.
 
+## 3B. Catalogação multidimensional (ordem do Elton 2026-12-05)
+
+Toda a prova/questão da base é catalogada em CINCO eixos — é o
+que permite compor assuntos entre concursos do mesmo nível
+(arquitectura em árvore) sem misturar dificuldades:
+
+1. **Banca** (FGV, Cebraspe, FCC, Vunesp, …)
+2. **Órgão/concurso** (PF, PC-SP, TRT-15, Assembleia-SP, …)
+3. **Cargo** (Delegado, Escrivão, Investigador, Agente, Técnico,
+   Analista, Oficial de Justiça, …)
+4. **Nível de escolaridade** (fundamental · médio · superior ·
+   superior específico, ex.: bacharel em Direito)
+5. **Dificuldade das questões** — por exame no INDICE (predominante)
+   e por questão na Etapa 6, classificada pelo conteúdo:
+   - **N1** — memorização/lei seca literal;
+   - **N2** — interpretação e aplicação a caso simples;
+   - **N3** — caso concreto complexo, jurisprudência, armadilhas
+     típicas da banca.
+
+Vale com força total para as **polícias civis** (todos os cargos
+de todos os estados) e, por arrasto, para toda a base: o INDICE
+de cada exame regista cargo(s), escolaridade e dificuldade; a
+composição por assunto só mistura questões do mesmo eixo 4–5.
+
+## 3C. Rede de disciplinas entre concursos (ordem do Elton 2026-12-05)
+
+As disciplinas ligam concursos entre si pelo slug: a família
+policial federal (PF, PRF, DEPEN) partilha o núcleo de
+disciplinas, e disciplinas de nicho ligam esferas — ex.:
+Legislação de Trânsito da PRF liga a agentes de trânsito
+estaduais/municipais e DETRANs. O slug liga; os eixos da §3B
+filtram (só mistura mesmo cargo/nível/dificuldade). Mapa vivo
+em `disciplinas/INDICE.md`; DEPEN por recolher.
+
 ## 4. Etapas (sequência obrigatória; etapa só fecha com critério)
 
 **Etapa 0 — Fundação (FEITA)**: skills master, formato leve,
@@ -190,6 +224,46 @@ doutrinas a converter até esgotar a pasta do Drive. *Sem fim:
   oficial consolidado.
 - TST súmulas/OJs e TSE (completar): registados no INDICE das
   súmulas com a razão de cada lacuna.
+
+## 6B. Banco massivo de VESTIBULARES e ENEM (ordem do Elton 2026-12-05)
+
+Depois do banco massivo de concursos (Etapas 1–6), constrói-se
+o equivalente para vestibulares, com o MESMO pipeline e regras:
+- ENEM: 10 edições já convertidas (1.800 questões) → separação
+  por área/disciplina/assunto com slug, catalogação por eixos
+  (instituição × área × disciplina × assunto × dificuldade).
+- Fuvest, Unicamp, Unesp, UERJ, Mackenzie e demais com prova
+  pública: idem, a partir das provas recolhidas.
+- Perfis por instituição alimentados pela incidência contada
+  (já iniciado: ENEM + 12 particulares).
+- O motor de inéditas (`questoes-ineditas`) aplica-se igual:
+  grupos por slug × resposta-conceito, pegadinhas de cada
+  instituição, lei seca substituída por texto-base/fórmulas
+  conforme a área.
+*Critério de saída: ENEM e as 4 grandes estaduais com questões
+separadas por disciplina/assunto e índice por slug.*
+
+## 6C. Camada de aprendizagem da Meggy (ordem do Elton 2026-12-05)
+
+A Meggy "aprende enquanto trabalha" por DADOS e ESTATÍSTICA — não
+por treino de um modelo novo (fora do alcance e do orçamento zero;
+o modelo de IA continua o Workers AI gratuito). Três circuitos:
+
+1. **Aprende a banca** — cada prova nova que entra recalcula a
+   incidência por disciplina/assunto; os perfis e os planos
+   pesam o que cai de verdade (já corre na varredura diária).
+2. **Aprende o aluno** — cada resposta alimenta mapa de fracos,
+   SRS e o modelo de domínio por assunto; o plano repondera e o
+   mapa mental enfatiza os nós fracos (desenhado; entra no .112).
+3. **Aprende com os resultados (calibração)** — a dificuldade
+   N1–N3 de cada questão é recalibrada pela taxa real de acerto
+   dos alunos; questões geradas com erro em massa voltam à fila
+   de revisão/regeneração; as explicações dos erros mais
+   frequentes viram pílulas. Estatística simples sobre o banco
+   de respostas — sem treino de rede neural.
+
+*Regra: aprender = acumular conhecimento estruturado e estatísticas
+verificáveis na base; nunca "memória" invisível dentro do modelo.*
 
 ## 7. Cadência
 
