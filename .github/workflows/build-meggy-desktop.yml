@@ -128,8 +128,10 @@ jobs:
               # ★ Correcção 1.9.16: a build universal compila cada arquitectura
               # em separado e o tauri-build exige os sidecars POR arquitectura
               # (binaries/mpv-aarch64-apple-darwin e .../mpv-x86_64-apple-darwin)
-              # — o nome "mpv-universal-apple-darwin" NÃO é aceite e a build
-              # falhava com "resource path ... doesn't exist". E o tarball
+              # — só com o nome "mpv-universal-apple-darwin" a COMPILAÇÃO
+              # falhava com "resource path ... doesn't exist"; o EMPACOTADOR,
+              # esse, pede o universal fundido com lipo (correcção 1.9.17
+              # abaixo, depois das cópias). E o tarball
               # mpv-X.Y.Z.tar.gz do stolendata é só x86_64; o arm64 vive em
               # mpv-arm64-X.Y.Z.tar.gz. Vai buscar o par da MESMA versão
               # (a mais recente que exista nos dois) e copia cada binário
@@ -149,9 +151,20 @@ jobs:
                   cp "$bin_arm" binaries/mpv-aarch64-apple-darwin
                   cp "$bin_x64" binaries/mpv-x86_64-apple-darwin
                   chmod +x binaries/mpv-aarch64-apple-darwin binaries/mpv-x86_64-apple-darwin
-                  echo "mpv macOS $v: arm64 + x86_64 copiados."
-                  ok=1
-                  break
+                  # ★ Correcção 1.9.17: a COMPILAÇÃO quer os binários por
+                  # arquitectura (acima), mas o EMPACOTADOR do target
+                  # universal pede o binário FUNDIDO
+                  # (binaries/mpv-universal-apple-darwin) — sem ele a build
+                  # da 1.9.16 falhou no bundling. O lipo (vem com o macOS)
+                  # junta as duas arquitecturas num só ficheiro.
+                  if lipo -create binaries/mpv-aarch64-apple-darwin binaries/mpv-x86_64-apple-darwin -output binaries/mpv-universal-apple-darwin; then
+                    chmod +x binaries/mpv-universal-apple-darwin
+                    echo "mpv macOS $v: arm64 + x86_64 + universal (lipo) prontos."
+                    ok=1
+                    break
+                  fi
+                  echo "lipo falhou para a versao $v — a tentar a proxima."
+                  rm -f binaries/mpv-aarch64-apple-darwin binaries/mpv-x86_64-apple-darwin
                 fi
               done
               ;;
