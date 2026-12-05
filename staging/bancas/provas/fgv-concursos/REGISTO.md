@@ -99,3 +99,87 @@ PDFs apagados: **sim** (os 2).
 - **Falhas:** nenhuma conversão falhou — os 16 MDs passaram os limiares (provas 41.013–90.627 B; gabaritos 3.501–14.741 B) e **todos os 16 PDFs foram apagados**.
 - **Fora desta ronda (limite de ~10 cadernos):** Senado outras especialidades (Processo Legislativo, Registro e Redação Parlamentar, etc.), Câmara Edital 3/4 (Técnica Legislativa, Consultor), SEFAZ-BA/ES, TRE/TJ adicionais (TJDFT 2022, TJ-MT 2024, TRT-16 2022 — URLs localizadas, ficam para a ronda seguinte).
 - Banco do Brasil (Cesgranrio) e ENAM/OAB: excluídos por instrução (frentes próprias / outra banca).
+
+---
+
+# Ronda 2 — 2026-12-05 (base incremental)
+
+Segunda ronda, sobre os alvos que ficaram da ronda 1. Mesma fonte (arquivo público do QConcursos) e mesmo método: prova + gabarito, conversão com `pdf2md.py`, **PDF apagado após conversão verificada** (prova > 20 KB; gabarito > 2 KB). Nota de método: o CDN valida ID + slug exactos (slug errado = 403 mesmo com ID certo); os IDs novos foram localizados por varrimento de intervalos com pedidos de 1 byte (HTTP 206 = encontrado) e por pesquisa web — nenhuma URL foi inventada.
+
+Total da ronda: **5 concursos, 6 cadernos de prova, 5 gabaritos, 11 MDs novos; 12 PDFs apagados, 0 mantidos.**
+
+## 7. TCU — Tribunal de Contas da União — 2022 (prova em 13/03/2022)
+
+Cargo: **Auditor Federal de Controle Externo** (caderno único, Tarde).
+
+| Ficheiro MD | Tamanho | Origem (URL) |
+|---|---|---|
+| `tcu-auditor-2022.md` | 112.251 B | https://arquivos.qconcursos.com/prova/arquivo_prova/87021/fgv-2022-tcu-auditor-federal-de-controle-externo-prova.pdf |
+| `tcu-auditor-2022-gabarito.md` | 5.416 B | https://arquivos.qconcursos.com/prova/arquivo_gabarito/87021/fgv-2022-tcu-auditor-federal-de-controle-externo-gabarito.pdf |
+
+PDFs apagados: **sim** (os 2).
+
+**Estrutura:** 100 questões objetivas em dois blocos — Bloco I (Conhecimentos Gerais: Língua Portuguesa, …) + Bloco II (Conhecimentos Específicos de controlo externo/auditoria). Gabarito em tabela completa.
+
+## 8. Senado Federal — 2022 (Edital 1) — segunda especialidade
+
+Cargo coberto nesta ronda: Analista Legislativo — **Processo Legislativo** (a ronda 1 cobriu Administração).
+
+| Ficheiro MD | Tamanho | Origem (URL) |
+|---|---|---|
+| `senado-analista-processo-legislativo-2022.md` | 93.244 B | https://arquivos.qconcursos.com/prova/arquivo_prova/89514/fgv-2022-senado-federal-analista-legislativo-processo-legislativo-prova.pdf |
+| `senado-analista-processo-legislativo-2022-gabarito.md` | 14.741 B | https://arquivos.qconcursos.com/prova/arquivo_gabarito/89514/fgv-2022-senado-federal-analista-legislativo-processo-legislativo-gabarito.pdf |
+
+PDFs apagados: **sim** (os 2).
+
+**Estrutura:** 70 questões objetivas + 2 questões discursivas. Módulo I (bloco comum: Língua Portuguesa, Raciocínio Lógico, Inglês, Direito Constitucional, Direito Administrativo) + Módulo II (específicos do cargo). O documento de gabaritos é o mesmo documento combinado de todos os cargos de Analista Legislativo já convertido na ronda 1 (mesmo tamanho, 14.741 B).
+
+## 9. SEFAZ-ES — 2021 (provas em 29/08/2021)
+
+Cargo: **Auditor Fiscal da Receita Estadual**.
+
+| Ficheiro MD | Tamanho | Origem (URL) |
+|---|---|---|
+| `sefaz-es-auditor-2021-manha.md` | 54.578 B | https://arquivos.qconcursos.com/prova/arquivo_prova/83450/fgv-2021-sefaz-es-auditor-fiscal-da-receita-estadual-manha-prova.pdf |
+| `sefaz-es-auditor-2021-tarde.md` | 51.483 B | https://arquivos.qconcursos.com/prova/arquivo_prova/83451/fgv-2021-sefaz-es-auditor-fiscal-da-receita-estadual-tarde-prova.pdf |
+| `sefaz-es-auditor-2021-gabarito.md` | 6.279 B | https://arquivos.qconcursos.com/prova/arquivo_gabarito/83451/fgv-2021-sefaz-es-auditor-fiscal-da-receita-estadual-tarde-gabarito.pdf |
+
+PDFs apagados: **sim** (os 4 descarregados — manhã/tarde, prova/gabarito).
+
+**Estrutura:** Prova 1 (Manhã) = 60 questões objetivas (Direito Tributário abre o caderno); Prova 2 (Tarde) = 50 questões objetivas + 1 questão discursiva. O gabarito definitivo é um documento único para P1 + P2 (tipos 1–4): os PDFs de gabarito da manhã e da tarde são o mesmo ficheiro (md5 idêntico), convertido uma só vez. No gabarito constam questões anuladas marcadas com `*` (ex.: P1 Tipo 1, questão 41).
+
+## 10. TJDFT — 2022
+
+Cargo: Analista Judiciário — **Suporte em Tecnologia da Informação**.
+
+| Ficheiro MD | Tamanho | Origem (URL) |
+|---|---|---|
+| `tjdft-analista-suporte-ti-2022.md` | 49.000 B | https://arquivos.qconcursos.com/prova/arquivo_prova/87871/fgv-2022-tj-dft-analista-judiciario-suporte-em-tecnologia-da-informacao-prova.pdf |
+| `tjdft-analista-suporte-ti-2022-gabarito.md` | 33.161 B | https://arquivos.qconcursos.com/prova/arquivo_gabarito/87871/fgv-2022-tj-dft-analista-judiciario-suporte-em-tecnologia-da-informacao-gabarito.pdf |
+
+PDFs apagados: **sim** (os 2).
+
+**Estrutura:** prova escrita objetiva e discursiva (60 questões objetivas + discursiva; Língua Portuguesa abre o caderno, seguida dos específicos de TI). O documento de gabaritos é combinado (vários cargos de Analista Judiciário, tipos 1–4) e inclui a tabela do cargo de Suporte em TI.
+
+## 11. TRT-16 (MA) — 2022
+
+Cargo: Analista Judiciário — **Área Judiciária**.
+
+| Ficheiro MD | Tamanho | Origem (URL) |
+|---|---|---|
+| `trt16-analista-judiciaria-2022.md` | 74.562 B | https://arquivos.qconcursos.com/prova/arquivo_prova/89551/fgv-2022-trt-16-regiao-ma-analista-judiciario-area-judiciaria-prova.pdf |
+| `trt16-analista-judiciaria-2022-gabarito.md` | 30.498 B | https://arquivos.qconcursos.com/prova/arquivo_gabarito/89551/fgv-2022-trt-16-regiao-ma-analista-judiciario-area-judiciaria-gabarito.pdf |
+
+PDFs apagados: **sim** (os 2).
+
+**Estrutura:** caderno único, Nível Superior, Tipo 1 Branca (questões objetivas + discursiva; bloco trabalhista/judiciário). O documento de gabaritos é combinado (vários cargos) e inclui a tabela da Área Judiciária.
+
+## Notas da ronda 2
+
+- **Falhas / não cobertos:**
+  - **Câmara dos Deputados 2023 — Edital 3, Analista Legislativo – Técnica Legislativa:** NÃO localizado no arquivo. Varrimento de IDs 100803–102800 com duas variantes de slug (simples e com o segmento duplicado da ronda 1) sem nenhum resultado. A prova existe no banco de questões do QConcursos (questões Q2322823+, manhã 60 questões de Conhecimentos Gerais; tarde 70 de Específicos, total 130), mas o PDF (`arquivo_prova`) não foi encontrado nesta ronda — fica para a ronda 3 (slug ou banda de IDs diferente).
+  - **Senado — Técnico Legislativo / Policial Legislativo:** slugs varridos nos IDs 89400–89620 sem resultado; o alvo "outra especialidade" ficou coberto por Processo Legislativo.
+  - **SEFAZ-BA:** a edição FGV acessível mais citada é a de 2022 (Agente de Tributos Estaduais); optou-se pela SEFAZ-ES 2021 (Auditor Fiscal), com prova + gabarito confirmados.
+  - **TJ-MT 2024:** não necessário — o alvo alternativo TRT-16 2022 ficou coberto.
+- **Falhas de conversão:** nenhuma — os 11 MDs passaram os limiares (provas 49.000–112.251 B; gabaritos 5.416–33.161 B) e **todos os 12 PDFs da ronda foram apagados**.
+- **Total acumulado da pasta (rondas 1 + 2): 11 concursos, 16 cadernos de prova, 11 gabaritos, 27 MDs.**

@@ -1,0 +1,874 @@
+# Tipo 1 – BRANCA
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+## Direito Tributário
+
+### 1
+
+Lei ordinária do Estado X prevê a quitação de débitos tributários estaduais por meio de dação em pagamento de bens imóveis, após prévia avaliação e aceitação pela Secretaria Estadual de Fazenda.
+Diante desse cenário, assinale a afirmativa correta.
+(A) A lei estadual ordinária poderia instituir esta nova modalidade de pagamento de tributos.
+(B) A dação em pagamento por meio de bens imóveis deveria ser instituída por lei estadual complementar.
+(C) A lei estadual não poderia condicionar o pagamento por dação à prévia avaliação pela Secretaria Estadual de Fazenda.
+(D) A Constituição não admite pagamento de tributo em espécie distinta de moeda (dinheiro).
+(E) O Código Tributário Nacional não admite pagamento de tributo em espécie distinta de moeda (dinheiro).
+
+### 2
+
+No Estado X, uma lei estadual conferiu poderes à autarquia estadual gestora do regime próprio de previdência dos servidores estaduais para fiscalizar, arrecadar e inclusive cobrar judicialmente a contribuição previdenciária dos servidores.
+(A) A lei estadual pode delegar a chamada capacidade tributária ativa à autarquia.
+(B) A autarquia estadual, por ser integrante da Administração
+
+Indireta, não pode arrecadar tributos.
+(C) A lei estadual viola a competência tributária do Estado X, conforme estabelecida na Constituição.
+(D) A lei estadual viola a competência tributária do Estado X, conforme estabelecida no Código Tributário Nacional.
+(E) A fiscalização e a arrecadação podem ser feitas pela autarquia, mas a cobrança judicial de tributos é ato privativo da Administração Direta do ente federado.
+
+### 3
+
+Em junho de 2021, a Assembleia Legislativa do Estado X iniciou a discussão da nova lei de repartição de receitas tributárias do ICMS com os Municípios, segundo os novos parâmetros exigidos pela Emenda Constitucional nº 108/2020.
+Diante desse cenário, analise as afirmativas a seguir, assinalando (V) para a verdadeira e (F) para a falsa.
+( ) Da parcela de ICMS pertencente aos Municípios, 65%, no máximo, deverão ser repassados na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços realizadas em seus territórios municipais.
+
+mínimo, deverão obrigatoriamente ser repassados, com base em indicadores de melhoria, nos resultados de aprendizagem e de aumento da equidade, considerado   - nível socioeconômico dos educandos.
+( ) A nova lei estadual poderá vincular 20% do produto da arrecadação do ICMS para repasse aos Municípios, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços realizadas em seus territórios municipais.
+As afirmativas são, na ordem apresentada, respectivamente, (A) V – V – V.
+(B) V - F – V.
+(C) V – V – F.
+(D) F – V – V.
+(E) F – F – F.
+
+### 4
+
+Em junho de 2021, Paulo, domiciliado em Vila Velha (ES), adquiriu, pela Internet, uma bicicleta para seu uso pessoal de uma sociedade empresária, sediada em Osasco (SP).
+Acerca do ICMS devido nesta operação, adotar-se-á a alíquota interestadual e caberá (A) a - Estado de São Paulo o ICMS correspondente à diferença entre a alíquota interna do Estado de São Paulo e a alíquota (B) ao Estado do Espírito Santo o ICMS correspondente à diferença entre a alíquota interna do Estado do Espírito Santo e a alíquota interestadual.
+(C) ao Estado de São Paulo o ICMS correspondente à diferença entre a alíquota interna do Estado do Espírito Santo e a (D) a - Estado do Espírito Santo o ICMS correspondente à diferença entre a alíquota interna do Estado de São Paulo e a (E) aos Estados do Espírito Santo e de São Paulo a partilha, em partes iguais, do ICMS correspondente à diferença entre a alíquota interna do Estado de São Paulo e a alíquota
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 5
+
+Fumaça Pura Ltda. - EPP (empresa de pequeno porte), fábrica artesanal de charutos, requereu sua adesão ao Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.
+Diante desse cenário, assinale a afirmativa correta.
+(A) S ua adesão a este regime não abrange, no Simples Nacional,
+
+  - recolhimento de Contribuição para o PIS/Pasep.
+(B) S ua adesão a este regime não abrange, no Simples Nacional,
+
+  - recolhimento de Contribuição para o Financiamento da
+Seguridade Social - COFINS.
+(C) S ua adesão a este regime não abrange, no Simples Nacional,
+
+  - recolhimento de Contribuição Patronal Previdenciária - CPP.
+(D) A empresa não pode aderir integralmente ao Simples
+
+Nacional, pois o valor do Simples Nacional a ser por ela recolhido não inclui as contribuições sociais.
+(E) A empresa não pode aderir ao Simples Nacional.
+
+### 6
+
+O Estado X, percebendo que o Estado Y estava atualmente mantendo irregularmente um benefício fiscal de ICMS, sem a devida autorização de convênio do Conselho Nacional de Política Fazendária, protocolou representação contra o Estado Y junto ao Ministério da Economia.
+Diante desse cenário, analise as afirmativas a seguir.
+I. O Estado Y, enquanto perdurar a irregularidade, não poderá contratar operações de crédito destinadas ao pagamento da sua dívida mobiliária.
+II. A representação do Estado X contra o Estado Y deve ser firmada pelo Secretário Estadual de Fazenda do Estado X.
+III. Compete ao Tribunal de Contas da União verificar a aplicação, pela União, das sanções previstas na LC 160/2017 contra o Está correto o que se afirma em (A) I, somente.
+(B) I I, somente.
+(C) I II, somente.
+(D) I e II, somente.
+(E) I, II e III.
+
+### 7
+
+A União resolveu exercer sua competência tributária residual criando um novo Imposto sobre Movimentações Financeiras.
+Acerca de tal imposto, assinale a afirmativa correta.
+(A) P oderá ser instituído por lei ordinária.
+(B) P oderá ser cumulativo.
+(C) Seu fato gerador poderá ser coincidente com o de outro imposto já previsto na Constituição.
+(D) S ua base de cálculo poderá ser coincidente com a de outro
+
+(E) Do produto de sua arrecadação, 20% pertencerá aos Estados e ao Distrito Federal.
+
+### 8
+
+João, proprietário de um imóvel com acesso à praia, pretende instituir uma servidão de passagem em favor de Jorge, para que este possa acessar a referida praia diretamente. Jorge se compromete a pagar, parceladamente, o valor do referido negócio jurídico, dando, em hipoteca, um terreno de sua propriedade para garantir o adimplemento.
+Acerca da incidência do Imposto de Transmissão de Bens Imóveis (ITBI) e do Imposto de Transmissão _Causa Mortis_ e Doações (ITCMD) nesse cenário, assinale a afirmativa correta.
+(A) T anto sobre a instituição de servidão de passagem quanto sobre a instituição da hipoteca incide ITBI.
+(B) Sobre a instituição de servidão de passagem incide ITBI; sobre a instituição da hipoteca não incide qualquer imposto de (C) Sobre a instituição de servidão de passagem não incide qualquer imposto de transmissão; sobre a instituição da hipoteca, incide ITBI.
+(D) S obre a instituição de servidão de passagem incide ITCMD;
+
+sobre a instituição da hipoteca, incide ITBI.
+(E) Tanto sobre a instituição de servidão de passagem como sobre a instituição da hipoteca, incide ITCMD.
+
+### 9
+
+Uma entidade religiosa, em difícil situação financeira, resolveu alugar apartamentos de sua propriedade, situados em diversos lugares do Município X, para fiéis da própria entidade. O dinheiro dos aluguéis é revertido em favor do pagamento das remunerações eclesiásticas dos ministros de culto, que se encontravam atrasadas.
+(A) A imunidade tributária em favor das entidades religiosas abarca apenas o templo e os imóveis a ele adjacentes.
+(B) Tais imóveis, em razão de a renda de seus aluguéis ser usada no pagamento de remuneração dos ministros de culto, não fazem jus à imunidade tributária de IPTU.
+(C) T ais imóveis, em razão de serem alugados a terceiros, não
+
+(D) T ais imóveis fazem jus à imunidade de IPTU, uma vez que o uso do valor dos aluguéis está relacionado com as finalidades essenciais da entidade.
+(E) O uso de valores da entidade para pagamento de ministros de culto configura distribuição proibida de suas rendas, devendo a condição de imune da entidade ser revogada.
+
+### 10
+
+Lei estadual, buscando ampliar as possibilidades de cobrança do crédito tributário e diminuir o custo de sua cobrança judicial, autorizou o protesto de Certidão de Dívida Ativa (CDA) referente a tributos estaduais.
+(A) A CDA constitui um título executivo judicial.
+(B) A CDA pode ser levada a protesto perante Tabelião de
+
+Protesto de Títulos.
+(C) A dívida ativa estadual deve ser cobrada mediante ação de execução fiscal, e não por meio de protesto.
+(D) A lavratura do protesto da CDA é feita por servidor público estadual vinculado ao órgão que está realizando a cobrança.
+(E) O protesto da CDA, por sua natureza de título público, impede a inscrição do nome do devedor em cadastros de proteção ao crédito.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 11
+
+Lei ordinária do Estado X, visando a uma maior transparência na Administração Tributária, determinou que fossem divulgadas, publicamente, no sítio eletrônico da Secretaria Estadual de Fazenda, as seguintes informações referentes aos contribuintes:
+I. representações fiscais para fins penais;
+II. inscrições na Dívida Ativa da Fazenda Pública;
+III. parcelamento ou moratória.
+Diante desse cenário e à luz do Código Tributário Nacional, assinale a afirmativa correta.
+(A) A divulgação de representações fiscais para fins penais viola o sigilo fiscal.
+(B) A divulgação de inscrições na Dívida Ativa da Fazenda Pública viola o sigilo fiscal.
+(C) A divulgação de parcelamento ou moratória viola o sigilo
+
+(D) A divulgação de representações fiscais para fins penais e de parcelamento ou moratória viola o sigilo fiscal.
+(E) A s informações divulgadas não violam o sigilo fiscal.
+
+### 12
+
+O Estado X não vem recolhendo a taxa municipal de coleta de lixo domiciliar quanto a um terreno em que pretende construir, no futuro, o novo prédio-sede da Secretaria Estadual de Fazenda.
+Em razão disto, teve o débito inscrito em dívida ativa e contra ele foi promovida a execução para cobrança dos valores não pagos.
+Diante desse cenário, assinale a afirmativa correta.
+(A) O Estado X goza de imunidade recíproca, não podendo ser cobrado por tal dívida.
+(B) A imunidade tributária recíproca não se aplica à hipótese, por se tratar de terreno ainda não vinculado a uma finalidade (C) A imunidade tributária recíproca não se aplica a taxas.
+(D) A taxa municipal de coleta de lixo domiciliar é inconstitucional, por tomar como base de cálculo a metragem do imóvel.
+(E) A taxa municipal de coleta de lixo domiciliar é inconstitucional, pelo fato de o serviço prestado ou posto à disposição, não ser específico e divisível.
+
+### 13
+
+Um contribuinte recebeu notificação para pagamento de um tributo com prazo de 30 dias. No 20º dia após receber a notificação, ainda não o tendo pagado (por não estar vencido o prazo de pagamento), precisou emitir uma certidão de quitação de débito referente àquele tributo.
+À luz do Código Tributário Nacional, a certidão de quitação de débitos a ser emitida deverá ser uma certidão (A) p ositiva.
+(B) n egativa.
+(C) p ositiva com efeito de negativa.
+(D) n egativa com efeito de positiva.
+(E) negativa de dívida ativa.
+
+### 14
+
+O Presidente da República enviou projeto de Resolução ao Senado Federal, majorando as alíquotas de ICMS aplicáveis às operações e prestações interestaduais.
+Sobre a hipótese, assinale a afirmativa correta.
+(A) O projeto de Resolução padece de vício de iniciativa.
+(B) Esse projeto de Resolução, caso proposto por um senador, necessitaria da maioria absoluta dos membros do Senado.
+(C) O quórum de aprovação desse projeto de Resolução é de maioria simples dos membros do Senado.
+(D) O quórum de aprovação desse projeto de Resolução é de dois terços dos membros do Senado.
+(E) A Resolução, se aprovada, se submete ao princípio da anterioridade tributária.
+
+### 15
+
+No Estado X, foi decretado pelo Governador o estado de calamidade pública referente às áreas fortemente afetadas por chuvas torrenciais. O Governador, por Medida Provisória (MP) estadual, também concedeu isenção de IPTU referente às áreas (A) T al isenção é heterônoma, sendo vedada pela Constituição.
+(B) Tal isenção não poderia ser concedida por medida provisória.
+(C) Tal isenção poderia ser concedida por decreto dos prefeitos dos municípios afetados, mas não por ato do Governador.
+(D) Para que a isenção concedida por MP estadual tivesse validade seria necessário o prévio reconhecimento da calamidade pública pela Assembleia Legislativa.
+(E) Para que a isenção concedida por MP estadual tivesse calamidade pública pelas Câmaras de Vereadores dos municípios afetados.
+
+#### Legislação Tributária do Espírito Santo
+
+### 16
+
+Luís, domiciliado em Vitória (ES), possui uma lancha, que fica ancorada no Iate Clube do Espírito Santo, registrada em seu nome perante a Capitania dos Portos.
+Por meio de convênio com a União, o Fisco estadual toma ciência de tal propriedade da lancha e notifica Luís para o pagamento do IPVA quanto a este bem.
+À luz da legislação do Estado do Espírito Santo e independentemente do entendimento jurisprudencial sobre o IPVA, assinale a afirmativa correta.
+(A) A propriedade de veículos automotores aquáticos não é fato gerador de IPVA.
+(B) As embarcações de até 7 metros de comprimento são isentas
+
+(C) A alíquota do IPVA é de 2% para embarcações.
+(D) O fato gerador do IPVA de embarcações ocorre quando do registro perante a Capitania dos Portos.
+(E) A s embarcações utilizadas exclusivamente em atividades pesqueiras, transporte de passageiros e lazer são isentas de
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 17
+
+À luz da vigente legislação estadual acerca do Imposto sobre Transmissão _Causa Mortis_ e Doação (ITCMD), analise as hipóteses a seguir, todas ocorridas no ano de 2021.
+I. José, legatário, renuncia ao legado em benefício do monte, sem ressalva ou condição, não tendo praticado qualquer ato que demonstre aceitação do legado.
+II. Maria recebe o valor estipulado em seguro de vida em seu favor em razão da morte de seu pai, Mário.
+III. Marcos, nu-proprietário de um imóvel, após a morte de sua mãe Rita, usufrutuária deste imóvel, consolida a propriedade plena.
+O ITCMD **_não_** incide em (A) I, apenas.
+(B) I e II, apenas.
+(C) I e III apenas (D) I I e III, apenas.
+(E) I, II e III.
+
+### 18
+
+Gustavo realizou doação de imóvel situado na área urbana de Guarapari (ES) para seu primo João, com cláusula de reserva de usufruto.
+Diante desse cenário, analise as afirmativas a seguir, assinalando (V) para a verdadeira e (F) para a falsa.
+( ) A base de cálculo do ITCMD, no caso, é o valor venal do
+
+( ) O valor mínimo dos bens e direitos para efeito de base de cálculo poderá ser estabelecido pela SEFAZ por meio de pautas de valores.
+( ) Para imóveis urbanos, a SEFAZ poderá estabelecer que, para efeito de base de cálculo, seja utilizado valor não inferior ao fixado para o lançamento do IPTU.
+As afirmativas são, na ordem apresentada, respectivamente, (A) V – V – V.
+(B) V - F – V.
+(C) V - V – F.
+(D) F – V – V.
+(E) F – F – F.
+
+### 19
+
+A sociedade empresária _Brinquedos ABC Ltda._ foi autuada pelo Fisco do Estado do Espírito Santo por ausência de recolhimento de ICMS. A empresa impugna administrativamente o lançamento, mas a decisão de 1ª instância lhe é desfavorável.
+Contra esta decisão, a sociedade empresária interpõe recurso ao Conselho Estadual de Recursos Fiscais (CERF), que, por uma de suas Câmaras, por maioria, mantém a decisão de 1ª instância. A sociedade empresária constata que há divergência entre as Câmaras do CERF sobre a interpretação jurídica da questão.
+Contra a decisão da Câmara, é cabível (A) r ecurso voluntário ao Pleno do CERF, sendo o juízo de admissibilidade realizado pelo Conselheiro Relator.
+(B) recurso de ofício ao Pleno do CERF, sendo o juízo de
+
+(C) recurso de revista ao Pleno do CERF, sendo o juízo de admissibilidade realizado pelo Conselheiro Presidente.
+(D) e mbargos de divergência ao Pleno do CERF, sendo o juízo de
+
+(E) incidente de uniformização ao Pleno do CERF, sendo o juízo de admissibilidade realizado pelo Conselheiro Relator.
+
+### 20
+
+A Federação do Comércio do Estado do Espírito Santo (FECOMÉRCIO-ES) deseja realizar uma consulta tributária referente ao recolhimento de ICMS de um novo tipo de calçado comercializado pelos varejistas de calçados no território estadual.
+Diante desse cenário, assinale a afirmativa correta.
+(A) A FECOMÉRCIO-ES não pode formular consultas tributárias, por não ser contribuinte de direito do ICMS nestas operações.
+(B) A FECOMÉRCIO-ES deve necessariamente expor a interpretação que dá aos dispositivos da legislação tributária aplicáveis à matéria consultada.
+(C) A consulta feita pela FECOMÉRCIO-ES suspende o curso do prazo para pagamento do tributo, em relação ao fato sobre que se pede interpretação da legislação aplicável.
+(D) A consulta feita pela FECOMÉRCIO-ES não impede, até o término do prazo fixado na resposta, o início de qualquer procedimento fiscal destinado à apuração de faltas relacionadas com a matéria consultada.
+(E) A orientação dada pela autoridade competente para responder à consulta não pode ser modificada por ato normativo de autoridade superior.
+
+### 21
+
+O frigorífico _Carne Boa Ltda_., sediado em Linhares (ES), responde a execuções fiscais por dívidas de ICMS cujo valor total é três vezes o montante do seu patrimônio líquido, apurado no seu último balanço patrimonial. Ademais, deixou de recolher o imposto declarado no Documento de Informações EconômicoFiscais (DIEF) referente a quatro meses alternados.
+( ) O frigorífico poderá ser considerado devedor contumaz pela ausência de recolhimento do ICMS declarado no DIEF referente a quatro meses alternados.
+( ) Caso ocorra a penhora de bens do frigorífico em execução fiscal, ele não poderá ser considerado devedor contumaz.
+( ) Uma medida especial de fiscalização passível de aplicação a frigoríficos é o controle eletrônico em relação às entradas e saídas de animais vivos e abatidos.
+(A) V – V – V.
+(B) V - F – V.
+(C) V – V – F.
+(D) F – V – V.
+(E) F – F – F.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 22
+
+Certas mercadorias em trânsito, desacompanhadas da devida documentação fiscal, foram apreendidas pela SEFAZ-ES.
+O proprietário das mercadorias, devidamente notificado, preferiu não participar do processo administrativo fiscal, tendo sido decretada sua revelia e, ao fim do procedimento definitivamente julgado, declarados abandonados os bens.
+Diante desse cenário, analise as afirmativas a seguir, assinalando (V) para a verdadeira e (F) para a falsa.
+( ) Em relação aos bens e mercadorias declarados abandonados, a SEFAZ-ES fica autorizada a proceder a doação a órgãos oficiais ou a instituições de educação ou de assistência social sem fins lucrativos.
+( ) Se a autoridade competente optar por não vender em leilão os bens, o sujeito passivo fica integralmente desobrigado relativamente ao débito fiscal apurado.
+( ) Se o produto da venda em leilão não bastar para o pagamento dos débitos tributários, o remanescente do referido débito será inscrito em dívida ativa.
+As afirmativas são, na ordem apresentada, respectivamente, (A) V – V – V.
+(B) V - F – V.
+(C) V - V – F.
+(D) F – V – V.
+(E) F – F – F.
+
+### 23
+
+Determinada sociedade empresária, sediada em Vila Velha (ES), deixou de cumprir obrigação tributária acessória, por ter retificado, após o prazo previsto na legislação estadual, arquivos magnéticos relativos à emissão de documentos fiscais de ICMS, por transmissão eletrônica de dados.
+Diante desse cenário, no caso concreto, (A) a plica-se multa cumulativamente pelo descumprimento previsto no enunciado e por ausência de retificação de documento obrigatório relativo à informação econômicofiscal.
+(B) n ão será aplicada multa se a retificação for feita dentro de 40 dias contados do vencimento da respectiva obrigação.
+(C) e m regra, a imposição de multa para uma infração exclui a aplicação de penalidades fixadas para outras infrações verificadas.
+(D) a multa pelo descumprimento é menor que a referente à ausência de retificação em outros tipos de documentos obrigatórios relativos à informação econômico-fiscal.
+(E) a imposição da multa exime o contribuinte da obrigação de sanar a irregularidade, a qual será sanada diretamente pelo Fisco.
+
+### 24
+
+A PETROBRASIL S.A., concessionária de exploração e produção de petróleo, contratou uma sociedade empresária com sede fora do país, para prestar serviços em atividades de produção de petróleo em campo petrolífero na área do pré-sal no Espírito Santo.
+A sociedade empresária contratada pretende fazer uso de equipamentos importados, os quais, após a utilização, serão remetidos de volta para seus países de origem, valendo-se, para fins de isenção e redução de base de cálculo de ICMS, do regime especial de tributação, conhecido como REPETRO-SPED.
+Acerca desse regime, assinale a afirmativa correta.
+(A) O REPETRO-SPED somente se aplica à aquisição no mercado interno.
+(B) O REPETRO-SPED não prevê hipóteses de redução de base de cálculo de ICMS.
+(C) A sociedade empresária estrangeira não pode se valer diretamente do REPETRO-SPED.
+(D) A escrituração pelo Sistema Público de Escrituração Digital no
+
+REPETRO-SPED é facultativa.
+(E) O REPETRO-SPED, quanto ao ICMS, não é aplicável às áreas
+
+### 25
+
+O supermercado _Bom Preço Ltda.,_ com sede em Colatina (ES), adquiriu da sociedade empresária _Computadores 100% Ltda.,_ sediada em São Paulo (SP), computadores para uso próprio em seu setor administrativo.
+Diante desse cenário e à luz da Lei Estadual nº 7.000/2001, analise as afirmativas a seguir, assinalando (V) para a verdadeira e (F) para a falsa.
+I. O fato gerador do diferencial de alíquota do ICMS perante o
+
+Estado do Espírito Santo se dá na saída do produto do estabelecimento no Estado de São Paulo.
+II. A base de cálculo deste ICMS é o valor da operação no Estado de São Paulo.
+III. O ICMS a pagar será o resultante da aplicação do percentual equivalente à diferença entre a alíquota interna e a interestadual sobre o valor da operação no Estado do Espírito (A) V – V – V.
+(B) V - F – V.
+(C) V – V – F.
+(D) F – V – F.
+(E) F – F – F.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 26
+
+Uma montadora de motocicletas instalada em Cariacica (ES) recolhe o ICMS pelo regime da substituição tributária (ICMS-ST) em relação às concessionárias que adquirem o produto da fábrica. Esta montadora obteve da SEFAZ autorização para cumprimento de certas obrigações fiscais por regime especial.
+Diante desse cenário, à luz da Lei Estadual nº 7.000/2001, assinale a afirmativa correta.
+(A) A base de cálculo, para fins de substituição tributária, exclui o valor do frete das motocicletas até as concessionárias.
+(B) O ICMS a ser pago pela montadora corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações internas sobre a base de cálculo e o valor do imposto devido pela operação própria da montadora.
+(C) O regime especial de cumprimento de obrigações fiscais concedido à montadora pode ser cancelado caso tenha sido apurado débito tributário pelo Fisco estadual, mesmo que ainda não inscrito em dívida ativa estadual.
+(D) A substituição exclui a responsabilidade solidária da concessionária pela satisfação integral ou parcial da obrigação nas hipóteses de erro ou omissão da montadora.
+(E) Caso o fato gerador presumido não ocorra, formulado o pedido de restituição pela concessionária e não havendo deliberação no prazo de 90 dias, a montadora poderá creditar, em sua escrita fiscal, o valor objeto do pedido.
+
+### 27
+
+Uma Turma de Julgamento de 1ª instância em processo administrativo-fiscal do Estado do Espírito Santo decidiu, em 01/06/2021, por unanimidade, julgar parcialmente procedente a impugnação do contribuinte, reduzindo o débito fiscal constante de auto de infração de ICMS de R$ 15.000,00 para R$ 5.000,00.
+Os autos foram remetidos à 2ª instância por meio de recurso de ofício.
+Diante desse cenário, no caso concreto, (A) c ompete ao Pleno do Conselho Estadual de Recursos Fiscais o julgamento de tal recurso de ofício.
+(B) - prazo para interposição de tal recurso de ofício é de 30 dias.
+(C) além do recurso de ofício, cabe recurso voluntário, mas este sem efeito suspensivo.
+(D) o recurso de ofício não está dotado de efeito suspensivo.
+(E) o procedimento adotado foi incorreto pois não cabe recurso
+
+### 28
+
+A sociedade empresária _ABC Streaming Ltda.,_ sediada em Vitória (ES), atua no ramo de disponibilização, sem cessão definitiva, de conteúdo de áudio, vídeo, imagem e texto por meio da Internet ( _streaming_ ). Ela foi autuada pelo Fisco Estadual por não estar recolhendo ICMS.
+A sociedade empresária impugna administrativamente a cobrança, alegando que já recolhe ISS sobre sua atividade, nos termos da lei de ISS de Vitória, e requer perícia sobre suas atividades para comprovar não ser contribuinte de ICMS.
+Sobre a hipótese, assinale a afirmativa correta.
+(A) A pendência da impugnação permite a expedição de Certidão
+
+Negativa de Débito para com a Fazenda Estadual sem ressalvas.
+(B) O julgador pode determinar que o impugnante faça prova do teor e vigência do direito municipal de Vitória (ES), ainda que seja a capital do Estado.
+(C) A impugnação deverá ser apresentada no prazo de 45 dias, contados da data em que se considerar feita a intimação da cobrança.
+(D) O julgador não pode indeferir o pedido de perícia, mesmo quando entendê-la prescindível.
+(E) O prazo previsto em lei para apresentação do laudo pericial na impugnação é de 90 dias.
+
+### 29
+
+A SEFAZ-ES recebeu denúncia anônima, acompanhada de fartos indícios de autoria e materialidade, de prática de ilícitos tributários quanto ao ICMS por parte da sociedade empresária _Computadores 123 Ltda_. Por isso, enviou notificação à sociedade empresária de que seria iniciado procedimento de fiscalização no local. A tentativa de notificação no endereço constante nos registros fiscais retornou sem êxito, informando-se que a empresa não funcionava mais lá.
+Poucos dias depois, a sociedade empresária contribuinte ingressou junto à SEFAZ-ES com pedido de cancelamento de sua inscrição estadual.
+Diante desse cenário e à luz da Lei Complementar Estadual nº 884/2018, assinale a afirmativa correta.
+(A) P resume-se entregue a notificação remetida para o endereço indicado pelo contribuinte em seus registros fiscais.
+(B) A baixa da inscrição estadual não poderá ser feita na iminência do início de procedimento fiscalizatório, caso as obrigações tributárias do contribuinte não estejam regulares.
+(C) Os livros apreendidos ou entregues pelo contribuinte serão devolvidos no prazo máximo de 120 dias, contados do início dos procedimentos de fiscalização.
+(D) A ordem de fiscalização não pode ter por base a denúncia anônima.
+(E) A solicitação de baixa não importa responsabilidade solidária dos sócios administradores no período da ocorrência dos respectivos fatos geradores.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 30
+
+José, microempreendedor individual (MEI), animador de festas independente, em 2021, necessita construir em terreno de sua propriedade um pequeno galpão para armazenar os objetos que utiliza em seu trabalho. No mesmo ano, recebeu em doação de seu pai, registrado junto ao seu CNPJ de MEI, uma caminhonete, no valor de R$ 50.000,00, usada exclusivamente para transporte dos materiais e utensílios para animação das festas.
+À luz deste cenário e da legislação do Estado do Espírito Santo, o microempreendedor individual José tem direito à isenção (A) d a taxa de licenciamento de edificações para construir o
+
+(B) do ITCMD sobre a doação.
+(C) do IPVA sobre o veículo.
+(D) d - ITCMD sobre a doação e à isenção de IPVA sobre o veículo.
+(E) da taxa de licenciamento de edificações para construir o galpão e à isenção de IPVA sobre o veículo.
+
+#### Contabilidade Avançada e de Custos
+
+### 31
+
+A sociedade empresária **Z** apresentava o balanço patrimonial a seguir, em 31/12/X0.
+
+|AtivoCirculante Caixa 200000 .|PatrimônioLíquido Cap Social 200000 . .|
+|---|---|
+|Total 200.000|Total 200.000|
+
+No ano de X1, a sociedade empresária **Z** auferiu receitas de serviços de R$ 400.000 à vista. Os custos com os serviços prestados foram de R$ 500.000, pagos à vista. Ainda, a sociedade empresária reconheceu provisão para contingências de duas causas na justiça, a primeira de R$ 30.000 e a segunda de R$ 10.000. A sociedade empresária **Z** apresentava fortes perspectivas de lucros nos anos seguintes.
+serviços de R$ 600.000 à vista. Os custos dos serviços prestados foram de R$ 300.000, pagos à vista. Além disso, a sociedade empresária ganhou a primeira causa na justiça e perdeu a segunda, tendo que pagar $10.000.
+Assinale a opção que indica, respectivamente, o imposto sobre a renda diferido de **Z** em 31/12/20X1 e em 31/12/20X2, evidenciado no Balanço Patrimonial, de acordo com o Pronunciamento Técnico CPC 32, Tributos sobre o Lucro, considerando a alíquota de imposto sobre a renda e da contribuição social de 34%.
+(A) R $ 13.600 e zero.
+(B) R $ 13.600 e R$ 3.400 (C) R $ 13.600 e R$ 32.980 (D) R $ 47.600 e R$ 4.420 (E) R $ 47.600 e R$ 43.180
+
+### 32
+
+Em 01/01/X1, a sociedade empresária **Y** adquiriu uma máquina por R$ 400.000. A vida útil estimada da máquina era de 10 anos e a depreciação é realizada pelo método linear, sendo considerado valor residual de zero.
+Os contadores da sociedade empresária **Y** fazem anualmente o teste de recuperabilidade de seus ativos imobilizados, estimando
+
+- valor justo líquido de despesas de venda e o valor em uso. Em relação à máquina, eles constataram que:
+
+|Ano|Venda|Uso|
+|---|---|---|
+|31/12/X1|350.000|380.000|
+|31/12/X2|350.000|300.000|
+|31/12/X3|210.000|200.000|
+|31/12/X4|180.000|180.000|
+|31/12/X5|180.000|210.000|
+
+Assinale a opção que indica a depreciação acumulada da máquina, em 31/12/X5.
+(A) R $ 150.000 (B) R $ 170.000 (C) R $ 173.333 (D) R $ 180.000 (E) R $ 200.000
+
+### 33
+
+Em 30/12/X1, a sociedade empresária **X** definiu que irá descontinuar sua atual fábrica. Na data, esse ativo tinha valor contábil de R$ 100.000. O valor de venda foi estimado em R$ 140.000. Ainda, foi previsto que a construção da nova fábrica iria demorar quatro meses, momento em que a fábrica antiga deixaria de ser usada.
+Assinale a opção que indica a apresentação e a mensuração da fábrica no balanço patrimonial da s ociedade empresária **X**, em (A) A tivo não Circulante mantido para a venda: R$ 100.000.
+(B) A tivo Imobilizado: R$ 100.000.
+(C) A tivo não Circulante mantido para a venda: R$ 140.000.
+(D) A tivo Imobilizado: R$ 140.000.
+(E) P ropriedade para Investimento: R$ 140.000.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 34
+
+Uma sociedade empresária apresentava, em 31/12/X1, o balanço
+
+|atrimonial a seguir.|Col2|
+|---|---|
+|Ativo Circulante Caixa 50.000 Ativo Imobilizado Máquina 200.000 Depreciação Acumulada 80.000 -|Patrimônio Líquido Capital Social 170.000|
+|Ativo Total 170.000|PL Total 170.000|
+
+A máquina era depreciada pelo método da linha reta e tinha vida útil estimada em 5 anos. Ainda, a sociedade empresária considerava valor residual de zero.
+Na elaboração das demonstrações contábeis de 31/12/X2, os contadores da sociedade empresária julgaram que a informação contábil seria mais relevante e confiável depreciando os ativos imobilizados pelo método dos benefícios gerados.
+Assinale a opção que indica, de acordo com o Pronunciamento Técnico CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, o procedimento contábil a ser efetuado pela sociedade empresária e o efeito decorrente da aplicação.
+
+(A) _R_ _etificação de Erro_ : deve-se refazer os balanços de X0 e de
+
+X1, apresentando-se a depreciação acumulada com base no método dos benefícios gerados.
+(B) _M_ _udança de Política Contábil_ : deve-se refazer o balanço de
+
+X1, apresentando a depreciação acumulada com base no método dos benefícios gerados em X1 e em X2.
+(C) _M_ _udança de Política Contábil_ : deve-se utilizar o método dos benefícios gerados a partir de X2, apenas.
+(D) _M_ _udança de Estimativa_ : deve-se refazer o balanço de X1, apresentando a depreciação acumulada com base no método dos benefícios gerados em X1 e em X2.
+(E) _M_ _udança de Estimativa_ : deve-se utilizar o método dos
+
+### 35
+
+A sociedade empresária **M** produz e vende cadeiras. O preço de venda unitário da cadeira é de R$ 60,00, enquanto seus custos variáveis são de R$ 20,00. Além disso, a sociedade **M** paga a seus funcionários uma comissão de 10% sobre o preço de venda, quando a cadeira é vendida.
+Em X0, os custos fixos da sociedade empresária foram de R$ 300.000 e, suas despesas fixas, de R$ 200.000. Ainda, os sócios de **M** exigem um lucro líquido mensal de R$ 10.000.
+Assinale a opção que indica o ponto de equilíbrio econômico da sociedade empresária **M** em X0, em unidades, considerando a alíquota de imposto sobre a renda e de contribuição social (A) 1 4.705 cadeiras.
+(B) 1 5.500 cadeiras.
+(C) 1 7.046 cadeiras.
+(D) 1 8.236 cadeiras.
+(E) 2 0.054 cadeiras.
+
+### 36
+
+Uma sociedade empresária apresentava, em 31/12/X0 e em 31/12/X1, as demonstrações contábeis a seguir.
+
+|Col1|DRE- 31/12/X1|Col3|Col4|Col5|
+|---|---|---|---|---|
+||Receita de Vendas|Receita de Vendas|500.000||
+||CMV||250.000 -||
+||Lucro Bruto||250.000||
+||Desp. operacionais:|Desp. operacionais:|||
+||aluguel||144.000 -||
+||salários||80.000 -||
+||depreciação||10.000 -||
+||Outras receitas|operacionais|operacionais||
+||Venda de computadores|Venda de computadores|5.000||
+||LAIR||21.000||
+||IRCS||7.140 -||
+||Lucro Líquido||13.860||
+|Balanço Patrimonial- 31/12/X1|Balanço Patrimonial- 31/12/X1|Balanço Patrimonial- 31/12/X1|||
+|Ativo Circulante 577.600|Ativo Circulante 577.600|Passivo|Circulante|17.140|
+|Caixa|577.600|Salários a pagar|Salários a pagar|10.000|
+|||IR a pagar|IR a pagar|7.140|
+|||Patrimônio Líquido|Patrimônio Líquido|560.460|
+|||Capital Social|Capital Social|450.000|
+|||Reserva|de Lucros|110.460|
+|Ativo Total 577.600|Ativo Total 577.600|Passivo|+ PL|577.600|
+
+|Col1|DRE- 31/12/X0|Col3|Col4|
+|---|---|---|---|
+||Receita de Vendas 400.000|Receita de Vendas 400.000||
+||CMV|200.000 -||
+||Lucro Bruto|200.000||
+||aluguel|120.000 -||
+||salários|60.000 -||
+||depreciação|10.000 -||
+||LAIR|10.000||
+||IRCS|3.400 -||
+||Lucro Líquido|6.600||
+|Caixa|500.000|Fornecedores|80.000|
+|Estoques|100.000|IR a pagar|3.400|
+|Imobilizado 30.000|Imobilizado 30.000|Patrimônio Líquido|546.600|
+|Computadores 50.000|Computadores 50.000|Capital Social|450.000|
+|Dep. Ac.|20.000 -|Reserva de Lucros|96.600|
+|Ativo Total 630.000|Ativo Total 630.000|Passivo+ PL|630.000|
+
+Assinale a opção que indica o fluxo de caixa gerado pela Atividade Operacional da sociedade empresária, em 31/12/X1.
+(A) R $ 13.860 (B) R $ 33.740 (C) R $ 43.860 (D) R $ 52.600 (E) R $ 53.860
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 37
+
+As Cias. **X** e **Y** apresentavam, em 31/12/X0, os balanços patrimoniais a seguir.
+
+|Ativo|Cia X|Cia Y|Col4|
+|---|---|---|---|
+|Caixa|100.000||10.000|
+|Terreno|||22.000|
+|Total do Ativo|100.000||32.000|
+|Patrimônio Líquido||||
+|Capital Social|100.000||32.000|
+|Total do PL|100.000||32.000|
+
+Em X1, a Cia. **X** comprou 80% da Cia. **Y** por R$ 40.000.
+Na data da compra, o valor de mercado do terreno era avaliado em R$ 30.000 e o valor de mercado da marca era avaliado em Assinale a opção que indica o _goodwill_ total contabilizado no balanço patrimonial consolidado em 31/12/X1, admitindo-se que
+
+- valor justo da parcela dos não controladores é igual ao do valor pago pelo novo controlador.
+(A) R $ 4.000 (B) R $ 5.000 (C) R $ 10.000 (D) R $ 14.400 (E) R $ 18.000
+
+### 38
+
+Uma entidade necessitava comprar uma ambulância para ser utilizada por seus empregados em emergências. O valor da ambulância era de R$ 400.000.
+Em 01/01/X0, o Governo Estadual concedeu à entidade uma subvenção enquadrada no Pronunciamento Técnico CPC 07 (R1) - Subvenção e Assistência Governamentais, no valor de R$ 100.000, para a compra da ambulância. A entidade cumpriu as exigências aplicáveis e adquiriu a ambulância. A vida útil estimada da ambulância era de 5 anos e ela era depreciada pelo método da linha reta, não sendo considerado valor residual.
+Em relação ao tratamento contábil da subvenção nas demonstrações contábeis da entidade, assinale a afirmativa correta.
+(A) R econhecimento de Receita de R$ 20.000 durante cinco anos, a partir de X0.
+(B) R econhecimento de Receita de R$ 100.000, em X0.
+(C) Reconhecimento de ativo realizável a longo prazo de
+
+R$ 100.000, amortizados em 5 anos.
+(D) R econhecimento de ativo intangível de R$ 100.000, amortizados em 5 anos.
+(E) R econhecimento de ativo imobilizado de R$ 100.000.
+
+### 39
+
+A Cia. **A** apresentava, em 02/01/X1, o balanço patrimonial a
+
+|Col1|Cia A|
+|---|---|
+|Ativo||
+|Investimentos- Cia B|50.000|
+|Total|50.000|
+|PL||
+|Capital Social|50.000|
+|Total|50.000|
+
+A Cia. **A** tem o controle compartilhado da Cia. **B** com a Cia. **X** e utiliza o método da equivalência patrimonial para avaliação do investimento. É definido que a Cia. **A** não tem responsabilidade pelos passivos de suas empresas investidas e não efetua pagamentos em nome delas.
+Em X1, a Cia. **B** apurou prejuízo de R$100.00.
+Assinale a opção que indica o tratamento contábil da Cia. **A** em relação ao investimento na Cia. **B**, em 31/12/X1, de acordo com o Pronunciamento Técnico CPC 18 - Investimento em Coligada, em Controlada e em Empreendimento Controlado em Conjunto.
+
+(A) D- Despesa de Equivalência Patrimonial - R$ 50.000;
+
+C- Investimentos - R$ 50.000.
+
+(B) D- Despesa de Equivalência Patrimonial - R$ 50.000;
+
+C- Provisão para passivo a descoberto - R$ 50.000.
+
+(C) D- Despesa de Equivalência Patrimonial - R$ 100.000;
+
+(D) D- Despesa de Equivalência Patrimonial - R$ 100.000;
+
+C- Provisão para contingências - R$ 100.000.
+
+(E) D- Despesa de Equivalência Patrimonial - R$ 100.000;
+
+C- Investimentos - R$ 50.000;
+
+### 40
+
+Em relação aos elementos integrantes do balanço patrimonial, analise as afirmativas a seguir.
+I. Componentes do ativo decorrentes de operações de longo
+
+II. Componentes do passivo decorrentes de operações de longo
+
+III. Componentes do ativo decorrentes de operações de curto prazo com efeito relevante.
+IV. Componentes do passivo decorrentes de operações de curto
+
+De acordo com o Pronunciamento Técnico CPC 12 - Ajuste a Valor Presente, assinale a opção que indica as afirmativas que devem ser ajustadas a valor presente.
+(A) I e II, somente.
+(B) I II e IV, somente.
+(C) I, II e III, somente.
+(D) II, III e IV, somente.
+(E) I, II, III e IV.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+#### Tecnologia da Informação aplicada à Auditoria Tributária
+
+**Utilize as tabelas T, R e S para resolver as próximas 3 questões**
+
+Considere um banco de dados relacional contendo as tabelas **T**, **R** e **S**, cujas instâncias são exibidas a seguir.
+
+### 41
+
+Assinale o _script_ SQL de criação das tabelas **T, R** e **S,** que esteja correto sintaticamente e seja compatível com as respectivas instâncias exibidas anteriormente.
+
+|T|Col2|Col3|
+|---|---|---|
+|A|B|C|
+|10|LPG Participações|S|
+|20|Serviços & Gerenciamento Remoto|N|
+|50|Academia Americana|S|
+|70|Distribuidora São João de Artigos para Festas|S|
+
+|R|Col2|Col3|
+|---|---|---|
+|D|E|F|
+
+|S|Col2|Col3|
+|---|---|---|
+|G|H|I|
+
+|(A)|create table T(A int not null B varchar(64) ,,|
+|---|---|
+||primary key (A))|
+||create table R(D int not null, E datetime,|
+||F money,|
+||primary key (D))|
+||create table S(G int not null, H int, I int,|
+||primary key(G,H),|
+||foreign key (G) references T(A),|
+||foreign key (H) references R(D))|
+|(B)|create table T(A int not null, B varchar(32),|
+||primary key (A))|
+||F money,|
+||primary key (D))|
+||primary key(G),|
+||primary key(H),|
+|(C)|create table T(A int not null, B varchar(64),|
+||primary key (A))|
+||F money,|
+||primary key (D))|
+||primary key(G,H),|
+||foreign key (H) references T(A),|
+||foreign key (G) references R(D))|
+|(D)|create table T(A int not null, B varchar(32),|
+||primary key (A))|
+||F money,|
+||primary key (D))|
+||primary key(G),|
+||primary key(H),|
+|(E)|create table T(A int not null, B varchar(32),|
+||primary key (A))|
+||F money,|
+||primary key (D))|
+||primary key(G,H),|
+||foreign key (G) references T(1),|
+||foreign key (H) references R(2))|
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 42
+
+Considere a tabela **T** e a execução dos dois comandos SQL a seguir.
+
+SELECT T.* FROM T LEFT JOIN S ON T.A = S.G ORDER BY 2
+
+SELECT T.* FROM T RIGHT JOIN S ON T.A = S.G ORDER BY 2
+
+Sem considerar as linhas de títulos, assinale o número de linhas produzidas por cada comando, na ordem.
+(A) Seis/zero.
+(B) S eis/seis.
+(C) S eis/sete.
+(D) S ete/seis.
+(E) S ete/sete.
+
+### 43
+
+No contexto da instância da tabela S, considere a execução do comando SQL a seguir.
+
+SELECT * FROM S WHERE (NOT G=10 OR I=12) AND NOT (H > 100 and H < 1000)
+
+Assinale o conjunto de linhas que corresponde ao resultado produzido pelo referido comando.
+
+### 44
+
+Maria está preparando um relatório sobre as empresas de serviços de um município, de modo a identificar e estudar o porte dessas empresas com vistas ao estabelecimento de políticas públicas e previsões de arrecadação.
+Maria pretende criar nove grupos de empresas, de acordo com os valores de faturamento, e recorreu às técnicas usualmente empregadas em procedimentos de _data mining_ para estabelecer as faixas de valores de cada grupo.
+Assinale a opção que apresenta a técnica diretamente aplicável a esse tipo de classificação.
+(A) A lgoritmos de associação.
+(B) Algoritmos de clusterização.
+(C) Árvores de decisão.
+(D) M odelagem de dados.
+(E) R egressão linear.
+
+### 45
+
+A Lei Geral de Proteção de Dados Pessoais faz distinção entre _dados pessoais_ e _dados pessoais sensíveis_.
+Assinale um tipo de dado que **_não_** se enquadra na categoria de (A) C onvicção religiosa.
+(B) Dados biométricos.
+(C) Data de nascimento.
+(D) F iliação a sindicatos.
+(E) O rigem étnica.
+
+### 46
+
+Segundo o Guia Prático EFD-ICMS/IPI, os arquivos digitais devem ser assinados por meio de certificado digital, tipo A1 ou A3.
+Na tabela de referência a seguir, considere as comparações sobre esses dois tipos.
+
+|Comparação|Característica|A1|A3|
+|---|---|---|---|
+|I|Permite a cópia em outros dispositivos|Sim|Não|
+|II|Validade|12 meses ou mais|12 meses|
+|III|Senha obrigatória|Não|Sim|
+|IV|Requer mídias|Não|Sim|
+
+Dessas comparações, estão corretas (A) I e II, somente.
+(B) I, III e IV, somente.
+(C) I I, III e IV, somente.
+(D) III e IV, somente.
+(E) I, II, III e IV.
+
+|(A)|10|12040|12|
+|---|---|---|---|
+||10|12041|12|
+|(B)|10|12040|12|
+||10|12041|12|
+||50|1497|12|
+|(C)|50|215|12|
+||70|214|20|
+|(D)|10|12040|12|
+||10|12041|12|
+||50|1497|12|
+||50|1498|10|
+|(E)|50|1497|12|
+||50|1498|10|
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 47
+
+No contexto do arquivo XML de uma NF-e, o esquema que rege a estrutura do arquivo estabelece, dentre outras coisas, o conjunto de _tags_ válidas.
+Assinale a _tag_ XML que pode ser repetida até 990 vezes em uma nota fiscal.
+(A) < compra> (B) < det> (C) < emit> (D) < ide> (E) < Signature>
+
+### 48
+
+Com referência ao arquivo digital associado à Escrituração Fiscal Digital – EFD ICMS IPI, assinale a lista que expressa corretamente a estrutura de apresentação dos registros.
+
+(A) R egistro 0001 - cabeçalho do arquivo
+
+Blocos A, B, C, D, E, G, H, K - Informações fiscais (dados) Bloco 0 - Outras Informações (dados) Bloco 3 - Controle e encerramento do arquivo (dados) Registro 9000 - encerramento do arquivo
+
+(B) Registro 0000 - abertura do arquivo
+
+Bloco 0 - Identificação e referências (registros de tabelas) Blocos 1, 2, 3, 4, 5, 6, 7, 8 - Informações fiscais (dados)
+
+(C) Registro 0001 - abertura do arquivo
+
+Bloco A - Identificação e referências (registros de tabelas) Blocos B, C, D, E, G, H, K - Informações fiscais (dados) Blocos 1, 2, 3, 4, 5, 6, 7, 8, - Outras Informações (dados)
+
+(D) Registro 0000 - abertura do arquivo
+
+(E) Registro 0000 - abertura do arquivo
+
+Blocos 1, 2, 3, 4, 5, 6, 7 - Informações fiscais (dados)
+
+### 49
+
+Com relação às validações efetuadas pelos Web Services na transmissão e submissão de arquivos de NF-e, considere o conjunto de regras de validação verificadas quando do recebimento de uma mensagem.
+Assinale a opção que apresenta o tipo de validação que **_não_** faz parte dessas regras.
+(A) Estrutura XML malformada no arquivo.
+(B) Número sequencial do item no XML fora de ordem incremental.
+(C) Presença de _tags_ inválidas em relação ao Schema XML.
+(D) P resença de um valor na _tag_ _cEAN_ preenchido e repetido em diferentes itens no mesmo documento fiscal.
+(E) Tamanho de mensagem XML que excede limite estabelecido.
+
+### 50
+
+Sobre as regras do _layout_ de preenchimento de um arquivo de Escrituração Fiscal Digital – EFD ICMS IPI, analise as afirmativas a seguir.
+I. O caractere "|" (pipe) deve ser utilizado como delimitador de campos.
+II. Uma data como _12 de Junho de 2021_, por exemplo, deve ser codificada como 12062021.
+III. Um valor decimal como mil e duzentos reais e cinquenta centavos, por exemplo, deve ser codificado como 1,200.50.
+IV. Valores que expressam percentuais devem ser seguidos pelo caractere “%”.
+Está correto o que se afirma em (A) I e II, somente.
+(B) I I e III, somente.
+(C) I, II e IV, somente.
+(D) II, III e IV, somente.
+(E) I, II, III e IV.
+
+#### Auditoria Tributária
+
+### 51
+
+De acordo com a Resolução CFC NBC TSP Estrutura Conceitual – Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público, assinale a opção que indica os usuários primários do relatório contábil de propósito geral das entidades do setor público.
+(A) A s entidades de auditoria pública.
+(B) A s agências reguladoras e supervisoras.
+(C) Os órgãos centrais de orçamento e controle.
+(D) A s entidades emprestadoras de recursos e de fomento.
+(E) Os cidadãos que recebem os serviços de entidades do setor
+
+### 52
+
+Dois tipos de informações financeiras podem ser produzidos por governos: as Estatísticas de Finanças Públicas do Setor Governo Geral (EFP) e as Demonstrações Contábeis de Propósito Geral (DC).
+Assinale a opção que indica uma diferença entre os dois tipos de (A) A s EFP são elaboradas anualmente, enquanto as DC mensalmente.
+(B) A s EFP seguem o regime de caixa, enquanto as DC o regime de competência.
+(C) A s EFP têm foco mais abrangente sobre os fluxos de caixa, enquanto as DC têm como foco a geração de resultados.
+(D) As EFP têm, entre seus objetivos, a definição da política fiscal e a avaliação de seus impactos, enquanto as DC fornecem informações para prestação de contas e tomada de decisão.
+(E) A s EFP estão voltadas para as receitas e as despesas governamentais somente, enquanto as DC estão voltadas para os ativos, passivos, receitas e despesas governamentais.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 53
+
+Assinale a opção que indica o fator levado em consideração pelo auditor na determinação do tamanho da amostra em testes de controle e o efeito no tamanho da amostra, mantendo os outros fatores iguais.
+(A) A umento na extensão na qual a avaliação de risco do auditor leva em consideração os controles relevantes: redução.
+(B) Aumento no nível de segurança desejado do auditor de que a taxa tolerável de desvio não seja excedida pela taxa real de desvio na população: redução.
+(C) Aumento na taxa tolerável de desvio: aumento.
+(D) A umento na quantidade de unidades de amostragem na
+
+(E) Aumento na taxa esperada de desvio da população a ser testada: aumento.
+
+### 54
+
+O auditor independente de uma companhia aberta declarou em seu relatório, na seção “Outros Assuntos”, que submeteu aos procedimentos de auditoria executados, a demonstração (A) dos Fluxos de Caixa.
+(B) do Valor Adicionado.
+(C) do Resultado Abrangente.
+(D) das Despesas Operacionais.
+(E) das Mutações do Patrimônio Líquido.
+
+### 55
+
+No processo de auditoria de uma entidade em que o estoque é relevante, o acompanhamento da contagem física dos estoques é impraticável, devido à sua localização. O auditor considera que os possíveis efeitos de distorções não detectados poderiam ser relevantes, mas não generalizados.
+No caso, o auditor independente deve (A) e mitir um relatório com abstenção de opinião.
+(B) u tilizar os dados fornecidos pela empresa para realizar a contagem física dos estoques.
+(C) omitir o fato em seu relatório, porque as distorções localizadas não devem ser consideradas.
+(D) u sar procedimentos alternativos, como a inspeção da documentação da venda de itens específicos adquiridos antes da contagem física dos estoques.
+(E) c omunicar aos responsáveis as distorções identificadas durante a auditoria, que dariam origem a uma opinião modificada, e renunciar ao trabalho.
+
+### 56
+
+Em uma auditoria de grupo econômico, foi constatado que as demonstrações contábeis consolidadas apresentavam distorções, devido à não consolidação de uma controlada. A distorção foi considerada relevante e generalizada, de modo que não foi praticável determinar seus efeitos. Ainda, o auditor concluiu que não havia incerteza em relação à capacidade de continuidade operacional da entidade e determinou que não havia outros assuntos de auditoria a serem comunicados no relatório.
+Assinale a opção que indica o relatório emitido pelo auditor (A) O pinião sem ressalva.
+(B) O pinião com ressalva.
+(C) O pinião adversa.
+(D) Abstenção de opinião.
+(E) O pinião não qualificada.
+
+### 57
+
+Ao auditar uma sociedade empresária, o auditor independente constatou que o resultado estava superavaliado.
+Assinale a opção que indica uma possível causa desse efeito no (A) A sociedade empresária não reconheceu a perda de recuperabilidade de seus ativos intangíveis.
+(B) A sociedade empresária não reconheceu o valor residual de seus ativos imobilizados para cálculo da depreciação.
+(C) A sociedade empresária não reconheceu a reversão da provisão para contingências de uma causa julgada favoravelmente na justiça.
+(D) A sociedade empresária não contabilizou o lucro obtido com a venda de um ativo imobilizado.
+(E) A sociedade empresária não reconheceu os dividendos declarados no período.
+
+### 58
+
+Assinale a opção que indica, respectivamente, um erro que pode ser constatado por meio da auditoria do passivo de uma entidade e o efeito que o erro pode gerar.
+(A) Reconhecimento de empréstimo fictício / Superavaliação das despesas financeiras.
+(B) Não reconhecimento de um passivo contingente / Melhoria nos indicadores de liquidez.
+(C) Cálculo errado das perdas estimadas com crédito de liquidação duvidosa / Melhoria na aparência da empresa junto aos credores.
+(D) Não contabilização da baixa do estoque / Ausência de produtos para venda.
+(E) Reconhecimento de despesa antecipada por valor maior /
+
+Subavaliação do caixa.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+### 59
+
+Com relação a um trabalho de auditoria inicial, em que as demonstrações contábeis do período anterior não foram auditadas, analise as situações a seguir.
+I. O auditor concluiu que os saldos iniciais contêm distorção que afeta de forma relevante as demonstrações contábeis do período corrente e o efeito da distorção não é devidamente registrado.
+II. O auditor concluiu que políticas contábeis do período corrente não estão aplicadas de maneira uniforme em relação aos saldos iniciais, de acordo com a estrutura de relatório financeiro aplicável.
+III. O auditor concluiu que uma mudança nas políticas contábeis não está devidamente registrada, de acordo com a estrutura de relatório financeiro aplicável.
+Assinale a opção que indica as situações em que o auditor deve expressar opinião com ressalva ou adversa.
+(A) I, apenas (B) I e II, apenas.
+(C) I e III, apenas.
+(D) I I e III, apenas.
+(E) I, II e III.
+
+### 60
+
+Alguns indicadores podem sugerir que transações significativas, fora do curso normal dos negócios de uma entidade, podem ter sido contabilizados com a intenção de produzir informações contábeis fraudulentas ou ocultar apropriação indevida de ativos.
+As opções a seguir apresentam alguns desses indicadores, **_à_** **_exceção de uma._** Assinale-a.
+(A) A forma das transações parece excessivamente complexa.
+(B) A administração realiza apenas operações à vista.
+(C) A administração não discute a natureza e a contabilização das transações com os responsáveis pela governança da entidade, e a documentação é inadequada.
+(D) A administração dá mais ênfase à necessidade de tratamento contábil específico do que à razão econômica subjacente da operação.
+(E) As transações que envolvem partes relacionadas de entidades não consolidadas, não foram adequadamente revisadas ou aprovadas pelos encarregados da governança da entidade.
+
+Concurso Público SEFAZ-ES 2021 FGV Conhecimento
+
+Realizacao
