@@ -87,7 +87,7 @@ export default function LlamaManager({ onClose, onReady }: LlamaManagerProps) {
     setBusy(`Baixando ${m.label} (${(m.size_mb / 1000).toFixed(1)} GB)...`);
     setError(null);
     try {
-      const path = await llamaDownloadModel(m.url, m.filename);
+      const path = await llamaDownloadModel(m.url, m.filename, m.size_mb);
       setSelectedModel(m.filename);
       setGpuLayers(m.recommended_gpu_layers);
       setBusy(null);
