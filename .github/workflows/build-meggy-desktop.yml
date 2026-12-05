@@ -125,14 +125,35 @@ jobs:
               fi
               ;;
             macos-latest)
-              latest=$(curl -fsL 'https://laboratory.stolendata.net/~djinn/mpv_osx/' \
-                | grep -oE 'mpv-[0-9]+\.[0-9]+\.[0-9]+\.tar\.gz' | sort -Vu | tail -1 || true)
-              if [ -n "$latest" ]; then
-                curl -fL "https://laboratory.stolendata.net/~djinn/mpv_osx/$latest" -o mpv-mac.tar.gz
-                tar xzf mpv-mac.tar.gz
-                bin=$(find . -path '*mpv.app/Contents/MacOS/mpv' | head -1)
-                if [ -n "$bin" ]; then cp "$bin" binaries/mpv-universal-apple-darwin && chmod +x binaries/mpv-universal-apple-darwin && ok=1; fi
-              fi
+              # ★ Correcção 1.9.16: a build universal compila cada arquitectura
+              # em separado e o tauri-build exige os sidecars POR arquitectura
+              # (binaries/mpv-aarch64-apple-darwin e .../mpv-x86_64-apple-darwin)
+              # — o nome "mpv-universal-apple-darwin" NÃO é aceite e a build
+              # falhava com "resource path ... doesn't exist". E o tarball
+              # mpv-X.Y.Z.tar.gz do stolendata é só x86_64; o arm64 vive em
+              # mpv-arm64-X.Y.Z.tar.gz. Vai buscar o par da MESMA versão
+              # (a mais recente que exista nos dois) e copia cada binário
+              # para o seu nome. Sem par completo, ok fica vazio e entra o
+              # overlay sem-mpv (a build passa, com o aviso).
+              base_url='https://laboratory.stolendata.net/~djinn/mpv_osx'
+              listing=$(curl -fsL "$base_url/" || true)
+              vers=$(printf '%s' "$listing" | grep -oE 'mpv-arm64-[0-9]+\.[0-9]+\.[0-9]+\.tar\.gz' | sed 's/^mpv-arm64-//; s/\.tar\.gz$//' | sort -Vur || true)
+              for v in $vers; do
+                if ! printf '%s' "$listing" | grep -q "mpv-$v\.tar\.gz"; then continue; fi
+                rm -rf mpv-arm mpv-x64 && mkdir -p mpv-arm mpv-x64
+                if ! curl -fL "$base_url/mpv-arm64-$v.tar.gz" -o mpv-arm.tgz || ! curl -fL "$base_url/mpv-$v.tar.gz" -o mpv-x64.tgz; then continue; fi
+                tar xzf mpv-arm.tgz -C mpv-arm && tar xzf mpv-x64.tgz -C mpv-x64 || continue
+                bin_arm=$(find mpv-arm -path '*mpv.app/Contents/MacOS/mpv' | head -1)
+                bin_x64=$(find mpv-x64 -path '*mpv.app/Contents/MacOS/mpv' | head -1)
+                if [ -n "$bin_arm" ] && [ -n "$bin_x64" ]; then
+                  cp "$bin_arm" binaries/mpv-aarch64-apple-darwin
+                  cp "$bin_x64" binaries/mpv-x86_64-apple-darwin
+                  chmod +x binaries/mpv-aarch64-apple-darwin binaries/mpv-x86_64-apple-darwin
+                  echo "mpv macOS $v: arm64 + x86_64 copiados."
+                  ok=1
+                  break
+                fi
+              done
               ;;
             *)
               echo "Linux: sem sidecar empacotado — a app cai para o mpv do PATH."
