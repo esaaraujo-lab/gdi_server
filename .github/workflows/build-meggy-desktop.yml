@@ -192,9 +192,10 @@ jobs:
           # right-click → Open. On Windows/Linux these vars are ignored.
           CODESIGN_IDENTITY: ''
           APPLE_SIGNING_IDENTITY: ${{ matrix.platform == 'macos-latest' && '-' || '' }}
-          APPLE_ID: ''
-          APPLE_PASSWORD: ''
-          APPLE_TEAM_ID: ''
+          # NÃO definir APPLE_ID/APPLE_PASSWORD/APPLE_TEAM_ID (nem vazios):
+          # com as variáveis presentes, o bundler tenta notarizar e falha
+          # ("Team ID must be at least 3 characters"). Sem elas, assina
+          # ad-hoc (-) e salta a notarização. (corrigido na 1.9.19)
 
       - name: Find build artifacts
         id: find
