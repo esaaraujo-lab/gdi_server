@@ -118,6 +118,13 @@ type Props = {
 };
 
 export default function MindMapPanel({ lessonName, coursePath, driveIndex, folderPath }: Props) {
+  // ★ v1.9.15 — correcção do contrato com o worker (a v1.9.14 nasceu a ler
+  // respostas que não existem): o GET devolve {maps:[…]} e o generate
+  // devolve {tree} no topo — a app lia d.map.tree, por isso nunca via o
+  // mapa já gerado e mostrava "Não foi possível gerar o mapa agora." mesmo
+  // quando o servidor tinha gerado e guardado. E o coursePath da API é o
+  // caminho da PASTA da aula (semântica do site), não o do ficheiro.
+  const apiCoursePath = folderPath || coursePath;
   const [tree, setTree] = useState<MMTree | null>(null);
   const [author, setAuthor] = useState<string>("");
   const [msg, setMsg] = useState<string>("A carregar o mapa mental…");
@@ -192,10 +199,33 @@ export default function MindMapPanel({ lessonName, coursePath, driveIndex, folde
     return out;
   }
 
+  // ★ v1.9.15: procura o mapa já guardado no servidor (o mesmo que o site
+  // vê). Primeiro com o coursePath da pasta; se a grafia do caminho diferir,
+  // tenta só pelo nome e aceita apenas o mapa desta pasta (ou sem pasta).
+  async function findExisting(): Promise<{ tree: MMTree; author: string } | null> {
+    try {
+      const d = await mindmapGet("/api/ai/mindmap?lessonName=" + encodeURIComponent(lessonName) + "&coursePath=" + encodeURIComponent(apiCoursePath));
+      const maps = d && d.ok && Array.isArray(d.maps) ? d.maps : [];
+      if (maps.length && maps[0].tree) return { tree: maps[0].tree as MMTree, author: maps[0].author || "" };
+    } catch (_) { /* tenta sem coursePath */ }
+    try {
+      const d = await mindmapGet("/api/ai/mindmap?lessonName=" + encodeURIComponent(lessonName));
+      const maps = d && d.ok && Array.isArray(d.maps) ? d.maps : [];
+      const norm = (s: string) => { try { return decodeURIComponent(s); } catch (_) { return s; } };
+      const mine = maps.find((x: any) => x && x.tree && (!x.coursePath || norm(String(x.coursePath)).replace(/\/+$/, "") === norm(apiCoursePath).replace(/\/+$/, "")));
+      if (mine) return { tree: mine.tree as MMTree, author: mine.author || "" };
+    } catch (_) { /* sem mapa */ }
+    return null;
+  }
+
   async function generate(force: boolean) {
     setError("");
     setMsg("🐩 A Meggy está a gerar o mapa mental… (pode demorar até 1 minuto)");
     setTree(null);
+    if (!force) {
+      const ex = await findExisting();
+      if (ex) { setTree(ex.tree); setAuthor(ex.author); setMsg(""); return; }
+    }
     const sourceText = await collectSource();
     if (sourceText.trim().length < 200) {
       const pdfSeen = (collectSource as any)._pdfSeen || 0;
@@ -206,10 +236,10 @@ export default function MindMapPanel({ lessonName, coursePath, driveIndex, folde
       return;
     }
     try {
-      const d = await mindmapPost("/api/ai/mindmap/generate", { lessonName, coursePath, sourceText, force });
-      if (d && d.ok && d.map && d.map.tree) {
-        setTree(d.map.tree as MMTree);
-        setAuthor(d.map.author || "");
+      const d = await mindmapPost("/api/ai/mindmap/generate", { lessonName, coursePath: apiCoursePath, sourceText, force });
+      if (d && d.ok && d.tree) {
+        setTree(d.tree as MMTree);
+        setAuthor(d.author || "");
         setMsg("");
       } else {
         setMsg("");
@@ -224,21 +254,14 @@ export default function MindMapPanel({ lessonName, coursePath, driveIndex, folde
   useEffect(() => {
     let alive = true;
     (async () => {
-      try {
-        const d = await mindmapGet("/api/ai/mindmap?lessonName=" + encodeURIComponent(lessonName) + "&coursePath=" + encodeURIComponent(coursePath));
-        if (!alive) return;
-        if (d && d.ok && d.map && d.map.tree) {
-          setTree(d.map.tree as MMTree);
-          setAuthor(d.map.author || "");
-          setMsg("");
-          return;
-        }
-      } catch (_) { /* gera a seguir */ }
+      const ex = await findExisting().catch(() => null);
+      if (!alive) return;
+      if (ex) { setTree(ex.tree); setAuthor(ex.author); setMsg(""); return; }
       if (alive) generate(false);
     })();
     return () => { alive = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [lessonName, coursePath]);
+  }, [lessonName, folderPath]);
 
   // ─── explicações ───
   async function explainNode(key: string) {
@@ -249,7 +272,7 @@ export default function MindMapPanel({ lessonName, coursePath, driveIndex, folde
     const nodeKey = info.texts.join(" > ").slice(0, 320);
     setPanel({ key, title: info.nodeText, body: "A Meggy está a explicar…" });
     try {
-      const d = await mindmapGet("/api/ai/mindmap/explain?lessonName=" + encodeURIComponent(lessonName) + "&coursePath=" + encodeURIComponent(coursePath) + "&nodeKey=" + encodeURIComponent(nodeKey));
+      const d = await mindmapGet("/api/ai/mindmap/explain?lessonName=" + encodeURIComponent(lessonName) + "&coursePath=" + encodeURIComponent(apiCoursePath) + "&nodeKey=" + encodeURIComponent(nodeKey));
       if (d && d.ok && d.note) {
         if (seq === expSeq.current) setPanel({ key, title: info.nodeText, body: d.note.explanation || "", author: d.note.author || "Aluno" });
         return;
@@ -259,7 +282,7 @@ export default function MindMapPanel({ lessonName, coursePath, driveIndex, folde
     setPanel({ key, title: info.nodeText, body: "A gerar a explicação… (a primeira vez demora uns segundos)" });
     const sourceText = await collectSource();
     try {
-      const d2 = await mindmapPost("/api/ai/mindmap/explain", { lessonName, coursePath, nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText });
+      const d2 = await mindmapPost("/api/ai/mindmap/explain", { lessonName, coursePath: apiCoursePath, nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText });
       if (seq !== expSeq.current) return;
       if (d2 && d2.ok && d2.note) setPanel({ key, title: info.nodeText, body: d2.note.explanation || "", author: d2.note.author || "Aluno" });
       else setPanel({ key, title: info.nodeText, body: "⚠️ " + ((d2 && d2.error) || "Não foi possível gerar a explicação agora.") });
@@ -274,11 +297,11 @@ export default function MindMapPanel({ lessonName, coursePath, driveIndex, folde
     if (!info) return "fail";
     const nodeKey = info.texts.join(" > ").slice(0, 320);
     try {
-      const d = await mindmapGet("/api/ai/mindmap/explain?lessonName=" + encodeURIComponent(lessonName) + "&coursePath=" + encodeURIComponent(coursePath) + "&nodeKey=" + encodeURIComponent(nodeKey));
+      const d = await mindmapGet("/api/ai/mindmap/explain?lessonName=" + encodeURIComponent(lessonName) + "&coursePath=" + encodeURIComponent(apiCoursePath) + "&nodeKey=" + encodeURIComponent(nodeKey));
       if (d && d.ok && d.note) return "have";
     } catch (_) { /* gera */ }
     try {
-      const d2 = await mindmapPost("/api/ai/mindmap/explain", { lessonName, coursePath, nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText });
+      const d2 = await mindmapPost("/api/ai/mindmap/explain", { lessonName, coursePath: apiCoursePath, nodeKey, nodeText: info.nodeText, pathText: nodeKey, sourceText });
       if (d2 && d2.ok && d2.note) return "made";
     } catch (_) { /* falhou */ }
     return "fail";
