@@ -2202,7 +2202,7 @@ async function isaCacheSaveInternal(user, gd0, key, body){
       try {
         // ★ v84-FIX-BATTALION BUG 4: serializa RMW por folderId — sem isso, saves concorrentes
         // com chaves diferentes → last-write-wins → outras chaves perdidas.
-        await withIsaCacheLock(folderId, async () => {
+        await battalionRace114(withIsaCacheLock(folderId, async () => { // ★ v2.15.114: tecto 15s no RMW do Drive
           const cache = await gdiIsaCacheRead(gd0, folderId);
           cache[key] = entry;  // ★ FASE 1: same entry shape as KV (with author)
           // limita a 200 aulas mais recentes (evita crescer indefinidamente)
@@ -2213,7 +2213,7 @@ async function isaCacheSaveInternal(user, gd0, key, body){
           }
           const ok = await gdiIsaCacheWrite(gd0, folderId, cache);
           driveOk = ok;
-        });
+        }), 15000, false);
       } catch (e) { console.warn('[Meggy Drive] save failed:', e.message); }
     } else {
       console.warn('[Meggy Drive] save skipped: no folderId');
@@ -13597,8 +13597,12 @@ async function handleBattalion(request, event){
   if(onlyMissing){
     try{ const _pj21589 = await battalionJobRead(courseKey); if(_pj21589 && _pj21589.done === true) _carry21589 = _pj21589; }catch(_){}
   }
-  const job = { jobId: (_carry21589 && _carry21589.jobId) || ('battalion:' + (courseKey || 'sem-chave') + ':' + Date.now()), module: courseKey, total: pdfList.length, processed: (_carry21589 && _carry21589.processed) || 0, skipped: (_carry21589 && Array.isArray(_carry21589.skipped)) ? _carry21589.skipped.slice() : [], finished: false, done: !!(_carry21589 && _carry21589.done === true), updatedAt: Date.now(), error: null, onlyMissing: onlyMissing, parts: (_carry21589 && _carry21589.parts) || null };  // ★ v2.15.89: onlyMissing + estado por parte
+  const job = { jobId: (_carry21589 && _carry21589.jobId) || ('battalion:' + (courseKey || 'sem-chave') + ':' + Date.now()), module: courseKey, total: pdfList.length, processed: (_carry21589 && _carry21589.processed) || 0, skipped: (_carry21589 && Array.isArray(_carry21589.skipped)) ? _carry21589.skipped.slice() : [], finished: false, done: !!(_carry21589 && _carry21589.done === true), updatedAt: Date.now(), error: null, onlyMissing: onlyMissing, coursePath: coursePath, lessonName: lessonName, parts: (_carry21589 && _carry21589.parts) || null }; // ★ v2.15.115: coursePath/lessonName no registo (re-accionar pelo status)  // ★ v2.15.89: onlyMissing + estado por parte
   await battalionJobWrite(job);
+  // ★ v2.15.115: guarda os PDFs (com texto) numa chave KV própria —
+  //   é o que permite ao poll de estado RE-ACCIONAR o trabalho quando
+  //   a execução de fundo é cortada pela plataforma a meio.
+  try { const _kv115 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null; if (_kv115 && pdfList.length) await _kv115.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify({ coursePath: coursePath, lessonName: lessonName, pdfs: pdfList }), { expirationTtl: 7 * 24 * 3600 }); } catch(_){}
 
   // ★ dispara processamento em background (event.waitUntil mantém o worker vivo após resposta)
   if(event && event.waitUntil){
@@ -13607,34 +13611,96 @@ async function handleBattalion(request, event){
   return new Response(JSON.stringify({ok:true, message:'Batalhão iniciado em background', courseKey, pdfs: pdfList.length, job}), {headers: {...cors, 'Cache-Control':'no-store'}});
 }
 
+// ── v2.15.113: timeout por parte do batalhão ─────────────────────
+//   Cada geração de parte corre com Promise.race contra um relógio
+//   de 150s: ao expirar, a parte fica 'failed' (reason 'timeout') e
+//   o job AVANÇA — nunca mais pendura o batalhão inteiro. O tecto é
+//   injectável (globalThis.__BATTALION_PART_TIMEOUT_MS113) p/ testes.
+const BATTALION_PART_TIMEOUT_MS113 = 150000;
+function battalionWithTimeout113(p, label){
+  const limit = (typeof globalThis !== 'undefined' && globalThis.__BATTALION_PART_TIMEOUT_MS113) || BATTALION_PART_TIMEOUT_MS113;
+  let _tm = null;
+  const _timeout = new Promise(function(_, reject){
+    _tm = setTimeout(function(){
+      const e = new Error('timeout na parte ' + (label || '') + ' (' + limit + 'ms)');
+      e.code = 'BATTALION_PART_TIMEOUT';
+      reject(e);
+    }, limit);
+    if (_tm && typeof _tm.unref === 'function') _tm.unref();
+  });
+  return Promise.race([Promise.resolve(p), _timeout]).finally(function(){ if (_tm) clearTimeout(_tm); });
+}
+
+// ── v2.15.114: race com fallback — nenhum passo de rede (Drive/KV/
+//   token) pode pendurar o batalhão nem o save ISA. Ao expirar o
+//   relógio, resolve o fallback e o fluxo AVANÇA (a promessa original
+//   pode assentar depois; o resultado é descartado). Nunca rejeita.
+function battalionRace114(p, ms, fallback){
+  const limit = (typeof globalThis !== 'undefined' && globalThis.__BATTALION_RACE_CAP114) ? Math.min(ms, globalThis.__BATTALION_RACE_CAP114) : ms;
+  return new Promise(function(resolve){
+    let done = false;
+    const tm = setTimeout(function(){ if(!done){ done = true; resolve(fallback); } }, limit);
+    if (tm && typeof tm.unref === 'function') tm.unref();
+    Promise.resolve(p).then(
+      function(v){ if(!done){ done = true; clearTimeout(tm); resolve(v); } },
+      function(){ if(!done){ done = true; clearTimeout(tm); resolve(fallback); } }
+    );
+  });
+}
+
 // ── Worker do batalhão: gera tudo em paralelo para cada PDF do curso ──
 async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfList, user, jobId, onlyMissing){
   const gd0 = gds[0];
   if(!gd0) return;
   const job = { jobId: jobId || ('battalion:' + courseKey + ':' + Date.now()), module: courseKey, total: Array.isArray(pdfList) ? pdfList.length : 0, processed: 0, skipped: [], finished: false, done: false, updatedAt: Date.now(), error: null, onlyMissing: !!onlyMissing, parts: null };
-  const persistJob = async () => { job.updatedAt = Date.now(); await battalionJobWrite(job); };
+  const persistJob = async () => { try { job.updatedAt = Date.now(); await battalionJobWrite(job); } catch(_){} }; // ★ v2.15.113: persist protegido — falhar a escrita do job NUNCA mata o job
+  // ★ v2.15.115: ler o job anterior ANTES do 1.º persist — em retoma
+  //   (mesmo jobId, job por terminar) o estado acumulado (processed,
+  //   skipped, parts, tentativas) semeia ESTE job e a run comporta-se
+  //   como onlyMissing: só corre as partes em falta, uma por chamada.
+  const prevJob = await battalionRace114(battalionJobRead(courseKey), 5000, null);
+  const _resume115 = !!(jobId && prevJob && prevJob.jobId === jobId && prevJob.finished !== true);
+  if (_resume115){
+    job.processed = prevJob.processed || 0;
+    job.skipped = Array.isArray(prevJob.skipped) ? prevJob.skipped.slice() : [];
+    job.parts = prevJob.parts || null;
+    job.done = prevJob.done === true;
+    if (prevJob.total) job.total = prevJob.total;
+    job.attempts115 = (prevJob && prevJob.attempts115) || {};
+    onlyMissing = true;
+  }
   try{
-    const folderId = await gdiUserFolderId(gd0);
+    await persistJob(); // ★ v2.15.113: heartbeat inicial — o job está vivo desde o 1.º instante
+    // ★ v2.15.113: folderId em try próprio — se o passo LANÇAR (não só
+    //   devolver null), o job fecha finished em vez de pendurar.
+    let folderId = null;
+    try { folderId = await battalionRace114(gdiUserFolderId(gd0), 12000, null); } catch(_fidErr) { console.warn('[Battalion] gdiUserFolderId falhou:', _fidErr && _fidErr.message); }
     if(!folderId) { job.error = 'no user folder'; job.finished = true; await persistJob(); return; }
+    await persistJob(); // ★ v2.15.113: heartbeat pós-folderId
 
+    // ★ v2.15.115: prevJob já foi lido e semeado acima (antes do 1.º persist).
     // ★ v2.15.3 (item 3): o registro do job (KV) é a fonte da verdade —
     //   o guard antigo lia só o cache ISA. Um job done com processed>0 não
     //   re-roda; um job NÃO-done (0 processados) permite retry sempre.
-    const prevJob = await battalionJobRead(courseKey);
     // ★ v2.15.89 (onlyMissing): um job done re-corre SO as partes em
     //   falta (missing/failed); done e skipped (ex.: lei revogada)
     //   nunca re-correm. Sem onlyMissing, o guard antigo mantem-se.
     //   Sem job.parts (job antigo), decide-se depois do cache read.
     let _resumeParts21589 = (prevJob && prevJob.parts) || null;
     if(prevJob && prevJob.done === true && (prevJob.processed || 0) > 0){
-      if(!onlyMissing){ console.log('[Battalion] já concluído para', coursePath, '— pulando (job', prevJob.jobId + ')'); return; }
-      if(_resumeParts21589 && !battalionMissingParts21589(_resumeParts21589).length){ console.log('[Battalion] já concluído para', coursePath, '— pulando (job', prevJob.jobId + ')'); return; }
+      if(!onlyMissing){ console.log('[Battalion] já concluído para', coursePath, '— pulando (job', prevJob.jobId + ')'); job.done = true; job.finished = true; job.processed = prevJob.processed || 0; if(prevJob.parts) job.parts = prevJob.parts; await persistJob(); return; } // ★ v2.15.113: fecha o job novo finished — sem isto o poll girava sobre um registo finished=false
+      if(_resumeParts21589 && !battalionMissingParts21589(_resumeParts21589).length){ console.log('[Battalion] já concluído para', coursePath, '— pulando (job', prevJob.jobId + ')'); job.done = true; job.finished = true; job.processed = prevJob.processed || 0; if(prevJob.parts) job.parts = prevJob.parts; await persistJob(); return; } // ★ v2.15.113: idem
       if(_resumeParts21589) console.log('[Battalion] onlyMissing: re-correndo partes em falta para', coursePath, '—', battalionMissingParts21589(_resumeParts21589).join(','));
     }
     if(prevJob && prevJob.jobId && !jobId) job.jobId = prevJob.jobId;
     await persistJob();
 
-    const cache = await gdiIsaCacheRead(gd0, folderId);
+    // ★ v2.15.113: leitura do cache em try próprio — se lançar, o
+    //   job degrada para cache vazio e CONTINUA (um penduramento ou
+    //   erro aqui congelava o job sem rasto).
+    let cache = {};
+    try { cache = await battalionRace114(gdiIsaCacheRead(gd0, folderId), 15000, {}) || {}; } catch(_cacheErr) { console.warn('[Battalion] gdiIsaCacheRead falhou — cache vazio:', _cacheErr && _cacheErr.message); cache = {}; } // ★ v2.15.114: tecto 15s
+    await persistJob(); // ★ v2.15.113: heartbeat pós-leitura do cache
     // ★ v2.15.3 (item 3): flag envenenada — battalionDone=true com 0
     //   processados e sem registro de job NÃO bloqueia mais o retry (o
     //   guard antigo retornava aqui para sempre). O flag só é (re)posto
@@ -13645,10 +13711,14 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       const _agg21589 = {};
       for(const _ck21589 of Object.keys(cache)){ if(_ck21589.indexOf(courseKey + '/') === 0){ const _e21589 = cache[_ck21589] || {}; if(_e21589.summary) _agg21589.summary = true; if(_e21589.mindmap) _agg21589.mindmap = true; if(_e21589.questions) _agg21589.questions = true; } }
       _resumeParts21589 = battalionPartsFromEntry21589(_agg21589);
-      if(!battalionMissingParts21589(_resumeParts21589).length){ console.log('[Battalion] onlyMissing: nada em falta para', coursePath, '— pulando'); return; }
+      if(!battalionMissingParts21589(_resumeParts21589).length){ console.log('[Battalion] onlyMissing: nada em falta para', coursePath, '— pulando'); job.done = true; job.finished = true; job.processed = (prevJob && prevJob.processed) || 0; job.parts = _resumeParts21589; await persistJob(); return; } // ★ v2.15.113: fecha finished
       console.log('[Battalion] onlyMissing: re-correndo partes em falta para', coursePath, '—', battalionMissingParts21589(_resumeParts21589).join(','));
     }
     if(_resumeParts21589) job.parts = _resumeParts21589;
+    // ★ v2.15.113: partes visíveis desde o início (base = resume ou
+    //   tudo 'missing') — o loop actualiza-as parte a parte com
+    //   heartbeat, em vez de só existirem no fim da run.
+    if(!job.parts) job.parts = { summary: battalionPartState21589('missing'), mindmap: battalionPartState21589('missing'), questions: battalionPartState21589('missing') };
     const poisonedDone = !!(cache[courseKey] && cache[courseKey].battalionDone) && !(prevJob && (prevJob.processed || 0) > 0);
     if(poisonedDone) console.log('[Battalion] flag battalionDone envenenada (0 processados) para', coursePath, '— permitindo retry');
 
@@ -13717,18 +13787,60 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
 
     // ★ v1.0.103 Task 20-2 Fix #10: sequential processing — era `Promise.allSettled(tasks)`
     // que disparava N×3 LLM calls em paralelo. Sequencial mantém 1 LLM call ativa por vez.
+    const _timeoutParts113 = new Set(); // ★ v2.15.113: partes que expiraram (p/ o estado final dizer 'timeout')
     const results = [];
+    let _morePending115 = false; // ★ v2.15.115: ficam partes por correr → job NÃO finished; o poll re-acciona
     for (const factory of factories) {
+      // ★ v2.15.115: tentativas por (pdf, parte) — à 4.ª, a parte é
+      //   marcada failed sem gerar, e o passo avança para a seguinte.
+      const _attKey115 = factory.pdfName + '|' + factory.part;
+      job.attempts115 = job.attempts115 || {};
+      if ((job.attempts115[_attKey115] || 0) >= 3) {
+        results.push({ status: 'rejected', reason: Object.assign(new Error('tentativas esgotadas nesta parte'), { code: 'ATTEMPTS_EXHAUSTED' }), pdfName: factory.pdfName, part: factory.part });
+        if (job.parts && job.parts[factory.part] && job.parts[factory.part].state !== 'done') job.parts[factory.part] = battalionPartState21589('failed', 'generate_failed', 'Tentativas esgotadas nesta parte.');
+        await persistJob();
+        continue;
+      }
+      job.attempts115[_attKey115] = (job.attempts115[_attKey115] || 0) + 1;
+      await persistJob(); // ★ v2.15.113: heartbeat ANTES da parte — updatedAt prova vida durante a geração
       try {
-        const value = await factory.fn();
+        // ★ v2.15.113: timeout DURO por parte (150s) — uma parte que
+        //   pendura fica 'failed' (reason 'timeout') e o job avança.
+        const value = await battalionWithTimeout113(factory.fn(), factory.part);
         results.push({ status: 'fulfilled', value, pdfName: factory.pdfName, part: factory.part });
+        // ★ v2.15.113: estado da parte actualizado JÁ (o cálculo
+        //   final abaixo confirma os mesmos estados via results).
+        if (job.parts){
+          if (value && value.skipped && value.skipped.part){
+            job.parts[factory.part] = battalionPartState21589('skipped', value.skipped.reason, value.skipped.message);
+          } else if (value && value.patch && ((factory.part === 'summary' && value.patch.summary) || (factory.part === 'mindmap' && value.patch.mindmap) || (factory.part === 'questions' && value.patch.questions))){
+            job.parts[factory.part] = battalionPartState21589('done');
+          }
+        }
       } catch (reason) {
         results.push({ status: 'rejected', reason, pdfName: factory.pdfName, part: factory.part });
+        // ★ v2.15.113: excepção/timeout POR PARTE — a parte fica
+        //   'failed' com a mensagem e o job CONTINUA p/ a seguinte.
+        if (reason && reason.code === 'BATTALION_PART_TIMEOUT') _timeoutParts113.add(factory.part);
+        if (job.parts && job.parts[factory.part] && job.parts[factory.part].state !== 'done'){
+          if (reason && reason.code === 'BATTALION_PART_TIMEOUT') job.parts[factory.part] = battalionPartState21589('failed', 'timeout', 'A geração desta parte excedeu o tempo limite e foi interrompida; as outras partes continuam.');
+          else job.parts[factory.part] = battalionPartState21589('failed', 'generate_failed', String((reason && reason.message) || reason || 'erro').slice(0, 160));
+        }
       }
+      await persistJob(); // ★ v2.15.113: heartbeat DEPOIS da parte, com o estado dela já gravado
+      // ★ v2.15.115: UM passo por accionamento — a plataforma corta
+      //   execuções de fundo longas; o resto fica p/ o próximo poll.
+      if (factories.length > 1) { _morePending115 = true; break; }
     }
+    // ★ v2.15.115: só conta como tentada a parte que CORREU neste passo
+    //   (as restantes ficam 'missing', nunca 'failed' sem terem corrido).
+    for (const _part115 of ['summary', 'mindmap', 'questions']) { _attemptedParts21589[_part115] = results.some(function(r){ return r.part === _part115; }); }
 
     // ★ v84-FIX-BATTALION BUG 2: UM ÚNICO read-modify-write para o cache ISA.
-    const finalCache = await gdiIsaCacheRead(gd0, folderId);
+    const _FC_SENTINEL115 = { __fcTimeout115: true };
+    const _fcRead115 = await battalionRace114(gdiIsaCacheRead(gd0, folderId), 15000, _FC_SENTINEL115); // ★ v2.15.114: tecto 15s
+    const _fcTimedOut115 = (_fcRead115 === _FC_SENTINEL115); // ★ v2.15.115: timeout na leitura → NÃO escrever (não apagar o cache)
+    const finalCache = _fcTimedOut115 ? {} : _fcRead115;
     // ★ v2.15.3 (item 3): processed = PDFs com ≥1 geração bem-sucedida;
     //   tipos gerados por PDF (p/ materials_meta). PDF com texto mas sem
     //   nenhuma geração vira skipped 'generate_failed'.
@@ -13783,7 +13895,14 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     for(const pn of Object.keys(partSkip21589)){ for(const part of Object.keys(partSkip21589[pn])){ if(parts21589[part].state !== 'done') parts21589[part] = partSkip21589[pn][part]; } }
     for(const part of ['summary', 'mindmap', 'questions']){
       if(parts21589[part].state === 'done' || parts21589[part].state === 'skipped') continue;
-      if(_attemptedParts21589[part]) parts21589[part] = battalionPartState21589('failed', 'generate_failed', 'A geracao de ' + (part === 'summary' ? 'resumo' : part === 'mindmap' ? 'pilulas' : 'questoes') + ' foi tentada e nao produziu conteudo.');
+      if(_attemptedParts21589[part]){
+        // ★ v2.15.113: timeout distingue-se de falhanço comum e a
+        //   excepção da parte fica na mensagem (não some no genérico).
+        const _rej113 = results.find(function(r){ return r.part === part && r.status === 'rejected'; });
+        if(_timeoutParts113 && _timeoutParts113.has(part)) parts21589[part] = battalionPartState21589('failed', 'timeout', 'A geracao de ' + (part === 'summary' ? 'resumo' : part === 'mindmap' ? 'pilulas' : 'questoes') + ' excedeu o tempo limite e foi interrompida.');
+        else if(_rej113) parts21589[part] = battalionPartState21589('failed', 'generate_failed', String((_rej113.reason && _rej113.reason.message) || _rej113.reason || 'erro').slice(0, 160));
+        else parts21589[part] = battalionPartState21589('failed', 'generate_failed', 'A geracao de ' + (part === 'summary' ? 'resumo' : part === 'mindmap' ? 'pilulas' : 'questoes') + ' foi tentada e nao produziu conteudo.');
+      }
     }
     job.parts = parts21589;
     // ★ v2.15.89 (onlyMissing): processed acumula SO os PDFs novos
@@ -13812,10 +13931,10 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     }) : []).concat(skipped);
     job.skipped = _mergedSkipped21589;
     job.done = job.processed > 0 || (!!onlyMissing && !!(prevJob && prevJob.done === true) && (parts21589.summary.state === 'done' || parts21589.mindmap.state === 'done' || parts21589.questions.state === 'done'));
-    job.finished = true; // ★ v2.15.6 (P9): job terminou — o poll pode parar e mostrar o resumo honesto (mesmo com 0 processados).
+    job.finished = !_morePending115; // ★ v2.15.115: com partes por correr o job NÃO terminou — o poll re-acciona o passo seguinte. (v2.15.6 P9: finished=true só no fim real.)
     // salva um marcador de que o curso foi processado — SÓ com processed>0
     finalCache[courseKey] = finalCache[courseKey] || {};
-    if(job.done){
+    if(job.done && job.finished){ // ★ v2.15.115: battalionDone só quando o job terminou mesmo
       finalCache[courseKey].battalionDone = true;
       finalCache[courseKey].battalionDate = Date.now();
     } else {
@@ -13824,7 +13943,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       delete finalCache[courseKey].battalionDone;
       delete finalCache[courseKey].battalionDate;
     }
-    await gdiIsaCacheWrite(gd0, folderId, finalCache);
+    if (!_fcTimedOut115) await battalionRace114(gdiIsaCacheWrite(gd0, folderId, finalCache), 20000, false); // ★ v2.15.114: tecto 20s
 
     // ★ v2.15.6-resumo (Elton 22:04): espelha no KV o que o batalhão
     //   gerou — no meuc o CACHE_BACKEND=kv e a leitura do player só
@@ -13873,7 +13992,30 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
             }
           }
         }
-      }catch(mmErr){ console.warn('[Battalion] materials_meta failed:', mmErr && mmErr.message); }
+      }catch(mmErr){ console.warn('[Battalion] materials_meta failed:', mmErr && mmErr.message);
+        // ★ v2.15.113 (auditoria B): a escrita D1 de materials_meta
+        //   falhou (ex.: quota 7500) — em vez de se perder, journala
+        //   as mesmas linhas no Drive (materials_meta está nas
+        //   FALLBACK_TABLES; a hidratação repõe no D1 por replay
+        //   idempotente). Mesmo formato de op do save directo .61.
+        //   Best-effort: nunca propaga para o job.
+        try{
+          const _opsMm113 = [];
+          const _chMm113 = courseHashFromPath(coursePath || courseKey);
+          const _byNameMm113 = {};
+          for(const p of (pdfList || [])){ if(p && p.name) _byNameMm113[String(p.name).slice(0, 100)] = p; }
+          for(const pdfName of processedNames){
+            const pdf = _byNameMm113[pdfName] || {};
+            let lessonPath = '';
+            if(typeof pdf.url === 'string' && pdf.url.startsWith('/')) lessonPath = normalizeLessonPath(pdf.url);
+            else lessonPath = normalizeLessonPath((coursePath || courseKey) + '/' + pdfName);
+            for(const t of perPdf[pdfName].types){
+              _opsMm113.push({ id: fbOpId(), ts: Date.now(), table: 'materials_meta', action: 'insert', key: { lesson_path: lessonPath, material_type: t }, row: { course_hash: _chMm113, lesson_path: lessonPath, material_type: t, file: '', generated_at: Date.now(), generated_by: user } });
+            }
+          }
+          if(_opsMm113.length) await fbJournalAppend(_opsMm113);
+        }catch(_){}
+      }
     }
 
     await persistJob();
@@ -16091,6 +16233,7 @@ async function handleConcursoCreate(request){
 const KB112_BASE = 'https://raw.githubusercontent.com/esaaraujo-lab/gdi_server/main/';
 const KB112_TTL_MS = 600000;
 const KB112_MAX_FETCH = 6;
+const KB113_FETCH_TIMEOUT_MS = 4000; // ★ v2.15.113: timeout duro do fetch da KB (AbortController)
 const _kb112Mem = new Map();
 function kb112NewCtx(){ return { used: 0 }; }
 async function kbGet112(path, ctx){
@@ -16104,9 +16247,17 @@ async function kbGet112(path, ctx){
     if (typeof caches !== 'undefined' && caches.default){
       try { const cr = await caches.default.match(KB112_BASE + path); if (cr){ const t = await cr.text(); if (t && t.length >= 20){ _kb112Mem.set(path, { ts: now, text: t }); return t; } } } catch(_){}
     }
-    const r = await fetch(KB112_BASE + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' } });
-    if (!r || !r.ok) return null;
-    const t = await r.text();
+    // ★ v2.15.113: fetch com TIMEOUT DURO de 4s — um fetch pendurado
+    //   à GitHub raw pendurava a geração inteira (batalhão congelado).
+    //   Timeout/erro = null: degradação silenciosa, como o resto da KB.
+    let t = null;
+    const _ac113 = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    const _tm113 = _ac113 ? setTimeout(function(){ try { _ac113.abort(); } catch(_){} }, KB113_FETCH_TIMEOUT_MS) : null;
+    try {
+      const r = await fetch(KB112_BASE + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' }, signal: _ac113 ? _ac113.signal : undefined });
+      if (r && r.ok) t = await r.text();
+    } catch (_) { return null; }
+    finally { if (_tm113) clearTimeout(_tm113); }
     if (!t || t.length < 20) return null;
     _kb112Mem.set(path, { ts: now, text: t });
     if (typeof caches !== 'undefined' && caches.default){
@@ -21083,6 +21234,21 @@ async function handleBattalionStatus(request, url){
   //   da entrada ISA quando o job e antigo (compat: os campos antigos
   //   no topo mantem-se exactamente como estavam).
   if(!job.parts) job.parts = battalionPartsFromEntry21589(entry);
+  // ★ v2.15.115: job por terminar, parado há >45s e criado há <10 min
+  //   → a execução de fundo foi cortada a meio; re-acciona UM passo a
+  //   partir dos PDFs guardados. (Limites: não ressuscita jobs velhos
+  //   nem duplica um passo vivo — 45s > duração normal de uma parte.)
+  if (job && job.jobId && job.finished !== true && String(job.jobId).indexOf('legacy:') !== 0 && job.updatedAt && (Date.now() - job.updatedAt) > 45000 && (Date.now() - job.updatedAt) < 600000){
+    try {
+      const _kv115 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null;
+      const _stored115 = _kv115 ? await _kv115.get('battalion-job:' + courseKey + ':pdfs', 'json') : null;
+      if (_stored115 && Array.isArray(_stored115.pdfs) && _stored115.pdfs.length){
+        const _task115 = runBattalionInBackground(courseKey, _stored115.coursePath || '', _stored115.lessonName || courseKey, _stored115.pdfs, user, job.jobId, false);
+        const _c115 = (typeof _ctx !== 'undefined') ? _ctx : null;
+        if (_c115 && typeof _c115.waitUntil === 'function') _c115.waitUntil(_task115); else await _task115;
+      }
+    } catch(_){}
+  }
   const hasMindmap21589 = !!(entry && entry.mindmap);
   return new Response(JSON.stringify({
     ok:true,
