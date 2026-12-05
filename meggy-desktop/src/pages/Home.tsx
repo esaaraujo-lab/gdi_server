@@ -25,6 +25,7 @@ import AIInstallPopup from "../components/AIInstallPopup";
 import LlamaManager from "../components/LlamaManager";
 import MeggyChat from "../components/MeggyChat";
 import MindMapPanel from "../components/MindMapPanel";
+import PlansPanel from "../components/PlansPanel";
 import { llamaChat as llamaLocalChat, llamaStatus, llamaStart, getLlamaModel, llamaBinaryExists, llamaDownloadBinary, llamaModels, llamaDownloadModel, llamaListModels, setLlamaModel } from "../lib/llama-bridge";
 
 interface Drive { index: number; name: string; }
@@ -306,7 +307,7 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
   const [files, setFiles] = useState<FileItem[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [view, setView] = useState<"home" | "drives" | "browse" | "player" | "simulado">("home");
+  const [view, setView] = useState<"home" | "drives" | "browse" | "player" | "simulado" | "planos">("home");
   const [playlist, setPlaylist] = useState<FileItem[]>([]);
   const [playerIndex, setPlayerIndex] = useState(0);
   const [userState, setUserState] = useState<Record<string, unknown>>({});
@@ -1011,6 +1012,38 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
     );
   }
 
+  // ─── Plano de Estudos view (v1.9.18) ───
+  if (view === "planos") {
+    return (
+      <>
+        <div style={{ height: "100vh", display: "flex", flexDirection: "column" }}>
+          <Header
+            onBack={backToHome}
+            onHome={null}
+            onLogout={logout}
+            breadcrumb={<span style={{ color: "var(--text-muted)", fontSize: "14px" }}>📅 Plano de Estudos</span>}
+            aiMode={aiMode}
+            localAiReady={localAiReady}
+            onToggleAI={handleToggleAI}
+            onManageAI={handleManageAI}
+          />
+          <div style={{ flex: 1, overflow: "auto", padding: "24px", width: "100%" }}>
+            <PlansPanel onSessionExpired={handleSessionExpired} />
+          </div>
+        </div>
+        {showAIPopup && (
+          <AIInstallPopup
+            onClose={handleClosePopup}
+            onChooseLocal={handleChooseLocal}
+            onChooseCloud={handleChooseCloud}
+            onOpenLlama={handleOpenLlamaFromPopup}
+          activeMode={aiMode}
+          />
+        )}
+      </>
+    );
+  }
+
   // ─── Simulado view (v1.9.12) ───
   if (view === "simulado") {
     return (
@@ -1279,6 +1312,7 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
                   // do Elton 20:38) — o tile antigo só fazia scroll p/ a
                   // secção de links do GitHub, que também saiu.
                   { icon: "📝", title: "Simulados", desc: "Questões do banco por matéria e assunto", action: () => setView("simulado"), color: "rgba(93,222,218,0.12)" },
+                  { icon: "📅", title: "Plano de Estudos", desc: "A Meggy gera o plano a partir do edital", action: () => setView("planos"), color: "rgba(255,196,0,0.12)" },
                 ].map((card, i) => (
                   <div
                     key={i}
