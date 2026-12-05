@@ -89,3 +89,20 @@ Fuvest/USP, Unicamp, Unesp, UERJ (10 edições cada) e particulares
 com bolsas gratuitas (perfil inclui o programa de bolsas com
 fonte oficial). Mesma técnica dos concursos: o que é mais
 cobrado, contado das provas reais.
+
+Estado (2026-12-05): ENEM 2017–2026 ✓ (gabaritos 180/180 ×10) ·
+Fuvest 2018–2027 ✓ (incidência por disciplina: por classificar —
+a 1ª fase não imprime blocos) · Unicamp 2017–2025 ✓ (prova 2026 e
+gabarito 2018 em falta — lacunas no REGISTO) · Unesp 2018–2027 ✓
+(1.080 questões; gabarito 2022 Exatas/Humanidades em falta) ·
+UERJ 2018–2027 ✓ (600 questões contadas) · Particulares: 12
+perfis ✓ (bolsa integral confirmada em 9; Mackenzie com provas
+recolhidas; PUC-Rio por recolher via sessão).
+
+## Rede de disciplinas (ordem do Elton 2026-12-05)
+
+As disciplinas ligam concursos pelo slug — família policial
+federal (PF/PRF/DEPEN) e nichos entre esferas (Legislação de
+Trânsito: PRF ↔ agentes estaduais/municipais e DETRANs). Mapa
+vivo: `disciplinas/INDICE.md`. O slug liga; os eixos da
+catalogação (banca × cargo × nível × dificuldade) filtram.
