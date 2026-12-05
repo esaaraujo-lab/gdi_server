@@ -675,6 +675,53 @@ pub async fn mindmap_request(
     }))
 }
 
+/// ★ v1.9.18 — Plano de Estudos: GET/POST/DELETE autenticado para as
+/// rotas de concursos e planos do worker (as mesmas do site). Só
+/// aceita os prefixos /api/plans e /api/concursos — nunca um URL
+/// arbitrário com o cookie da sessão. A geração pode demorar (a Meggy
+/// lê o edital e cruza com o perfil da banca): timeout de 300 s.
+/// Devolve o JSON mesmo em erro HTTP; 401 vira AUTH:401.
+#[tauri::command]
+pub async fn plan_request(
+    state: State<'_, AppState>,
+    method: String,
+    path: String,
+    body: Option<serde_json::Value>,
+) -> Result<serde_json::Value, String> {
+    const ALLOWED: [&str; 2] = ["/api/plans", "/api/concursos"];
+    if !ALLOWED.iter().any(|p| path.starts_with(p)) {
+        return Err("plan_request: caminho não permitido".to_string());
+    }
+    let cookie = state.cookie.lock().unwrap().clone();
+    let cookie = cookie.ok_or("Not logged in")?;
+
+    let client = reqwest::Client::builder()
+        .timeout(std::time::Duration::from_secs(300))
+        .build()
+        .map_err(|e| e.to_string())?;
+
+    let url = format!("{}{}", BASE_URL, path);
+    let mut req = match method.as_str() {
+        "GET" => client.get(&url),
+        "POST" => client.post(&url),
+        "DELETE" => client.delete(&url),
+        _ => return Err("plan_request: método não permitido".to_string()),
+    };
+    req = req.header("Cookie", &cookie).header("Accept", "application/json");
+    if let Some(b) = body {
+        req = req.header("Content-Type", "application/json").json(&b);
+    }
+    let resp = req.send().await.map_err(|e| e.to_string())?;
+    let status = resp.status();
+    if status.as_u16() == 401 {
+        return Err("AUTH:401".to_string());
+    }
+    let text = resp.text().await.map_err(|e| e.to_string())?;
+    Ok(serde_json::from_str(&text).unwrap_or_else(|_| {
+        serde_json::json!({ "ok": false, "error": format!("HTTP:{}", status.as_u16()) })
+    }))
+}
+
 /// ★ v1.4.7: Extract text from a PDF URL using pdf-extract crate.
 /// Downloads the PDF to a temp file, extracts text (cap 50K chars), returns it.
 /// Used by ISA generation when no transcription exists — falls back to PDF material.
