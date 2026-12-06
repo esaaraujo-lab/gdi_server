@@ -366,6 +366,37 @@ fichas: 263
 | vovo-proteina-refeicao-frageis-ecr.md | 60+ | vovo | proteína refeição frágeis ECR, proteína por refeição idosos frágeis ensaio, limiar proteína refeição frágeis, proteína distribuída refeições frágeis, pulse feeding proteína idosos ✽ |
 | vovo-quedas-calcado-ensaios-poder.md | 60+ | vovo | calçado quedas ensaio poder, sapatos quedas idosos ensaio grande, podologia quedas idosos, palmilhas ortoses quedas idosos, calçado prevenção quedas ensaio ✽ |
 | vovo-solidao-intergeracional.md | 60+ | vovo | solidão intergeracional idosos, programa intergeracional solidão, solidão idosos jovens voluntários, solidão idosos tecnologia família, HOW R U solidão idosos ✽ |
+| corpo-dor-lombar-terapia-cognitivo-funcional-longo-prazo.md | corpo/movimento | bibi, vovo | terapia cognitivo-funcional dor lombar, CFT dor lombar, restore trial dor lombar, dor lombar longo prazo, dor lombar psicologia |
+| corpo-manguito-rotador-pseudoparalisia.md | corpo/movimento | bibi, vovo | pseudoparalisia ombro, pseudoparalysis manguito rotador, reconstrução capsular superior, artroplastia reversa ombro, rotura maciça irreparável |
+| corpo-manguito-rotador-roturas-traumaticas.md | corpo/movimento | bibi, vovo | rotura traumática manguito rotador, rotura aguda ombro, cirurgia rotura traumática, reparo precoce manguito, queda rotura ombro |
+| corpo-tunel-carpo-cirurgia-injeccao-longo-prazo.md | corpo/movimento | bibi, vovo | túnel do carpo cirurgia injecção longo prazo, carpal tunnel surgery injection long term, túnel do carpo cirurgia vs injecção, túnel do carpo idosos cirurgia |
+| nutri-creatina-depressao-tardia-ensaios-decorrer.md | nutrição | bibi, vovo | creatina depressão tardia, creatina idosos deprimidos, menocog creatina, creatina humor idosos, creatina depressão ensaio |
+| nutri-mediterranica-diabetes-prevencao-fora-mediterraneo.md | nutrição | bibi, vovo | mediterrânica diabetes prevenção fora mediterrâneo, dieta mediterrânica diabetes austrália, mediterrânica diabetes hispânicos, mediterrânica biomarcadores diabetes |
+| nutri-proteina-treino-dialise-peritoneal-ensaio.md | nutrição | bibi, vovo | diálise peritoneal sarcopenia, proteína diálise peritoneal idosos, treino diálise peritoneal, sarcopenia diálise peritoneal, proteína exercício diálise |
+| sup-omega3-humor-depressao-tardia-ensaio-24-meses.md | suplementos | bibi, vovo | ómega-3 humor depressão tardia ensaio 24 meses, ómega-3 depressão idosos ensaio grande, ómega-3 vital-dep depressão, ómega-3 humor idosos |
+| sup-vitamina-d-dmo-deficiencia-verdadeira-ensaio.md | suplementos | bibi, vovo | vitamina D DMO deficiência verdadeira, vitamina D osso deficiência, vitamina D 25 nmol limiar osso, vitamina D densidade óssea deficientes |
+| sup-vitamina-k2-fracturas-desfecho-primario.md | suplementos | bibi, vovo | vitamina K2 fracturas desfecho primário, K2 fracturas ensaio, menaquinona fracturas, vitamina K fracturas meta-análise |
+| treino-forca-demencia-incidencia.md | treino | bibi, vovo | exercício demência incidência, exercício previne demência, finger trial demência, exert demência, actividade física demência idosos |
+| treino-forca-parkinson-estadio-avancado.md | treino | bibi, vovo | parkinson estádio avançado, parkinson hoehn yahr 4 5, força parkinson avançado, treino parkinson grave, exercício parkinson estádio 4 |
+| treino-potencia-parkinson-idosos.md | treino | bibi, vovo | treino potência parkinson, power training parkinson, potência muscular parkinson idosos, força explosiva parkinson |
+| vovo-proteina-refeicao-frageis-ensaio-longo.md | 60+ | vovo | proteína refeição frágeis ensaio longo, distribuição proteína frágeis massa muscular, proteína por refeição idosos frágeis, even uneven proteína idosos |
+| vovo-quedas-calcado-isolado-ensaio-poder.md | 60+ | vovo | calçado quedas ensaio isolado, calçado sozinho quedas idosos, sapato quedas ensaio poder, calçado minimalista quedas, órteses quedas idosos |
+| vovo-solidao-intergeracional-resultados.md | 60+ | vovo | solidão intergeracional resultados, programas intergeracionais solidão idosos, voluntariado solidão idosos, how r u solidão, solidão jovens idosos |
+| corpo-dor-lombar-caminhada-prevencao-recorrencia.md | corpo/movimento | bibi, vovo | dor lombar caminhada prevenção recorrência, walkback caminhar lombalgia, caminhada dor lombar voltar, exercício caminhada coluna |
+| corpo-manguito-rotador-reabilitacao-pos-cirurgia.md | corpo/movimento | bibi, vovo | manguito rotador reabilitação pós-cirurgia, reabilitação precoce tardia ombro, mobilização após reparo manguito, fisioterapia pós-operatória ombro |
+| corpo-tunel-carpo-cirurgia-endoscopica-aberta.md | corpo/movimento | bibi, vovo | túnel carpo cirurgia endoscópica aberta, carpal tunnel endoscopic open, cirurgia túnel carpo técnica, libertação túnel carpo comparação |
+| nutri-hidratacao-idosos-deshidratacao.md | nutrição | bibi, vovo | hidratação idosos desidratação, desidratação idosos prevalência, beber água idosos, sede idosos, osmolalidade idosos |
+| nutri-mediterranica-diabetes-hispanicos.md | nutrição | bibi, vovo | mediterrânica diabetes hispânicos, dieta mediterrânica latinos diabetes, mediterranean diet hispanic diabetes, dieta mediterrânica hispano-americanos |
+| nutri-ultraprocessados-idosos-saude.md | nutrição | bibi, vovo | ultraprocessados idosos saúde, alimentos ultraprocessados mortalidade idosos, upf idosos fragilidade, nova idosos mortalidade |
+| sup-omega3-humor-depressao-tardia-ecr-24-meses-resultados.md | suplementos | bibi, vovo | ómega-3 depressão tardia ensaio 24 meses resultados, sanjaya omega-3 idosos depressão, omega-3 late-life depression trial results, ómega-3 cognição depressão idosos ensaio |
+| sup-vitamina-d-infeccoes-respiratorias-idosos.md | suplementos | bibi, vovo | vitamina d infecções respiratórias idosos, vitamina d gripe constipação idosos, vitamina d arI idosos, vitamina d imunidade idosos |
+| sup-vitamina-k2-calcificacao-vascular.md | suplementos | bibi, vovo | vitamina k2 calcificação vascular, menaquinona calcificação arterial, k2 rigidez arterial, vitamina k2 coração vasos |
+| treino-forca-demencia-atividades-vida-diaria.md | treino | bibi, vovo | força demência atividades vida diária, treino força alzheimer avd, exercício demência função diária, resistência demência autonomia |
+| treino-forca-obesidade-sarcopenica-idosos.md | treino | bibi, vovo | força obesidade sarcopénica idosos, treino resistência sarcopenia obesidade, sarcopenic obesity exercise, força gordura músculo idosos |
+| treino-potencia-idosos-quedas.md | treino | bibi, vovo | treino potência idosos quedas, power training quedas, potência muscular risco queda, força explosiva idosos equilíbrio |
+| vovo-quedas-ambiente-domestico-adaptacao.md | 60+ | vovo | quedas ambiente doméstico adaptação idosos, casa segura quedas idosos, hazards casa quedas, modificação casa prevenção quedas |
+| vovo-quedas-medo-cair-intervencoes.md | 60+ | vovo | medo cair intervenções idosos, fear of falling interventions, medo quedas terapia cognitivo-comportamental, medo cair exercício |
+| vovo-solidao-intervencoes-digitais.md | 60+ | vovo | solidão intervenções digitais idosos, tecnologia solidão idosos, videochamadas solidão idosos, robôs solidão idosos, chatbot solidão idosos |
 
 ## Regras de uso (resumo — o desenho manda)
 
