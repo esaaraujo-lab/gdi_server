@@ -397,6 +397,21 @@ fichas: 263
 | vovo-quedas-ambiente-domestico-adaptacao.md | 60+ | vovo | quedas ambiente doméstico adaptação idosos, casa segura quedas idosos, hazards casa quedas, modificação casa prevenção quedas |
 | vovo-quedas-medo-cair-intervencoes.md | 60+ | vovo | medo cair intervenções idosos, fear of falling interventions, medo quedas terapia cognitivo-comportamental, medo cair exercício |
 | vovo-solidao-intervencoes-digitais.md | 60+ | vovo | solidão intervenções digitais idosos, tecnologia solidão idosos, videochamadas solidão idosos, robôs solidão idosos, chatbot solidão idosos |
+| corpo-joelho-menisco-degenerativo.md | corpo/movimento | bibi, vovo | menisco degenerativo exercício cirurgia, meniscus tear exercise surgery, artroscopia joelho idosos, menisco rotura degenerativa |
+| corpo-ombro-capsulite-adesiva.md | corpo/movimento | bibi, vovo | ombro congelado capsulite adesiva, frozen shoulder exercise, capsulite adesiva fisioterapia, dor ombro rigidez |
+| corpo-quadril-artrose-exercicio.md | corpo/movimento | bibi, vovo | artrose quadril exercício, hip osteoarthritis exercise, dor quadril idosos exercício, coxartrose fisioterapia |
+| nutri-cafe-idosos-cognicao-mortalidade.md | nutrição | bibi, vovo | café idosos cognição demência, coffee older adults dementia, café mortalidade idosos, café 2 3 chávenas |
+| nutri-dieta-dash-idosos-pressao.md | nutrição | bibi, vovo | dieta dash idosos pressão, DASH diet blood pressure older adults, dash hipertensão idosos, dieta dash sódio |
+| nutri-jejum-intermitente-idosos.md | nutrição | bibi, vovo | jejum intermitente idosos, intermittent fasting older adults, jejum 16 8 idosos, jejum massa muscular idosos |
+| sup-creatina-ossos-idosos.md | suplementos | bibi, vovo | creatina ossos idosos, creatine bone mineral density elderly, creatina densidade óssea, creatina pós-menopausa ossos |
+| sup-vitamina-d-humor-depressao-idosos.md | suplementos | bibi, vovo | vitamina d depressão idosos, vitamin d depression older adults, vitamina d humor idosos, vitamina d sintomas depressivos |
+| sup-zinco-imunidade-idosos.md | suplementos | bibi, vovo | zinco imunidade idosos, zinc immune function elderly, zinco infecções idosos, zinco deficiência idosos |
+| treino-caminhada-idosos-passos-mortalidade.md | treino | bibi, vovo | passos por dia idosos, caminhada mortalidade, 6000 passos, steps mortality older adults, caminhar longevidade |
+| treino-forca-idosos-qualidade-vida.md | treino | bibi, vovo | força qualidade vida idosos, resistance training quality of life elderly, treino força bem-estar idosos, força depressão idosos |
+| treino-tai-chi-quedas-idosos.md | treino | bibi, vovo | tai chi quedas idosos, tai chi equilíbrio, tai chi 24 formas, tai chi medo cair |
+| vovo-nutricao-apetite-idosos.md | 60+ | vovo | apetite idosos anorexia envelhecimento, anorexia of aging, perda apetite idosos, apetite idosos intervenções |
+| vovo-sedentarismo-idosos-interrupcao.md | 60+ | vovo | sedentarismo idosos interromper sentado, sedentary behaviour older adults interventions, ficar sentado idosos saúde, quebrar sedentarismo idosos |
+| vovo-sono-apneia-exercicio-idosos.md | 60+ | vovo | apneia sono exercício idosos, sleep apnea exercise older adults, apneia obstrutiva sono treino força, ronco apneia exercício |
 
 ## Regras de uso (resumo — o desenho manda)
 
