@@ -1,0 +1,14 @@
+<!-- CARTAO -->
+**Trata de:** Responsabilidade da Comissão de Representantes ou do agente financeiro pelo patrimônio de afetação — capítulo de Direito Civil.
+**Conceitos-chave:** 121.
+<!-- /CARTAO -->
+## 121
+## Responsabilidade da Comissão de Representantes ou do agente financeiro pelo patrimônio de afetação
+
+Em princípio, à Comissão de Representantes e à instituição financeira não recai responsabilidade no tocante à qualidade da obra, ao prazo de entrega do imóvel ou a outras obrigações atribuídas ao incorporador ou construtor. Isto em razão de se destinar a fiscalização à preservação do patrimônio de afetação. Não se estende a finalidade para outras funções, próprias da construção, e ao cumprimento das metas estabelecidas. Do § 1º do artigo 31-C se infere a restrição:
+
+A nomeação a que se refere o _caput_ não transfere para o nomeante qualquer responsabilidade pela qualidade da obra, pelo prazo de entrega do imóvel ou por qualquer outra obrigação decorrente da responsabilidade do incorporador ou do construtor, seja legal ou a oriunda dos contratos de alienação das unidades imobiliárias, de construção e de outros contratos eventualmente vinculados à incorporação.
+
+Pela restrição de se objetivar unicamente a preservação do patrimônio de afetação, todas as informações que o encarregado da fiscalização obtiver sobre a obra, de caráter empresarial, tributário, contábil, patrimonial e econômico, ficarão em sigilo e preservadas de qualquer comunicação a terceiros, sendo vedada a utilização para fins diversos daquele estabelecido para o controle. Deve-se desempenhar a função com o máximo de zelo e dedicação, de sorte a evitar desvios e eventuais prejuízos. O desrespeito a essa gama de condutas de discrição e diligência acarreta a responsabilidade, por imposição do § 2º do artigo 31-C: “A pessoa que, em decorrência do exercício da fiscalização de que trata o _caput_ deste artigo, obtiver acesso às informações comerciais, tributárias e de qualquer outra natureza referentes ao patrimônio afetado responderá pela falta de zelo, dedicação e sigilo destas informações.”
+
+No caso de nomeação de fiscal pela entidade financiadora da obra, os dados colhidos serão repassados para a Comissão de Representantes, através de cópia de relatórios e levantamentos, se houver solicitação, como autoriza o § 3º: “A pessoa nomeada pela instituição financiadora deverá fornecer cópia de seu relatório ou parecer à Comissão de Representantes, a requerimento desta, não constituindo esse fornecimento quebra de sigilo de que trata o § 2º deste artigo.” É justificável essa comunicação de dados, em virtude do interesse em ficar a par dos elementos que dizem respeito à obra, e pela função que lhe é própria, de procurar atender as finalidades últimas da incorporação, que são a adequada e normal realização das etapas da construção.
