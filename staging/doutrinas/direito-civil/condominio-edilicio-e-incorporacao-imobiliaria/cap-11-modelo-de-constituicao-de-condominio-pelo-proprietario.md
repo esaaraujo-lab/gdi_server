@@ -1,0 +1,40 @@
+<!-- CARTAO -->
+**Trata de:** Modelo de constituição de condomínio pelo proprietário por meio de escritura pública — capítulo de Direito Civil.
+**Conceitos-chave:** Modelo de constituição de condomínio pelo proprietário por meio de escritura pública.
+<!-- /CARTAO -->
+## 11
+## Modelo de constituição de condomínio pelo proprietário por meio de escritura pública
+
+ESCRITURA PÚBLICA DE CONSTITUIÇÃO DE CONDOMÍNIO que faz..................................., na forma abaixo:
+
+SAIBAM quantos esta pública escritura de constituição de condomínio virem, que aos.................. dias do mês de............................... do ano de............., nesta Cidade de..................................., Estado de......................, em Cartório, perante mim, tabelião e as testemunhas adiante nomeadas, compareceu a parte adiante nomeada, a qual me apresentou os documentos abaixo mencionados e identificou-se como sendo outorgante e reciprocamente outorgada, a saber:...................................., pessoa jurídica de direito privado, com sede e foro nesta cidade de................................., na Rua............................... n.................., inscrita no CGC/MF........................................../.............., com inscrição estadual n.
+..................................., neste ato representada por seus Diretores,..................., brasileiro ( _qualificação completa, inclusive números do_ _registro da identidade e no CPF_ ); e................................... ( _qualificação_ _completa, inclusive números do registro da identidade e no CPF_ ).
+Inicialmente, a outorgante e reciprocamente outorgada, na forma representada, declara que todos os documentos que apresentou para a lavratura deste ato, inclusive os relativos a sua identificação, a ela pertence e são autênticos. A seguir, pela outorgante e reciprocamente outorgada, através de seus representantes legais, foi-me dito o seguinte:
+
+1º A justo título, livre e desembaraçado de quaisquer ônus reais, é senhora e legítima possuidora do imóvel constituído pelo terreno com a área de................................... m <sup>2</sup>, sito nesta Capital, medindo................................... metros, de frente para a Rua..................................., por................................... metros da frente aos fundos, do lado...................................de quem da rua olha o imóvel, onde divisa com o lote n................; no lado oposto mede................................... metros, confrontando com o lote n..............., distância em que defletindo à................................ e divisando com o mesmo lote n..............., percorre a distância de............................. metros, atingindo o lote n................., e confrontando com este percorre................................ metros, tendo na linha de fundos a largura de............................ metros, onde confronta com o lote n.................; é o imóvel de forma irregular, perfazendo a área total de.......................... m <sup>2</sup>, e com a indicação fiscal setor..............., quadra................, lote n................; havido por força do Título registrado sob n.................................., na matrícula n................................, do Cartório de Registro de Imóveis da................ Circunscrição Imobiliária desta Cidade.
+
+2º Nessa qualidade de legítima senhora e possuidora do imóvel _supra_, ela outorgante e reciprocamente outorgada, construirá sobre dito terreno um condomínio para habitação coletiva, constituído por 3 (três) blocos distintos e designados pelas letras A, B e C, com a área construída total de................................... m <sup>2</sup>, e denominado.............................., de conformidade com as plantas e projetos aprovados pela Prefeitura Municipal de.................................., em data de............. de....................... de............., pelo Alvará n.
+
+3º Pretendendo a outorgante e reciprocamente outorgada alienar a terceiros as unidades que comporão dito conjunto, subordina-o, desde já, ao instituto dos imóveis em condomínio, regido de acordo com o estabelecido na Lei n. 4.591/1964 e nos artigos 1.331 a 1.358 do Código Civil e em demais leis complementares atinentes à matéria. Por este instrumento e na melhor forma de direito, institui o condomínio, nos termos desta escritura, determinado que o imóvel passa a ter as seguintes características:
+Denomina-se o imóvel Condomínio..................................., contendo: Bloco A, composto por 15 (quinze) casas de alvenaria geminadas com 2 (dois) pavimentos cada uma, todas de frente para a Rua................................, designadas as casas pelos n. 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 11, 12, 13, 14 e 15.
+Bloco B, composto por 2 (duas) casas de alvenaria geminadas com dois pavimentos cada uma, de frente para a Rua................................., designadas pelos n. 16 e 17. Bloco C, composto por 2 (duas) casas de alvenaria geminadas com dois pavimentos cada uma, de frente para a Rua................................, designadas pelos n. 18 e 19.
+
+4º A área construída total do Conjunto Residencial................................. será de......................... m <sup>2</sup>, tendo como área construída uso comum no pavimento térreo de................. m <sup>2</sup>, representada pelas paredes de divisa na área de............................... m <sup>2</sup>; área destinada à recreação coberta.............................. m <sup>2</sup>; área de referente a guarita........................... m <sup>2</sup>; área de passeio................................... m <sup>2</sup>; área referente acesso de veículos............... m <sup>2</sup>; e área de recreação descoberta................................ m <sup>2</sup>; perfazendo a área total do terreno de
+
+5º Das áreas e frações ideais das unidades. Terá o edifício as seguintes unidades:
+
+a) UNIDADE n. 1 (um): designada pela numeração predial 11.-1 com acesso independente pela Rua....................., e conterá a área construída privativa de.................... m <sup>2</sup>; área construída de uso comum de............................ m <sup>2</sup>; e área construída total de................... m <sup>2</sup>. Possuirá localizará na frente e fundos da unidade destinada a jardim e quintal, e lhe corresponderá a fração ideal do solo equivalente a................%, ou a quota do terreno com........................... m <sup>2</sup>.
+
+b) UNIDADE n. 2 (dois): designada pela numeração predial 11.-2 com privativa de.............. m <sup>2</sup>; área construída de uso comum de.............. m <sup>2</sup> e área construída total de............. m <sup>2</sup>. Possuirá ainda uma área descoberta de da unidade destinada a jardim e quintal, e lhe corresponderá a fração ideal do solo equivalente a............%, ou quota do terreno com...................... m <sup>2</sup>.
+
+c) UNIDADE n. 3 (três): designada pela numeração predial 11.-3 com acesso independente pela Rua................................., e conterá a área construída privativa de ( _segue descrição, bem como das unidades_ _restantes_ ).
+
+6º Da localização das residenciais no lote. A entrada para as Residências dar-se-á pela rua................................., n................., sendo que as unidades de n. 1 a............... localizar-se-ão ao lado esquerdo de quem da Rua................................. olhar o conjunto residencial, e as residências de n.
+16, 17, 18 e 19 localizar-se-ão do lado direito, no mesmo sentido de observação.
+
+A pedido da outorgante e reciprocamente outorgada, lavrei a presente escritura, a qual feita e lhe sendo lida, achou-a conforme, aceitou-a. De como assim me foi dito e, por se achar justa e contratada, me pediu e eu lhe lavrei esta escritura, perante as testemunhas, que são as seguintes:
+............................. ( _qualificar_ ), que vai assinada pela parte, pelas testemunhas e por mim, tabelião.
+
+Local e assinaturas das partes.
+
+Testemunhas (2)
