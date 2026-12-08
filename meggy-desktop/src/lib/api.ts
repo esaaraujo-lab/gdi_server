@@ -151,6 +151,7 @@ export interface DownloadProgressEvent {
   done: boolean;
   path: string | null;
   cancelled?: boolean;
+  error?: string;
 }
 
 export interface DownloadStatusResult {
