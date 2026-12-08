@@ -1,0 +1,5 @@
+<!-- CARTAO -->
+**Trata de:** DA USUCAPIÃO — capítulo de Direito Civil.
+**Conceitos-chave:** DA USUCAPIÃO.
+<!-- /CARTAO -->
+Segundo Malhim Namen Chalhub, “o Capítulo III da Lei n. 11.977/2009 transpõe para o direito positivo o reconhecimento da eficácia jurídica da posse com função social, e, para maior celeridade de sua conversão em propriedade, admite seja processada extrajudicialmente a usucapião de imóveis localizados em favelas e assentamentos assemelhados. Por esse meio, a lei desata amarras que, no âmbito judicial, dificultam o acesso do possuidor ao título de propriedade. A extrajudicialidade do procedimento se justifica, dentre outros fundamentos, pela necessidade de simplificar e desburocratizar os meios de realização da função social da pro priedade e das cidades, e contribui decisivamente para consecução dessas funções, não havendo afronta alguma aos requisitos da aquisição da propriedade por usucapião, nem às garantias constitucionais do direito de propriedade, desde que cumprida sua função social, e, ainda, aos requisitos do contraditório” **[582](https://app.saraivadigital.com.br/ebook/745341/OEBPS/nr12.xhtml#footnote-655)**.
