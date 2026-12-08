@@ -1,0 +1,19 @@
+<!-- CARTAO -->
+**Trata de:** O ato de constituição da incorporação e desdobramento de uma incorporação em várias outras — capítulo de Direito Civil.
+**Conceitos-chave:** O ato de constituição da incorporação e desdobramento de uma incorporação em várias outras.
+<!-- /CARTAO -->
+## 85
+## O ato de constituição da incorporação e desdobramento de uma incorporação em várias outras
+
+Conforme se disse, a incorporação nasce de uma ideia, que se materializa em um projeto, elaborado por profissionais de engenharia, de arquitetura, de urbanismo, do meio ambiente, de levantamento de custos, tudo em um complexo trabalho de planejamento, estudos de viabilidades e confecção de projetos.
+
+O incorporador, decidindo pela construção do empreendimento, parte para a sua exteriorização, ou para levá-lo a público, e manifestar o propósito da construção. Existirá um ato de declaração de vontade, ou de uma contratação, ou a assunção de um compromisso perante os órgãos públicos?
+
+Na verdade, não existiria a necessidade dessa providência, ou desse passo inicial. Uma vez decidido na meta a que se lança, simplesmente organiza a documentação para o encaminhamento ao registro imobiliário, na forma do artigo 32 da Lei n. 4.591/1964. No entanto, visando dar visibilidade e transparência ao empreendimento, inspirar credibilidade, e para oficializar ou tornar pública a sua decisão a respeito da futura obra, faculta-se que faça uma declaração, por meio de escritura pública, onde expresse o propósito a que se dispõe. Declarará o tipo de empreendimento, com as características, descrevendo e especificando a área, os pavimentos, as frações ideais, as unidades, os espaços comuns reservados, o preço, o prazo para a entrega e a conclusão das unidades e de pagamento, e outros elementos próprios, de modo a dar um retrato da futura edificação a que se propõe.
+
+Mesmo que faça essa etapa, na qual se insere a obrigação de encaminhar e realizar a incorporação, nos contratos de venda das unidades, e mesmo nas propostas ou promessas de venda, deverá constar o compromisso de construir o prédio. Descreverá o tipo de empreendimento, em toda a sua realidade, inserindo o preço, o prazo, o tipo de construção, a quantidade de unidades, a área comum e a privativa. Ou seja, insere-se um verdadeiro compromisso de construção. Todavia, não se torna necessária a declaração ou a escritura pública da realização do empreendimento, justamente porque já consta nessa declaração de vontades de promessa de venda de unidade, na qual, obviamente, se colocará o objeto do contrato, com todas as suas minúcias, que é a construção do edifício.
+
+A finalidade da prévia antecedente escritura, ou mesmo de um instrumento particular de construção do prédio, além de dar seriedade ao seu propósito e segurança aos interessados na aquisição de unidades, é o oferecimento de um título que pode servir para uma possível execução de obrigação de fazer.
+
+Uma incorporação pode abranger a construção de vários edifícios, fato comum nos grandes empreendimentos, em geral destinados a extensas camadas de populações, em um único ou em vários imóveis. Em épocas passadas, nos planos habitacionais do Governo, eram comuns as megaconstruções. Elabora-se um projeto abrangendo blocos de prédios, com a colocação para a venda de frações ideais concomitantemente ou em etapas.
+Não importa que se concretize a construção em uma ordem escalonada. Se o mesmo grupo ou a mesma pessoa assume a construção, em locais determinados, admite-se uma única incorporação. Entretanto, especialmente se estabelecido um cronograma na realização das obras, mais conveniente que se estabeleçam várias incorporações, facilitando, assim, a administração. Havendo empreendimentos de grande porte, com o projeto de construção de vários blocos de prédios, a racionalização das construções por etapa aconselha que, para cada edifício, se estruture uma incorporação própria.
