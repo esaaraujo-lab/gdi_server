@@ -1,0 +1,24 @@
+<!-- CARTAO -->
+**Trata de:** As pessoas que podem assumir a incorporação — capítulo de Direito Civil.
+**Conceitos-chave:** As pessoas que podem assumir a incorporação.
+<!-- /CARTAO -->
+## 74
+## As pessoas que podem assumir a incorporação
+
+Na maioria dos casos, as partes ou sujeitos no contrato de incorporação envolvem o incorporador, isto é, aquele que assume a obrigação de implantar o empreendimento, e os adquirentes das unidades que vão compor a construção. No caso, o incorporador adquire o terreno, figurando como seu proprietário no Registro Imobiliário. Além disso, será quem promoverá a construção. Depois de estabelecido o projeto, com o devido arquivamento dos documentos no Cartório de Registro de Imóveis, vão se tornando partes os que adquirirem as unidades através de contratos de compra e venda ou promessa de compra e venda, sendo esta última a modalidade mais comum.
+Todavia, se um grupo de pessoas é proprietário do terreno, na qualidade de condôminos, e se organiza para a construção de um prédio, não existe a incorporação, não importando que contrate a obra por empreitada. O construtor não é incorporador. Procede-se, ao final da construção, à discriminação e individuação das unidades, com a abertura das respectivas matrículas.
+
+É preciso notar que o elemento básico para a identificação do incorporador está na atividade exercida com o intuito de promover e realizar a construção, para alienação total ou parcial, de edificações ou conjunto de edificações compostas de unidades autônomas (parágrafo único do art. 28 da Lei n. 4.591/1964). A execução da atividade que consiste em promover a construção de uma obra que se dividirá em unidades, para a alienação, é que domina.
+
+Além do proprietário do terreno, o construtor, o corretor de imóveis e o ente da Federação imitido na posse a partir de decisão proferida em processo judicial de desapropriação em curso ou o cessionário deste, podem participar da incorporação, conforme já visto nos capítulos anteriores.
+
+Quanto ao proprietário do terreno, numa situação bastante frequente, mantém-se distinto ou em separado, sendo o mesmo quem efetuará a transferência das frações ideais para os diversos adquirentes. Isto ocorre se a ele se entrega área construída em troca da transferência do terreno, que se repartirá em frações ideais. Aparece, então, como parte também o proprietário do terreno. Mas, é necessário distinguir a hipótese em que ele transfere integralmente a propriedade para o incorporador, em contrato no qual se pactua que o pagamento se faz mediante a entrega de certa quantidade de área a ser construída. Lavra-se uma escritura pública de transferência.
+Posteriormente, o incorporador lhe transmitirá a fração ideal, com a área construída que lhe corresponde. Nesta situação, o proprietário não figurará
+
+Todavia, o proprietário do terreno integra a relação se o incorporador celebra com ele um contrato de promessa de compra e venda do imóvel. A transferência das frações ideais aos adquirentes, por meio de escritura pública, é feita pelo titular do terreno, prometido vender ao incorporador, que é titular somente dos direitos de aquisição sobre o imóvel, o qual se encarrega, também, da construção. A titularidade do terreno perdura em nome da pessoa que prometeu vender ao incorporador, o qual poderá unicamente ceder esses direitos. Por isso, o proprietário efetuará a venda pessoalmente ou por meio do incorporador se a ele outorgou procuração com poderes especiais.
+
+Também existe a possibilidade de o incorporador contratar a construção. Haverá um contrato de construção, ao qual aderem os adquirentes. Mais comumente, os adquirentes contratam a construção com um empreendedor, em um contrato à parte daquele celebrado com o incorporador. Para figurar como parte, os adquirentes devem contratar com ele, com a delimitação dos direitos e obrigações. Se parte somente do incorporador a contratação de um construtor, não figurará ele na relação da incorporação. O vínculo do construtor restringe-se ao incorporador, sem comprometer os adquirentes de unidades.
+
+Essas as partes ou os sujeitos que integram o contrato. Em algumas situações, a Comissão de Representantes assume o lugar do incorporador, em se dando a sua insolvência ou falência. Sempre, porém, é criada essa Comissão, cuja finalidade, afora a administração decorrente da insolvência ou falência, é basicamente a representação e a fiscalização das atividades do incorporador, como decorre do artigo 50 da Lei n. 4.591/1964, na redação da Lei n. 10.931/2004:
+
+Será designada no contrato de construção ou eleita em assembleia geral uma Comissão de Representantes composta de três membros, pelo menos, escolhidos entre os adquirentes, para representá-los perante o construtor ou, no caso do art. 43, ao incorporador, em tudo o que interessar ao bom andamento da incorporação, e, em especial, perante terceiros, para praticar os atos resultantes da aplicação dos arts. 31-A a 31-F.
