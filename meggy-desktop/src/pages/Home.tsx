@@ -114,9 +114,11 @@ function useDownloads() {
         ...prev,
         [p.lesson_path]: p.cancelled
           ? { status: "cancelled", received: 0, total: 0 }
-          : p.done
-            ? { status: "done", received: p.received, total: p.total, path: p.path }
-            : { status: "downloading", received: p.received, total: p.total },
+          : p.error
+            ? { status: "error", received: p.received, total: p.total }
+            : p.done
+              ? { status: "done", received: p.received, total: p.total, path: p.path }
+              : { status: "downloading", received: p.received, total: p.total },
       }));
     }).then((fn) => { unlisten = fn; }).catch(() => { /* sem eventos — os botões continuam a funcionar */ });
     return () => { unlisten?.(); };
@@ -492,7 +494,10 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
     console.log("Llama ready:", modelLabel);
   }
 
-  useEffect(() => { loadDrives(); loadUserState(); checkForUpdates(); checkPluginUpdate(); }, []);
+  // ★ v1.9.21: a flag module-scope nunca era reposta — após a 1.ª expiração
+  // + re-login no mesmo processo, os 401 nunca mais voltavam ao login.
+  // O Home monta a cada login novo, por isso o reset vive no efeito de mount.
+  useEffect(() => { sessionExpiredHandled = false; loadDrives(); loadUserState(); checkForUpdates(); checkPluginUpdate(); }, []);
 
   // ★ v1.9.11: ao abrir uma pasta, marca as aulas já baixadas (✓ Baixado)
   // sem bloquear a lista — cada check é só uma leitura ao disco.
@@ -523,11 +528,15 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
 
   // ★ v1.9.10: 401 = sessão expirada (cookie de 7 dias). Nunca mostrar
   // "lista vazia": volta p/ a tela de login (uma vez por sessão).
+  // ★ v1.9.21: faltava o onLogout() — o PlayerView já o tinha, o Home não:
+  // a sessão expirava, o cookie limpava-se, mas a app ficava no Home com
+  // a sessão morta e sem maneira de voltar ao login.
   async function handleSessionExpired() {
     if (sessionExpiredHandled) return;
     sessionExpiredHandled = true;
     console.warn("[session] expirada — voltar p/ o login");
     try { await logout(); } catch (_) { /* ignore */ }
+    onLogout();
   }
 
   // ★ v1.6.0: Load user state (history, resume, watched) for "Continue Assistindo"
@@ -594,10 +603,26 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
     setUpdateAvailable("1.9.9");
     setUpdateDownloadUrl("https://github.com/esaaraujo-lab/gdi_server/releases/download/desktop-v1.9.9/Meggy_1.9.9_x64_en-US.msi");
   }
+  // ★ v1.9.21: a plataforma é a do SO real (antes era sempre windows — o
+  // Mac/Linux recebiam a versão Windows). O servidor .133 ainda não conhece
+  // `macos` (o mapa só tem windows/linux) — nesse caso cai-se no pedido
+  // windows, que é o comportamento actual; quando o worker .134 trouxer o
+  // `macos`, o pedido certo passa a responder.
+  function desktopPlatform(): string {
+    const ua = navigator.userAgent || "";
+    if (/Macintosh|Mac OS X/.test(ua)) return "macos";
+    if (/Linux/.test(ua)) return "linux";
+    return "windows";
+  }
   async function checkForUpdates() {
     try {
-      const resp = await fetch(`${BASE_URL}/api/apps/latest?platform=windows`);
-      const data = await resp.json();
+      const platform = desktopPlatform();
+      let resp = await fetch(`${BASE_URL}/api/apps/latest?platform=${platform}`);
+      let data = await resp.json();
+      if ((!data || !data.ok) && platform !== "windows") {
+        resp = await fetch(`${BASE_URL}/api/apps/latest?platform=windows`);
+        data = await resp.json();
+      }
       if (!data || !data.ok || !data.version) { fallbackToOldTag(); return; }
       const latestVersion: string = String(data.version);
       const currentVersion: string = typeof __APP_VERSION__ !== "undefined" ? __APP_VERSION__ : "0.0.0";
@@ -1580,7 +1605,14 @@ function PlayerView({
   const isLegacyVideo = !!currentFile && /\.(avi|divx)$/i.test(currentFile.name || "");
   const [nativeFailed, setNativeFailed] = useState(false);
   const [altStatus, setAltStatus] = useState<{ timePos: number; duration: number; paused: boolean; eof: boolean } | null>(null);
-  const useAltPlayer = !isAudio && (isLegacyVideo || nativeFailed);
+  // ★ v1.9.21: o arranque do mpv falhava em silêncio — o mpv_start rejeitava
+  // e o efeito só fazia console.error; o interstitial ficava preso em
+  // "A abrir…" para sempre. altError guarda a mensagem real; altRetry
+  // re-dispara o efeito; altDisabled (por ficheiro) devolve o <video>.
+  const [altError, setAltError] = useState<string | null>(null);
+  const [altRetry, setAltRetry] = useState(0);
+  const [altDisabled, setAltDisabled] = useState(false);
+  const useAltPlayer = !isAudio && !altDisabled && (isLegacyVideo || nativeFailed);
   const useAltRef = useRef(false);
   useAltRef.current = useAltPlayer;
 
@@ -1769,6 +1801,8 @@ function PlayerView({
     setAiSource(null);
     setNativeFailed(false);
     setAltStatus(null);
+    setAltError(null);
+    setAltDisabled(false);
     isaGenRef.current = videoSrc;
 
     // ★ v1.5.4: Update currentFolderPath when video changes (interfolder playlists)
@@ -1817,6 +1851,8 @@ function PlayerView({
     if (!useAltPlayer || !videoSrc || !currentFile?.link || !localChecked) return;
     let cancelled = false;
     let timer: number | undefined;
+    let startupTimer: number | undefined;
+    let everRunning = false;
     (async () => {
       let start = 0;
       try {
@@ -1834,21 +1870,47 @@ function PlayerView({
         // ★ v1.9.11: com ficheiro baixado, o mpv toca o caminho local bruto.
         await invoke("mpv_start", { url: playUrl, startSecs: start, speed: 1.0, title: currentFile.name });
       } catch (e) {
-        console.error("mpv_start", e);
+        // ★ v1.9.21: antes o erro morria aqui (console.error + return) e o
+        // interstitial ficava em "A abrir…" para sempre. Agora o erro é
+        // visível e o utilizador pode tentar de novo ou voltar ao <video>.
+        if (!cancelled) setAltError(`O leitor avançado não arrancou: ${e instanceof Error ? e.message : String(e)}`);
         return;
       }
       if (cancelled) {
         invoke("mpv_stop").catch(() => {});
         return;
       }
+      // ★ v1.9.21: o mpv_start resolver não prova que o leitor abriu — o
+      // arranque pode falhar depois (URL 404, IPC sem resposta) sem o
+      // mpv_status alguma vez reportar running=true. 15 s: o IPC interno
+      // já tolera 5 s (mpv.rs ipc_connect) e um stream remoto de ~500 MB
+      // precisa de folga para o mpv abrir e começar a reportar; passado
+      // esse tempo sem sinal de vida, mostra-se o erro em vez de ficar
+      // preso em "A abrir…".
+      startupTimer = window.setTimeout(() => {
+        if (cancelled || everRunning) return;
+        if (timer) window.clearInterval(timer);
+        setAltStatus(null);
+        setAltError("O leitor avançado não arrancou em 15 s — o ficheiro pode estar temporariamente indisponível no servidor ou o leitor não respondeu. Tenta de novo ou volta ao leitor normal.");
+      }, 15000);
       timer = window.setInterval(async () => {
         try {
           const st = await invoke<{ running: boolean; timePos: number | null; duration: number | null; paused: boolean; eof: boolean }>("mpv_status");
           if (cancelled) return;
           if (!st.running) {
             window.clearInterval(timer);
+            if (startupTimer) window.clearTimeout(startupTimer);
+            // ★ v1.9.21: se já esteve a correr, o mpv fechou/crashou — antes
+            // ficava em silêncio com o último estado congelado. Se nunca
+            // chegou a correr, o watchdog de 15 s é que decide.
+            if (everRunning) {
+              setAltStatus(null);
+              setAltError("O leitor avançado fechou antes de terminar o vídeo.");
+            }
             return;
           }
+          everRunning = true;
+          if (startupTimer) { window.clearTimeout(startupTimer); startupTimer = undefined; }
           const t = st.timePos || 0;
           const d = st.duration || 0;
           setAltStatus({ timePos: t, duration: d, paused: st.paused, eof: st.eof });
@@ -1867,10 +1929,11 @@ function PlayerView({
     return () => {
       cancelled = true;
       if (timer) window.clearInterval(timer);
+      if (startupTimer) window.clearTimeout(startupTimer);
       invoke("mpv_stop").catch(() => {});
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [useAltPlayer, videoSrc, localChecked, localPath]);
+  }, [useAltPlayer, videoSrc, localChecked, localPath, altRetry]);
 
   // Load notes from localStorage on video change
 
@@ -2526,16 +2589,40 @@ function PlayerView({
               <div style={{ padding: "28px 20px", textAlign: "center", color: "#fff" }}>
                 <div style={{ fontSize: "44px", marginBottom: "10px" }}>🎞️</div>
                 <div style={{ fontSize: "14px", fontWeight: 600, marginBottom: "6px" }}>Leitor avançado (formato que o leitor normal não lê)</div>
-                <div style={{ fontSize: "12px", color: "rgba(255,255,255,0.65)", marginBottom: "14px" }}>
-                  {altStatus
-                    ? `${altStatus.paused ? "⏸ Em pausa" : "▶ A reproduzir"} · ${fmtTime(altStatus.timePos)} / ${fmtTime(altStatus.duration)} — o vídeo está a tocar na janela do leitor avançado; o progresso é guardado como sempre.`
-                    : "A abrir o leitor avançado… Se ele não aparecer, usa ⬇ Baixar e abre o ficheiro no leitor do computador."}
-                </div>
-                <div style={{ display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap" }}>
-                  <button onClick={() => invoke("mpv_command", { args: ["cycle", "pause"] }).catch(() => {})} style={modeBtnStyle}>{altStatus?.paused ? "▶ Reproduzir" : "⏸ Pausar"}</button>
-                  <button onClick={() => invoke("mpv_command", { args: ["seek", -10, "relative"] }).catch(() => {})} style={modeBtnStyle}>⏪ 10s</button>
-                  <button onClick={() => invoke("mpv_command", { args: ["seek", 10, "relative"] }).catch(() => {})} style={modeBtnStyle}>10s ⏩</button>
-                </div>
+                {/* ★ v1.9.21: antes, se o mpv não arrancasse, isto ficava preso
+                    em "A abrir…" para sempre, sem erro nem saída. Agora o
+                    erro real aparece, com "Tentar de novo" e "Voltar ao
+                    leitor normal" (o ⬇ Baixar por baixo mantém-se). */}
+                {altError ? (
+                  <>
+                    <div style={{ fontSize: "12px", color: "#ffb4a2", marginBottom: "14px", maxWidth: "520px", marginLeft: "auto", marginRight: "auto" }}>
+                      ⚠ {altError}
+                    </div>
+                    <div style={{ display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap" }}>
+                      <button
+                        onClick={() => { setAltError(null); setAltStatus(null); setAltRetry((n) => n + 1); }}
+                        style={modeBtnStyle}
+                      >🔄 Tentar de novo</button>
+                      <button
+                        onClick={() => { setAltDisabled(true); setAltError(null); setAltStatus(null); }}
+                        style={modeBtnStyle}
+                      >↩ Voltar ao leitor normal</button>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <div style={{ fontSize: "12px", color: "rgba(255,255,255,0.65)", marginBottom: "14px" }}>
+                      {altStatus
+                        ? `${altStatus.paused ? "⏸ Em pausa" : "▶ A reproduzir"} · ${fmtTime(altStatus.timePos)} / ${fmtTime(altStatus.duration)} — o vídeo está a tocar na janela do leitor avançado; o progresso é guardado como sempre.`
+                        : "A abrir o leitor avançado… Se ele não aparecer, usa ⬇ Baixar e abre o ficheiro no leitor do computador."}
+                    </div>
+                    <div style={{ display: "flex", gap: "8px", justifyContent: "center", flexWrap: "wrap" }}>
+                      <button onClick={() => invoke("mpv_command", { args: ["cycle", "pause"] }).catch(() => {})} style={modeBtnStyle}>{altStatus?.paused ? "▶ Reproduzir" : "⏸ Pausar"}</button>
+                      <button onClick={() => invoke("mpv_command", { args: ["seek", -10, "relative"] }).catch(() => {})} style={modeBtnStyle}>⏪ 10s</button>
+                      <button onClick={() => invoke("mpv_command", { args: ["seek", 10, "relative"] }).catch(() => {})} style={modeBtnStyle}>10s ⏩</button>
+                    </div>
+                  </>
+                )}
               </div>
             ) : (
               <video
