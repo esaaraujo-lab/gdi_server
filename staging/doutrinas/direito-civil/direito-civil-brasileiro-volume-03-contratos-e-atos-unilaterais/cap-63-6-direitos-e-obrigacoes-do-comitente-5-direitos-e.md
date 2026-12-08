@@ -1,0 +1,61 @@
+<!-- CARTAO -->
+**Trata de:** 6. DIREITOS E OBRIGAÇÕES DO COMITENTE — capítulo de Direito Civil.
+**Conceitos-chave:** 5. DIREITOS E OBRIGAÇÕES DO COMISSÁRIO.
+<!-- /CARTAO -->
+### _5. DIREITOS E OBRIGAÇÕES DO COMISSÁRIO_
+
+O comissário tem a obrigação de concluir o negócio, agindo de conformidade com as ordens e instruções recebidas do comitente.
+Prescreve o art. 695 do Código Civil que “ _o comissário é obrigado a agir de conformidade com as ordens e instruções do comitente, devendo,_ _na falta destas, não podendo pedi-las a tempo, proceder segundo os usos em casos semelhantes_ ”. Embora deva realizar o negócio em seu próprio nome, não tem, como se depreende da leitura do mencionado dispositivo legal, plena liberdade, pois lhe cumpre observar as instruções ou ordens recebidas.
+
+Se o comissário se afastar das instruções recebidas, principalmente se forem de caráter imperativo, que não dão liberdade de apreciação, e não meramente indicativas, responderá pelos danos causados perante o comitente e também perante terceiros, na hipótese de se recusar aquele a executar o contrato ou a executá-lo de acordo com as instruções que dera. Esse princípio é ínsito à natureza do contrato e ressalta do disposto no parágrafo único do art. 696: “ _Responderá o comissário, salvo motivo de força maior, por qualquer prejuízo que, por ação ou_ _omissão, ocasionar ao comitente_ ”.
+
+Todavia, “ _ter-se-ão por justificados os atos do comissário,_ _se deles houver resultado vantagem para o comitente, e ainda no caso em que,_
+
+/
+
+_não admitindo demora a realização do negócio, o comissário agiu de acordo com os usos_ ” (art. 695, parágrafo único). O atual Código Civil, mais uma vez, dá relevância aos usos e costumes, que devem nortear a conduta do comissário nos casos de urgência e de ausência de instruções específicas em tempo hábil. Cabe ao juiz averiguar se dos atos do comissário resultou vantagem para o comitente e, em caso negativo, se a solução não admitia demora e se se comportou ele de acordo com os usos locais.
+
+Dispõe ainda o art. 696 do Código Civil que, “ _no desempenho das suas incumbências o comissário é obrigado a agir com cuidado e_ _diligência, não só para evitar qualquer prejuízo ao comitente, mas ainda para lhe proporcionar o lucro que razoavelmente se podia esperar_ _do negócio_ ”.
+
+É, pois, obrigação do comissário realizar o negócio do qual foi incumbido com o desvelo com que cuida das suas próprias coisas, buscando obter as vantagens que dele razoavelmente se espera, consubstanciadas no lucro. O dever de impedir prejuízo ao comitente e de assegurar-lhe os lucros que se pode esperar do negócio, imposto ao comissário, revela a preocupação do legislador com o aspecto do resultado útil que deve orientar a conduta deste. Somente a força maior poderá afastar a sua responsabilidade, como estabelece o parágrafo único do mencionado art. 696 do Código Civil.
+
+A venda de mercadoria por preço inferior ao estipulado nas instruções do comitente, ou ao da praça ou mercado onde o negócio se realiza, por exemplo, impõe ao comissário a obrigação de repor a diferença.
+
+Mas, por outro lado, “ _o comissário não responde pela insolvência das pessoas com quem tratar, exceto em caso de culpa_ ” e “ _se do_ _contrato constar a cláusula_ del credere” (CC, arts. 697 e 698). Responde o comissário se, ao tempo da conclusão do negócio, a insolvência do terceiro era notória, ou se, vencida a dívida, não se empenhou para haver o pagamento, sobrevindo a insolvência do devedor.
+
+Se não houver instrução diversa do comitente, “ _presume-se o comissário autorizado a conceder dilação do prazo para pagamento, na_ _conformidade dos usos do lugar onde se realizar o negócio_ ” (CC, art. 699). Compete ao comissário, agindo em nome próprio, decidir o que é mais conveniente, toda vez que o contrato se mostrar incompleto ou omisso, tomando as providências necessárias para o bom desempenho do encargo, se as instruções tardarem a chegar, forem insuficientes ou inexistentes, e, inclusive, se razões de mercado recomendarem, conceder dilação do prazo para o pagamento, salvo se houver instrução contrária do comitente.
+
+A concessão de prazo é, muitas vezes, necessária para o sucesso das vendas. Se as regras ditadas pelo mercado indicarem esse caminho como condição para a consecução de um bom negócio, e inexistir instrução prévia proibitiva do comitente, militará em favor do comissário a presunção legal de autorização, na conformidade dos usos locais. Deve, no entanto, se tal acontecer, comunicar o fato imediatamente ao comitente, para que este possa se posicionar, até mesmo quanto à hipótese de haver necessidade de concessão de nova dilação temporal do pagamento.
+
+As consequências do descumprimento das instruções imperativas do comitente vêm especificadas no art. 700 do Código Civil: “ _Se houver_ _instruções do comitente proibindo prorrogação de prazos para pagamento, ou se esta não for conforme os usos locais, poderá o comitente_ _exigir que o comissário pague incontinenti ou responda pelas consequências da dilação concedida, procedendo-se de igual modo se o_ _comissário não der ciência ao comitente dos prazos concedidos e de quem é seu beneficiário_ ”. O comissário ficará, portanto, sujeito às consequências da autorização concedida para o retardamento do pagamento, podendo ser obrigado a pagar o preço de imediato ou responder pelas consequências da dilação deferida.
+
+Estatui o art. 704 do Código Civil que, se não houver estipulação em contrário, “ _pode o comitente, a qualquer tempo, alterar as_ _instruções dadas ao comissário, entendendo-se por elas regidos também os negócios pendentes_ ”. O legislador leva em conta a possibilidade de haver modificação da tendência e da dinâmica do mercado, que recomendam a mudança de rumos, ao alvedrio do comitente. Não pode o comissário opor-se às novas diretrizes, uma vez que age no interesse do comitente, embora o faça em seu nome. As instruções podem ser passadas por escrito ou verbalmente **[886](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr23.xhtml#footnote-874)**, quando houver urgência, salvo estipulação em contrário.
+
+Preleciona Pontes de Miranda que “as instruções podem ser alteradas, substituídas ou retiradas pelo comitente, enquanto não haja princípio de execução que fosse prejudicado pela alteração, substituição ou retirada. (...) Se para atender a mudança quanto às instruções, o comissário sofre prejuí zos, tem de indenizar-lho o comitente” **[887](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr23.xhtml#footnote-873)**.
+
+Dentre os _direitos_ do comissário figura o de ser reembolsado das despesas que efetuou, salvo estipulação em contrário, como já foi dito, uma vez que, sendo o contrato concluído no interesse do comitente, deve ele suportar as despesas da operação. A quantia por ele desembolsada vence juros a partir do desembolso. Proclama o art. 706 do Código Civil, com efeito, que “ _o comitente e o comissário são_ _obrigados a pagar juros um ao outro; o primeiro pelo que o comissário houver adiantado para cumprimento de suas ordens; e o segundo_ _pela mora na entrega dos fundos que pertencerem ao comitente_ ”.
+
+Pelo serviço que presta, tem direito o comissário a uma remuneração denominada comissão, fixada de acordo com os usos da praça, caso não tenha sido ajustada, como explanado no item _Remuneração do comissário_ (n. 3, _retro_ ), ao qual nos reportamos. Pelas comissões ou reembolsos, o comissário é credor privilegiado na “ _falência ou insolvência do comitente_ ” (CC, art. 707).
+
+Tem sido admitida a celebração de _contrato consigo mesmo_ pelo comissário. Em vez de vender o bem a terceiro, ele próprio o adquire.
+Intervém no contrato uma só pessoa, que declara, entretanto, duas vontades, a própria, como adquirente, e a que produz efeitos na esfera jurídica da pessoa por conta de quem realiza o contrato. Sendo ele representante do comitente, que age, porém, em nome próprio, não há empeço, do ponto de vista jurídico, a que realize a operação como contraparte, salvo se aquele a proibir ou o fato caracterizar conflito de interesses.
+
+O art. 117 do Código Civil de 2002 considera válido o autocontrato, “ _se o permitir a lei ou o representado_ ”. O Código Civil português exige que o consentimento do representado seja expresso e que o negócio, por sua natureza, exclua a possibilidade de um conflito de interesses (art. 26 ~~1º)~~. Embora o mencionado art. 117 do novo diploma não faça tais exigências, os tribunais pátrios não têm admitido a celebração do contrato consigo mesmo quando patente o conflito de interesses estabelecido entre o _dominus negotii_ e o representante (cf.
+
+/
+
+Súmula 60 do STJ). Mas a anuência do representado pode ser presumida, na ausência de expressa proibição de celebração de autocontrato e de eventual conflito de interesses **[888](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr23.xhtml#footnote-872)**.
+
+Prescreve a final o art. 709 do Código Civil: “ _São aplicáveis à comissão, no que couber, as regras sobre mandato_ ”. O atual diploma, diferentemente do Código Civil italiano, distingue o contrato de comissão do mandato, não o considerando uma subespécie deste ou “mandato sem representação”, como foi dito. Disciplina-o como contrato típico, com regras próprias e peculiares. Todavia, no dispositivo supratranscrito, reconhecendo a similitude e afinidade existentes entre ambos, prevê a aplicação subsidiária das regras sobre mandato, assim como fez também em relação ao contrato de agência e distribuição (CC, art. 721). Longe de igualá-los ou confundi-los, a disposição em apreço reconhece tratar-se de institutos diversos, malgrado os pontos de contato existentes, admitindo a subsidiariedade somente “ _no que_ _couber_ ”.
+
+### _6. DIREITOS E OBRIGAÇÕES DO COMITENTE_
+
+O comitente é obrigado a executar o contrato concluído pelo comissário na conformidade de suas instruções. Cumpre-lhe colocar as mercadorias, nos casos de venda, à disposição do comissário, antecipadamente ou no prazo fixado para sua entrega. É comum a entrega ao comissário antes da venda, tornando-se este depositário de tais bens. Como o comitente conserva a propriedade das mercadorias depositadas, pode reivindicá-las na falência do comissário **[889](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr23.xhtml#footnote-871)**.
+
+Obriga-se também o comitente a pagar a remuneração devida sob a forma de comissão, bem como a adiantar o numerário necessário às despesas do comissário. Deve ainda fornecer as instruções que possibilitem a este o bom desempenho do encargo, sob pena de sujeitar-se às deliberações por ele tomadas, na conformidade dos usos e costumes locais.
+
+As pessoas com quem o comissário contratar, agindo em seu próprio nome, não têm ação contra o comitente, nem este contra elas, salvo se aquele ceder seus direitos a qualquer das partes – o que lhe é permitido expressamente pelo art. 694 do Código Civil. O dispositivo em apreço soluciona antiga divergência doutrinária desenvolvida a respeito do tema, afastando a possibilidade, defendida por parte da doutrina, de o comitente dirigir-se diretamente ao terceiro para exigir o pagamento do que comprou, exercendo, neste caso, direito próprio. Ao comitente, segundo essa corrente, pertence o crédito, porque é por sua conta que o comissário age. A única possibilidade de isso acontecer, todavia, segundo os ditames do dispositivo legal supramencionado, será se o comissário ceder seus direitos ao comitente.
+
+É direito do comitente alterar, a qualquer tempo, como mencionado no item anterior, as instruções dadas ao comissário, que valerão também para os negócios pendentes, sem que este possa oferecer qualquer reclamação. No entanto, se as novas instruções lhe trouxerem despesas, poderá exigir que lhe sejam adiantadas ou ressarcidas. Se lhe causarem prejuízo, terá direito de ser indenizado.
+
+O comitente não pode despedir o comissário sem justa causa. Se o fizer, retirando os poderes que lhe atribuíra, sem comprovação de culpa, como se se tratasse de uma denúncia vazia, terá o dispensado não só direito a ser remunerado pelos trabalhos prestados, como também “ _a ser ressarcido pelas perdas e danos resultantes de sua dispensa_ ” (CC, art. 705).

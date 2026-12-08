@@ -1,0 +1,68 @@
+<!-- CARTAO -->
+**Trata de:** 6. LOCAÇÃO DE PRÉDIOS — capítulo de Direito Civil.
+**Conceitos-chave:** 5. DISPOSIÇÕES COMPLEMENTARES.
+<!-- /CARTAO -->
+### _5. DISPOSIÇÕES COMPLEMENTARES_
+
+Segundo se infere do art. 571 do Código Civil, é permitido ao “ _locador reaver a coisa alugada antes do vencimento do prazo_ ”, desde que seja ressarcido o locatário das “ _perdas e danos resultantes_ ”. Admite-se, também, que a coisa seja _devolvida_ ao locador, desde que o locatário pague, “ _proporcionalmente, a multa prevista no contrato_ ”.
+
+Tal norma é supletiva, podendo ser alterada pela vontade das partes, e _não se aplica à_ _locação de prédios urbanos_, que tem regulamentação própria. Se a obrigação de pagar o aluguel pelo tempo que faltar “ _constituir indenização excessiva, será facultado ao juiz_ _fixá-la em bases razoáveis_ ” (CC, art. 572).
+
+Preceitua o parágrafo único do art. 571 do Código Civil que o locatário “ _gozará do direito de retenção, enquanto não for ressarcido_ ”.
+Trata-se de inovação introduzida pelo Código de 2002, uma vez que tal benefício só era antes previsto, nas locações, para assegurar a indenização das benfeitorias necessárias e úteis feitas com o consentimento expresso do locador. A inovação protege o locatário, facilitandolhe o recebimento da indenização a ser paga pelo locador quando pretende reaver a coisa alugada antes do vencimento do prazo estipulado no
+
+Em se tratando de _locação predial_, findo o prazo, pode o locador reaver o imóvel locado se o ajuste for por escrito e por prazo igual ou superior a trinta meses (Lei n. 8.245/91, art. 46).
+
+A locação “ _por_ _tempo determinado cessa de pleno direito findo o prazo estipulado”_ (CC, art. 573, mora _ex re_ ). O locatário que não devolve a coisa no término do contrato passa a ter posse injusta e de má-fé, com todos os consectários legais (CC, arts. 1.216 a 1.220) **[606](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-601)**. Se o locatário continuar na posse do bem, sem oposição do locador, presumir-se-á prorrogada, sem prazo, pelo mesmo aluguel (art. 574).
+
+A locação _sem_ _prazo determinado_ exige prévia notificação do locatário. Se este, notificado, “ _não restituir a coisa, pagará, enquanto a_ _tiver em seu poder, o aluguel que o locador arbitrar, e responderá pelo dano que ela venha a sofrer, embora proveniente de caso fortuito_ ” (art.
+575). Trata-se de meio coercitivo de que dispõe o locador para forçar o locatário a cumprir sua obrigação. Aduz o parágrafo único do aludido dispositivo que, “ _se o aluguel arbitrado for manifestamente excessivo, poderá o juiz reduzi-lo, mas tendo sempre em conta o seu caráter de_ _penalidade_ ”.
+
+Tais regras _não se aplicam à locação de prédios_ _urbanos_, valendo apenas para as locações de prédios rústicos e às demais locações em geral. Salvo convenção em contrário, o locatário pode reter a coisa alugada, “ _no caso de benfeitoria necessária_ ”, mesmo feita sem prévia licença do proprietário. Quanto às _úteis_, só pelas realizadas “ _com expresso consentimento do locador_ ” (CC, art. 578; LI, art. 35) **[607](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-600)**.
+
+### _6. LOCAÇÃO DE PRÉDIOS_
+
+O Código Civil de 2002 não dispõe a respeito da locação de prédios. A locação urbana rege-se, hoje, pela Lei n. 8.245/91 (LI – Lei do Inquilinato, com as alterações introduzidas pela Lei n. 12.112, de 9-12-2009), cujo art. ~~1º,~~ parágrafo único, proclama continuarem regidas pelo Código Civil as locações de imóveis de propriedade da União, dos Estados, dos Municípios; de vagas autônomas de garagem ou de espaços para estacionamento de veículos; de espaços destinados à publicidade; de apart-hotéis, hotéis-residência ou equiparados; e o arrendamento mercantil. As normas do Código Civil estudadas nos itens anteriores deste capítulo têm, pois, aplicação restrita aos referidos imóveis.
+
+O contrato de locação predial pode ser estipulado por qualquer prazo, embora não deva ser perpétuo (por definição, é temporário). Se superior a dez anos, depende de _vênia conjugal_; ausente esta, o cônjuge não estará obrigado a observar o prazo excedente (LI, art. 3 ~~º)~~. Visa a regra evitar que um cônjuge onere indevidamente o patrimônio comum, pois uma locação por prazo extremamente longo representa uma restrição ao direito de propriedade. Por essa razão, levando-se em conta a igualdade de direitos dos cônjuges no casamento, exige-se a anuência do cônjuge, como sucede nas disposições de direito real **[608](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-599)**.
+
+Como a lei não distingue, deve-se entender necessária a anuência tanto do cônjuge do locador como do cônjuge do locatário, qualquer que seja o regime de bens e a natureza da locação. A sua falta não invalida o contrato, mas acarreta a ineficácia do prazo excedente, somente para
+
+- cônjuge. Para o locador, ou o locatário, o prazo superior a dez anos é perfeitamente válido e eficaz.
+
+Durante o prazo estipulado para a duração do contrato, “não poderá o locador reaver o imóvel alugado. Com exceção ao que estipula o § 2 ~~º~~ do art. 54-A, o locatário, todavia, poderá devolvê-lo, pagando a multa pactuada, proporcional ao período de cumprimento do contrato, ou, na sua falta, a que for judicialmente estipulada” (LI, art. ~~4º,~~ com a redação dada pela Lei n. 12.774, de 2012). Haverá dispensa da multa se a devolução decorrer de transferência para a prestação de serviços em outra localidade.
+
+A primeira parte do dispositivo, que obriga o locador a respeitar o contrato celebrado por _prazo determinado_, não autorizando a retomada antes de findo o termo estipulado, constitui aplicação do secular princípio do direito contratual _pacta sunt servanda_. O locatário, no entanto, pode devolver o imóvel, pagando a multa pactuada, proporcionalmente ao tempo, já decorrido, de cumprimento do contrato. Há, na hipótese, harmonia com o art. 413 do atual diploma, segundo o qual o juiz deve reduzir equitativamente a multa ou cláusula penal “ _se a obrigação_ _principal tiver sido cumprida em parte, ou se o montante da penalidade for manifestamente excessivo, tendo-se em vista a natureza e a_ _finalidade do negócio_ ”.
+
+Na hipótese em apreço, o art. 4 ~~º~~ da Lei do Inquilinato cogita de indenização pela devolução antecipada do imóvel, tendo a multa, portanto, natureza compensatória **[609](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-598)**, dispondo ainda que, não havendo multa pactuada, será ela fixada pela sentença. Este _quantum_ constitui uma “compensação” pela resolução antecipada do contrato. Malgrado receba do legislador a denominação de _multa_, não deixa de ser uma indenização por perdas e danos, estimada pelo juiz de acordo com a natureza e o vulto do contrato **[610](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-597)**.
+
+/
+
+Decidiu o Superior Tribunal de Justiça que, “diferentemente da proporcionalidade matemática adotada pela Corte Estadual – que reduziu a multa para 2,34 aluguéis, por terem sido cumpridos 14 (catorze) meses da relação jurídica obrigacional, faltando 22 (vinte e dois) meses para o encerramento regular do ajuste –, o caso reclama a observância do critério da equidade, revelando-se mais condizente a redução para 4 (quatro) aluguéis, dadas as peculiaridades do caso concreto” **[611](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-596)**.
+
+Não se confunde a cobrança da aludida multa com pedido de indenização de perdas e danos. Estas são apuradas na ação e devem corresponder ao exato prejuízo demonstrado pelo lesado. A cláusula penal é prefixada de comum acordo pelas partes, podendo ser cobrada mesmo sem alegação de prejuízo (CC, art. 416). Tendo, no caso, natureza compensatória, equivale a uma prefixação das perdas e danos. Se, no entanto, o seu valor for considerado insuficiente, poderá o locador abandoná-la e pleitear perdas e danos em termos amplos, arcando com o ônus de provar o prejuízo alegado. Não poderá, todavia, cumular a cobrança da multa com as perdas e danos.
+
+Com efeito, dispõe o parágrafo único do art. 416 do atual diploma civil: “ _Ainda que o prejuízo exceda ao previsto na cláusula penal, não_ _pode o credor exigir indenização suplementar se assim não foi convencionado. Se o tiver sido, a pena vale como mínimo da indenização,_ _competindo ao credor provar o prejuízo excedente_ ”. A mencionada indenização suplementar somente será devida se o contrato o permitir e houver provas de efetivo prejuízo.
+
+O parágrafo único do retromencionado art. ~~4º~~ da Lei do Inquilinato exonera, todavia, o locatário da obrigação de pagar a multa pela resilição antecipada da locação, em caso de _transferência, determinada pelo empregador, de local de trabalho_. É a única hipótese prevista. Ao mencionar transferência “de local de trabalho”, e não de município, o aludido dispositivo legal admite a exoneração do locatário quando ocorre mudança do local de trabalho de um bairro para outro, nos grandes centros, quando dificulta a locomoção. Exige a lei que o locatário dispensado da multa notifique previamente o locador, por escrito, com o prazo mínimo de trinta dias de antecedência. Se não o fizer e mudarse abruptamente, incorrerá na indigitada multa.
+
+É de se frisar que a lei se refere a mudança de local de prestação de serviços determinada pelo empregador. Não se aplica, pois, a benesse se o pedido de transferência é de iniciativa do próprio locatário.
+
+Nos contratos com _prazo determinado_, não pode, portanto, como visto, o locatário devolver o imóvel, senão pagando a multa referida no art. ~~4º~~ da Lei n. 8.245/91. Todavia, nas locações por _prazo indeterminado_, ou nas que assim passaram a vigorar pela expiração do prazo original da avença, poderá ele denunciar a locação _mediante aviso por escrito ao locador, com antecedência mínima de trinta dias_ (LI, art. ~~6º)~~.
+Trata-se de uma conse quência do fato de se tratar de obrigação de trato sucessivo, com prazo inde ter mi na do **[612](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-595)**.
+
+Em se tratando de _locação urbana_, a Lei n. 8.245/91 declara, no art. 13, que tanto a sublocação como o empréstimo e a cessão dependem do consentimento prévio e escrito do locador. A cessão não se confunde com a sublocação. Nesta o locatário continua obrigado pelo contrato celebrado com o locador. Na cessão da locação, desaparece a responsabilidade do cedente, que se transmite ao cessionário, com o qual, daí por diante, se entenderá o locador **[613](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-594)**. A cessão é mais ampla que a sublocação, como se verifica pela Súmula 411 do Supremo Tribunal
+
+Federal, _verbis_ : “O locatário autorizado a ceder a locação pode sublocar o imóvel”.
+
+A lei é expressa em não admitir consentimento tácito do locador, na sublocação. Considera-se, no entanto, válido o consentimento escrito posterior aos negócios, como ratificação ou confirmação do ocorrido. A sublocação autoriza o manejo, pelo locador, de ação de despejo, e não de ação de reintegração de posse, uma vez que a posse mediata do bem encontra-se com o locatário, com relação a quem cabe resilir o contrato. Os terceiros serão, então, necessariamente atingidos pela ordem de despejo transitada em julgado **[614](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-593)**. Quando a sublocação é avençada com autorização expressa do locador, dá-se a _cessão da posição contratual_ do locatário.
+
+O sublocatário responde, subsidiariamente, ao senhorio pela importância que dever ao sublocador, quando este for demandado, e ainda pelos alu guéis que se vencerem durante a lide (LI, art. 16). A responsabilidade subsidiária do sublocatário começa com a sua notificação, na ação de cobrança movida pelo senhorio ao inquilino. Rescindida, ou finda a locação, resolvem-se as sublocações, salvo o direito de indenização que possa competir ao sublocatário contra o sublocador. Ao sublocatário fica assegurado o direito de retenção pelas benfeitorias necessárias, porque é possuidor de boa-fé. Quanto às úteis, só se houverem sido autorizadas pelo locador (LI, art. 15).
+
+Durante a locação, o _senhorio_ não pode mudar a destinação do prédio alugado. Malgrado tenha a obrigação de não perturbar o gozo do imóvel entregue ao locatário, se o prédio necessitar de reparos urgentes terá de fazê-los, sendo o locatário obrigado a consenti-los. Se durarem mais de dez dias (LI, art. 26, parágrafo único), poderá este pedir abatimento proporcional no aluguel. Se durarem mais de um mês, e tolherem
+
+- uso regular do prédio, poderá rescindir o contrato.
+
+O locador tem de assegurar ao locatário o uso e gozo do prédio locado, por todo o tempo do contrato, nas mesmas condições do início de vigência da avença. Incumbe-lhe, salvo cláusula expressa em contrário, todas as reparações de que o prédio necessitar. Ao locatário incumbem exclusivamente as pequenas reparações de estragos que não provenham naturalmente do tempo ou do uso, como, por exemplo, a substituição de vidros quebrados, a desobstrução de canos e ralos, o conserto de pequenas goteiras, a troca de torneira etc. (LI, art. 23, I).
+
+Responderá o locatário pelo _incêndio do prédio_ se não provar caso fortuito ou força maior, vício de construção ou propagação de fogo originado em outro prédio. Sendo de natureza contratual a responsabilidade do inquilino, é estranha, no caso de incêndio, qualquer indagação relativa à culpa, que se presume **[615](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr17.xhtml#footnote-592)**.
