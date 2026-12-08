@@ -783,8 +783,13 @@ pub async fn extract_pdf_text(url: String, state: State<'_, AppState>) -> Result
 
     match text_result {
         Ok(Ok(text)) => {
+            // ★ v1.9.21: fatiar String por bytes entra em pânico se o byte
+            // 50000 cair dentro de um carácter multi-byte (acentos). Corta
+            // na fronteira de carácter anterior mais próxima.
             let truncated = if text.len() > 50000 {
-                text[..50000].to_string()
+                let mut end = 50000;
+                while end > 0 && !text.is_char_boundary(end) { end -= 1; }
+                text[..end].to_string()
             } else {
                 text
             };
@@ -1177,6 +1182,20 @@ pub async fn download_lesson(
                     &lesson_path,
                     0,
                     "error",
+                );
+                // ★ v1.9.21: antes este ramo não emitia nada — o comando já
+                // tinha devolvido Ok(true), por isso o frontend nunca marcava
+                // "error" e o cartão ficava em "A baixar…" para sempre.
+                let _ = app2.emit(
+                    "download-progress",
+                    serde_json::json!({
+                        "lesson_path": lesson_path,
+                        "received": 0,
+                        "total": 0,
+                        "done": false,
+                        "path": null,
+                        "error": e,
+                    }),
                 );
             }
         }

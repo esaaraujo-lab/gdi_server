@@ -178,42 +178,69 @@ pub async fn llama_download_binary(app: tauri::AppHandle) -> Result<String, Stri
     }
 
     // Extract
-    // RX470 fix: no Windows nao existe `sh` (stock) — invocar o powershell
-    // directamente; `sh -c` so no Unix. O extract_cmd do Windows ja e o
-    // comando interno (Expand-Archive ...), sem o prefixo "powershell -Command".
-    let extract = info.extract_cmd
-        .replace("{zip}", zip_path.to_str().unwrap())
-        .replace("{dest}", llama_dir.to_str().unwrap());
-
-    let extract_status = if std::env::consts::OS == "windows" {
+    // ★ v1.9.21 (Mac — "Extract failed: exit status: 9"): NUNCA por `sh -c`
+    // com caminhos interpolados sem aspas. O app_data_dir no macOS é
+    // `~/Library/Application Support/...` — tem SEMPRE um espaço — e o
+    // unzip recebia o caminho cortado ("cannot find or open" → exit 9).
+    // No Unix o unzip corre directo por argv (espaços seguros); no Windows
+    // mantém-se o PowerShell (Expand-Archive), agora com o stderr no erro.
+    if std::env::consts::OS == "windows" {
         // ★ v1.9.11: sem janela de consola no Windows.
+        let extract = info.extract_cmd
+            .replace("{zip}", zip_path.to_str().unwrap())
+            .replace("{dest}", llama_dir.to_str().unwrap());
         let mut ps = Command::new("powershell");
         ps.args(&["-NoProfile", "-Command", &extract]);
         no_console_window(&mut ps);
-        ps.status()
+        let out = ps
+            .output()
             .await
-            .map_err(|e| format!("Extract failed: {}", e))?
+            .map_err(|e| format!("Extract failed: {}", e))?;
+        if !out.status.success() {
+            return Err(format!(
+                "Extract failed: {} — {}",
+                out.status,
+                String::from_utf8_lossy(&out.stderr).trim()
+            ));
+        }
     } else {
-        Command::new("sh")
-            .args(&["-c", &extract])
-            .status()
+        let out = Command::new("unzip")
+            .args([
+                "-o",
+                zip_path.to_str().unwrap(),
+                "-d",
+                llama_dir.to_str().unwrap(),
+            ])
+            .output()
             .await
-            .map_err(|e| format!("Extract failed: {}", e))?
-    };
-
-    if !extract_status.success() {
-        return Err(format!("Extract failed: {}", extract_status));
+            .map_err(|e| format!("Extract failed: {}", e))?;
+        if !out.status.success() {
+            return Err(format!(
+                "Extract failed: {} — {}",
+                out.status,
+                String::from_utf8_lossy(&out.stderr).trim()
+            ));
+        }
     }
 
     // RX470 fix: confirmar que o binario existe depois da extracao (o zip
     // pode ter outra estrutura interna noutra release).
+    // ★ v1.9.21: os zips b5960 (macOS arm64/x64, provado por download e
+    // extracção) trazem o binário em `build/bin/llama-server`, não na raiz
+    // — procura nos dois sítios e normaliza para a raiz, que é onde o
+    // llama_start o procura.
     let bin_path = llama_dir.join(&info.filename);
     if !bin_path.exists() {
-        return Err(format!(
-            "Extração concluída mas {} não foi encontrado em {}.",
-            info.filename,
-            llama_dir.to_string_lossy()
-        ));
+        let nested = llama_dir.join("build").join("bin").join(&info.filename);
+        if nested.exists() {
+            std::fs::rename(&nested, &bin_path).map_err(|e| e.to_string())?;
+        } else {
+            return Err(format!(
+                "Extração concluída mas {} não foi encontrado em {} (nem em build/bin).",
+                info.filename,
+                llama_dir.to_string_lossy()
+            ));
+        }
     }
 
     // Cleanup zip

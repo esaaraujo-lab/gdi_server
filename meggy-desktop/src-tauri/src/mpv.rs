@@ -146,10 +146,12 @@ impl MpvSession {
                 Err(_) => continue,
             };
             if v.get("request_id").and_then(|r| r.as_u64()) == Some(id) {
-                if v.get("error").and_then(|e| e.as_str()) == Some("success") || v.get("error").is_none() {
-                    return Ok(v);
+                // ★ v1.9.21: antes os dois ramos devolviam Ok(v) — o erro do
+                // mpv nunca chegava a ninguém e o mpv_command nunca falhava.
+                match v.get("error").and_then(|e| e.as_str()) {
+                    Some("success") | None => return Ok(v),
+                    Some(err) => return Err(format!("mpv: {err}")),
                 }
-                return Ok(v);
             }
         }
     }
