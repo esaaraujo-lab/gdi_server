@@ -1,0 +1,61 @@
+<!-- CARTAO -->
+**Trata de:** 6.5. PRINCÍPIO DA OBRIGATORIEDADE DOS CONTRATOS — capítulo de Direito Civil.
+**Conceitos-chave:** 6.3. PRINCÍPIO DO CONSENSUALISMO, 6.4. PRINCÍPIO DA RELATIVIDADE DOS EFEITOS DO CONTRATO.
+<!-- /CARTAO -->
+### 6.3. PRINCÍPIO DO CONSENSUALISMO
+
+De acordo com o princípio do consensualismo, basta, para o aperfeiçoamento do contrato, o acordo de vontades, contrapondo-se ao formalismo e ao simbolismo que vigoravam em tempos primitivos. Decorre ele da moderna concepção de que o contrato resulta do consenso, do acordo de vontades, independentemente da entrega da coisa.
+
+A compra e venda, por exemplo, quando pura, torna-se perfeita e obrigatória, desde que as partes acordem no objeto e no preço (CC, art.
+482). O contrato já estará perfeito e acabado desde o momento em que o vendedor aceitar o preço oferecido pela coisa, independentemente da entrega desta. O pagamento e a entrega do objeto constituem outra fase, a do cumprimento das obrigações assumidas pelos contratantes (CC, art. 481).
+
+Em breve relato histórico, assinala Caio Mário: “Quando, pois, no limiar da Idade Moderna, um jurista costumeiro, como Loysel, dizia que ‘os bois se prendem pelos chifres e os homens pela palavra’, fazia na verdade, e a um só tempo, uma constatação e uma profissão de fé:
+testemunhava em favor da força jurígena da palavra em si mesma, e deitava uma regra, segundo a qual os contratos formavam-se, em princípio, _solo consensu_ ” **[37](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-052)**.
+
+Por sua vez, obtempera Carlos Alberto Bittar que, “sendo o contrato corolário natural da liberdade e relacionado à força disciplinadora reconhecida à vontade humana, tem-se que as pessoas gozam da faculdade de vincular-se pelo simples consenso, fundadas, ademais, no princípio ético do respeito à palavra dada e na confiança recíproca que as leva a contratar. Com isso, a lei deve, em princípio, abster-se de estabelecer solenidades, formas ou fórmulas que conduzam ou qualifiquem o acordo, bastando por si para a definição do contrato, salvo em poucas figuras cuja seriedade de efeitos exija a sua observância (como no casamento, na transmissão de direitos sobre imóveis)” **[38](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-051)**.
+
+Essa necessidade de garantir as partes contratantes levou, mais moder namente, o legislador a fazer certas exigências materiais, subordinadas ao tema do _formalismo_, como, por exemplo, a elaboração de instrumento escrito para a venda de automóveis; a obrigatoriedade de inscrição no registro imobiliário, para que as promessas de compra e venda sejam dotadas de execução específica com eficácia real (CC, art. 1.417), e a imposição do registro na alienação fiduciária em garantia (CC, art. 1.361, § ~~1º)~~ **[39](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-050)**.
+
+Como exposto no item 5.3, _retro_ ( _Requisitos formais_ ), no direito brasileiro a forma é, em regra, _livre_. As partes podem celebrar o contrato por escrito, público ou particular, ou verbalmente, a não ser nos casos em que a lei, para dar maior segurança e seriedade ao negócio, exija a forma escrita, pública ou particular (CC, art. 107). O consensualismo, portanto, é a regra, e o formalismo, a exceção.
+
+Os contratos são, pois, em regra, consensuais. Alguns poucos, no entanto, são _reais_ (do latim _res_ : coisa), porque somente se aperfeiçoam com a entrega do objeto, subsequente ao acordo de vontades. Este, por si, não basta. O contrato de depósito, por exemplo, só se aperfeiçoa depois do consenso e da entrega do bem ao depositário. Enquadram-se nessa classificação, também, dentre outros, os contratos de comodato e mútuo.
+
+### 6.4. PRINCÍPIO DA RELATIVIDADE DOS EFEITOS DO CONTRATO
+
+Funda-se tal princípio na ideia de que os efeitos do contrato só se produzem em relação às partes, àqueles que manifestaram a sua vontade, vinculando-os ao seu conteúdo, não afetando terceiros nem seu patrimônio.
+
+Mostra-se ele coerente com o modelo clássico de contrato, que objetivava exclusivamente a satisfação das necessidades individuais e que, portanto, só produzia efeitos entre aqueles que o haviam celebrado, mediante acordo de vontades. Em razão desse perfil, não se poderia conceber que o ajuste estendesse os seus efeitos a terceiros, vinculando-os à convenção.
+
+Essa a situação delineada no art. 928 do Código Civil de 1916, que prescrevia: “A obrigação, não sendo personalíssima, opera assim entre as partes, como entre seus herdeiros”. Desse modo, a obrigação, não sendo personalíssima, operava somente entre as partes e seus sucessores, a título universal ou singular. Só a obrigação personalíssima não vinculava os sucessores.
+
+Eram previstas, no entanto, algumas _exceções_ expressamente consignadas na lei, permitindo estipulações em favor de terceiros, reguladas nos arts. 436 a 438 (comum nos seguros de vida e nas separações judiciais consensuais) e convenções coletivas de trabalho, por exemplo, em que os acordos feitos pelos sindicatos beneficiam toda uma categoria.
+
+Essa visão, no entanto, foi abalada pelo atual Código Civil, que não concebe mais o contrato apenas como instrumento de satisfação de interesses pessoais dos contraentes, mas lhe reconhece uma função social, como já foi dito ( _v_. _Função social do contrato_, n. 3, _retro)._ Tal fato tem como conse quência, por exemplo, possibilitar que terceiros que não são propriamente partes do contrato possam nele influir, em razão de
+
+/ serem direta ou indiretamente por ele atingidos.
+
+Não resta dúvida de que o princípio da relatividade dos efeitos do contrato, embora ainda subsista, foi bastante atenuado pelo reconhecimento de que as _cláusulas gerais_, por conterem normas de ordem pública, não se destinam a proteger unicamente os direitos individuais das partes, mas tutelar o interesse da coletividade, que deve prevalecer quando em conflito com aqueles.
+
+Nessa conformidade, a nova concepção da função social do contrato representa, se não ruptura, pelo menos abrandamento do princípio da relatividade dos efeitos do contrato, tendo em vista que este tem seu espectro público ressaltado, em detrimento do exclusivamente privado das partes contratantes. A propósito, foi aprovada conclusão, na “Jornada de Direito Civil” já mencionada ( _v_. nota 9, _retro_ ): “A função social do contrato, prevista no art. 421 do atual Código Civil, constitui cláusula geral, a impor a revisão do princípio da relatividade dos efeitos do contrato em relação a terceiros, implicando a tutela externa do crédito” **[40](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-049)**.
+
+### 6.5. PRINCÍPIO DA OBRIGATORIEDADE DOS CONTRATOS
+
+O princípio em epígrafe, também denominado _princípio da intangibilidade dos contratos_, representa a força vinculante das convenções.
+Daí por que é também chamado de _princípio da força vinculante dos contratos_.
+
+Pelo princípio da autonomia da vontade, ninguém é obrigado a contratar. A ordem jurídica concede a cada um a liberdade de contratar e definir os termos e objeto da avença. Os que o fizerem, porém, sendo o contrato válido e eficaz, devem cumpri-lo, não podendo se forrarem às suas consequências, a não ser com a anuência do outro contraente. Como foram as partes que escolheram os termos do ajuste e a ele se vincularam, não cabe ao juiz preocupar-se com a severidade das cláusulas aceitas, que não podem ser atacadas sob a invocação dos princípios de equidade. O princípio da força obrigatória do contrato significa, em essência, a irreversibilidade da palavra empenhada **[41](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-048)**.
+
+O aludido princípio tem por fundamentos: a) a _necessidade de segurança nos negócios_, que deixaria de existir se os contratantes pudessem não cumprir a palavra empenhada, gerando a balbúrdia e o caos; b) a _intangibi lidade_ ou _imutabilidade_ do contrato, decorrente da convicção de que o acordo de vontades faz lei entre as partes, personificada pela máxima _pacta sunt servanda_ (os pactos devem ser cumpridos), não podendo ser alterado nem pelo juiz. Qualquer modificação ou revogação terá de ser, também, bilateral. O seu inadimplemento confere à parte lesada o direito de fazer uso dos instrumentos judiciários para obrigar a outra a cumpri-lo, ou a indenizar pelas perdas e danos, sob pena de execução patrimonial (CC, art. 389).
+
+A única limitação a esse princípio, dentro da concepção clássica, é a escusa por caso fortuito ou força maior, consignada no art. 393 e parágrafo único do Código Civil.
+
+No entanto, após a 1 ~~ª~~ Grande Guerra Mundial, de 1914 a 1918, observaram-se situações contratuais que, por força desse fato considerado extraordinário, se tornaram insustentáveis, em virtude de acarretarem onerosidade excessiva para um dos contratantes. Coincidiu o episódio com o surgimento dos movimentos sociais, sob alegação de que o poder econômico acarretava a exploração dos economicamente mais fracos pelos poderosos, sob pena de não contratar. Compreendeu-se, então, que não se podia mais falar em absoluta obrigatoriedade dos contratos se não havia, em contrapartida, idêntica liberdade contratual entre as partes.
+
+Ocorreu, em consequência, uma mudança de orientação, passando-se a aceitar, em caráter excepcional, a possibilidade de intervenção judicial no conteúdo de certos contratos, para corrigir os seus rigores ante o desequilíbrio de prestações. Acabou medrando, assim, no direito moderno, a convicção de que o Estado tem de intervir na vida do contrato, seja mediante aplicação de leis de ordem pública em benefício do interesse coletivo, seja com a adoção de uma intervenção judicial na economia do contrato, modificando-o ou apenas liberando o contratante lesado, com o objetivo de evitar que, por meio da avença, se consume atentado contra a justiça **[42](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-047)**.
+
+A suavização do princípio da obrigatoriedade, no entanto, como observa Mônica Bierwagen, não significa o seu desaparecimento.
+Continua sendo imprescindível que haja segurança nas relações jurídicas criadas pelo contrato, tanto que o Código Civil, ao afirmar que o seu descumprimento acarretará ao inadimplente a responsabilidade não só por perdas e danos, mas também por juros, atualização monetária e honorários advocatícios (art. 389), consagra tal princípio, ainda que implicitamente. O que não se tolera mais é a obrigatoriedade quando as partes se encontram em patamares diversos e dessa disparidade ocorra proveito injustificado.
+
+Acrescenta a mencionada autora: “Daí o novo Código Civil, atento a essa tendência de amenização do rigor do princípio, ter incorporado expressamente em seu texto a cláusula _rebus sic stantibus_ aos contratos de execução continuada e diferida (arts. 478 a 480), assim como os institutos da lesão (art. 157) e do estado de perigo (art. 156), que permitem a ingerência estatal, seja para resolver, seja para revisar as condições a que se obrigaram as partes” **[43](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-046)**.
+
+Preleciona, por sua vez, Nelson Nery Junior **[44](https://app.saraivadigital.com.br/ebook/745344/OEBPS/nr1.xhtml#footnote-045)** que o princípio da _conservação dos contratos_, ante a nova realidade legal, deve ser interpretado no sentido da sua manutenção e continuidade de execução, observadas as regras da _equidade_, do _equilíbrio contratual_, da _boa-fé_ _objetiva_ e da _função social do contrato_. Falar-se em _pacta sunt servanda_, com a conformação e o perfil que lhe foram dados pelo liberalismo dos séculos XVIII e XIX, é, no mínimo, desconhecer tudo o que ocorreu no mundo, do ponto de vista social, político, econômico e jurídico nos últimos duzentos anos. O contratante mais forte impõe as cláusulas ao contratante mais débil, determina tudo aquilo que lhe seja mais favorável, ainda que em detrimento do outro contratante, procedimentos que quebram as regras da boa-fé objetiva e da função social do contrato, e ainda quer que esse seu comportamento seja entendido como correto pelos tribunais, invocando em seu favor o vetusto brocardo romano _pacta sunt servanda_.
