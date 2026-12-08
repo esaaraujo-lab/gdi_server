@@ -412,6 +412,24 @@ fichas: 263
 | vovo-nutricao-apetite-idosos.md | 60+ | vovo | apetite idosos anorexia envelhecimento, anorexia of aging, perda apetite idosos, apetite idosos intervenções |
 | vovo-sedentarismo-idosos-interrupcao.md | 60+ | vovo | sedentarismo idosos interromper sentado, sedentary behaviour older adults interventions, ficar sentado idosos saúde, quebrar sedentarismo idosos |
 | vovo-sono-apneia-exercicio-idosos.md | 60+ | vovo | apneia sono exercício idosos, sleep apnea exercise older adults, apneia obstrutiva sono treino força, ronco apneia exercício |
+| corpo-estenose-lombar-cirurgia-conservador-idosos.md | corpo/movimento | bibi, vovo | estenose lombar cirurgia conservador, estenose canal lombar idosos, claudicação neurogénica cirurgia, laminectomia vs fisioterapia |
+| corpo-joelho-artrose-prp-exercicio.md | corpo/movimento | bibi, vovo | prp joelho artrose, plasma rico plaquetas joelho, prp exercício artrose, injecção joelho artrose, orthobiologics knee |
+| corpo-quadril-artrose-cirurgia-exercicio.md | corpo/movimento | bibi, vovo | artrose quadril cirurgia exercício, prótese quadril vs exercício, hip replacement exercise, adiar prótese quadril, artrose anca cirurgia |
+| med-glp1-apneia-sono.md | medicamentos | bibi, vovo | tirzepatida apneia sono, zepbound sleep apnea, surmount-osa, apneia obstrutiva sono obesidade, ahi, cpap medicamento |
+| med-glp1-figado-mash.md | medicamentos | bibi, vovo | semaglutida fígado mash, wegovy mash, essence, esteato-hepatite, gordura fígado fibrose, fígado gordo medicamento |
+| med-semaglutida-artrose-joelho.md | medicamentos | bibi, vovo | semaglutida artrose joelho, step-9, wegovy joelho, dor joelho obesidade, womac, artrose medicamento |
+| nutri-cha-idosos-cognicao.md | nutrição | bibi, vovo | chá verde cognição idosos, chá demência, green tea dementia, chá preto cognição, chá memória idosos |
+| nutri-fibra-idosos-constipacao.md | nutrição | bibi, vovo | fibra idosos constipação, fibra intestinal idosos, psyllium idosos, fibra laxante idosos, intestino idoso fibra |
+| nutri-proteina-treino-sarcopenia-idosos.md | nutrição | bibi, vovo | proteína treino sarcopenia idosos, whey treino força idosos, proteína suplemento sarcopenia, proteína exercício massa muscular idosos |
+| sup-creatina-treino-idosos-funcao.md | suplementos | bibi, vovo | creatina treino idosos, creatina força idosos, creatina massa magra idosos, creatina sarcopenia treino |
+| sup-magnesio-pressao-idosos.md | suplementos | bibi, vovo | magnésio pressão arterial idosos, magnésio hipertensão, magnesium blood pressure, magnésio tensão arterial |
+| sup-vitamina-b12-cognicao-idosos.md | suplementos | bibi, vovo | vitamina b12 cognição idosos, b12 memória idosos, b12 demência prevenção, homocisteína cognição |
+| treino-forca-fragilidade-reversao-idosos.md | treino | bibi, vovo | força fragilidade reversão idosos, treino resistência fragilidade, frailty resistance training, reverter fragilidade exercício |
+| treino-hiit-idosos.md | treino | bibi, vovo | hiit idosos, treino intervalado alta intensidade idosos, interval training older adults, hiit segurança idosos |
+| treino-prescricao-passos-idosos-ensaio.md | treino | bibi, vovo | prescrição passos idosos, pedómetro caminhada ensaio, pace-up, mandar caminhar, passos por dia ensaio aleatorizado |
+| vovo-audicao-cognicao-demencia.md | 60+ | vovo | audição cognição demência, aparelhos auditivos demência, achieve, perda auditiva demência idosos, hearing loss dementia |
+| vovo-osteoporose-medicacao-exercicio.md | 60+ | vovo | osteoporose medicação exercício, bifosfonato exercício osso, denosumab exercício, medicação osso treino idosos |
+| vovo-pre-habilitacao-cirurgia-idosos.md | 60+ | vovo | pré-habilitação cirurgia idosos, prehabilitation idosos, treino antes cirurgia, preparar cirurgia idoso exercício |
 
 ## Regras de uso (resumo — o desenho manda)
 
