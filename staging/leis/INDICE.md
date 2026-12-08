@@ -10,6 +10,18 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > (está no README dele e nas notas de edição dos ficheiros). Nenhuma lei
 > desta base é apresentada como "em vigor" sem verificação na fonte
 > oficial — ver [VIGENCIA.md](VIGENCIA.md).
+>
+> **Verificado até agora (2026-12-08 — 9 registos):** Lei nº 8.666/1993 **revogada**
+> (30/12/2023, art. 193, II, Lei 14.133/2021); Lei nº 10.520/2002
+> **revogada** (30/12/2023, mesmo fundamento); Lei nº 14.133/2021
+> **em vigor**; Lei nº 5.869/1973 (CPC/1973) **revogada** (18/03/2016,
+> art. 1.046, Lei 13.105/2015); Lei nº 13.105/2015 (CPC) **em vigor**
+> (desde 18/03/2016, art. 1.045); Lei nº 8.429/1992 **em vigor,
+> parcialmente alterada** (Lei 14.230/2021); Lei nº 14.230/2021 **em
+> vigor**; Lei nº 10.406/2002 (Código Civil) **em vigor, parcialmente
+> alterada** (desde 11/01/2003, art. 2.044); Decreto-Lei nº 2.848/1940
+> (Código Penal) **em vigor, parcialmente alterado** (desde 01/01/1942,
+> art. 361; Parte Geral Lei 7.209/1984). Detalhe e fontes em [VIGENCIA.md](VIGENCIA.md).
 
 ## Inventário do acervo de origem (medido em 2026-12-05, via API do GitHub)
 
@@ -160,6 +172,6 @@ ficheiro ou fora do acervo.
 - Catálogo federal principal: **montado** (58 caminhos verificados).
 - Textos integrais: **não** descarregados em massa — só os 3 exemplos
   de formato em `exemplos/`. Cada texto entra por raw, sob pedido.
-- Vigência lei a lei: **por verificar** — desenho em VIGENCIA.md.
+- Vigência lei a lei: **em curso** — 9 leis verificadas (8.666, 10.520, 14.133, 5.869, 13.105, 8.429, 14.230, 10.406, 2.848); próximo par da fila: 8.112 ↔ 9.784. Desenho e registos em VIGENCIA.md.
 - Estaduais/municipais: inventário contado; catálogo por UF/município
   monta-se quando houver procura (mesma convenção de nomes).
