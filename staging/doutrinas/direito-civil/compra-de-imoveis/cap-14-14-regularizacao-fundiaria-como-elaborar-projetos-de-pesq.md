@@ -1,0 +1,30 @@
+<!-- CARTAO -->
+**Trata de:** 14 Regularização Fundiária — Como elaborar projetos de pesquisa — capítulo de Direito Civil.
+**Conceitos-chave:** Como elaborar projetos de pesquisa, Gestão de Relacionamento & Customer Experience, Marketing na era digital.
+<!-- /CARTAO -->
+## Como elaborar projetos de pesquisa
+
+Gil, Antonio Carlos 9788597012927 192 p�ginas
+
+### Compre agora e leia Ao desenvolver esta obra, o autor foi guiado por dupla preocupação: em primeiro lugar, apresentar aos iniciantes, de maneira simples e acessível, os elementos necessários para a elaboração de projetos de pesquisa; em segundo, garantir ao profissional de pesquisa, bem como aos estudantes de níveis mais avançados, inclusive dos cursos de pós-graduação, condições para a organização de conhecimentos dispersos, obtidos ao longo da vida acadêmica ou do contato direto com a prática de pesquisa. De caráter eminentemente prático, mas longe de ser um "receituário", a obra esclarece os procedimentos a serem adotados para elaboração de projetos referentes aos mais diversos tipos de pesquisa, como pesquisa bibliográfica, pesquisa documental, ensaios clínicos, estudos de coorte, levantamentos de campo, estudos de caso, pesquisa etnográfica, pesquisa narrativa, pesquisa fenomenológica, grounded theory, pesquisa-ação, pesquisa participante e pesquisas de métodos mistos. Procura, ainda, tratar das mais diversas implicações teóricas que envolvem o processo de criação científica. Livro-texto para as disciplinas Métodos e Técnicas de Pesquisa e Metodologia de Pesquisa dos cursos de
+
+### Educação, Psicologia, Ciências Sociais, Pedagogia, Comunicação Social, Serviço Social e Economia, bem como dos cursos de pós-graduação lato sensu. Leitura complementar para as disciplinas Pesquisa de Opinião e Mercadologia e Pesquisa de Opinião dos cursos de Administração e Comunicação Social. Leitura de interesse para profissionais das áreas de Pesquisa Socioeconômica e Pesquisa de Mercado. Livro de referência para estudantes de pós-graduação envolvidos na preparação de teses e dissertações acadêmicas. Compre agora e leia
+
+ROBERTO MADRUGA LRSI GESTAO DO RELACIONAMENTOE CUSTOMER EXPERIENCE A REVOLUCAO NA c EXPERIENCIA DO CLIENTE videos pepeseueo Cmwichowne!
+Customer Jowney Mopping Tecnolgias paracnquistarfdetizr Clientes Customer Sactess Customer Lifetine Vofue -Marketing de Relacionamento e CRM atlas
+## Gestão de Relacionamento & Customer Experience
+
+Madruga, Roberto 9788597017199 320 p�ginas
+
+### Compre agora e leia Estamos vivendo uma era sem precedentes, na qual a união entre a Gestão do Relacionamento com Clientes e o Customer Experience está modificando o trabalho de milhões de pessoas ao redor do mundo dos mais variados níveis das organizações, desde os CEOs até o time operacional, impondo-lhes o imperativo de adquirir novas competências, metodologias e ferramentas de trabalho. Customer Experience é, acima de tudo, uma estratégia empresarial com a finalidade de dirigir inteligência, pessoas, tecnologias, processos e investimentos ao planejamento, implantação e controle de inciativas que irão proporcionar aos Clientes experiências tão gratificantes que serão capazes de sensibilizá-los para continuarem "ligados" racional e emocionalmente à empresa fornecedora. Esse é o princípio de toda e qualquer inciativa de lealdade nos dias atuais. Nesta obra, é dada uma abordagem especial ao conceito e à prática do autor em Customer Journey Mapping (mapeamento da jornada do cliente), que vem conquistando cada vez mais adeptos no mundo inteiro. Madruga também traz conceitos, dicas e práticas de sucesso de Marketing de
+
+### Relacionamento, CRM, Customer Lifetime Value,Pesquisas, NPS, Novo Modelo de Relacionamento, Metodologia de vendas e atendimento, Programas de Lealdade, Omnichannel e tendências tecnológicas. Você verá que os modelos de experiência do Cliente, estudos sobre o seu comportamento em redes sociais, nas plataformas de compras on-line, nas centrais de atendimento, nos chatbots, nas lojas físicas e na força de vendas de campo têm revolucionado a forma de se fazer a Gestão do Relacionamento e que, verdadeiramente, trazem a necessidade de maior conhecimento do Cliente como imperativo dos negócios. Compre agora e leia
+
+MARTHAGABRIEL RAFAELKISO Marketing NA ERA Digital Conceitos,plataformas eestrategias 2aedicao atlas gen
+## Marketing na era digital
+
+Gabriel, Martha 9788597025842 576 p�ginas
+
+### Compre agora e leia Caminhamos rumo à conexão em tempo real, que tende a estruturar o "smart world", também conhecido como Sociedade 5.0. Esse cenário é repleto de oportunidades, criando um cérebro global coletivo, onipresente, onisciente e onipotente, centrado no ser humano. No entanto, para prosperar e continuar existindo nesse contexto, os negócios também precisam evoluir acompanhando essa jornada – tanto em relação à transformação do mercado, quanto da tecnologia. Com o objetivo de auxiliar o leitor a desenvolver estratégias de marketing englobando e usando adequadamente as possibilidades tecnológicas existentes e emergentes, esse livro aborda cinco importantes pilares: o planejamento estratégico de marketing, a experiência do consumidor (CX), as plataformas e tecnologias digitais emergentes, as estratégias digitais de marketing e o marketing orientado a dados. Além disso, como marketing digital é antes de tudo 'marketing', o livro apresenta também os conceitos essenciais, metodologias, técnicas, ferramentas e estratégias fundamentais para que o leitor possa desenvolver o seu plano de marketing – que é a base estrutural necessária para usar o digital com sucesso. Apresenta também inúmeros cases e exemplos com links
+
+digitais ao longo dos capítulos, disponíveis via QRcodes, que podem ser escaneados e acessados imediatamente online. APLICAÇÃO Leitura essencial e recomendada a profissionais de marketing, gestores empresariais e estudantes de MBA que desejam compreender o cenário complexo que tem se delineado, atuar nele e desenvolver estratégias de sucesso para seus negócios." Compre agora e leia
