@@ -50,7 +50,7 @@ export default function PlansPanel({ onSessionExpired }: { onSessionExpired: () 
     setLoading(true);
     try {
       const d = await planGet("/api/plans/list");
-      if (d && d.ok) setRows((d.plans || []) as PlanRow[]);
+      if (d && d.ok) { setRows((d.plans || []) as PlanRow[]); setError(""); }
       else setError((d && d.error) || "Não foi possível carregar os planos.");
     } catch (e: any) {
       if (String(e).includes("AUTH:401")) { onSessionExpired(); return; }
@@ -61,9 +61,24 @@ export default function PlansPanel({ onSessionExpired }: { onSessionExpired: () 
 
   useEffect(() => { load(); }, []);
 
-  function openRow(row: PlanRow) {
+  // ★ v1.9.21: antes o openRow lia o plano dos metadados da lista
+  // (row.plan), que não traziam o plano completo — o plano abria
+  // vazio ("0 dias · h/dia", sem disciplinas). O servidor .131 já
+  // inclui o plano na lista, mas a leitura correcta é o detalhe:
+  // GET /api/plans/:id devolve {ok:true, plan} completo (lê D1,
+  // journal e snapshot). O plano da lista fica só como fallback.
+  async function openRow(row: PlanRow) {
+    setError("");
+    try {
+      const d = await planGet("/api/plans/" + encodeURIComponent(row.id));
+      if (d && d.ok && d.plan) { setSelected({ row, doc: d.plan as PlanDoc }); return; }
+    } catch (e: any) {
+      if (String(e).includes("AUTH:401")) { onSessionExpired(); return; }
+      // Cai para o plano da lista (a .131 já o inclui completo).
+    }
     try {
       const doc = JSON.parse(row.plan || "{}") as PlanDoc;
+      if (!doc || (!doc.days && !doc.summary)) { setError("Este plano está vazio."); return; }
       setSelected({ row, doc });
     } catch (_) {
       setError("Este plano está ilegível.");
@@ -96,7 +111,11 @@ export default function PlansPanel({ onSessionExpired }: { onSessionExpired: () 
 
   async function remove(row: PlanRow) {
     try {
-      await planDelete("/api/plans/" + encodeURIComponent(row.id));
+      // ★ v1.9.21: antes um delete falhado sem throw limpava a selecção na
+      // mesma e o load seguinte repunha a linha — o plano parecia apagado
+      // e reaparecia. Agora só sai da vista quando o servidor confirma.
+      const d = await planDelete("/api/plans/" + encodeURIComponent(row.id));
+      if (d && d.ok === false) { setError((d && d.error) || "Não foi possível apagar o plano."); return; }
       setSelected(null);
       load();
     } catch (e: any) {
