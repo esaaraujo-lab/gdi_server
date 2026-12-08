@@ -30,7 +30,9 @@ Notas de conversão:
   único caderno alternativo oficial (uploads/2026/06/F1_2026_Prova-Q.pdf,
   7.882.756 B) está **corrompido no servidor** (0 páginas; xref inválido
   confirmado por pdfinfo/pymupdf). Nada convertido; repetir em ronda
-  futura quando a Comvest corrigir.
+  futura quando a Comvest corrigir. **Nova tentativa 2026-12-07: ambos
+  os URLs ainda 404** (o alternativo já nem devolve o ficheiro
+  corrompido — 404 com página de erro de ~95 KB). Lacuna mantém-se.
 - 2ª fase: existe (não descarregada).
 
 ### 2025 — completa
