@@ -24,8 +24,12 @@ ser decidida pelo Elton.
 FEITO E NO REPO: perfis das 6 bancas (FGV, Cebraspe, FCC, Vunesp,
 IBFC, Cesgranrio) + 29 perfis de concursos contados (2.810
 questões); provas convertidas de ~35 concursos/exames; OAB 10
-edições; leis (índice + vigência desenhada); jurisprudência
-amostra (10 julgados); vestibulares particulares (12 perfis +
+edições; leis (índice + vigência desenhada + 9 leis verificadas
+em 2026-12-05/06/07/08: 8.666/1993, 10.520/2002 e 5.869/1973 revogadas,
+14.133/2021, 13.105/2015 e 14.230/2021 em vigor, 8.429/1992 em vigor
+parcialmente alterada pela 14.230/2021, 10.406/2002 e 2.848/1940 em vigor
+parcialmente alteradas); jurisprudência amostra (20 julgados, incl. 5 de
+Direito Civil de 2026-12-05 e 5 de Direito Penal de 2026-12-06); vestibulares particulares (12 perfis +
 Mackenzie).
 A CORRER: questões OAB completas (787; reclassificação da ed. 47
 por conteúdo em curso); questões alto nível (Q1); questões
@@ -42,16 +46,18 @@ alimentam-se umas às outras (o assunto liga as quatro):
 **Trilha B — LEIS** (`staging/leis/`): índice master das leis
 federais (58 confirmadas) + exemplos. Por fazer: verificação de
 vigência lei a lei no Planalto (fila em VIGENCIA.md, começa pelos
-pares 8.666↔14.133, CPC/1973↔CPC/2015, 8.429↔14.230); catálogos
+pares 8.666↔14.133 ✓, CPC/1973↔CPC/2015 ✓, 8.429↔14.230 ✓
+2026-12-07); catálogos
 estaduais/municipais; as 3 leis não localizadas. O aviso de lei
 revogada entra no material do aluno via worker .112.
 
 **Trilha C — JURISPRUDÊNCIA** (`staging/jurisprudencia/`):
-- Julgados: amostra Damásio (10, licitações) no repo; crescer por
-  disciplina via scraper Damásio + SCON oficial (skill
-  stj-jurisprudencia) — meta: cada disciplina do núcleo (Adm,
-  Const, Civil, Proc Civil, Penal, Proc Penal, Tributário,
-  Trabalho) com julgados recentes comentados.
+- Julgados: amostra Damásio (20; licitações + Direito Civil — 5
+  novos em 2026-12-05 — + Direito Penal — 5 novos em 2026-12-06) no repo; crescer por disciplina via
+  scraper Damásio + SCON oficial (skill stj-jurisprudencia) —
+  meta: cada disciplina do núcleo (Adm, Const, Civil, Proc
+  Civil, Penal, Proc Penal, Tributário, Trabalho) com julgados
+  recentes comentados.
 - Súmulas (estado 2026-12-05): **STJ COMPLETO — 676 verbetes**
   por disciplina, 29 canceladas marcadas; **STF vinculantes
   completas** (62 textos; nº 30 pendente de publicação na fonte;

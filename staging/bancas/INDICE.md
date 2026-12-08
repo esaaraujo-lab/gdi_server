@@ -51,6 +51,16 @@ divergência, vale este índice e os ficheiros ligados.
   no banco marcadas como reais, com a proveniência; nunca se inventa
   gabarito: questão sem gabarito confirmado não entra.
 
+## Editais estruturados (ramo `editais/`)
+
+- Os **editais** entram convertidos e **extraídos** em `editais/<banca>/<concurso>-<ano>/`:
+  um **cartão** (`edital.md`, ≤15 linhas) com o tipo do edital, órgão, banca,
+  vagas e datas, e **um ficheiro por cargo** com o conteúdo programático
+  específico desse cargo — é a fonte dos planos de estudo quando o edital
+  existe na base (ver `editais/INDICE.md`).
+- A varredura diária alimenta este ramo como alimenta provas e questões.
+  Primeiro edital semeado 2026-12-06: 48º Exame de Ordem Unificado (FGV) — ver `editais/INDICE.md`.
+
 ## Tipos cobertos
 
 - **exame** — provas de habilitação profissional (OAB, ENAM): grelha de
