@@ -16285,39 +16285,43 @@ const KB112_MAX_FETCH = 6;
 const KB113_FETCH_TIMEOUT_MS = 4000; // ★ v2.15.113: timeout duro do fetch da KB (AbortController)
 const _kb112Mem = new Map();
 function kb112NewCtx(){ return { used: 0 }; }
+function _kbDbg123(path, outcome, extra){ try { const kv = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null; if (kv) kv.put('kbdebug:' + path, JSON.stringify({ outcome, extra: String(extra || ''), ts: Date.now() }), { expirationTtl: 3600 }).catch(()=>{}); } catch(_){} }  // ★ v2.15.123-DIAG
 async function kbGet112(path, ctx, timeoutMs122){  // ★ v2.15.122c: timeout opcional por chamada (ficheiros grandes da base)
   if (!path) return null;
   const now = Date.now();
   const hit = _kb112Mem.get(path);
-  if (hit && (now - hit.ts) < KB112_TTL_MS) return hit.text;
+  if (hit && (now - hit.ts) < KB112_TTL_MS) { _kbDbg123(path, 'mem', hit.text.length); return hit.text; }
   if (ctx && ctx.used >= KB112_MAX_FETCH) return null;
   if (ctx) ctx.used++;
   try {
     if (typeof caches !== 'undefined' && caches.default){
-      try { const cr = await caches.default.match(KB112_BASE + path); if (cr){ const t = await cr.text(); if (t && t.length >= 20){ _kb112Mem.set(path, { ts: now, text: t }); return t; } } } catch(_){}
+      try { const cr = await caches.default.match(KB112_BASE + path); if (cr){ const t = await cr.text(); if (t && t.length >= 20){ _kb112Mem.set(path, { ts: now, text: t }); _kbDbg123(path, 'cache', t.length); return t; } } } catch(_){}
     }
     // ★ v2.15.113: fetch com TIMEOUT DURO de 4s — um fetch pendurado
     //   à GitHub raw pendurava a geração inteira (batalhão congelado).
     //   Timeout/erro = null: degradação silenciosa, como o resto da KB.
     let t = null;
-    const _fetchKb122 = async (base122) => {
+    let _stRaw123 = 0, _stMir123 = 0;  // ★ v2.15.123-DIAG
+    const _fetchKb122 = async (base122, slot122) => {
       const _ac113 = (typeof AbortController !== 'undefined') ? new AbortController() : null;
       const _tm113 = _ac113 ? setTimeout(function(){ try { _ac113.abort(); } catch(_){} }, timeoutMs122 || KB113_FETCH_TIMEOUT_MS) : null;  // ★ v2.15.122c
       try {
         const r = await fetch(base122 + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' }, signal: _ac113 ? _ac113.signal : undefined });
+        if (slot122 === 1) _stRaw123 = r ? r.status : -1; else _stMir123 = r ? r.status : -1;
         if (r && r.ok) return await r.text();
-      } catch (_) {}
+      } catch (_) { if (slot122 === 1) _stRaw123 = -2; else _stMir123 = -2; }
       finally { if (_tm113) clearTimeout(_tm113); }
       return null;
     };
-    t = await _fetchKb122(KB112_BASE);
-    if (!t) t = await _fetchKb122(KB122_MIRROR);  // ★ v2.15.122b: raw falhou → espelho
-    if (t === null) return null;
-    if (!t || t.length < 20) return null;
+    t = await _fetchKb122(KB112_BASE, 1);
+    if (!t) t = await _fetchKb122(KB122_MIRROR, 2);  // ★ v2.15.122b: raw falhou → espelho
+    if (t === null) { _kbDbg123(path, 'fetch-null', 'raw=' + _stRaw123 + ' mir=' + _stMir123); return null; }
+    if (!t || t.length < 20) { _kbDbg123(path, 'fetch-short', 'len=' + (t ? t.length : 0) + ' raw=' + _stRaw123 + ' mir=' + _stMir123); return null; }
     _kb112Mem.set(path, { ts: now, text: t });
     if (typeof caches !== 'undefined' && caches.default){
       try { await caches.default.put(KB112_BASE + path, new Response(t, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=600' } })); } catch(_){}
     }
+    _kbDbg123(path, 'fetch-ok', 'len=' + t.length + ' raw=' + _stRaw123 + ' mir=' + _stMir123);
     return t;
   } catch (_) { return null; }
 }
