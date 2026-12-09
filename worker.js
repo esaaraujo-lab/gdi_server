@@ -197,6 +197,9 @@ const uiConfig = {
 };
 const player_config = { player: "plyr", videojs_version: "8.23.7", plyr_io_version: "3.7.8", jwplayer_version: "8.16.2", shaka_version: "4.11.7" };
 
+// ★ v2.15.118-DIAG: contador de fetches (subpedidos via fetch) por isolate
+let _subreqCount118 = 0;
+try { const _origFetch118 = globalThis.fetch.bind(globalThis); globalThis.fetch = function(...a118){ _subreqCount118++; return _origFetch118(...a118); }; } catch(_){}
 const gds = [];
 let _gdsInitialized = false;  // ★ v1.0.102 FIX (Agent 5 R1): flag module-scoped para evitar init duplicado quando dois requests chegam juntos com gds.length===0
 const drive_list = authConfig.roots.map(it => it.id);
@@ -13657,6 +13660,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
   if(!gd0) return;
   const job = { jobId: jobId || ('battalion:' + courseKey + ':' + Date.now()), module: courseKey, total: Array.isArray(pdfList) ? pdfList.length : 0, processed: 0, skipped: [], finished: false, done: false, updatedAt: Date.now(), error: null, onlyMissing: !!onlyMissing, parts: null };
   const persistJob = async () => { try { job.updatedAt = Date.now(); await battalionJobWrite(job); } catch(_){} }; // ★ v2.15.113: persist protegido — falhar a escrita do job NUNCA mata o job
+  job.diag118 = { stepEntryFetch: _subreqCount118 };  // ★ v2.15.118-DIAG
   // ★ v2.15.115: ler o job anterior ANTES do 1.º persist — em retoma
   //   (mesmo jobId, job por terminar) o estado acumulado (processed,
   //   skipped, parts, tentativas) semeia ESTE job e a run comporta-se
@@ -13809,6 +13813,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       try {
         // ★ v2.15.113: timeout DURO por parte (150s) — uma parte que
         //   pendura fica 'failed' (reason 'timeout') e o job avança.
+        job.diag118 = job.diag118 || {}; job.diag118.beforeFactoryFetch = _subreqCount118; job.diag118.factoryPart = factory.part;  // ★ v2.15.118-DIAG
         const value = await battalionWithTimeout113(factory.fn(), factory.part);
         results.push({ status: 'fulfilled', value, pdfName: factory.pdfName, part: factory.part });
         // ★ v2.15.113: estado da parte actualizado JÁ (o cálculo
@@ -14310,6 +14315,7 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   o motivo volta no resultado p/ o job o registar por parte.
   //   (O chamador genqueue le qs.patch.questions — patch vazio aqui
   //   mantem questionsOk=false, como com o null antigo.)
+  const _fqEntry118 = _subreqCount118;  // ★ v2.15.118-DIAG
   const _skip21589 = battalionRevokedLawSkip21589(pdfText);
   if(_skip21589){
     console.log('[Battalion] '+keyPrefix+' desatualizado — PULANDO questões (' + _skip21589.reason + ')');
@@ -14368,7 +14374,7 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   a perna OpenRouter e começa pela CF (a que responde hoje). O
   //   tecto de 50 subpedidos/invocação é o recurso escasso do batalhão.
   let result = await callUnifiedAi(messages, null);
-  if(!result || !result.ok || !result.response) throw new Error('Questoes sem IA: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 300));  // ★ v2.15.116: motivo real visível na parte (antes: null silencioso)
+  if(!result || !result.ok || !result.response) throw new Error('Questoes sem IA [fetch ' + _fqEntry118 + '->' + _subreqCount118 + ']: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 260));  // ★ v2.15.116: motivo real visível na parte (antes: null silencioso)
   // ★ v84-FIX-BATTALION BUG 2: retorna patch (parent faz único RMW após allSettled).
   let parsed=null;
   parsed=extractAiJsonArray(result.response,function(it){ return it&&typeof it==='object'&&typeof it.statement==='string'; }); if(!parsed) console.warn('[AI] LLM response JSON parse failed, using raw text');  // ★ v1.0.102 FIX (Agent 8 E7): log warning para diagnóstico — antes era catch(_) silencioso
