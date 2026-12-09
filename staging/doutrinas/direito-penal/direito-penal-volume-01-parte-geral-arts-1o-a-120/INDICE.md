@@ -1,0 +1,116 @@
+---
+disciplina: Direito Penal
+titulo: "Direito Penal - Volume 01 - Parte Geral (arts. 1º a 120)"
+autor: "André Estefam"
+fonte_drive: "Direito Penal - Volume 01 - Parte Geral (arts. 1º a 120) - André Estefam - 2021.pdf"
+paginas_pdf: 876
+---
+
+# Direito Penal - Volume 01 - Parte Geral (arts. 1º a 120)
+
+<!-- CARTAO -->
+## Cartão do livro
+
+- **Trata de:** Direito Penal — TÍTULO I - Noções Fundamentais, Capítulo 1 - O Direito Penal, 1. O Direito Penal COMO EXPRESSÃO DA CULTURA HUMANA, 2. Posição enciclopédica do Direito Penal, 3. Função do Direito Penal (proteção de bens jurídicos), 4. O desafio do Direito Penal.
+- **Autor:** André Estefam
+<!-- /CARTAO -->
+
+## Capítulos
+
+- [cap-01-titulo-i-nocoes-fundamentais.md](cap-01-titulo-i-nocoes-fundamentais.md) — TÍTULO I - Noções Fundamentais (3 KB)
+- [cap-02-capitulo-1-o-direito-penal.md](cap-02-capitulo-1-o-direito-penal.md) — Capítulo 1 - O Direito Penal (3 KB)
+- [cap-03-1-o-direito-penal-como-expressao-da-cultura-humana.md](cap-03-1-o-direito-penal-como-expressao-da-cultura-humana.md) — 1. O Direito Penal COMO EXPRESSÃO DA CULTURA HUMANA (18 KB)
+- [cap-04-2-posicao-enciclopedica-do-direito-penal.md](cap-04-2-posicao-enciclopedica-do-direito-penal.md) — 2. Posição enciclopédica do Direito Penal (9 KB)
+- [cap-05-3-funcao-do-direito-penal-protecao-de-bens-juridicos.md](cap-05-3-funcao-do-direito-penal-protecao-de-bens-juridicos.md) — 3. Função do Direito Penal (proteção de bens jurídicos) (30 KB)
+- [cap-06-4-o-desafio-do-direito-penal-a-titulo-i-nocoes-fundamentais-capitulo-1.md](cap-06-4-o-desafio-do-direito-penal-a-titulo-i-nocoes-fundamentais-capitulo-1.md) — 4. O desafio do Direito Penal (39 KB)
+- [cap-06-4-o-desafio-do-direito-penal-b-3-3-uma-sintese-dialetica-entre-a-protec.md](cap-06-4-o-desafio-do-direito-penal-b-3-3-uma-sintese-dialetica-entre-a-protec.md) — 4. O desafio do Direito Penal (3 KB)
+- [cap-07-5-direito-penal-do-cidadao-e-direito-penal-do-inimigo.md](cap-07-5-direito-penal-do-cidadao-e-direito-penal-do-inimigo.md) — 5. Direito penal do cidadão e direito penal do inimigo (12 KB)
+- [cap-08-capitulo-2-escolas-penais.md](cap-08-capitulo-2-escolas-penais.md) — Capítulo 2 - Escolas Penais (4 KB)
+- [cap-09-1-conceito.md](cap-09-1-conceito.md) — 1. Conceito (4 KB)
+- [cap-10-2-a-escola-classica-idealista-ou-primeira-escola.md](cap-10-2-a-escola-classica-idealista-ou-primeira-escola.md) — 2. A Escola Clássica, Idealista ou Primeira Escola (4 KB)
+- [cap-11-3-a-escola-positiva-ou-positivista.md](cap-11-3-a-escola-positiva-ou-positivista.md) — 3. A Escola Positiva ou Positivista (6 KB)
+- [cap-12-4-a-terceira-escola.md](cap-12-4-a-terceira-escola.md) — 4. A Terceira Escola (2 KB)
+- [cap-13-5-as-demais-escolas-e-a-sua-superacao.md](cap-13-5-as-demais-escolas-e-a-sua-superacao.md) — 5. As demais Escolas e a sua superação (4 KB)
+- [cap-14-capitulo-3-a-historia-do-direito-penal-positivo-brasileiro.md](cap-14-capitulo-3-a-historia-do-direito-penal-positivo-brasileiro.md) — Capítulo 3 - A História do Direito Penal Positivo brasileiro (3 KB)
+- [cap-15-1-breve-historia-do-direito-penal-positivo-brasileiro-codificado.md](cap-15-1-breve-historia-do-direito-penal-positivo-brasileiro-codificado.md) — 1. Breve história do Direito Penal positivo brasileiro (codificado) (3 KB)
+- [cap-16-2-as-ordenacoes-do-reino-de-portugal.md](cap-16-2-as-ordenacoes-do-reino-de-portugal.md) — 2. As ordenações do Reino de Portugal (8 KB)
+- [cap-17-3-o-codigo-criminal-do-imperio-1830.md](cap-17-3-o-codigo-criminal-do-imperio-1830.md) — 3. O Código Criminal do Império (1830) (10 KB)
+- [cap-18-4-o-codigo-penal-de-1890.md](cap-18-4-o-codigo-penal-de-1890.md) — 4. O Código Penal de 1890 (5 KB)
+- [cap-19-5-a-consolidacao-das-leis-penais.md](cap-19-5-a-consolidacao-das-leis-penais.md) — 5. A Consolidação das Leis Penais (5 KB)
+- [cap-20-6-o-codigo-penal-de-1940.md](cap-20-6-o-codigo-penal-de-1940.md) — 6. O Código Penal de 1940 (25 KB)
+- [cap-21-7-a-reforma-de-1984.md](cap-21-7-a-reforma-de-1984.md) — 7. A Reforma de 1984 (26 KB)
+- [cap-22-8-estrutura-do-codigo-penal.md](cap-22-8-estrutura-do-codigo-penal.md) — 8. Estrutura do Código Penal (4 KB)
+- [cap-23-9-sintese-conclusiva-da-legislacao-penal-brasileira-e-a-funcao-atribui.md](cap-23-9-sintese-conclusiva-da-legislacao-penal-brasileira-e-a-funcao-atribui.md) — 9. Síntese conclusiva da legislação penal brasileira e a função atribuída ao Direito Penal em cada f (30 KB)
+- [cap-24-10-as-recentes-reformas-do-direito-penal.md](cap-24-10-as-recentes-reformas-do-direito-penal.md) — 10. As recentes reformas do Direito Penal (33 KB)
+- [cap-25-11-panorama-da-legislacao-penal-especial.md](cap-25-11-panorama-da-legislacao-penal-especial.md) — 11. Panorama da legislação penal especial (3 KB)
+- [cap-26-capitulo-4-conceitos-fundamentais.md](cap-26-capitulo-4-conceitos-fundamentais.md) — Capítulo 4 - Conceitos fundamentais (3 KB)
+- [cap-27-1-fontes-do-direito-penal.md](cap-27-1-fontes-do-direito-penal.md) — 1. Fontes do Direito Penal (14 KB)
+- [cap-28-2-infracao-penal-classificacao-bipartida-e-tripartida.md](cap-28-2-infracao-penal-classificacao-bipartida-e-tripartida.md) — 2. Infração penal – classificação bipartida e tripartida (2 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-1-conceito.md](cap-29-3-elementos-e-circunstancias-do-crime-1-conceito.md) — 3. Elementos e circunstâncias do crime — 1. Conceito (23 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-1-origem.md](cap-29-3-elementos-e-circunstancias-do-crime-1-origem.md) — 3. Elementos e circunstâncias do crime — 1. Origem (40 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-1-punibilidade.md](cap-29-3-elementos-e-circunstancias-do-crime-1-punibilidade.md) — 3. Elementos e circunstâncias do crime — 1. Punibilidade (4 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-1-territorialidade.md](cap-29-3-elementos-e-circunstancias-do-crime-1-territorialidade.md) — 3. Elementos e circunstâncias do crime — 1. Territorialidade (32 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-a-12-quanto-ao-elemento-subjetivo-ou-norma.md](cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-a-12-quanto-ao-elemento-subjetivo-ou-norma.md) — 3. Elementos e circunstâncias do crime — 12. Quanto ao elemento subjetivo ou normativo (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-b-principios-fundamentais-1-normas-juridic.md](cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-b-principios-fundamentais-1-normas-juridic.md) — 3. Elementos e circunstâncias do crime — 12. Quanto ao elemento subjetivo ou normativo (33 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-c-os-postulados-nao-se-confundem-com-princ.md](cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-c-os-postulados-nao-se-confundem-com-princ.md) — 3. Elementos e circunstâncias do crime — 12. Quanto ao elemento subjetivo ou normativo (37 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-d-defina-nao-ha-pena-sem-previa-cominacao.md](cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-d-defina-nao-ha-pena-sem-previa-cominacao.md) — 3. Elementos e circunstâncias do crime — 12. Quanto ao elemento subjetivo ou normativo (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-e-processado-ou-condenado-mais-de-uma-vez.md](cap-29-3-elementos-e-circunstancias-do-crime-12-quanto-ao-elemento-subjetiv-e-processado-ou-condenado-mais-de-uma-vez.md) — 3. Elementos e circunstâncias do crime — 12. Quanto ao elemento subjetivo ou normativo (10 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-1-diferencas-entre-crime-e-c.md](cap-29-3-elementos-e-circunstancias-do-crime-2-1-diferencas-entre-crime-e-c.md) — 3. Elementos e circunstâncias do crime — _2.1. Diferenças entre crime e contravenção penal Os traços_ (34 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-a-2-a-pena-restritiva-de-direitos.md](cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-a-2-a-pena-restritiva-de-direitos.md) — 3. Elementos e circunstâncias do crime — 2. A pena restritiva de direitos (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-b-frequentando-o-estabelecimento-assistenc.md](cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-b-frequentando-o-estabelecimento-assistenc.md) — 3. Elementos e circunstâncias do crime — 2. A pena restritiva de direitos (37 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-c-111.md](cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-c-111.md) — 3. Elementos e circunstâncias do crime — 2. A pena restritiva de direitos (36 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-d-no-estrangeiro-art-63-do-cp.md](cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-d-no-estrangeiro-art-63-do-cp.md) — 3. Elementos e circunstâncias do crime — 2. A pena restritiva de direitos (23 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-e-pena-inferior-ao-piso-lega.md](cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-e-pena-inferior-ao-piso-lega.md) — 3. Elementos e circunstâncias do crime — 2. A pena restritiva de direitos (37 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-f-1-1-constitucionalidade-da-reincidencia.md](cap-29-3-elementos-e-circunstancias-do-crime-2-a-pena-restritiva-de-direito-f-1-1-constitucionalidade-da-reincidencia.md) — 3. Elementos e circunstâncias do crime — 2. A pena restritiva de direitos (19 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-a.md](cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-a.md) — 3. Elementos e circunstâncias do crime — 2. conceito (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-b-diverso.md](cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-b-diverso.md) — 3. Elementos e circunstâncias do crime — 2. conceito (6 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-de-crime-a.md](cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-de-crime-a.md) — 3. Elementos e circunstâncias do crime — 2. Conceito de crime (37 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-de-crime-b-culpabilidade.md](cap-29-3-elementos-e-circunstancias-do-crime-2-conceito-de-crime-b-culpabilidade.md) — 3. Elementos e circunstâncias do crime — 2. Conceito de crime (26 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-conduta-a.md](cap-29-3-elementos-e-circunstancias-do-crime-2-conduta-a.md) — 3. Elementos e circunstâncias do crime — 2. Conduta (36 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-conduta-b-4-5-qual-o-problema-central-causalidade.md](cap-29-3-elementos-e-circunstancias-do-crime-2-conduta-b-4-5-qual-o-problema-central-causalidade.md) — 3. Elementos e circunstâncias do crime — 2. Conduta (6 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-o-sigilo-dos-registros-crimi.md](cap-29-3-elementos-e-circunstancias-do-crime-2-o-sigilo-dos-registros-crimi.md) — 3. Elementos e circunstâncias do crime — 2. O sigilo dos registros criminais (4 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-panorama-do-direito-positivo-a-2-panorama-do-direito-positivo-brasileir.md](cap-29-3-elementos-e-circunstancias-do-crime-2-panorama-do-direito-positivo-a-2-panorama-do-direito-positivo-brasileir.md) — 3. Elementos e circunstâncias do crime — 2. Panorama do direito positivo brasileiro (37 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-2-panorama-do-direito-positivo-b-em-no-minimo-3-dias.md](cap-29-3-elementos-e-circunstancias-do-crime-2-panorama-do-direito-positivo-b-em-no-minimo-3-dias.md) — 3. Elementos e circunstâncias do crime — 2. Panorama do direito positivo brasileiro (14 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-conflito-de-leis-penais-no-t.md](cap-29-3-elementos-e-circunstancias-do-crime-3-conflito-de-leis-penais-no-t.md) — 3. Elementos e circunstâncias do crime — 3. Conflito de leis penais no tempo (28 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-efeitos-extrapenais-a.md](cap-29-3-elementos-e-circunstancias-do-crime-3-efeitos-extrapenais-a.md) — 3. Elementos e circunstâncias do crime — 3. Efeitos extrapenais (39 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-efeitos-extrapenais-b-infracoes-com-pena-maxima-superior-a-sei.md](cap-29-3-elementos-e-circunstancias-do-crime-3-efeitos-extrapenais-b-infracoes-com-pena-maxima-superior-a-sei.md) — 3. Elementos e circunstâncias do crime — 3. Efeitos extrapenais (11 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-elementos-da-culpabilidade-a.md](cap-29-3-elementos-e-circunstancias-do-crime-3-elementos-da-culpabilidade-a.md) — 3. Elementos e circunstâncias do crime — 3. Elementos da culpabilidade (37 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-elementos-da-culpabilidade-b-nao-sera-justo-aplicar-a-pena-criminal.md](cap-29-3-elementos-e-circunstancias-do-crime-3-elementos-da-culpabilidade-b-nao-sera-justo-aplicar-a-pena-criminal.md) — 3. Elementos e circunstâncias do crime — 3. Elementos da culpabilidade (23 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-estado-de-necessidade-a.md](cap-29-3-elementos-e-circunstancias-do-crime-3-estado-de-necessidade-a.md) — 3. Elementos e circunstâncias do crime — 3. Estado de necessidade (39 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-estado-de-necessidade-b-de-imputacao-objetiva-tendo-em-vista-que.md](cap-29-3-elementos-e-circunstancias-do-crime-3-estado-de-necessidade-b-de-imputacao-objetiva-tendo-em-vista-que.md) — 3. Elementos e circunstâncias do crime — 3. Estado de necessidade (9 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-extraterritorialidade-da-lei.md](cap-29-3-elementos-e-circunstancias-do-crime-3-extraterritorialidade-da-lei.md) — 3. Elementos e circunstâncias do crime — 3. Extraterritorialidade da lei penal brasileira (27 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-imprescritibilidade.md](cap-29-3-elementos-e-circunstancias-do-crime-3-imprescritibilidade.md) — 3. Elementos e circunstâncias do crime — 3. Imprescritibilidade (18 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-o-direito-penal-positivo-bra.md](cap-29-3-elementos-e-circunstancias-do-crime-3-o-direito-penal-positivo-bra.md) — 3. Elementos e circunstâncias do crime — 3. O Direito Penal positivo brasileiro (21 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-sistemas.md](cap-29-3-elementos-e-circunstancias-do-crime-3-sistemas.md) — 3. Elementos e circunstâncias do crime — 3. Sistemas (32 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-3-teorias-sobre-o-concurso-de.md](cap-29-3-elementos-e-circunstancias-do-crime-3-teorias-sobre-o-concurso-de.md) — 3. Elementos e circunstâncias do crime — 3. Teorias sobre o concurso de pessoas (20 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-4-causas-extintivas-da-punibil-a-4-causas-extintivas-da-punibilidade.md](cap-29-3-elementos-e-circunstancias-do-crime-4-causas-extintivas-da-punibil-a-4-causas-extintivas-da-punibilidade.md) — 3. Elementos e circunstâncias do crime — 4. Causas extintivas da punibilidade (35 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-4-causas-extintivas-da-punibil-b-casos-expressos-em-lei.md](cap-29-3-elementos-e-circunstancias-do-crime-4-causas-extintivas-da-punibil-b-casos-expressos-em-lei.md) — 3. Elementos e circunstâncias do crime — 4. Causas extintivas da punibilidade (11 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-4-quanto-ao-resultado.md](cap-29-3-elementos-e-circunstancias-do-crime-4-quanto-ao-resultado.md) — 3. Elementos e circunstâncias do crime — 4. Quanto ao resultado (32 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-5-erro-sobre-excludentes-de-cu-a-5-erro-sobre-excludentes-de-culpabilidad.md](cap-29-3-elementos-e-circunstancias-do-crime-5-erro-sobre-excludentes-de-cu-a-5-erro-sobre-excludentes-de-culpabilidad.md) — 3. Elementos e circunstâncias do crime — 5. Erro sobre excludentes de culpabilidade (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-5-erro-sobre-excludentes-de-cu-b-cp-art-23-paragrafo-unico.md](cap-29-3-elementos-e-circunstancias-do-crime-5-erro-sobre-excludentes-de-cu-b-cp-art-23-paragrafo-unico.md) — 3. Elementos e circunstâncias do crime — 5. Erro sobre excludentes de culpabilidade (6 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-5-limites.md](cap-29-3-elementos-e-circunstancias-do-crime-5-limites.md) — 3. Elementos e circunstâncias do crime — 5. Limites (25 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-5-procedimento-a.md](cap-29-3-elementos-e-circunstancias-do-crime-5-procedimento-a.md) — 3. Elementos e circunstâncias do crime — 5. Procedimento (39 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-5-procedimento-b-2-3-acao-penal-popular-ocorre-quando-a-l.md](cap-29-3-elementos-e-circunstancias-do-crime-5-procedimento-b-2-3-acao-penal-popular-ocorre-quando-a-l.md) — 3. Elementos e circunstâncias do crime — 5. Procedimento (39 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-5-tipicidade.md](cap-29-3-elementos-e-circunstancias-do-crime-5-tipicidade.md) — 3. Elementos e circunstâncias do crime — 5. Tipicidade (35 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-6-a-contagem-do-prazo-prescric-a-6-a-contagem-do-prazo-prescricional.md](cap-29-3-elementos-e-circunstancias-do-crime-6-a-contagem-do-prazo-prescric-a-6-a-contagem-do-prazo-prescricional.md) — 3. Elementos e circunstâncias do crime — 6. A contagem do prazo prescricional (35 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-6-a-contagem-do-prazo-prescric-b-pretensao-executoria-atinge-o-poder-deve.md](cap-29-3-elementos-e-circunstancias-do-crime-6-a-contagem-do-prazo-prescric-b-pretensao-executoria-atinge-o-poder-deve.md) — 3. Elementos e circunstâncias do crime — 6. A contagem do prazo prescricional (14 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-6-regime-disciplinar-diferenci.md](cap-29-3-elementos-e-circunstancias-do-crime-6-regime-disciplinar-diferenci.md) — 3. Elementos e circunstâncias do crime — 6. Regime disciplinar diferenciado (25 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-8-extraterritorialidade-da-lei.md](cap-29-3-elementos-e-circunstancias-do-crime-8-extraterritorialidade-da-lei.md) — 3. Elementos e circunstâncias do crime — 8. EXTRATERRITORIALIDADE DA LEI PENAL MILITAR (26 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-8-preterdolo-a.md](cap-29-3-elementos-e-circunstancias-do-crime-8-preterdolo-a.md) — 3. Elementos e circunstâncias do crime — 8. Preterdolo (36 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-8-preterdolo-b-erro-de-tipo-1-o-erro-em-direito-penal-e.md](cap-29-3-elementos-e-circunstancias-do-crime-8-preterdolo-b-erro-de-tipo-1-o-erro-em-direito-penal-e.md) — 3. Elementos e circunstâncias do crime — 8. Preterdolo (6 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-9-autoria-colateral-e-autoria-a-9-autoria-colateral-e-autoria-incerta.md](cap-29-3-elementos-e-circunstancias-do-crime-9-autoria-colateral-e-autoria-a-9-autoria-colateral-e-autoria-incerta.md) — 3. Elementos e circunstâncias do crime — 9. Autoria colateral e autoria incerta (39 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-9-autoria-colateral-e-autoria-b-determinador-e-autor-mediato-de-escritor.md](cap-29-3-elementos-e-circunstancias-do-crime-9-autoria-colateral-e-autoria-b-determinador-e-autor-mediato-de-escritor.md) — 3. Elementos e circunstâncias do crime — 9. Autoria colateral e autoria incerta (13 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-a.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-a.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (37 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-b-sites.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-b-sites.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-c-141.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-c-141.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-d-260.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-d-260.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-e-406.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-e-406.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-f-497.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-f-497.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (38 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-g-593.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-g-593.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (36 KB)
+- [cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-h-710.md](cap-29-3-elementos-e-circunstancias-do-crime-bibliografia-h-710.md) — 3. Elementos e circunstâncias do crime — BIBLIOGRAFIA (12 KB)
+
+## Ligações
+
+- Índice da disciplina: [../INDICE.md](../INDICE.md)
+- Índice master das doutrinas: [../../INDICE.md](../../INDICE.md)
+- Assuntos relacionados: ver o índice da disciplina.
