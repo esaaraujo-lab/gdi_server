@@ -25877,7 +25877,14 @@ class googleDrive {
   async findItemById(id) {
     const url = `https://www.googleapis.com/drive/v3/files/${id}?fields=${DriveFixedTerms.default_file_fields}&supportsAllDrives=true`;
     const requestOption = await this.requestOptions();
-    const res = await fetch(url, requestOption);
+    // ★ v2.15.133: retry 3× com o padrão da casa (_findDirId/fetch200) —
+    //   uma falha transitória do Drive (403/5xx intermitente) devolvia null
+    //   e o /download.aspx respondia 404 "Unable to Find this File" para
+    //   ficheiros que existem (provado ao vivo: o mesmo link assinado deu
+    //   404 e, minutos depois, 200). 404 real sai à 1ª — retentar um
+    //   ficheiro que não existe não vale a pena.
+    let res;
+    for (let i = 0; i < 3; i++) { res = await fetch(url, requestOption); if (res.ok) break; if (res.status === 404) break; await sleep(800 * (i + 1)); }
     if (!res.ok) return null;
     return await res.json();
   }
