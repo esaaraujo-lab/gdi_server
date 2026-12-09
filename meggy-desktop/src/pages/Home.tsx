@@ -270,6 +270,19 @@ function compareVersions(a: string, b: string): number {
   return 0;
 }
 
+// ★ v1.9.22-fix: a plataforma é a do SO real (antes era sempre windows — o
+// Mac/Linux recebiam a versão Windows). Função ao nível do módulo para
+// a usarem o Home (checkForUpdates) e o PlayerView (useAltPlayer): na
+// 1.9.22 estava aninhada dentro do Home e o PlayerView não a via — o
+// `tsc` falhava com "Cannot find name 'desktopPlatform'" e a CI #78
+// caía nas 3 plataformas em segundos, antes do Rust sequer arrancar.
+function desktopPlatform(): string {
+  const ua = navigator.userAgent || "";
+  if (/Macintosh|Mac OS X/.test(ua)) return "macos";
+  if (/Linux/.test(ua)) return "linux";
+  return "windows";
+}
+
 // ─── Strip AI chain-of-thought / reasoning from response (v1.9.1) ───
 // Some AI models (DeepSeek-R1, Qwen with thinking, etc.) return reasoning text
 // wrapped in §§...§§ or <think>...</think> or just prepend it before the actual answer.
@@ -607,13 +620,8 @@ export default function Home({ onLogout }: { onLogout: () => void }) {
   // Mac/Linux recebiam a versão Windows). O servidor .133 ainda não conhece
   // `macos` (o mapa só tem windows/linux) — nesse caso cai-se no pedido
   // windows, que é o comportamento actual; quando o worker .134 trouxer o
-  // `macos`, o pedido certo passa a responder.
-  function desktopPlatform(): string {
-    const ua = navigator.userAgent || "";
-    if (/Macintosh|Mac OS X/.test(ua)) return "macos";
-    if (/Linux/.test(ua)) return "linux";
-    return "windows";
-  }
+  // `macos`, o pedido certo passa a responder. (desktopPlatform vive agora
+  // ao nível do módulo — ver acima — para o PlayerView também a usar.)
   async function checkForUpdates() {
     try {
       const platform = desktopPlatform();
