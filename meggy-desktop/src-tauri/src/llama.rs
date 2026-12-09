@@ -274,10 +274,14 @@ pub async fn llama_models() -> Result<Vec<GgufModel>, String> {
         GgufModel {
             id: "qwen2.5-7b".to_string(),
             label: "Qwen 2.5 — 7B".to_string(),
-            size_mb: 4500,
-            url: "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/main/qwen2.5-7b-instruct-q4_k_m.gguf".to_string(),
-            filename: "qwen2.5-7b-instruct-q4_k_m.gguf".to_string(),
-            description: "Melhor qualidade (~4.5GB). Offload pesado CPU/GPU. ~10-20s por resposta.".to_string(),
+            // ★ v1.9.22: o q4_k_m deixou de existir como ficheiro único
+            // (o repo partiu-o em 2: -00001/-00002 — o URL antigo dá 404,
+            // por isso o download do 7B falhava sempre). q3_k_m é o
+            // ficheiro único equivalente, 3.808.391.072 bytes (~3.8 GB).
+            size_mb: 3800,
+            url: "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/main/qwen2.5-7b-instruct-q3_k_m.gguf".to_string(),
+            filename: "qwen2.5-7b-instruct-q3_k_m.gguf".to_string(),
+            description: "Melhor qualidade (~3.8GB). Offload pesado CPU/GPU. ~10-20s por resposta.".to_string(),
             emoji: "🎓".to_string(),
             // ★ v1.9.11: modelo local PADRÃO (ordem do Elton 20:34) — 49 = offload
             // máximo; o que cabe vai p/ a GPU (VRAM), o resto fica na CPU/RAM.
@@ -303,16 +307,10 @@ pub async fn llama_models() -> Result<Vec<GgufModel>, String> {
             emoji: "⚖️".to_string(),
             recommended_gpu_layers: 18,
         },
-        GgufModel {
-            id: "llama-3.2-3b".to_string(),
-            label: "Llama 3.2 — 3B".to_string(),
-            size_mb: 2000,
-            url: "https://huggingface.co/huggingface-llama/llama-3.2-3b-instruct-gguf/resolve/main/llama-3.2-3b-instruct-q4_k_m.gguf".to_string(),
-            filename: "llama-3.2-3b-instruct-q4_k_m.gguf".to_string(),
-            description: "Meta Llama 3.2 (~2GB). Ótima qualidade, suporta português bem.".to_string(),
-            emoji: "🦙".to_string(),
-            recommended_gpu_layers: 14,
-        },
+        // ★ v1.9.22: Llama 3.2 — 3B REMOVIDO do catálogo — o repo
+        // huggingface-llama exige conta HF + aceitar a licença da Meta
+        // (o URL devolve 401 sem token), por isso o download falhava
+        // sempre. Ficam Qwen 2.5 7B/3B/1.5B, todos com download anónimo.
     ])
 }
 
