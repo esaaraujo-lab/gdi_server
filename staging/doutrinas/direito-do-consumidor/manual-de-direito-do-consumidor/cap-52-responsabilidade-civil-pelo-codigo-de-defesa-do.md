@@ -1,0 +1,5 @@
+<!-- CARTAO -->
+**Trata de:** RESPONSABILIDADE CIVIL PELO CÓDIGO DE DEFESA DO CONSUMIDOR — capítulo de Direito do Consumidor.
+**Conceitos-chave:** RESPONSABILIDADE CIVIL PELO CÓDIGO DE DEFESA DO CONSUMIDOR.
+<!-- /CARTAO -->
+As belas lições da doutrinadora, na verdade, servem em parte para a premissa jurídica que aqui se propõe. A boa-fé objetiva, a veiculação da oferta do cigarro e as experiências sociais do passado devem ser levadas em conta para a fixação do _quantum debeatur_, por interação direta com a assunção dos riscos pelas empresas e fumantes. Todavia, não se pode dizer que tais deduções sociais servem para excluir totalmente a responsabilidade ou a ilicitude das condutas das empresas de tabaco, inclusive na questão da publicidade, como quer a jurista gaúcha. Não se pode colocar totalmente o peso do risco em cima dos consumidores, como se pretende. Em verdade, a boa-fé objetiva e o dever de informar servem para calibrar as condutas, influindo diretamente na ponderação e na fixação das responsabilidades de cada uma das partes envolvidas.

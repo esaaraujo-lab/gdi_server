@@ -1,0 +1,5 @@
+<!-- CARTAO -->
+**Trata de:** RESPONSABILIDADE CIVIL PELO CÓDIGO DE DEFESA DO CONSUMIDOR — capítulo de Direito do Consumidor.
+**Conceitos-chave:** RESPONSABILIDADE CIVIL PELO CÓDIGO DE DEFESA DO CONSUMIDOR.
+<!-- /CARTAO -->
+Recurso especial provido. I. É dever de estabelecimentos como _shopping centers_ e hipermercados zelar pela segurança de seu ambiente, de modo que não se há falar em força maior para eximi-los da responsabilidade civil decorrente de assaltos violentos aos consumidores. II. Afastado o fundamento jurídico do acórdão _a quo,_ cumpre a esta Corte Superior julgar a causa, aplicando, se necessário, o direito à espécie. III. Por se estar diante da figura do _damnum in re ipsa_, ou seja, a configuração do dano está ínsita à própria eclosão do fato pernicioso, despicienda a comprovação do dano. IV. A fixação da indenização por dano moral deve revestir-se de caráter indenizatório e sancionatório, adstrito ao princípio da razoabilidade e, de outro lado, há de servir como meio propedêutico ao agente causador do dano. V. Recurso especial conhecido e provido” (STJ – REsp 582.047/ RS – Terceira Turma – Rel. Min. Massami Uyeda – j. 17.02.2009
