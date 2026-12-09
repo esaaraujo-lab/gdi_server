@@ -13701,6 +13701,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     job.done = prevJob.done === true;
     if (prevJob.total) job.total = prevJob.total;
     job.attempts115 = (prevJob && prevJob.attempts115) || {};
+    job.questionsByBanca = (prevJob && prevJob.questionsByBanca) || null;  // ★ v2.15.132: espelho visível do estado por banca
     onlyMissing = true;
   }
   // ★ v2.15.127: contexto das questões em PASSO DEDICADO — se as
@@ -13710,14 +13711,16 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
   //   Os passos seguintes consomem o qctx pronto (prova diagq7/.121).
   let _qctx127 = null;
   let _asmOnly127 = false;
+  let _batMap132 = null;  // ★ v2.15.132: estado da bateria por pdf (do registo dos pdfs)
   try {
     const _kvA127 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null;
     const _storedA127 = _kvA127 ? await _kvA127.get('battalion-job:' + courseKey + ':pdfs', 'json') : null;
     if (_storedA127 && _storedA127.qctx) _qctx127 = _storedA127.qctx;
+    if (_storedA127 && _storedA127.battery132) _batMap132 = _storedA127.battery132;  // ★ v2.15.132
     const _partsA127 = (prevJob && prevJob.parts) || null;
     const _qMissing127 = !_partsA127 || battalionMissingParts21589(_partsA127).indexOf('questions') >= 0;
     if (!_qctx127 && _qMissing127 && pdfList && pdfList.length) {
-      const _asm127 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath, mode: (_storedA127 && _storedA127.mode === 'inedita') ? 'inedita' : null });
+      const _asm127 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath, user: user, battery132: true, mode: (_storedA127 && _storedA127.mode === 'inedita') ? 'inedita' : null });
       if (_asm127 && (_asm127.qb || _asm127.kb)) {
         _qctx127 = _asm127;
         if (_kvA127 && _storedA127) { const _rec127 = Object.assign({}, _storedA127, { qctx: _asm127 }); try { await _kvA127.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_rec127), { expirationTtl: 7 * 24 * 3600 }); } catch(_){} }
@@ -13839,7 +13842,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       // ★ v1.0.103 Task 20-2 Fix #10: factories (não promises) — para execução sequencial.
       if(_want21589('summary')){ factories.push({ pdfName, part: 'summary', fn: () => battalionGenSummary(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.summary = true; }
       if(_want21589('mindmap')){ factories.push({ pdfName, part: 'mindmap', fn: () => battalionGenPills(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.mindmap = true; }
-      if(_want21589('questions')){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { qctx: _qctx127, coursePath: coursePath }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.127: contexto do passo dedicado (ou inline na fábrica se a montagem falhou)  // ★ v2.15.121: contexto pré-montado · ★ v2.15.125: espera enquanto a amostra KB está pendente com retries por gastar
+      if(_want21589('questions')){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { qctx: _qctx127, coursePath: coursePath, battery132: true, batteryState132: (_batMap132 && _batMap132[pdfName]) || null, user: user }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.127: contexto do passo dedicado (ou inline na fábrica se a montagem falhou)  // ★ v2.15.121: contexto pré-montado · ★ v2.15.125: espera enquanto a amostra KB está pendente com retries por gastar
       if(_want21589('flashcards')){ factories.push({ pdfName, part: 'flashcards', fn: () => battalionGenFlashcards(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.flashcards = true; }  // ★ v2.15.130: passo próprio de flashcards (conceito do material)
     }
 
@@ -13866,6 +13869,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
         //   pendura fica 'failed' (reason 'timeout') e o job avança.
         const value = await battalionWithTimeout113(factory.fn(), factory.part);
         results.push({ status: 'fulfilled', value, pdfName: factory.pdfName, part: factory.part });
+        if (value && value.batteryPending132 && job.attempts115 && job.attempts115[_attKey115] > 0) job.attempts115[_attKey115]--;  // ★ v2.15.132: sub-passo de bateria NÃO consome o orçamento de tentativas da parte (o falhanço conta por banca, no estado da bateria)
         // ★ v2.15.113: estado da parte actualizado JÁ (o cálculo
         //   final abaixo confirma os mesmos estados via results).
         if (job.parts){
@@ -13889,6 +13893,24 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       // ★ v2.15.115: UM passo por accionamento — a plataforma corta
       //   execuções de fundo longas; o resto fica p/ o próximo poll.
       if (factories.length > 1) { _morePending115 = true; break; }
+    }
+    // ★ v2.15.132: estado da bateria (por pdf) volta ao registo dos
+    //   pdfs; havendo sub-passo pendente, o job NÃO fecha (o poll de
+    //   estado re-acciona o sub-passo seguinte). O resumo por banca
+    //   fica visível no registo do job (questionsByBanca).
+    const _batRes132 = results.filter(function(r){ return r.status === 'fulfilled' && r.value && r.value.battery132; });
+    if (_batRes132.length){
+      _batMap132 = _batMap132 || {};
+      for (const _br132 of _batRes132){ _batMap132[_br132.pdfName] = _br132.value.battery132; if (_br132.value.batteryPending132) _morePending115 = true; }
+      job.questionsByBanca = {};
+      for (const _pn132 of Object.keys(_batMap132)){ const _st132 = _batMap132[_pn132] || {}; job.questionsByBanca[_pn132] = _st132.byBanca || {}; }
+      try {
+        const _kvB132 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null;
+        if (_kvB132){
+          const _recB132 = await battalionRace114(_kvB132.get('battalion-job:' + courseKey + ':pdfs', 'json'), 5000, null);
+          if (_recB132){ _recB132.battery132 = _batMap132; await battalionRace114(_kvB132.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_recB132), { expirationTtl: 7 * 24 * 3600 }), 5000, false); }
+        }
+      } catch(_){}
     }
     // ★ v2.15.115: só conta como tentada a parte que CORREU neste passo
     //   (as restantes ficam 'missing', nunca 'failed' sem terem corrido).
@@ -13955,6 +13977,11 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     for(const part of ['summary', 'mindmap', 'questions', 'flashcards']){
       if(parts21589[part].state === 'done' || parts21589[part].state === 'skipped') continue;
       if(_attemptedParts21589[part]){
+        // ★ v2.15.132: sub-passo de bateria cumprido (uma banca gerada,
+        //   faltam outras) — a parte fica como estava ('missing'),
+        //   NUNCA 'failed' por "não produziu conteúdo": o conteúdo
+        //   chega no último sub-passo da bateria.
+        if (results.some(function(r){ return r.part === part && r.status === 'fulfilled' && r.value && r.value.batteryPending132; })) continue;
         // ★ v2.15.113: timeout distingue-se de falhanço comum e a
         //   excepção da parte fica na mensagem (não some no genérico).
         const _rej113 = results.find(function(r){ return r.part === part && r.status === 'rejected'; });
@@ -14357,6 +14384,218 @@ Formato:
   return { keyPrefix, patch };
 }
 
+// ═══ v2.15.132: BATERIA de questões por banca ═══
+//   Conjunto de bancas = a do plano do aluno + as do mesmo cargo/área
+//   (família), tecto 4, plano primeiro e resto por volume contado na
+//   base (nº de pastas de exames com questões reais conhecidas).
+//   Famílias derivadas da base (PLANO-EXPANSAO §3C + pastas de
+//   questões): OAB é FGV por lei → família vazia (bateria de 1 não
+//   activa; o caminho .129 já gera no estilo FGV/OAB pela amostra).
+const KB_BANCA_FAMILIES132 = {
+  oab: [],
+  policial: ['Cebraspe', 'FGV', 'Vunesp', 'FCC', 'IBFC', 'Quadrix'],
+  tribunais: ['FCC', 'FGV', 'Cebraspe', 'Vunesp', 'Cesgranrio'],
+  fiscal: ['FGV', 'FCC', 'Cebraspe', 'Cesgranrio'],
+  bancario: ['Cesgranrio', 'FGV', 'FCC', 'Cebraspe'],
+  magistratura: ['FGV', 'Cebraspe'],
+  seguridade: ['Cebraspe', 'FCC', 'FGV']
+};
+// Pastas de exames com questões reais na base, por banca (as mesmas
+//   que kbRealSamplePaths112 conhece) — servem a amostra de estilo
+//   das bancas que NÃO são a do exame da aula e de medida de volume.
+const KB_BANCA_EXAMS132 = {
+  'FGV': ['fgv/oab-1fase'],
+  'Cebraspe': ['cebraspe/pf-agente-2025', 'cebraspe/pf-escrivao-2025', 'cebraspe/pf-delegado-2025', 'cebraspe/prf-2021', 'cebraspe/inss-tecnico-2022', 'cebraspe/tse-unificado-2024'],
+  'Vunesp': ['vunesp/tjsp-escrevente-2024'],
+  'Cesgranrio': ['cesgranrio/bb-escriturario-2023', 'cesgranrio/caixa-tecnico-2024'],
+  'FCC': ['fcc/sefazpe-auditor-2022', 'fcc/trt15-analista-judiciaria-2025', 'fcc/trt18-tecnico-2023'],
+  'IBFC': [],
+  'Quadrix': []
+};
+// Formato/estilo por banca (o DNA que o cartão de perfil refina; sem
+//   inventar formatos — os mesmos do banco: mc 4 opções ou tf).
+const KB_BANCA_FORMAT132 = {
+  'FGV': 'ESTILO FGV: questões de múltipla escolha (type "mc") com enunciados LONGOS, baseados em casos práticos contextualizados, que exigem aplicar a regra ao caso concreto — nada de perguntas literais curtas.',
+  'Cebraspe': 'ESTILO CEBRASPE: itens de CERTO ou ERRADO (type "tf") — afirmações literais e precisas sobre a regra, com as armadilhas clássicas da banca (troca de conceito, excepção ignorada, prazo ou sujeito trocado). Gera as 10 como type "tf", correctText "Certo" ou "Errado".',
+  'FCC': 'ESTILO FCC: questões de múltipla escolha (type "mc") com enunciados directos e literais, colados ao texto da lei e à doutrina clássica.',
+  'Vunesp': 'ESTILO VUNESP: questões de múltipla escolha (type "mc") com enunciados curtos e literais (lei seca), linguagem directa.',
+  'Cesgranrio': 'ESTILO CESGRANRIO: questões de múltipla escolha (type "mc") com enunciados claros e aplicação simples e directa da regra.',
+  'IBFC': 'ESTILO IBFC: questões de múltipla escolha (type "mc") com enunciados directos e literais.',
+  'Quadrix': 'ESTILO QUADRIX: questões de múltipla escolha (type "mc") com enunciados directos e literais.',
+  '_default': 'Questões de múltipla escolha (type "mc") com enunciados claros, no padrão dos concursos brasileiros.'
+};
+const KB_BANCA_LABELS132 = { cebraspe: 'Cebraspe', cespe: 'Cebraspe', fgv: 'FGV', fcc: 'FCC', vunesp: 'Vunesp', cesgranrio: 'Cesgranrio', ibfc: 'IBFC', quadrix: 'Quadrix' };
+// Rótulo canónico da banca a partir de texto livre ('FGV-OAB',
+//   'CEBRASPE-PRF', 'Cespe', 'fgv') — o 1.º token normalizado decide.
+function battalionBancaLabel132(raw){
+  const n = normalizeDiscName(raw || '');
+  if (!n) return null;
+  return KB_BANCA_LABELS132[n.split(' ')[0]] || null;
+}
+// Família (cargo/área) a partir do texto normalizado do contexto
+//   (caminho da pasta + nome da aula + nome/perfil do plano).
+function battalionBancaFamily132(hay){
+  const h = ' ' + String(hay || '') + ' ';
+  if (/exame de ordem|\boab\b/.test(h)) return 'oab';
+  if (/policia|delegado|escriv|investigador|policial/.test(h)) return 'policial';
+  if (/enam|magistratura|juiz|promotor|defensor/.test(h)) return 'magistratura';
+  if (/banco do brasil|\bcaixa\b|bancari|escriturari/.test(h)) return 'bancario';
+  if (/inss|seguro social|previdenci/.test(h)) return 'seguridade';
+  if (/sefaz|receita federal|auditor fiscal|\bfiscal\b|tribunal de contas|\btce\b|\btcu\b|controle externo/.test(h)) return 'fiscal';
+  if (/trt|\btj\b|\btre\b|tribunal|escrevente|oficial de justica|judiciari/.test(h)) return 'tribunais';
+  return null;
+}
+// Resolução PURA do conjunto: plano primeiro; resto da família por
+//   volume (nº de pastas de exames na base) descendente; tecto 4.
+//   opts.volumes permite injectar a medida (testes).
+function battalionResolveBancaSet132(opts){
+  opts = opts || {};
+  const primary = opts.primary || null;
+  const fam = opts.family ? (KB_BANCA_FAMILIES132[opts.family] || []) : [];
+  const vol = function(l){ return opts.volumes ? (opts.volumes[l] || 0) : (KB_BANCA_EXAMS132[l] || []).length; };
+  const out = [];
+  if (primary) out.push(primary);
+  const rest = fam.filter(function(l){ return l !== primary; }).sort(function(a, b){ return vol(b) - vol(a); });
+  for (const l of rest){ if (out.length >= 4) break; if (out.indexOf(l) < 0) out.push(l); }
+  return out.slice(0, 4);
+}
+// Enunciados (porção inicial de cada bloco Q… até às alternativas /
+//   gabarito) de um ficheiro de questões reais — a referência do
+//   anti-cópia (a amostra do prompt inclui alternativas e gabarito;
+//   comparar contra o bloco inteiro diluiria a semelhança).
+function kbSampleStatements132(text){
+  const parts = String(text || '').split(/\n(?=#{2,3}\s+Q)/);
+  const out = [];
+  for (const p of parts){
+    if (!/^#{2,3}\s+Q/.test(p)) continue;
+    if (!/\*\*Gabarito/.test(p)) continue;
+    const lines = p.split('\n').slice(1);
+    const stmt = [];
+    for (const ln of lines){
+      if (/^\s*(\*\*)?[A-E]\)/.test(ln) || /\*\*Gabarito/.test(ln) || /^\s*---/.test(ln)) break;
+      stmt.push(ln);
+    }
+    const s = stmt.join(' ').trim();
+    if (s.length >= 30) out.push(s.slice(0, 1200));
+    if (out.length >= 12) break;
+  }
+  return out;
+}
+// ── Anti-cópia (lição da prova129, 2026-12-06): enunciado gerado que
+//   copie um enunciado da AMOSTRA usada na chamada é rejeitado.
+//   Normalização qbNorm21548 (minúsculas, sem acentos, só
+//   alfanuméricos). Cópia se: (a) o enunciado normalizado está CONTIDO
+//   num enunciado da amostra; (b) contenção de palavras ≥ 0,85
+//   (paráfrase com as mesmas palavras); (c) Jaccard de palavras ≥
+//   0,65 contra a porção-enunciado da amostra. Guarda: enunciados
+//   curtos (<40 chars ou <8 palavras distintas) nunca acusam cópia.
+const QB_ANTICOPY132_CONTAINMENT = 0.85;
+const QB_ANTICOPY132_JACCARD = 0.65;
+function battalionAntiCopy132(statement, sampleStmts){
+  const norm = qbNorm21548(statement || '');
+  if (!norm || norm.length < 40) return false;
+  if (!Array.isArray(sampleStmts) || !sampleStmts.length) return false;
+  const wset = new Set(norm.split(' ').filter(Boolean));
+  if (wset.size < 8) return false;
+  for (const s of sampleStmts){
+    const sn = qbNorm21548(s || '');
+    if (!sn) continue;
+    if (sn.indexOf(norm) >= 0) return true;
+    const sWords = new Set(sn.split(' ').filter(Boolean));
+    let inter = 0;
+    for (const w of wset){ if (sWords.has(w)) inter++; }
+    if (inter / wset.size >= QB_ANTICOPY132_CONTAINMENT) return true;
+    const jac = inter / (wset.size + sWords.size - inter);
+    if (jac >= QB_ANTICOPY132_JACCARD) return true;
+  }
+  return false;
+}
+// Cartão de perfil derivado da SEMENTE (sem fetch): incidência e
+//   tópicos contados da disciplina na banca. Recurso quando o
+//   orçamento KB não chega ao cartão completo da base.
+function battalionSeedCard132(bancaLabel, disciplina){
+  try {
+    const entries = (typeof BANCA_PROFILES_SEED !== 'undefined' && Array.isArray(BANCA_PROFILES_SEED)) ? BANCA_PROFILES_SEED : [];
+    const ent = entries.find(function(e){ return e && normalizeDiscName(e.banca) === normalizeDiscName(bancaLabel); }) || entries.find(function(e){ return e && battalionBancaLabel132(e.banca) === bancaLabel; });
+    if (!ent || !Array.isArray(ent.disciplinas)) return '';
+    if (disciplina){
+      const disc = ent.disciplinas.find(function(d){ return normalizeDiscName(d.nome) === normalizeDiscName(disciplina); });
+      if (disc && Array.isArray(disc.topicos) && disc.topicos.length) return 'Perfil da banca ' + bancaLabel + ' (semente contada): em ' + disc.nome + ', incidência ' + (disc.incidencia || '—') + '; tópicos mais cobrados: ' + disc.topicos.slice(0, 8).join('; ') + '.';
+    }
+    const altas = ent.disciplinas.filter(function(d){ return d.incidencia === 'alta' || d.incidencia === 'altissima'; }).slice(0, 5).map(function(d){ return d.nome; });
+    if (altas.length) return 'Perfil da banca ' + bancaLabel + ' (semente contada): disciplinas de maior incidência: ' + altas.join('; ') + '.';
+  } catch(_){}
+  return '';
+}
+// Montagem do contexto da BATERIA (corre na fase KB do ctx, ANTES da
+//   classificação — lição .129): resolve o conjunto de bancas, busca
+//   UMA amostra por banca (orçamento KB partilhado com a amostra
+//   legada; a da banca principal reusa a legada quando ela entrou) e
+//   o cartão de perfil (KB se o orçamento chegar; senão a semente).
+//   Degradações registadas por banca em `degraded` — nunca silenciosas.
+//   Devolve null quando o conjunto tem <2 bancas (caminho .129).
+async function battalionBatteryCtx132(lesson, pdfName, bankHint, discHint, kbCtx, legacyFileTxt, legacySample){
+  const ctxText = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
+  let disciplina = discHint || '';
+  if (!disciplina){ const _hayD = normalizeDiscName(ctxText); for (const c of PLAN_DISC_CANON111){ if (_hayD.indexOf(normalizeDiscName(c)) >= 0){ disciplina = c; break; } } }
+  // 1) banca do PLANO activo do aluno (1 query indexada; snapshot
+  //    da tabela se o D1 estiver morto — study_plans é FALLBACK_TABLE).
+  let planBanca = null, planProfile = null, planName = '';
+  const user = bankHint && bankHint.user;
+  if (user){
+    try {
+      const d1 = (typeof meggyD1Binding === 'function') ? meggyD1Binding() : null;
+      let row = null;
+      if (d1){ const r = await d1.prepare('SELECT banca, banca_profile, name FROM study_plans WHERE username = ? ORDER BY created_at DESC LIMIT 1').bind(user).all(); row = (r.results && r.results[0]) || null; }
+      if (!row){ try { const snap = await loadTableSnapshot('study_plans'); if (Array.isArray(snap)){ const mine = snap.filter(function(x){ return x && x.username === user; }); mine.sort(function(a, b){ return (b.created_at || 0) - (a.created_at || 0); }); row = mine[0] || null; } } catch(_){} }
+      if (row){ planBanca = battalionBancaLabel132(row.banca_profile || row.banca || ''); planProfile = row.banca_profile || null; planName = row.name || ''; }
+    } catch(_){}
+  }
+  // 2) sem plano, a banca da PASTA (detecção do mapa mental .112).
+  const pathCtx = mindmapContextFromPath112((bankHint && bankHint.coursePath) || '', lesson || '');
+  const primary = planBanca || (pathCtx && pathCtx.banca ? battalionBancaLabel132(pathCtx.banca) : null);
+  // 3) família: COM plano, manda o exame-alvo do aluno (nome/perfil
+  //    do plano); o contexto da AULA (pasta/nome) só decide sem plano
+  //    ou quando o plano não nomeia família nenhuma. ★ Correcção
+  //    pós-prova diag132 (2026-12-06): a aula vivia numa pasta OAB e
+  //    o feno misto resolvia a família 'oab' (vazia por desenho)
+  //    mesmo com plano de Tribunal → conjunto [FGV] → null silencioso
+  //    e a bateria nunca engatava ao vivo.
+  let family = null;
+  if (planName || planProfile) family = battalionBancaFamily132(normalizeDiscName(planName + ' ' + (planProfile || '')));
+  if (!family) family = battalionBancaFamily132(normalizeDiscName(ctxText + ' ' + planName + ' ' + (planProfile || '')));
+  const labels = battalionResolveBancaSet132({ primary: primary, family: family });
+  if (!labels || labels.length < 2){ if (kbCtx) kbCtx.battery132Why = 'conjunto<2 (primaria=' + (primary || 'nenhuma') + ', familia=' + (family || 'nenhuma') + ', rotulos=' + (labels ? labels.length : 0) + ')'; return null; }
+  // 4) amostras + cartões por banca, no orçamento KB partilhado.
+  const slug = disciplina ? kbSlug112(disciplina) : '';
+  const bancas = [];
+  for (const label of labels){
+    const entry = { key: normalizeDiscName(label).replace(/\s+/g, '-'), label: label, sample: '', sampleStmts: [], card: '', cardSource: '', degraded: [] };
+    if (slug){
+      if (label === primary && legacySample){ entry.sample = legacySample; entry.sampleStmts = kbSampleStatements132(legacyFileTxt || legacySample); }
+      else {
+        const folders = KB_BANCA_EXAMS132[label] || [];
+        for (const f of folders){
+          if (kbCtx && kbCtx.used >= KB112_MAX_FETCH) break;
+          const t = await kbGet112('staging/bancas/questoes/' + f + '/' + slug + '.md', kbCtx, 12000);
+          if (t){ const s = kbSampleQuestions112(t, 4, 5000); if (s){ entry.sample = s; entry.sampleStmts = kbSampleStatements132(t); break; } }
+        }
+        if (!entry.sample) entry.degraded.push('sem-amostra');
+      }
+    } else entry.degraded.push('sem-disciplina');
+    let cardTxt = '';
+    if (kbCtx && kbCtx.used < KB112_MAX_FETCH){
+      const examKey = (label === primary && planProfile) ? planProfile : planPickConcursoProfile112(label, planName || ctxText, '');
+      const pp = kbProfilePath112(examKey, label);
+      if (pp){ const pt = await kbGet112(pp, kbCtx, 8000); if (pt) cardTxt = kbCard112(pt); }
+    }
+    if (cardTxt){ entry.card = cardTxt; entry.cardSource = 'kb'; }
+    else { const sc = battalionSeedCard132(label, disciplina); if (sc){ entry.card = sc; entry.cardSource = 'seed'; entry.degraded.push('cartao-semente'); } else entry.degraded.push('sem-cartao'); }
+    bancas.push(entry);
+  }
+  return { bancas: bancas, discipline: disciplina, primary: primary, family: family, planProfile: planProfile };
+}
+
 // ★ v2.15.121: contexto das questões (classificação canónica +
 //   amostra de questões reais da KB) — extraído de
 //   battalionGenQuestions p/ poder ser montado UMA vez por job
@@ -14365,25 +14604,39 @@ Formato:
 async function battalionQuestionsCtx121(lesson, pdfName, bankHint){
   let qb = '';
   let kb = '\n\n' + PROTOCOLO_GERACAO_112;  // ★ v2.15.129 (_kbFirst129): KB ANTES da classificação — prioridade de orçamento p/ o fetch; a classificação (D1/snapshot) pode gastar dezenas de subrequests e matava o fetch da KB
-  let _sampleOk125 = false, _paths125 = 0;  // ★ v2.15.125: amostra entrou? havia ficheiro esperado?
+  let _sampleOk125 = false, _paths125 = 0;
+  let _disc132 = '', _legacyFileTxt132 = '', _legacySample132 = '', _kbCtx132 = null, _battery132 = null, _battery132Note = '';  // ★ v2.15.132: bateria (fase KB) · battery132Note = motivo visível quando a bateria não engata (fica no qctx persistido)  // ★ v2.15.125: amostra entrou? havia ficheiro esperado?
   try {
     const _ctxTxt112 = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
     let _disc112 = '';
     const _hay112 = normalizeDiscName(_ctxTxt112);
     for (const _c112 of PLAN_DISC_CANON111){ if (_hay112.indexOf(normalizeDiscName(_c112)) >= 0){ _disc112 = _c112; break; } }
+    _disc132 = _disc112;  // ★ v2.15.132
     const _paths112 = kbRealSamplePaths112(_ctxTxt112, _disc112);
     _paths125 = _paths112.length;  // ★ v2.15.125
     if (_paths112.length){
       const _kbCtxQ112 = kb112NewCtx();
+      _kbCtx132 = _kbCtxQ112;  // ★ v2.15.132: orçamento KB partilhado com a bateria
       for (const _p112 of _paths112){
         const _t112 = await kbGet112(_p112, _kbCtxQ112, 12000);  // ★ v2.15.122c: ficheiros de questões são grandes (dezenas de KB) — 12s de fôlego
         if (_t112){
           const _sample112 = kbSampleQuestions112(_t112, 4, 5000);
-          if (_sample112){ _sampleOk125 = true; kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
+          if (_sample112){ _sampleOk125 = true; _legacyFileTxt132 = _t112; _legacySample132 = _sample112; kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
         }
       }
     }
   } catch (_) {}
+
+  // ★ v2.15.132: BATERIA — montagem por banca AINDA na fase KB
+  //   (antes da classificação, que pode gastar dezenas de subpedidos;
+  //   lição .129). Só com o sinal explícito do runner; sem ele (inline/
+  //   genqueue) o ctx fica o .129. A query do plano é UMA query
+  //   indexada — não é a classificação.
+  if (bankHint && bankHint.battery132 === true){
+    const _batKbCtx132 = _kbCtx132 || kb112NewCtx();
+    try { _battery132 = await battalionBatteryCtx132(lesson, pdfName, bankHint, _disc132, _batKbCtx132, _legacyFileTxt132, _legacySample132); } catch(e){ _battery132 = null; _battery132Note = 'throw: ' + ((e && e.message) || e); }
+    if (!_battery132 && !_battery132Note) _battery132Note = _batKbCtx132.battery132Why || 'resolucao-null';
+  }
 
   try{
     const _d1q = (typeof meggyD1Binding === 'function') ? meggyD1Binding() : null;
@@ -14406,7 +14659,7 @@ async function battalionQuestionsCtx121(lesson, pdfName, bankHint){
   // ★ v2.15.112: questões REAIS da disciplina (quando a base as
   //   tem) como modelo de estilo/nível + protocolo de geração. Sem
   //   KB ou sem ficheiro da disciplina, o prompt fica o .111.
-  return { qb: qb, kb: kb, kbPending: (_paths125 > 0 && !_sampleOk125), kbTries: 0 };  // ★ v2.15.125
+  return { qb: qb, kb: kb, kbPending: (_paths125 > 0 && !_sampleOk125), kbTries: 0, battery132: _battery132, battery132Note: _battery132Note };  // ★ v2.15.125 · ★ v2.15.132: battery132 (null = caminho .129) + battery132Note (motivo, p/ diagnóstico no registo)
 }
 
 async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, folderId, bankHint){
@@ -14430,8 +14683,15 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   sem D1 ou sem listas, o prompt fica o legado.
   let qbBlock21548 = '';
   let kbRealBlock112 = '\n\n' + PROTOCOLO_GERACAO_112;
+  let _batCtx132 = (bankHint && bankHint.qctx && bankHint.qctx.battery132) || null;  // ★ v2.15.132
   if (bankHint && bankHint.qctx && (bankHint.qctx.qb || bankHint.qctx.kb)) { qbBlock21548 = bankHint.qctx.qb || ''; if (bankHint.qctx.kb) kbRealBlock112 = bankHint.qctx.kb; }  // ★ v2.15.121: contexto pré-montado do job
-  else { const _ctx121 = await battalionQuestionsCtx121(lesson, pdfName, bankHint); qbBlock21548 = _ctx121.qb || ''; kbRealBlock112 = _ctx121.kb || kbRealBlock112; }
+  else { const _ctx121 = await battalionQuestionsCtx121(lesson, pdfName, bankHint); qbBlock21548 = _ctx121.qb || ''; kbRealBlock112 = _ctx121.kb || kbRealBlock112; if (_ctx121.battery132) _batCtx132 = _ctx121.battery132; }
+  // ★ v2.15.132: BATERIA por banca — um sub-passo por banca (a fábrica
+  //   da bateria trata do estado/acumulado). Sem o sinal do runner ou
+  //   sem contexto de bateria, cai no caminho .129 abaixo, intacto.
+  if (bankHint && bankHint.battery132 === true && _batCtx132 && Array.isArray(_batCtx132.bancas) && _batCtx132.bancas.length >= 2){
+    return battalionGenQuestionsBattery132(keyPrefix, lesson, pdfName, pdfText, gd0, folderId, bankHint, _batCtx132, qbBlock21548);
+  }
   // ★ PROMPT: questões SEM letras A) B) C) D) — só pergunta + resposta correta
   const PROMPT='Você é um examinador de concurso público brasileiro. Gere 10 questões em JSON array.\n\nFORMATO OBRIGATÓRIO (sem letras nas respostas):\n[\n  {\n    "type": "mc",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Enunciado da questão em forma de pergunta.",\n    "options": ["texto da opção 1 sem letra", "texto da opção 2 sem letra", "texto da opção 3 sem letra", "texto da opção 4 sem letra"],\n    "correct": 0,\n    "correctText": "texto da resposta correta (sem letra A) B) etc)",\n    "legalText": "dispositivo legal aplicável (ex: art. 5º, CF; Lei 14.133/2021)",\n    "explanation": "porque a resposta certa está certa (a regra/conceito que decide a questão)",\n    "fundamentacao": "justificativa completa: porque a certa está certa E porque CADA opção errada está errada, nomeando o erro concreto de cada uma (conceito trocado, excepção ignorada, prazo ou sujeito errado, armadilha da banca)"\n  },\n  {\n    "type": "tf",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Afirmação para julgar certo ou errado.",\n    "correct": 1,\n    "correctText": "Errado",\n    "legalText": "...",\n    "explanation": "...",\n    "fundamentacao": "..."\n  }\n]\n\nREGRAS CRÍTICAS:\n1. NÃO incluir prefixos "A)", "B)", "C)", "D)" nas opções — só o texto\n2. correctText é a resposta em texto puro\n3. Para type "tf", correctText deve ser "Certo" ou "Errado"\n4. legalText sempre com lei ATUAL (não use leis revogadas como 8.666)\n5. Use legislação vigente (Lei 14.133/2021 em vez de 8.666, CPC 2015 em vez de 1973)\n6. Sem comentários, só JSON array\n7. EXPLICAÇÕES COMPLETAS (obrigatório): em TODAS as questões, "explanation" explica porque a certa está certa e "fundamentacao" explica porque CADA errada está errada — questão sem isto é inválida.'+qbBlock21548+kbRealBlock112+'\n\nMaterial:\n'+pdfText; // ★ v2.15.112: explicações completas + modelo real
   const messages = [{role:'system', content:'Você gera questões de concurso em JSON.'}, {role:'user', content:PROMPT}];
@@ -14476,6 +14736,91 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
     }
   }catch(_){}
   return { keyPrefix, patch };
+}
+
+// ── v2.15.132: geração de UMA banca da bateria — 10 questões no
+//   estilo dela (formato KB_BANCA_FORMAT132 + cartão de perfil +
+//   amostra real da banca×disciplina + protocolo .112 + classificação
+//   partilhada). Devolve o array parseado (possivelmente vazio);
+//   lança quando a cascata de IA falha por completo — a fábrica da
+//   bateria regista o falhanço por banca e avança para a seguinte.
+async function battalionGenBancaQuestions132(label, bancaEntry, pdfText, qbBlock, retryHarder){
+  const fmt = KB_BANCA_FORMAT132[label] || KB_BANCA_FORMAT132._default;
+  let kbB = '\n\n' + PROTOCOLO_GERACAO_112;
+  if (bancaEntry && bancaEntry.card) kbB += '\n\nPERFIL DA BANCA ' + label + ':\n' + bancaEntry.card;
+  if (bancaEntry && bancaEntry.sample) kbB += '\n\nQUESTÕES REAIS DESTA DISCIPLINA NA BANCA ' + label + ' (modelo de estilo e nível — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + bancaEntry.sample;
+  if (retryHarder) kbB += '\n\nATENÇÃO: a tentativa anterior desta banca foi REJEITADA por semelhança com as questões reais acima — gera enunciados claramente DIFERENTES (casos, sujeitos e factos novos), mantendo o estilo da banca.';
+  const PROMPT='Você é um examinador da banca '+label+' (concurso público brasileiro). Gere 10 questões em JSON array, TODAS no estilo desta banca.\n\n'+fmt+'\n\nFORMATO OBRIGATÓRIO (sem letras nas respostas):\n[\n  {\n    "type": "mc",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Enunciado da questão em forma de pergunta.",\n    "options": ["texto da opção 1 sem letra", "texto da opção 2 sem letra", "texto da opção 3 sem letra", "texto da opção 4 sem letra"],\n    "correct": 0,\n    "correctText": "texto da resposta correta (sem letra A) B) etc)",\n    "legalText": "dispositivo legal aplicável (ex: art. 5º, CF; Lei 14.133/2021)",\n    "explanation": "porque a resposta certa está certa (a regra/conceito que decide a questão)",\n    "fundamentacao": "justificativa completa: porque a certa está certa E porque CADA opção errada está errada, nomeando o erro concreto de cada uma (conceito trocado, excepção ignorada, prazo ou sujeito errado, armadilha da banca)"\n  },\n  {\n    "type": "tf",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Afirmação para julgar certo ou errado.",\n    "correct": 1,\n    "correctText": "Errado",\n    "legalText": "...",\n    "explanation": "...",\n    "fundamentacao": "..."\n  }\n]\n\nREGRAS CRÍTICAS:\n1. NÃO incluir prefixos "A)", "B)", "C)", "D)" nas opções — só o texto\n2. correctText é a resposta em texto puro\n3. Para type "tf", correctText deve ser "Certo" ou "Errado"\n4. legalText sempre com lei ATUAL (não use leis revogadas como 8.666)\n5. Use legislação vigente (Lei 14.133/2021 em vez de 8.666, CPC 2015 em vez de 1973)\n6. Sem comentários, só JSON array\n7. EXPLICAÇÕES COMPLETAS (obrigatório): em TODAS as questões, "explanation" explica porque a certa está certa e "fundamentacao" explica porque CADA errada está errada — questão sem isto é inválida.'+(qbBlock || '')+kbB+'\n\nMaterial:\n'+pdfText;
+  const messages = [{role:'system', content:'Você gera questões de concurso em JSON.'}, {role:'user', content:PROMPT}];
+  let result = await callUnifiedAi(messages, null, { role: 'questoes' });  // ★ mesmo papel rápido das questões (.121)
+  if(!result || !result.ok || !result.response) throw new Error('Questoes (' + label + ') sem IA: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 300));
+  const parsed = extractAiJsonArray(result.response, function(it){ return it && typeof it === 'object' && typeof it.statement === 'string'; });
+  if (parsed && Array.isArray(parsed)){ for (const _q132 of parsed){ if (_q132 && Array.isArray(_q132.options)) _q132.options = qbStripOptionPrefixes21551(_q132.options); } return parsed; }
+  return [];
+}
+
+// ── v2.15.132: fábrica da parte 'questions' em modo BATERIA — um
+//   sub-passo gera UMA banca; o estado (acumulado + estado por banca)
+//   viaja no registo dos pdfs e volta em bankHint.batteryState132.
+//   Sub-passo intermédio devolve patch {} + batteryPending132 (a
+//   parte NÃO fecha nem falha); o último sub-passo devolve o
+//   acumulado como patch.questions — o salvamento no banco segue o
+//   caminho de sempre (o runner faz o upsert a partir da entrada ISA;
+//   cada questão leva `banca` = banca de estilo e `fonte` =
+//   'gerada-meggy' — nunca apresentada como real).
+async function battalionGenQuestionsBattery132(keyPrefix, lesson, pdfName, pdfText, gd0, folderId, bankHint, batCtx, qbBlock){
+  const state = (bankHint && bankHint.batteryState132 && Array.isArray(bankHint.batteryState132.acc)) ? JSON.parse(JSON.stringify(bankHint.batteryState132)) : { acc: [], byBanca: {} };
+  if (!state.byBanca || typeof state.byBanca !== 'object') state.byBanca = {};
+  if (!Array.isArray(state.acc)) state.acc = [];
+  const bancas = (batCtx && batCtx.bancas) || [];
+  const _pend132 = function(b){ const s = state.byBanca[b.label]; return !s || (s.state !== 'done' && s.state !== 'failed' && s.state !== 'skipped'); };
+  const next = bancas.find(_pend132);
+  if (next){
+    const label = next.label;
+    let accepted = [], rejected = 0, aiErr = null;
+    for (let attempt = 0; attempt < 2; attempt++){
+      try {
+        const gen = await battalionGenBancaQuestions132(label, next, pdfText, qbBlock || '', attempt > 0);
+        accepted = []; rejected = 0;
+        for (const q of gen){
+          if (!q || typeof q.statement !== 'string') continue;
+          if (battalionAntiCopy132(q.statement, next.sampleStmts || [])){ rejected++; continue; }  // ★ anti-cópia: rejeitada e CONTADA (visível no estado da banca)
+          q.banca = label;              // ★ etiqueta da banca de estilo
+          q.fonte = 'gerada-meggy';     // ★ proveniência: questão GERADA — nunca apresentada como real
+          accepted.push(q);
+        }
+        if (accepted.length || attempt === 1) break;
+        // 0 aceites (parse vazio ou anti-cópia barrou tudo) → UMA
+        //   segunda tentativa com o aviso anti-cópia (regra da SPEC).
+      } catch(e){ aiErr = e; break; }
+    }
+    if (aiErr) state.byBanca[label] = { state: 'failed', message: String((aiErr && aiErr.message) || aiErr).slice(0, 160), rejected: rejected };
+    else state.byBanca[label] = { state: 'done', count: accepted.length, rejected: rejected };
+    if (accepted.length) state.acc = state.acc.concat(accepted);
+  }
+  if (bancas.some(_pend132)) return { keyPrefix: keyPrefix, patch: {}, battery132: state, batteryPending132: true };
+  // Última banca: fecha a parte com o acumulado.
+  const acc = state.acc || [];
+  if (!acc.length){
+    const msgs = bancas.map(function(b){ const s = state.byBanca[b.label]; return b.label + ': ' + ((s && s.message) || (s && s.state) || '?'); }).join('; ');
+    throw new Error('Bateria por banca sem questoes validas (' + msgs + ')');
+  }
+  const patch = { questions: acc };
+  try {
+    const _dc = {}, _tc = {};
+    for (const q of acc){ if (q && q.disciplina) _dc[q.disciplina] = (_dc[q.disciplina] || 0) + 1; if (q && q.assunto) _tc[q.assunto] = (_tc[q.assunto] || 0) + 1; }
+    const _maj = (m) => { let b = '', n = 0; for (const k of Object.keys(m)){ if (m[k] > n){ n = m[k]; b = k; } } return b; };
+    patch.bankMeta = { disciplina: _maj(_dc), assunto: _maj(_tc) };
+  } catch(_){}
+  try {
+    const safeLesson = (lesson || 'curso').replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 40);
+    const safePdf = (pdfName || 'aula').replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 40);
+    const dateStr = Date.now();
+    await gdiSaveMaterialToSubfolder(gd0, folderId, 'questoes', safeLesson + '_' + safePdf + '_' + dateStr + '.json', acc);
+    const sim = { title: safeLesson + ' - Simulado auto-gerado', date: dateStr, questions: acc.slice(0, 5).map((q, i) => ({ id: i, ...q })), source: 'battalion-bateria' };
+    await gdiSaveMaterialToSubfolder(gd0, folderId, 'simulados', safeLesson + '_' + dateStr + '.json', sim);
+  } catch(_){}
+  return { keyPrefix: keyPrefix, patch: patch, battery132: state };
 }
 
 async function battalionGenFlashcards(keyPrefix, lesson, pdfName, pdfText, gd0, folderId){
