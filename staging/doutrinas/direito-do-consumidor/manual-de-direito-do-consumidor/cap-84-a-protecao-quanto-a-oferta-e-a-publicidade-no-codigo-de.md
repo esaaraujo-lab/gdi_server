@@ -1,0 +1,5 @@
+<!-- CARTAO -->
+**Trata de:** A PROTEÇÃO QUANTO À OFERTA E À PUBLICIDADE NO CÓDIGO DE DEFESA DO CONSUMIDOR — capítulo de Direito do Consumidor.
+**Conceitos-chave:** A PROTEÇÃO QUANTO À OFERTA E À PUBLICIDADE NO CÓDIGO DE DEFESA DO CONSUMIDOR.
+<!-- /CARTAO -->
+“Apelação cível. Responsabilidade civil. Propaganda enganosa. Danos morais. Não verificação. Improcedência do pedido. Manutenção. Não configura propaganda enganosa a divulgação, por parte da financeira, de que opera com as melhores taxas do mercado. Tal mensagem publicitária, para qualquer cidadão com o mínimo de discernimento, apenas exerce a força atrativa a que se propõe toda propaganda, jamais tendo o condão de ludibriar o consumidor ou gerar vício no consentimento. Outrossim, o _dolus bonus_, evidentemente presente na hipótese, não vicia o negócio, sendo aceito socialmente. Trata-se de mecanismo muito utilizado como técnica de publicidade, inexistindo qualquer ilicitude no realce do produto, com finalidade de atrair os clientes. Improcedência do pedido mantida. Apelo desprovido” (TJRS – Apelação

@@ -1,0 +1,5 @@
+<!-- CARTAO -->
+**Trata de:** A PROTEÇÃO QUANTO À OFERTA E À PUBLICIDADE NO CÓDIGO DE DEFESA DO CONSUMIDOR — capítulo de Direito do Consumidor.
+**Conceitos-chave:** A PROTEÇÃO QUANTO À OFERTA E À PUBLICIDADE NO CÓDIGO DE DEFESA DO CONSUMIDOR.
+<!-- /CARTAO -->
+Obrigação de fazer. Publicação do dispositivo sentencial. Razoabilidade. Multa e Poder Público. A publicação do dispositivo sentencial, em duas edições semanais dos dois jornais locais, considerando a necessidade de dar ciência aos interessados, afigura-se inteiramente razoável, assumindo seus custos os obrigados solidários. A multa, como efetiva coerção patrimonial, apresenta-se como mecanismo inteiramente cabível à espécie, inclusive em face do Poder Público, não se apresentando o valor definido em sentença – R$ 1.000,00 por dia de atraso – como desproporcional, ante a facilidade de atendimento da obrigação de fazer, representando seu descumprimento manifesta desconsideração com o interesse público” (TJRS – Apelação, Jaguarão – Vigésima Primeira Câmara Cível – Rel. Des. Arminio
