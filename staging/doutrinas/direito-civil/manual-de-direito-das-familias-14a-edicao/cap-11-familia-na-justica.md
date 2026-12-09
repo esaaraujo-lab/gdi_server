@@ -1,0 +1,11 @@
+<!-- CARTAO -->
+**Trata de:** FAMÍLIA NA JUSTIÇA — capítulo de Direito Civil.
+**Conceitos-chave:** FAMÍLIA NA JUSTIÇA.
+<!-- /CARTAO -->
+   Ermiro Ferreira Neto, Interceptação telefônica no âmbito do Direito das Famílias, 84.
+   A prática sempre foi das mais perversas. A criança ou adolescente vítima de algum tipo de abuso era ouvida inúmeras vezes: perante o conselho tutelar, autoridade policial, o médico legista e o juiz. Para evitar essa reite rada revitimização, foi criado o que passou a ser chamado de Depoimento sem Dano.“ O propósito era impedir sucessivos depoimentos, que fazem a vítima reviver o que quer esquecer todas as vezes que é chamada a depor.
+   A técnica surgiu da necessidade da escuta de crianças e adolescentes nos processos criminais, quando vítimas de abuso sexual. Contudo, vem ção de seus serviços é lícita. Se não houver perturbação à intimidade do patrimoniais não autorizam a interceptação de comunicações, em face das garantias fundamentais ligadas à intimidade e ao devido processo legal.”
+  Como a profissão de detetive particular não é proibida, a contrata No âmbito das questões probatórias, dividem-se os juízes sobre admitir ou não a indicação de assistente técnico e a formulação de quesitos ficativa de que não se trata de uma perícia, mas de meio para o magistrado cossocial, sem a nomeação do perito. Conforme alerta Fernanda Tartuce, tal postura flagra evidente violação não só às garantias processuais, mas mente no tocante ao contraditório e à ampla defesa.”
+  Quanto à interceptação telefônica, cabe distinguir. A escuta e o registro de conversa por um dos interlocutores não são ilícitos, ainda que o so a mensagens eletrônicas não viola o sigilo da correspondência quando obtidas do computador de uso da família.” No entanto, meros interesses investigado, possível aceitar tais provas. Como exemplo: flagrante obtido em lugares públicos.
+quando determinadas avaliações psicológicas e estudos sociais. Sob a justi formar sua convicção, o processo é encaminhado ao setor de serviço psi também às garantias constitucionais do devido processo legal, especificaoutro não tenha conhecimento de sua ocorrência. Do mesmo modo, o acesnas demandas envolvendo o interesse de crianças e adolescentes, é possível relativizar a proibição constitucional do uso da prova ilícita.
+            Cap. 4 - FAMÍLIA NA JUSTIÇA (111 |

@@ -1,0 +1,98 @@
+<!-- CARTAO -->
+**Trata de:** MORAL E ÉTICA — capítulo de Direito Civil.
+**Conceitos-chave:** MORAL E ÉTICA.
+<!-- /CARTAO -->
+  De modo geral, costuma-se definir moral como normas estabelecidas e aceitas segundo o consenso individual e coletivo, em determinado que o homem existe como ser social. Dispõe de caráter mais pessoal, pois exige fidelidade aos próprios pensamentos e convicções íntimas. Ética como a ciência da moral, ou seja, o estudo dos deveres e obrigações do do que o Direito. Há uma gama enorme de regras, estabelecidas apenas como deveres morais, que escapam do universo normativo estatal. Segundo o campo da ética é mais amplo do que o do Direito e também tem uma dimensão maior do que a moral. A ética enfeixa em si mesma o direito e a Moral e ética não se confundem, mas não é fácil distingui-las. Moral tempo e espaço. Tem função essencial à sociedade e manifesta-se desde representa o estudo dos padrões morais já estabelecidos. É reconhecida indivíduo e da sociedade.’ Ética e moral têm muito em comum: regulam relações humanas, mediante normas de conduta impostas aos indivíduos para possibilitar a Rui Stoco, enquanto a ética é a ciência normativa da conduta, o Direito é o estabelecimento de uma coordenação objetiva bilateral de agir.” Mas FAMÍLIA, MORAL E ÉTICA Sumário: 3.1. Moral, ética e Direito — 3.2. Família e ideologia — 3.3. Família e moral — 3.4. Família e ética — 3.5. Boa-fé objetiva 3.1. MORAL, ÉTICA E DIREITO — Leitura complementar.
+
+3.2. FAMÍLIA E IDEOLOGIA
+3. Idem, 49.
+   Rodrigo da Cunha Pereira, Princípios fundamentais... 56.
+5. Sílvio Venosa, Direito Civil: Direito de Família, 27.
+pecialmente os princípios que regem o Direito das Famílias, provocando profundas mudanças no próprio conceito de família. Sobreveio o reconhe Direito mais bafejado e influenciado por ideias morais e religiosas.” Há a O afastamento entre Estado e igreja revolucionou os costumes e es normatizações existentes. Ainda assim, o Direito de Família é o campo do tendência do legislador de se arvorar no papel de guardião dos bons costucimento do pluralismo das entidades familiares, independentemente das sacralizada e indissolúvel. A ideologia patriarcal somente reconhecia a família matrimonializada, hierarquizada, patrimonializada e heterossexual, É necessário que a sentença imponha um agir de boa-fé. Não deve gerar prejuízo a ninguém e, muito menos, chancelar enriquecimento sem causa.
+  Historicamente, a família sempre esteve ligada à ideia de instituição atendendo à moral conservadora de determinada época, há muito superada pelo tempo.
+de. Nenhuma norma, nenhuma decisão que chegue a um resultado que se perante as partes, mas também das partes entre si.
+   Ainda que as normas éticas variem no tempo e no espaço, são elas Assim, o Direito não pode afastar-se da ética, sob pena de perder efetivida divorcie de uma solução de conteúdo ético pode subsistir. Essa preocupação não deve ser somente do legislador. Também os operadores do Direito não podem se afastar de padrões éticos. Tanto é assim que é imposto a todos os sujeitos do processo o dever de cooperação (CPC 6º). Não só do juiz que dão substrato ao Direito, emprestam conteúdo de validade à legislação.
+moral, servindo-lhes de esteio e sustentação. Ainda assim, não se confundem. Como diz Rodrigo da Cunha Pereira, é preciso separar radicalmente em detrimento da moral, campo do relativismo e do subjetivismo.! O Di necessita da coerção estatal.
+ética e moral, privilegiando a ética, que é uma forma de conhecimento, reito se justifica enquanto regulamenta as relações humanas fundamentais ao Estado, mediante a imposição de sanções. Já a ética não necessita de qualquer órgão ou poder para dar-lhe sustentação, sua efetividade não 82 | MANUAL DE DIREITO DAS FAMÍLIAS + Maria Berenice Dias
+
+3.3. FAMÍLIA E MORAL Os exemplos são vários.
+ 6. Rodrigo da Cunha Pereira, Princípios fundamentais... 51.
+Famílias é uma história de exclusões, e, como diz Rodrigo da Cunha Pereira, Basta lembrar a rejeição aos filhos “espúrios” que existia na legislação talvez seja o exemplo mais eloquente da tendência repressora do legislador, Em nome da moral e dos bons costumes, a história do Direito das em nome dessa moral, muita injustiça já se fez.
+passada. A negativa de reconhecer os filhos havidos fora do casamento para impedir a procriação fora dos “sagrados laços do matrimônio”. O resultado não podia ser mais cruel. A tentativa era estimular o cumprimento do existência de fatos. Tudo que surge à margem do modelo eleito como correto Invadiu a liberdade individual impondo restrições às relações de afeto. O Estado elege um modelo de família e o consagra como única forma aceitável de convívio. A lei, através de comandos intimidatórios e punitivos, busca estabelecer paradigmas comportamentais por meio de normas cogentes e imperativas, na esperança de gerar comportamentos alinhados com o Além disso, na tentativa de desestimular atitudes que se afastem do parâmetro reconhecido como aceitável, nega juridicidade a quem ousa não merece regulamentação. A desobediência é condenada à invisibilidade.
+O transgressor é punido com a exclusão do sistema jurídico. Mas as situ  A ideologia da família patriarcal converteu-se na ideologia do Estado.
+padrão moral majoritário.
+afrontar o que está normatizado. Essa postura nega não só direitos. Nega a ações da vida não desaparecem simplesmente porque o legislador não as regulamenta, e a única consequência é a exclusão de direitos.
+refugiando-se em preceitos - ou melhor, em preconceitos — religiosos, transforma-se no grande ditador. Prescreve como as pessoas devem agir, Limita-se a regulamentar institutos socialmente aceitáveis. Com isso, não desagrada o eleitorado e garante sua reeleição. Por este motivo é que restam à margem da lei situações que são alvo do repúdio social ou dizem com se diferencie do parâmetro estabelecido como “normal” sempre foi tido mes, na busca da preservação de uma moral conservadora. O parlamentar, impondo pautas de conduta afinadas com a moralidade conservadora.
+as minorias objeto de discriminação. E, perversamente, qualquer agir que por inexistente.
+              Cap. 3 + FAMÍLIA, MORAL E ÉTICA (83 do casamento era o condenado, enquanto o seu genitor, absolvido. Com Em nome da preservação da paz familiar, o filho concebido fora chancelar e incentivar a infidelidade masculina, afrontava elementares princípios éticos.
+isso acabava a lei obtendo um resultado oposto ao pretendido. Além de mãe que, além de rotulada pejorativamente como “mãe solteira”, precisava criar o filho sozinha. Como o filho “ilegítimo” não podia ser reconhecido, não tinha direito à identidade ou à possibilidade de reclamar do genitor dever de fidelidade e inibir a prática do crime de adultério. No entanto, o grande beneficiado era o próprio transgressor. O filho era punido. Ele e sua que assumisse os encargos decorrentes do poder familiar.
+ 84 MANUAL DE DIREITO DAS FAMÍLIAS + Maria Berenice Dias Mas não é necessário remontar à legislação pretérita para evidenciar que nem sempre o legislador está atento à dignidade da pessoa. De forma desarrazoada, presume a lei que, a partir dos 70 anos, ninguém mais tem plena capacidade, ao menos se resolver casar. Não pode escolher o regime de bens. É impingido o regime da separação obrigatória (CC 1.641 II). Ou seja, o casamento não gera efeitos patrimoniais. Não é admitida sequer a divisão dos bens amealhados durante a vida em comum, o que gera o munhão de esforços, e vetar a divisão dos aquestos prejudica um do par.
+enriquecimento sem causa de um dos cônjuges em detrimento do outro.
+Não se pode olvidar que o dever de mútua assistência faz presumir a co Às claras, sempre a mulher, porque nunca foi reconhecido valor econômico às chamadas “atividades domésticas”.
+punir quem vive de maneira diversa do aceito pela moral conservadora.
+Buscando preservar a concepção de família afinada com o conceito de simultâneas e às uniões poliafetivas. Mas o simples fato de tais relaciona Como sempre, a condenação é de ordem patrimonial. Negar sua existência, A jurisprudência igualmente não resiste à sedutora arrogância de casamento, a tendência majoritária é ainda rejeitar efeitos às famílias mentos não estarem contemplados na lei não quer dizer que não existem.
+rotulá-las de concubinato adulterino e alijá-los do Direito das Famílias significa premiar quem infringe o preceito monogâmico. E, ao se abandonar o ideal de Justiça, olvida-se o valor maior: a ética.
+das vezes, produzindo efeitos perversos. Por não gerarem qualquer ônus, A excessiva rigidez normativa e a injustificada omissão da lei em regrar fatos alegadamente contrários à moral e aos bons costumes acabam, no mais tificáveis e indevidos privilégios. A lei torna-se conivente com o infrator.
+posturas proibidas são incentivadas, transformando-se em fonte de injus
+
+3.4. FAMÍLIA E ÉTICA
+ 7. Daniel Sarmento, A ponderação de interesses... 53.
+   Plauto Faraco de Azevedo, Aplicação do direito e contexto social, 149.
+ 9. Oriana Magalhães Pinto, Considerações sobre o prisma da ética... 16.
+por reprováveis, o magistrado não pode se afastar do princípio ético que De todo descabido não extrair consequências jurídicas e relaciona não corresponderem ao modelo vigente de moralidade. É chancelar o precisa nortear todas as suas decisões. Principalmente em sede de Direito dos moralismos. Daí a importância vital da jurisprudência que, sensível cessário “polimento”, até que eles adquiram uma compostura mais precisa.”
+necer em contato com ela, atenta à sua evolução e a ela se adaptar. Daí o papel social do Direito, do qual o juiz deve participar, interpretando as leis dades sociais e exigências da Justiça e da equidade que constituem seu fim cega. Condenar à invisibilidade situações existentes é produzir irresponsamentos que têm origem em vínculos de afetividade, pelo simples fato de enriquecimento sem causa.
+  Ainda que certas uniões afetivas tenham origem em atitudes havidas das Famílias, deve estar atento para não substituir a ética por ultrapassa às necessidades práticas postas pela comunidade, vai revelando princípios latentes no ordenamento e conferindo-lhes, com o passar do tempo, o ne não somente segundo seu texto e suas palavras, mas consoante às necessi (LINDB 5.º). O juiz precisa acompanhar as transformações do mundo moderno, porque, ao aplicar o Direito, não pode desconhecer os aspectos sociais, políticos, econômicos e éticos dos fatos que lhe são submetidos.”
+ Não enxergar fatos que estão diante dos olhos é manter a imagem da justiça bilidades, é olvidar que a ética condiciona todo o Direito. Para aproximar-se A finalidade da lei não é imobilizar a vida, cristalizá-la. Deve perma  É chegada a hora de enlaçar as relações afetivas — todas elas — no con não vê situações que estão diante de seus olhos. A enorme dificuldade de ceito de entidade familiar. A Justiça precisa perder a mania de fingir que reconhecer como entidades familiares as uniões que se afastam do modelo convencional é fruto de puro preconceito.
+a velha mania do ser humano de buscar a felicidade. A Justiça não pode ser nem tímida nem preconceituosa. Precisa encontrar saídas que não gerem enormes distorções.
+  Todas essas vás tentativas, no entanto, são insuficientes para arrefecer Cap. 3 + FAMÍLIA, MORAL E ÉTICA “ss
+
+3.5. BOA-FÉ OBJETIVA do ideal de Justiça, é necessário recorrer a um valor maior: a prevalência missão mais nobre do que a de ser simplesmente o tabelião da história."
+da ética sobre a moral.'º Ao jurista do tempo presente há que se reservar 86 MANUAL DE DIREITO DAS FAMÍLIAS • Maria Berenice Dias ordem na contemporaneidade, devendo ser aplicada da forma mais objetiva apenas a reparação para os atos do passado. Busca, também, cumprir os preceitos éticos voltados para o futuro, ou seja, a responsabilidade com que se deve agir para a preservação dos direitos e cuidados, notadamente Rodrigo da Cunha Pereira ressalta que responsabilidade é a palavra de para incluir no âmbito de proteção as pessoas em situação de vulnerabilidade. A responsabilidade é mais do que um valor jurídico, é um princípio jurídico fundamental e norteador das relações familiares, pois não busca das pessoas vulneráveis.!2 O princípio da boa-fé dispõe de duas vertentes - ainda que distintas A boa-fé objetiva é definida como cláusula geral que impõe deveres e frustração de expectativas legítimas. A constatação do abuso passa, obrigatoriamente, pelo reconhecimento do uso antifuncional do Direito aferido objetivamente, com base no conflito entre a sua finalidade própria de lealdade e respeito à confiança recíproca entre as partes de uma relação jurídica. O exercício do direito irregular consubstancia quebra da confiança alheia. Alerta Luiz Edson Fachin que a lealdade é uma decorrência da bo- que não se excluem. Tanto a boa-fé subjetiva como a boa-fé objetiva encontram fundamento no dever de confiança. Enquanto a boa-fé subjetiva Por isso seu conceito é ligado à noção de lealdade e respeito à expectativa a-fé e confiança nas relações privadas, o que remete ao festejado princípio da eticidade.!
+trata da confiança própria, a boa-fé objetiva diz com a confiança no outro.
+e a atuação concreta da parte.
+  Em tradução livre: ninguém pode vir contra o próprio ato.
+  A proibição de comportamento contraditório está sintetizada no adágio: nemo potest venire contra factum proprium.' Tal significa que, Gustavo Tepedino, O Código Civil, os chamados microssistemas..., 16.
+12. Rodrigo da Cunha Pereira, Responsabilidade civil pelo abandono afetivo, 399.
+   Luiz Edson Fachin, Famílias: entre o público e o privado... 20.
+   Rodrigo da Cunha Pereira, Princípios fundamentais..., 88.
+14. Cristiano Chaves de Farias, Escritos de Direito e Processo das famílias, 61.
+
+              Cap. 3 + FAMÍLIA, MORAL E ÉTICA
+ 19. Idem, 68.
+ 20. Anderson Schreiber, O princípio da boa-fé objetiva no Direito de Família, 127.
+ 18. Idem, Escritos de Direito e Processo das famílias, 67.
+   Marianna Chafes. Venire contra factum proprium, suppressio e surrectio:..., 625.
+   e indevidas expectativas e esperanças no outro. Trata-se de verdadeiro dever jurídico de não se comportar contrariamente às expectativas produzidas, Cristiano Chaves de Farias, A tutela jurídica da confiança... 247.
+    alguém em razão do não exercício por outrem de determinado direito, cerceando a possibilidade de exercê-lo posteriormente.'* A supressio se aproxima do venire contra factum proprium, pois ambas atuam como fatores de preservação da confiança alheia.
+  A boa-fé objetiva nasceu e se desenvolveu no âmbito do Direito das Obrigações, em um contexto negocial, mas acabou se alastrando a todas as trole de legitimidade do exercício da autonomia privada.” As relações de família exigem dos sujeitos um comportamento ético, coerente, não criando obrigação que alcança não apenas as relações patrimoniais de família, Surrectio - o surgimento de uma situação ou vantagem para relações jurídicas, inclusive nas relações de família, como critério de condespertada em outrem, sob pena de violação à boa-fé objetiva do outro.
+impõe o dever jurídico de não serem adotados comportamentos contrários aos interesses e às expectativas despertadas em alguém.’ objetivo e não contratual. A proibição do comportamento contraditório não depende da vontade de quem agiu de modo dissonante, bastando para Supressio - a perda, a supressão de determinada faculdade jurí     dica pelo decurso do tempo. O retardamento em exercitar deter    minado direito faz surgir para o outro uma justa expectativa. A de situações jurídicas, impedindo o exercício de direitos, sob pena se alguém se comporta em certo sentido não pode vir a contrariar, posteriormente, este comportamento inicial, lesando a legítima confiança Segundo Cristiano Chaves, trata-se da tutela jurídica da confiança, que Ressalta Marianna Chaves que uma das grandes conveniências do uso do venire contra factum proprium no Direito das Famílias está no seu cariz sua aplicação efetiva contradição, em transgressão às expectativas legítimas produzidas pelo agir anterior.”
+   e quebra da expectativa qualificada pelo tempo gera a supressão de caracterização de abuso.
+
+22. Idem, 250.
+26. Letícia Ferrarini, Famílias simultâneas... 111.
+como a mais severa forma abusiva de direito, em afronta aos princípios recíproco, e a todos os valores de ordem moral e jurídica que compreendem as relações familiares. Comete abuso de direito quem não exercita o seu Cristiano Chaves de Farias, A tutela jurídica da confiança... 252.
+  A infidelidade viola a expectativa de construção de uma vida em comum, fundada na convivência monogâmica pautada na exclusividade da relação conjugal.”
+   Jones Figueirêdo faz instigante colocação sobre o estelionato do afeto, da boa-fé, da lealdade e da confiança, da assistência mútua e do respeito direito de ser feliz sozinho e mantém uma união sob a falsa premissa de Fernanda Pesanha do Amaral Gurgel, Direito de Família e o princípio da boa-fé ob   jetiva, 93.
+23. Anderson Schreiber, O princípio da boa-fé objetiva no Direito de Família, 140.
+25. Carlos Eduardo Pianovski Ruzyk, Famílias simultâneas e monogamia, 212.
+a boa-fé objetiva.”
+como entidade familiar quando ocorre o atendimento recíproco, entre todos A vedação do enriquecimento sem causa coibido pela lei (CC 884) impede que seja aplicada a regra que determina a comunicabilidade dos bens até cinco anos depois da separação de fato, ainda que transferidos ao concubino (CC 1.642 V). Trata-se de dispositivo que afronta diretamente De outro lado, as famílias simultâneas merecem reconhecimento os componentes, dos deveres impostos pela boa-fé objetiva.”
+do filho. Tal comportamento afrontaria a boa-fé objetiva incidente sobre Cabem alguns exemplos trazidos pela doutrina.
+ria de paternidade por parte do pai que registrou voluntariamente o filho, sabendo que ele não é seu. Admitir a ação violaria a legítima confiança bito da família.”
+   Na chamada adoção “à brasileira” não tem cabimento a ação negató aquela relação familiar, ou um dever mais amplo de solidariedade no âmmas também as relações de conteúdo pessoal, existencial. Caracteriza-se como regra de conduta externa, um dever das partes de se pautarem pela honestidade, lealdade e cooperação em suas relações jurídicas.” A boa-fé é multifuncional. Quando se trata de relações existenciais, Cristiano Chaves diz que a confiança se materializa no afeto.”
+         MANUAL DE DIREITO DAS FAMÍLIAS + Maria Berenice Dias
+
+LEITURA COMPLEMENTAR
+ 27. Jones Figueirêdo Alves, Abuso de direito no Direito de Família, 483.
+    In: PEREIRA, Rodrigo da Cunha. Anais do X Congresso Brasileiro de Direito PACHÁ, Andréa. Direito das famílias e religiões: liberdade, fé e a primazia do afeto.
+   de Família: Famílias nossas de cada dia. Belo Horizonte: IBDFAM, 2015. p.
+GURGEL, Fernanda Peçanha do Amaral. Direito de Família e o princípio da boa-fé objetiva. Curitiba: Juruá, 2009.
+NALINI, José Renato. Ética geral e profissional. 11. ed. São Paulo: Ed. RT, 2014.
+deveria ser afetivo é o instrumento condutor do direito na família.”
+COSTA, Jurandir Freire. Família e dignidade. In: PEREIRA, Rodrigo da Cunha (coord.).
+FIGUEIRA JR., Joel Dias. Responsabilidade civil nas relações de conjugalidade e de filiação: abandono material e imaterial (“abandono afetivo”) e dano moral.
+existência do amor. No cotidiano e no Direito, a não afetividade do que Anais do IV Congresso Brasileiro de Direito de Família. Família e dignidade humana. Belo Horizonte: IBDFAM, 2006. p. 15-28.
+   Revista Nacional de Direito de Família e Sucessões. Porto Alegre, n. 13, p.
+   5-31, jul./ago. 2016.
+
+telação familiar e direito sistêmico — 4.5. Especialização — 4.6.
