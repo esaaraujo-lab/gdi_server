@@ -4307,7 +4307,7 @@ const CF_MODELS_BY_ROLE = {
   text:       ['@cf/meta/llama-3.3-70b-instruct-fp8-fast', '@cf/meta/llama-3.1-8b-instruct-fp8', '@cf/meta/llama-3.2-3b-instruct', '@cf/qwen/qwen2.5-7b-instruct', '@cf/google/gemma-3-12b-it'],
   chat:       ['@cf/meta/llama-3.1-8b-instruct-fp8', '@cf/meta/llama-3.2-3b-instruct', '@cf/meta/llama-3.2-1b-instruct', '@cf/meta/llama-4-scout-17b-16e-instruct'],
   resumo:     ['@cf/meta/llama-3.1-70b-instruct', '@cf/meta/llama-4-scout-17b-16e-instruct', '@cf/meta/llama-3.2-3b-instruct'],
-  questoes:   ['@cf/qwen/qwq-32b', '@cf/meta/llama-3.1-70b-instruct', '@cf/qwen/qwen2.5-coder-32b-instruct'],
+  questoes:   ['@cf/meta/llama-3.2-3b-instruct', '@cf/meta/llama-4-scout-17b-16e-instruct', '@cf/qwen/qwen2.5-coder-32b-instruct', '@cf/meta/llama-3.1-70b-instruct'],  // ★ v2.15.121: rápidos primeiro (medido: 3.2-3b = 12,9k chars/14,6s; o 70b do papel text devolvia 10 chars/27,6s)
   matematica: ['@cf/deepseek-ai/deepseek-r1-distill-qwen-32b', '@cf/qwen/qwq-32b', '@cf/meta/llama-3.1-70b-instruct'],
   vision:     ['@cf/meta/llama-3.2-11b-vision-instruct', '@cf/meta/llama-3.2-17b-vision-instruct', '@cf/llava-hf/llava-1.5-7b-hf'],
   ocr:        ['@cf/meta/llama-3.1-8b-instruct-fp8', '@cf/meta/llama-3.2-3b-instruct', '@cf/meta/llama-3.2-1b-instruct'],
@@ -13756,6 +13756,22 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       }
     }
     await persistJob();
+    // ★ v2.15.121: contexto das questões montado UMA vez por job — no
+    //   primeiro passo em que as questões ainda faltam — e guardado no
+    //   registo KV dos PDFs; os passos seguintes lêem-no pronto.
+    let _qctx121 = null;
+    try {
+      const _kvQ121 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null;
+      const _storedQ121 = _kvQ121 ? await _kvQ121.get('battalion-job:' + courseKey + ':pdfs', 'json') : null;
+      if (_storedQ121 && _storedQ121.qctx) _qctx121 = _storedQ121.qctx;
+      if (!_qctx121 && job.parts && battalionMissingParts21589(job.parts).indexOf('questions') >= 0 && pdfList && pdfList.length) {
+        const _asm121 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath });
+        if (_asm121 && (_asm121.qb || _asm121.kb)) {
+          _qctx121 = _asm121;
+          if (_kvQ121 && _storedQ121) { const _rec121 = Object.assign({}, _storedQ121, { qctx: _asm121 }); try { await _kvQ121.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_rec121), { expirationTtl: 7 * 24 * 3600 }); } catch(_){} }
+        }
+      }
+    } catch(_){}
     // para cada PDF: 3 chamadas (agora SEQUENCIAIS — ver Fix #10 abaixo)
     const factories = [];
     const skipped = [];
@@ -13785,7 +13801,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       // ★ v1.0.103 Task 20-2 Fix #10: factories (não promises) — para execução sequencial.
       if(_want21589('summary')){ factories.push({ pdfName, part: 'summary', fn: () => battalionGenSummary(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.summary = true; }
       if(_want21589('mindmap')){ factories.push({ pdfName, part: 'mindmap', fn: () => battalionGenPills(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.mindmap = true; }
-      if(_want21589('questions')){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.questions = true; }
+      if(_want21589('questions')){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { qctx: _qctx121, coursePath: coursePath }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.121: contexto pré-montado
     }
 
     // ★ v1.0.103 Task 20-2 Fix #10: sequential processing — era `Promise.allSettled(tasks)`
@@ -14300,6 +14316,55 @@ Formato:
   return { keyPrefix, patch };
 }
 
+// ★ v2.15.121: contexto das questões (classificação canónica +
+//   amostra de questões reais da KB) — extraído de
+//   battalionGenQuestions p/ poder ser montado UMA vez por job
+//   e reutilizado pelo passo das questões (orçamento de
+//   subpedidos/tempo do passo fica p/ a chamada de IA).
+async function battalionQuestionsCtx121(lesson, pdfName, bankHint){
+  let qb = '';
+  try{
+    const _d1q = (typeof meggyD1Binding === 'function') ? meggyD1Binding() : null;
+    if(_d1q){
+      let _hintDisc = (bankHint && bankHint.disciplina) || '';
+      if(!_hintDisc && bankHint && bankHint.lessonPath){
+        try{
+          const _cl = await _d1q.prepare('SELECT disciplina FROM concurso_lessons WHERE lesson_path=? LIMIT 1').bind(bankHint.lessonPath).all();
+          if(_cl.results && _cl.results[0] && _cl.results[0].disciplina) _hintDisc = _cl.results[0].disciplina;
+        }catch(_){}
+      }
+      const _lists = await qbLists21548(_d1q);
+      if(_lists.disciplines && _lists.disciplines.length){
+        const _canonHint = _hintDisc ? qbCanonicalDiscipline21548(_hintDisc, _lists) : '';
+        const _tops = _canonHint && _lists.topics ? (_lists.topics[_canonHint] || []) : [];
+        qb = '\n\nCLASSIFICAÇÃO (obrigatório em CADA questão):\n- "disciplina": escolhe UMA desta lista: ' + _lists.disciplines.slice(0, 40).join('; ') + (_canonHint ? '\n- Esta aula é provavelmente de "' + _canonHint + '" — usa essa disciplina salvo erro evidente.' : '') + '\n- "assunto": o tópico específico da questão, curto (ex.: "Crimes contra a pessoa").' + (_tops.length ? '\n- Assuntos já usados nesta disciplina: ' + _tops.slice(0, 30).join('; ') + ' — prefere um destes se servir.' : '');
+      }
+    }
+  }catch(_){}
+  // ★ v2.15.112: questões REAIS da disciplina (quando a base as
+  //   tem) como modelo de estilo/nível + protocolo de geração. Sem
+  //   KB ou sem ficheiro da disciplina, o prompt fica o .111.
+  let kb = '\n\n' + PROTOCOLO_GERACAO_112;
+  try {
+    const _ctxTxt112 = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
+    let _disc112 = '';
+    const _hay112 = normalizeDiscName(_ctxTxt112);
+    for (const _c112 of PLAN_DISC_CANON111){ if (_hay112.indexOf(normalizeDiscName(_c112)) >= 0){ _disc112 = _c112; break; } }
+    const _paths112 = kbRealSamplePaths112(_ctxTxt112, _disc112);
+    if (_paths112.length){
+      const _kbCtxQ112 = kb112NewCtx();
+      for (const _p112 of _paths112){
+        const _t112 = await kbGet112(_p112, _kbCtxQ112);
+        if (_t112){
+          const _sample112 = kbSampleQuestions112(_t112, 4, 5000);
+          if (_sample112){ kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
+        }
+      }
+    }
+  } catch (_) {}
+  return { qb: qb, kb: kb };
+}
+
 async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, folderId, bankHint){
   // ★ v84-FIX-BATTALION BUG 2: REMOVIDO cache0 read para checar `outdated`.
   // Era racy (battalionGenSummary gravava outdated em paralelo) — e agora que
@@ -14320,45 +14385,9 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   concurso_disciplinas) + disciplinas/assuntos já no banco. Best-effort:
   //   sem D1 ou sem listas, o prompt fica o legado.
   let qbBlock21548 = '';
-  if (false) { // ★ v2.15.120-DIAG: ablação — classificação D1 desligada p/ isolar o gasto de subpedidos
-    const _d1q = (typeof meggyD1Binding === 'function') ? meggyD1Binding() : null;
-    if(_d1q){
-      let _hintDisc = (bankHint && bankHint.disciplina) || '';
-      if(!_hintDisc && bankHint && bankHint.lessonPath){
-        try{
-          const _cl = await _d1q.prepare('SELECT disciplina FROM concurso_lessons WHERE lesson_path=? LIMIT 1').bind(bankHint.lessonPath).all();
-          if(_cl.results && _cl.results[0] && _cl.results[0].disciplina) _hintDisc = _cl.results[0].disciplina;
-        }catch(_){}
-      }
-      const _lists = await qbLists21548(_d1q);
-      if(_lists.disciplines && _lists.disciplines.length){
-        const _canonHint = _hintDisc ? qbCanonicalDiscipline21548(_hintDisc, _lists) : '';
-        const _tops = _canonHint && _lists.topics ? (_lists.topics[_canonHint] || []) : [];
-        qbBlock21548 = '\n\nCLASSIFICAÇÃO (obrigatório em CADA questão):\n- "disciplina": escolhe UMA desta lista: ' + _lists.disciplines.slice(0, 40).join('; ') + (_canonHint ? '\n- Esta aula é provavelmente de "' + _canonHint + '" — usa essa disciplina salvo erro evidente.' : '') + '\n- "assunto": o tópico específico da questão, curto (ex.: "Crimes contra a pessoa").' + (_tops.length ? '\n- Assuntos já usados nesta disciplina: ' + _tops.slice(0, 30).join('; ') + ' — prefere um destes se servir.' : '');
-      }
-    }
-  }
-  // ★ v2.15.112: questões REAIS da disciplina (quando a base as
-  //   tem) como modelo de estilo/nível + protocolo de geração. Sem
-  //   KB ou sem ficheiro da disciplina, o prompt fica o .111.
   let kbRealBlock112 = '\n\n' + PROTOCOLO_GERACAO_112;
-  if (false) { // ★ v2.15.120-DIAG: ablação — buscas KB desligadas p/ isolar o gasto de subpedidos
-    const _ctxTxt112 = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
-    let _disc112 = '';
-    const _hay112 = normalizeDiscName(_ctxTxt112);
-    for (const _c112 of PLAN_DISC_CANON111){ if (_hay112.indexOf(normalizeDiscName(_c112)) >= 0){ _disc112 = _c112; break; } }
-    const _paths112 = kbRealSamplePaths112(_ctxTxt112, _disc112);
-    if (_paths112.length){
-      const _kbCtxQ112 = kb112NewCtx();
-      for (const _p112 of _paths112){
-        const _t112 = await kbGet112(_p112, _kbCtxQ112);
-        if (_t112){
-          const _sample112 = kbSampleQuestions112(_t112, 4, 5000);
-          if (_sample112){ kbRealBlock112 += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kbRealBlock112 += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
-        }
-      }
-    }
-  }
+  if (bankHint && bankHint.qctx && (bankHint.qctx.qb || bankHint.qctx.kb)) { qbBlock21548 = bankHint.qctx.qb || ''; if (bankHint.qctx.kb) kbRealBlock112 = bankHint.qctx.kb; }  // ★ v2.15.121: contexto pré-montado do job
+  else { const _ctx121 = await battalionQuestionsCtx121(lesson, pdfName, bankHint); qbBlock21548 = _ctx121.qb || ''; kbRealBlock112 = _ctx121.kb || kbRealBlock112; }
   // ★ PROMPT: questões SEM letras A) B) C) D) — só pergunta + resposta correta
   const PROMPT='Você é um examinador de concurso público brasileiro. Gere 10 questões em JSON array.\n\nFORMATO OBRIGATÓRIO (sem letras nas respostas):\n[\n  {\n    "type": "mc",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Enunciado da questão em forma de pergunta.",\n    "options": ["texto da opção 1 sem letra", "texto da opção 2 sem letra", "texto da opção 3 sem letra", "texto da opção 4 sem letra"],\n    "correct": 0,\n    "correctText": "texto da resposta correta (sem letra A) B) etc)",\n    "legalText": "dispositivo legal aplicável (ex: art. 5º, CF; Lei 14.133/2021)",\n    "explanation": "porque a resposta certa está certa (a regra/conceito que decide a questão)",\n    "fundamentacao": "justificativa completa: porque a certa está certa E porque CADA opção errada está errada, nomeando o erro concreto de cada uma (conceito trocado, excepção ignorada, prazo ou sujeito errado, armadilha da banca)"\n  },\n  {\n    "type": "tf",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Afirmação para julgar certo ou errado.",\n    "correct": 1,\n    "correctText": "Errado",\n    "legalText": "...",\n    "explanation": "...",\n    "fundamentacao": "..."\n  }\n]\n\nREGRAS CRÍTICAS:\n1. NÃO incluir prefixos "A)", "B)", "C)", "D)" nas opções — só o texto\n2. correctText é a resposta em texto puro\n3. Para type "tf", correctText deve ser "Certo" ou "Errado"\n4. legalText sempre com lei ATUAL (não use leis revogadas como 8.666)\n5. Use legislação vigente (Lei 14.133/2021 em vez de 8.666, CPC 2015 em vez de 1973)\n6. Sem comentários, só JSON array\n7. EXPLICAÇÕES COMPLETAS (obrigatório): em TODAS as questões, "explanation" explica porque a certa está certa e "fundamentacao" explica porque CADA errada está errada — questão sem isto é inválida.'+qbBlock21548+kbRealBlock112+'\n\nMaterial:\n'+pdfText; // ★ v2.15.112: explicações completas + modelo real
   const messages = [{role:'system', content:'Você gera questões de concurso em JSON.'}, {role:'user', content:PROMPT}];
@@ -14367,7 +14396,7 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   queimava 3 subpedidos antes da cascata; o callUnifiedAi já inclui
   //   a perna OpenRouter e começa pela CF (a que responde hoje). O
   //   tecto de 50 subpedidos/invocação é o recurso escasso do batalhão.
-  let result = await callUnifiedAi(messages, null);
+  let result = await callUnifiedAi(messages, null, { role: 'questoes' });  // ★ v2.15.121: papel próprio (modelos rápidos p/ JSON)
   if(!result || !result.ok || !result.response) throw new Error('Questoes sem IA: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 300));  // ★ v2.15.116: motivo real visível na parte (antes: null silencioso)
   // ★ v84-FIX-BATTALION BUG 2: retorna patch (parent faz único RMW após allSettled).
   let parsed=null;
