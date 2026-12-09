@@ -1,0 +1,41 @@
+<!-- CARTAO -->
+**Livro:** Direito Processual Civil Esquematizado — Marcus Vinicius Rios Gonçalves
+**Capítulo:** 3. DOS RECURSOS EM ESPÉCIE — ■ 4. EMBARGOS DE DECLARAÇÃO ■ 4.1. Introdução
+**Trata de:** a exposição do fato e do direito; ■ a demonstração do cabimento do recurso interposto; ■ as razões d — 3. DOS RECURSOS EM ESPÉCIE — ■ 4. EMBARGOS DE DECLARAÇÃO ■ 4.1. Introdução (capítulo de Processo civil).
+**Conceitos-chave:** a exposição do fato e do direito; ■ a demonstração do cabime
+<!-- /CARTAO -->
+## ■ a exposição do fato e do direito; ■ a demonstração do cabimento do recurso interposto; ■ as razões do pedido de reforma ou de invalidação da decisão recorrida.
+
+Logo que a petição é recebida na secretaria do tribunal, o recorrido é intimado para apresentar contrarrazões. Findo o prazo, os autos serão conclusos ao presidente ou ao vice-presidente do tribunal recorrido, a quem caberá realizar prévio juízo de admissibilidade do recurso, além de determinar outras diligências, enumeradas no art.
+
+1.030 do CPC. Cabe a ele: I – negar seguimento a) a recurso extraordinário que discuta questão constitucional à qual o Supremo Tribunal Federal não tenha reconhecido a existência de repercussão geral ou a recurso extraordinário interposto contra acórdão que esteja em conformidade com entendimento do Supremo Tribunal
+
+Federal exarado no regime de repercussão geral; b) a recurso extraordinário ou a recurso especial interposto contra acórdão que esteja em conformidade com entendimento do Supremo Tribunal Federal ou do Superior Tribunal de Justiça respectivamente, exarado no regime de julgamento de recursos repetitivos; II – encaminhar o processo ao órgão julgador para realização do juízo de retratação, se o acórdão recorrido divergir do entendimento do Supremo Tribunal Federal ou do
+
+Superior Tribunal de Justiça exarado, conforme o caso, nos regimes de repercussão geral ou do de recursos repetitivos; III – sobrestar o recurso que versar sobre controvérsia de caráter repetitivo ainda não decidida pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça, conforme se trate de matéria constitucional ou infraconstitucional; IV – selecionar o recurso como representativo da controvérsia de caráter constitucional ou infraconstitucional, nos termos do § ~~6º~~ do art. 1.036; V – realizar o juízo de admissibilidade e, se positivo, remeter o feito ao Supremo
+
+Tribunal Federal ou ao Superior Tribunal de Justiça desde que a) o recurso ainda não tenha sido submetido ao regime de repercussão geral ou de julgamento de recursos repetitivos; b) o recurso tenha sido selecionado como representativo da controvérsia;
+
+ou c) o tribunal recorrido tenha refutado o juízo de retratação.
+
+Os incisos I e V do art. 1.030 tratam de situações em que ao presidente ou vice presidente do tribunal de origem é dado negar seguimento ao recurso. Na hipótese do inciso I, ele o fará quando a) o recurso extraordinário versar sobre questão constitucional à qual o STF não tenha reconhecido repercussão geral ou b) for interposto contra acórdão em conformidade com o já decidido pelo STF no regime da repercussão geral ou, ainda, c) o recurso extraordinário ou especial for interposto contra acórdão em conformidade com o decidido pelo STF ou STJ no regime de julgamento de recursos repetitivos. Trata-se de hipótese, portanto, em que o presidente ou vice-presidente não negará seguimento ao RE ou REsp por falta do preenchimento dos requisitos gerais de admissibilidade, mas em observância ao caráter vinculante das decisões proferidas pelo STF ou STJ no regime da repercussão geral e do julgamento dos recursos repetitivos. Da decisão do presidente ou vice presidente do tribunal recorrido, com fulcro nesse inciso I, o prejudicado poderá interpor agravo interno (art. 1.021). Trata-se de hipótese peculiar de agravo interno, já que o art. 1.021 o previu para as decisões monocráticas do relator do recurso, e não para decisões do presidente ou vice-presidente do tribunal. No entanto, diante dos termos peremptórios do art. 1.030, § ~~2º,~~ do CPC, não resta dúvida quanto ao cabimento do agravo interno, que será julgado nos termos dos regimentos internos dos tribunais. Já a hipótese do inciso V trata propriamente do prévio juízo de admissibilidade, que deverá ser realizado no órgão _a quo_, pelo respectivo presidente ou vice-presidente, cabendo agravo do art. 1.042 quando a decisão for denegatória. O
+
+CPC de 2015, tal como aprovado na sua redação originária, afastava o prévio juízo de admissibilidade pelo órgão _a quo_, em todos os recursos, inclusive nos extraordinários _lato sensu_. Mas, ainda durante a _vacatio legis_, diante do temor de que, sem essa prévia avaliação, os Tribunais Superiores receberiam uma infinidade de recursos, ficando ainda mais assoberbados, foi aprovada a Lei n. 13.256/2016, alterando, entre outros, a redação do art. 1.030, e restabelecendo o prévio juízo de admissibilidade, exclusivamente no RE e no REsp. Assim, compete ao presidente ou vice-presidente do tribunal de origem verificar se estão presentes os requisitos de admissibilidade indicados nos itens acima, indeferindo o processamento do recurso, se eles não estiverem preenchidos, ou determinando a remessa ao STF ou STJ, se estiverem. Com isso, estabeleceu-se um regime dúplice, no que concerne à admissibilidade dos recursos. Nos ordinários, o juízo de admissibilidade é feito apenas pelo órgão _ad quem_; nos extraordinários, pelo órgão _a quo_ e pelo órgão _ad_
+
+Remetido o recurso ao tribunal superior, será designado um relator, a quem compete tomar as providências enumeradas no art. 932 do CPC, podendo ele, em decisão monocrática, não conhecer do recurso, dar ou negar-lhe provimento. Da decisão do relator cabe agravo interno, no prazo de 15 dias, para o órgão colegiado
+
+Se houver interposição de ambos os recursos, os autos serão enviados primeiro ao
+
+Superior Tribunal de Justiça, para que seja examinado o recurso especial. Julgado, será necessário verificar se o extraordinário não ficou prejudicado. Em caso negativo, os autos serão enviados ao Supremo Tribunal Federal, para que o RE seja julgado.
+
+Pode ocorrer que o relator do recurso especial conclua que a questão constitucional é prejudicial e que o recurso extraordinário deve ser julgado primeiro. Se assim for, deve, em decisão irrecorrível, sobrestar o julgamento do recurso especial e remeter os autos ao STF, para que primeiro seja examinado o RE. Mas, se o relator deste discordar do relator do REsp e não considerar o exame do RE como prejudicial restituirá os autos, em decisão irrecorrível ao STJ, que terá então de julgar o recurso
+
+O CPC atual trouxe algumas modificações relevantes no processamento dos recursos extraordinário e especial, que alteraram significativamente o regime que havia sido implantado pelo CPC de 1973. Talvez a mais significativa seja a de que ele determina medidas para tentar salvar o recurso interposto, impedindo que seja indeferido de plano, quando contiver vício de menor relevância ou quando puder ser aproveitado. Estabelece o art. 1.029, § ~~3º,~~ que “O Supremo Tribunal Federal ou o
+
+Superior Tribunal de Justiça poderá desconsiderar vício formal de recurso tempestivo ou determinar sua correção, desde que não o repute grave”. Na mesma linha, estabelece o art. 1.032 que, “Se o relator, no Superior Tribunal de Justiça, entender que o recurso especial versa sobre questão constitucional, deverá conceder prazo de quinze dias para que o recorrente demonstre a existência de repercussão geral e se manifeste sobre a questão constitucional. Cumprida a diligência, remeterá o recurso ao Supremo Tribunal Federal que, em juízo de admissibilidade, poderá devolvê-lo ao
+
+Superior Tribunal de Justiça”. E o art. 1.033 dispõe que, “Se o Supremo Tribunal
+
+Federal considerar como reflexa a ofensa à Constituição afirmada no recurso extraordinário, por pressupor a revisão da interpretação da lei federal ou de tratado, remetê-lo-á ao Superior Tribunal de Justiça para julgamento como recurso especial”.
+
+Estabelece-se, assim, uma espécie de conversibilidade entre o recurso especial e o recurso extraordinário. A qualificação equivocada da questão como legal ou constitucional não implicará a inadmissão do recurso, mas na remessa de um tribunal a outro.
