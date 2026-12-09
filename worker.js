@@ -4390,7 +4390,9 @@ async function callCfAi(role,params,skipModels){
       const text=(r&&(r.response||(r.result&&r.result.response)))||'';
       if(text && !cfRespIsDegenerate(text)){ await cfModelNoteGood(role,m); return {ok:true,response:text,model:'cf:'+m}; }
       errors.push(m+': resposta degenerada ('+String(text||'').trim().length+' chars)');
-    }catch(e){ errors.push(m+': '+(((typeof cfQuotaError==='function')&&cfQuotaError(e))?'cota diária gratuita esgotada (3036) — volta às 00:00 UTC':e.message)); /* ★ v2.15.15-A2c-cota-diaria-callCfAi (ver A2a) ★ v2.15.13-D2-callCfAi-continua: o break antigo parava a lista após o PRIMEIRO modelo em QUALQUER erro transitório (502/503/timeout) — a cascata CF morria sem tentar os outros 2-4 modelos gratuitos da lista (callUnifiedAi/batalhão caíam logo p/ os externos ou falhavam). Agora continua sempre p/ o próximo modelo, permanente ou transitório: o modelo "gone" também não serve, e o transitório pode ser só desse modelo. */ }
+    }catch(e){ errors.push(m+': '+(((typeof cfQuotaError==='function')&&cfQuotaError(e))?'cota diária gratuita esgotada (3036) — volta às 00:00 UTC':e.message));
+      // ★ v2.15.117: tecto de subpedidos — os outros modelos falhariam igual; poupa o resto do orçamento
+      if(/too many subrequests/i.test(String((e&&e.message)||''))) return {ok:false,error:'CF AI falhou: '+errors.join('; ')}; /* ★ v2.15.15-A2c-cota-diaria-callCfAi (ver A2a) ★ v2.15.13-D2-callCfAi-continua: o break antigo parava a lista após o PRIMEIRO modelo em QUALQUER erro transitório (502/503/timeout) — a cascata CF morria sem tentar os outros 2-4 modelos gratuitos da lista (callUnifiedAi/batalhão caíam logo p/ os externos ou falhavam). Agora continua sempre p/ o próximo modelo, permanente ou transitório: o modelo "gone" também não serve, e o transitório pode ser só desse modelo. */ }
   }
   return {ok:false,error:'CF AI falhou: '+errors.join('; ')};
 }
@@ -4459,6 +4461,7 @@ async function callUnifiedAi(messages,request,opts){
     const cf=await callCfAi((opts&&opts.role)||'text',{messages,max_tokens:maxTokens},(opts&&opts.skipModels)||null);
     if(cf&&cf.ok)return {ok:true,response:cf.response,model:cf.model};
     errors.push(cf?('CF: '+cf.error):'CF: sem resposta');
+    if(cf && /too many subrequests/i.test(String(cf.error||''))) return {ok:false,error:'Todos os backends falharam: CF: '+cf.error};  // ★ v2.15.117: tecto de subpedidos — as outras pernas falhariam igual
   }catch(e){errors.push('CF: '+e.message);}
 
   // ★ v1.0.194: modelos atualizados — antes usava @cf/meta/llama-3.1-8b-instruct (deprecated 5028) + NVIDIA meta/llama-3.1-8b (410)
@@ -14359,9 +14362,12 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   // ★ PROMPT: questões SEM letras A) B) C) D) — só pergunta + resposta correta
   const PROMPT='Você é um examinador de concurso público brasileiro. Gere 10 questões em JSON array.\n\nFORMATO OBRIGATÓRIO (sem letras nas respostas):\n[\n  {\n    "type": "mc",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Enunciado da questão em forma de pergunta.",\n    "options": ["texto da opção 1 sem letra", "texto da opção 2 sem letra", "texto da opção 3 sem letra", "texto da opção 4 sem letra"],\n    "correct": 0,\n    "correctText": "texto da resposta correta (sem letra A) B) etc)",\n    "legalText": "dispositivo legal aplicável (ex: art. 5º, CF; Lei 14.133/2021)",\n    "explanation": "porque a resposta certa está certa (a regra/conceito que decide a questão)",\n    "fundamentacao": "justificativa completa: porque a certa está certa E porque CADA opção errada está errada, nomeando o erro concreto de cada uma (conceito trocado, excepção ignorada, prazo ou sujeito errado, armadilha da banca)"\n  },\n  {\n    "type": "tf",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Afirmação para julgar certo ou errado.",\n    "correct": 1,\n    "correctText": "Errado",\n    "legalText": "...",\n    "explanation": "...",\n    "fundamentacao": "..."\n  }\n]\n\nREGRAS CRÍTICAS:\n1. NÃO incluir prefixos "A)", "B)", "C)", "D)" nas opções — só o texto\n2. correctText é a resposta em texto puro\n3. Para type "tf", correctText deve ser "Certo" ou "Errado"\n4. legalText sempre com lei ATUAL (não use leis revogadas como 8.666)\n5. Use legislação vigente (Lei 14.133/2021 em vez de 8.666, CPC 2015 em vez de 1973)\n6. Sem comentários, só JSON array\n7. EXPLICAÇÕES COMPLETAS (obrigatório): em TODAS as questões, "explanation" explica porque a certa está certa e "fundamentacao" explica porque CADA errada está errada — questão sem isto é inválida.'+qbBlock21548+kbRealBlock112+'\n\nMaterial:\n'+pdfText; // ★ v2.15.112: explicações completas + modelo real
   const messages = [{role:'system', content:'Você gera questões de concurso em JSON.'}, {role:'user', content:PROMPT}];
-  let result = await callOpenRouterParallel(messages, {models: ['qwen/qwen-2.5-7b-instruct:free','deepseek/deepseek-chat:free','meta-llama/llama-3.1-8b-instruct:free']});
-  if(result && result.content && !result.response) result = { ok: true, response: result.content, model: result.model };  // ★ v2.15.116: forma do vencedor OpenRouter
-  if(!result) result = await callUnifiedAi(messages, null);
+  // ★ v2.15.117: SEM corrida OpenRouter privada — os slugs hardcoded
+  //   morreram todos (catálogo verificado 2026-12-06) e a corrida
+  //   queimava 3 subpedidos antes da cascata; o callUnifiedAi já inclui
+  //   a perna OpenRouter e começa pela CF (a que responde hoje). O
+  //   tecto de 50 subpedidos/invocação é o recurso escasso do batalhão.
+  let result = await callUnifiedAi(messages, null);
   if(!result || !result.ok || !result.response) throw new Error('Questoes sem IA: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 300));  // ★ v2.15.116: motivo real visível na parte (antes: null silencioso)
   // ★ v84-FIX-BATTALION BUG 2: retorna patch (parent faz único RMW após allSettled).
   let parsed=null;
