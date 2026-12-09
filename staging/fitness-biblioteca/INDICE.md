@@ -430,6 +430,21 @@ fichas: 263
 | vovo-audicao-cognicao-demencia.md | 60+ | vovo | audição cognição demência, aparelhos auditivos demência, achieve, perda auditiva demência idosos, hearing loss dementia |
 | vovo-osteoporose-medicacao-exercicio.md | 60+ | vovo | osteoporose medicação exercício, bifosfonato exercício osso, denosumab exercício, medicação osso treino idosos |
 | vovo-pre-habilitacao-cirurgia-idosos.md | 60+ | vovo | pré-habilitação cirurgia idosos, prehabilitation idosos, treino antes cirurgia, preparar cirurgia idoso exercício |
+| corpo-artrose-maos-exercicio-idosos.md | corpo/movimento | bibi, vovo | artrose mãos exercício, hand osteoarthritis exercise, artrose dedos, dor mãos idosos, força preensão artrose, EULAR mão |
+| corpo-fibromialgia-exercicio-idosos.md | corpo/movimento | bibi, vovo | fibromialgia exercício, fibromyalgia exercise, dor crónica generalizada, fibromialgia idosos, aeróbio fibromialgia |
+| corpo-tendinopatia-glutea-idosos.md | corpo/movimento | bibi, vovo | tendinopatia glútea, dor lateral quadril, trocanterite, gluteal tendinopathy, dor anca lateral, LEAP trial, bursite trocantérica |
+| nutri-ferro-anemia-idosos.md | nutrição | bibi, vovo | ferro anemia idosos, iron deficiency older adults, anemia idosos causas, ferritina idosos, ferro absorção idosos |
+| nutri-laticinios-idosos-osso-musculo.md | nutrição | bibi, vovo | lacticínios idosos, dairy older adults fractures, leite iogurte queijo quedas fracturas, cálcio proteína lacticínios, Iuliano |
+| nutri-soja-proteina-idosos.md | nutrição | bibi, vovo | soja proteína idosos, soy protein older adults, proteína vegetal músculo idosos, tofu músculo, proteína vegetal sarcopenia |
+| sup-nac-exercicio-idosos.md | suplementos | bibi, vovo | NAC, N-acetilcisteína, N-acetylcysteine, glutationa exercício, GlyNAC idosos, antioxidante desempenho |
+| sup-quercetina-idosos.md | suplementos | bibi, vovo | quercetina, quercetin, quercetina resistência, quercetina VO2max, quercetina senolítico, flavonol exercício |
+| sup-urolitina-a-idosos.md | suplementos | bibi, vovo | urolitina A, urolithin A, mitopure, mitofagia músculo idosos, resistência muscular idosos suplemento |
+| treino-danca-idosos-quedas-cognicao.md | treino | bibi, vovo | dança idosos quedas, dance older adults falls, dança equilíbrio idosos, dança cognição idosos, tango idosos, dança de salão idosos |
+| treino-forca-idosos-80-mais.md | treino | bibi, vovo | força idosos 80 anos, strength training 90 year olds, nonagenários força, força muito idosos, Fiatarone, treino força 80 mais |
+| treino-forca-pressao-idosos.md | treino | bibi, vovo | força pressão arterial idosos, exercício isométrico tensão arterial, isometric exercise blood pressure, wall sit pressão, handgrip tensão, hipertensão exercício |
+| vovo-depressao-exercicio-idosos.md | 60+ | vovo | depressão exercício idosos, exercise depression older adults, depressão tardia exercício, caminhada depressão, força depressão idosos |
+| vovo-fragilidade-avaliacao-idosos.md | 60+ | vovo | fragilidade avaliação, frailty assessment, fenótipo Fried, velocidade marcha 0.8, SPPB, escala fragilidade clínica, pré-frágil |
+| vovo-polifarmacia-quedas-exercicio.md | 60+ | vovo | polifarmácia quedas idosos, polypharmacy falls, desprescrição idosos, deprescribing, medicamentos quedas, Beers STOPP |
 
 ## Regras de uso (resumo — o desenho manda)
 
