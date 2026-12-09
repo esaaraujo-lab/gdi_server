@@ -16302,6 +16302,7 @@ async function kbGet112(path, ctx, timeoutMs122){  // ★ v2.15.122c: timeout op
     //   Timeout/erro = null: degradação silenciosa, como o resto da KB.
     let t = null;
     let _stRaw123 = 0, _stMir123 = 0;  // ★ v2.15.123-DIAG
+    let _errKb124 = '';  // ★ v2.15.124-DIAG: mensagem do erro do fetch
     const _fetchKb122 = async (base122, slot122) => {
       const _ac113 = (typeof AbortController !== 'undefined') ? new AbortController() : null;
       const _tm113 = _ac113 ? setTimeout(function(){ try { _ac113.abort(); } catch(_){} }, timeoutMs122 || KB113_FETCH_TIMEOUT_MS) : null;  // ★ v2.15.122c
@@ -16309,13 +16310,13 @@ async function kbGet112(path, ctx, timeoutMs122){  // ★ v2.15.122c: timeout op
         const r = await fetch(base122 + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' }, signal: _ac113 ? _ac113.signal : undefined });
         if (slot122 === 1) _stRaw123 = r ? r.status : -1; else _stMir123 = r ? r.status : -1;
         if (r && r.ok) return await r.text();
-      } catch (_) { if (slot122 === 1) _stRaw123 = -2; else _stMir123 = -2; }
+      } catch (_e124) { if (slot122 === 1) _stRaw123 = -2; else _stMir123 = -2; if (!_errKb124) _errKb124 = String((_e124 && _e124.message) || _e124).slice(0, 140); }  // ★ v2.15.124-DIAG
       finally { if (_tm113) clearTimeout(_tm113); }
       return null;
     };
     t = await _fetchKb122(KB112_BASE, 1);
     if (!t) t = await _fetchKb122(KB122_MIRROR, 2);  // ★ v2.15.122b: raw falhou → espelho
-    if (t === null) { _kbDbg123(path, 'fetch-null', 'raw=' + _stRaw123 + ' mir=' + _stMir123); return null; }
+    if (t === null) { _kbDbg123(path, 'fetch-null', 'raw=' + _stRaw123 + ' mir=' + _stMir123 + ' err=' + _errKb124); return null; }  // ★ v2.15.124-DIAG
     if (!t || t.length < 20) { _kbDbg123(path, 'fetch-short', 'len=' + (t ? t.length : 0) + ' raw=' + _stRaw123 + ' mir=' + _stMir123); return null; }
     _kb112Mem.set(path, { ts: now, text: t });
     if (typeof caches !== 'undefined' && caches.default){
