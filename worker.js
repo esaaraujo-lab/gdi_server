@@ -2094,7 +2094,23 @@ function sanitizeIsaCacheEntry(body){
     const _law122 = _s122(_lw122.law, 80), _warn122 = _s122(_lw122.warning, 300);
     if (_law122 || _warn122) lawWarning = { law: _law122, successor: _s122(_lw122.successor, 80), kind: _s122(_lw122.kind, 24), warning: _warn122 };
   }
-  return { summary, mindmap, questions, lessonName: b.lessonName || '', refused, lawWarning };
+  // ★ v2.15.130: flashcards preservados (saneados) — cartões de conceito
+  //   {f,b} do passo próprio do batalhão; antes a entrada nunca guardava
+  //   'flashcards' e a frente derivava-os das questões no cliente.
+  let flashcards = null;
+  if (Array.isArray(b.flashcards)) {
+    const _fc130 = [];
+    for (const c of b.flashcards) {
+      if (!c || typeof c !== 'object') continue;
+      const _f130 = (typeof c.f === 'string' || typeof c.f === 'number') ? String(c.f).trim().slice(0, 300) : '';
+      const _b130 = (typeof c.b === 'string' || typeof c.b === 'number') ? String(c.b).trim().slice(0, 600) : '';
+      if (!_f130) continue;
+      _fc130.push({ f: _f130, b: _b130 });
+      if (_fc130.length >= 14) break;
+    }
+    if (_fc130.length) flashcards = _fc130;
+  }
+  return { summary, mindmap, questions, flashcards, lessonName: b.lessonName || '', refused, lawWarning };
 }
 
 // ★ v2.15.11-B12-detector-recusa (batalhão): saneia UM patch do batalhão
@@ -2109,6 +2125,10 @@ function sanitizeIsaCachePatch(patch){
   }
   // ★ v2.15.13-B4-save-forma-worker-patch: array de questões sem objeto válido idem.
   if(Array.isArray(patch.questions) && !isIsaValidContent('questions', patch.questions)){ refused.push('questions'); delete patch.questions; }
+  // ★ v2.15.130: flashcards do batalhão — só array não-vazio de {f,b}
+  //   strings conta como gerado; qualquer outra forma é recusada e
+  //   apagada (não conta como parte done, não vai p/ o KV nem p/ o pool).
+  if(patch.flashcards !== undefined && !(Array.isArray(patch.flashcards) && patch.flashcards.length && patch.flashcards.every(function(c){ return c && typeof c.f === 'string' && typeof c.b === 'string'; }))){ refused.push('flashcards'); delete patch.flashcards; }
   return refused;
 }
 
@@ -13419,7 +13439,8 @@ function battalionPartsFromEntry21589(entry){
   return {
     summary: battalionPartState21589(entry && entry.summary ? 'done' : 'missing'),
     mindmap: battalionPartState21589(entry && entry.mindmap ? 'done' : 'missing'),
-    questions: battalionPartState21589(entry && entry.questions ? 'done' : 'missing')
+    questions: battalionPartState21589(entry && entry.questions ? 'done' : 'missing'),
+    flashcards: battalionPartState21589(entry && entry.flashcards ? 'done' : 'missing')
   };
 }
 // Partes em falta (as unicas que onlyMissing re-corre): missing e
@@ -13427,7 +13448,7 @@ function battalionPartsFromEntry21589(entry){
 function battalionMissingParts21589(parts){
   if(!parts) return [];
   const out = [];
-  for(const p of ['summary', 'mindmap', 'questions']){
+  for(const p of ['summary', 'mindmap', 'questions', 'flashcards']){
     const st = parts[p] && parts[p].state;
     if(st === 'missing' || st === 'failed') out.push(p);
   }
@@ -13745,7 +13766,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     //   derivadas do cache ISA (chaves-filhas courseKey/pdfName).
     if(onlyMissing && !_resumeParts21589 && prevJob && prevJob.done === true && (prevJob.processed || 0) > 0){
       const _agg21589 = {};
-      for(const _ck21589 of Object.keys(cache)){ if(_ck21589.indexOf(courseKey + '/') === 0){ const _e21589 = cache[_ck21589] || {}; if(_e21589.summary) _agg21589.summary = true; if(_e21589.mindmap) _agg21589.mindmap = true; if(_e21589.questions) _agg21589.questions = true; } }
+      for(const _ck21589 of Object.keys(cache)){ if(_ck21589.indexOf(courseKey + '/') === 0){ const _e21589 = cache[_ck21589] || {}; if(_e21589.summary) _agg21589.summary = true; if(_e21589.mindmap) _agg21589.mindmap = true; if(_e21589.questions) _agg21589.questions = true; if(_e21589.flashcards) _agg21589.flashcards = true; } }
       _resumeParts21589 = battalionPartsFromEntry21589(_agg21589);
       if(!battalionMissingParts21589(_resumeParts21589).length){ console.log('[Battalion] onlyMissing: nada em falta para', coursePath, '— pulando'); job.done = true; job.finished = true; job.processed = (prevJob && prevJob.processed) || 0; job.parts = _resumeParts21589; await persistJob(); return; } // ★ v2.15.113: fecha finished
       console.log('[Battalion] onlyMissing: re-correndo partes em falta para', coursePath, '—', battalionMissingParts21589(_resumeParts21589).join(','));
@@ -13754,7 +13775,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     // ★ v2.15.113: partes visíveis desde o início (base = resume ou
     //   tudo 'missing') — o loop actualiza-as parte a parte com
     //   heartbeat, em vez de só existirem no fim da run.
-    if(!job.parts) job.parts = { summary: battalionPartState21589('missing'), mindmap: battalionPartState21589('missing'), questions: battalionPartState21589('missing') };
+    if(!job.parts) job.parts = { summary: battalionPartState21589('missing'), mindmap: battalionPartState21589('missing'), questions: battalionPartState21589('missing'), flashcards: battalionPartState21589('missing') };
     const poisonedDone = !!(cache[courseKey] && cache[courseKey].battalionDone) && !(prevJob && (prevJob.processed || 0) > 0);
     if(poisonedDone) console.log('[Battalion] flag battalionDone envenenada (0 processados) para', coursePath, '— permitindo retry');
 
@@ -13793,7 +13814,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     const factories = [];
     const skipped = [];
     const partSkip21589 = {}; // ★ v2.15.89: skips por parte, por PDF (ex.: lei revogada)
-    const _attemptedParts21589 = { summary: false, mindmap: false, questions: false }; // ★ v2.15.89: partes tentadas NESTA run
+    const _attemptedParts21589 = { summary: false, mindmap: false, questions: false, flashcards: false }; // ★ v2.15.89: partes tentadas NESTA run
     for(let i = 0; i < pdfList.length; i++){
       const pdf = pdfList[i];
       const pdfName = String(pdf.name || 'aula-' + (i+1)).slice(0, 100);
@@ -13819,6 +13840,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       if(_want21589('summary')){ factories.push({ pdfName, part: 'summary', fn: () => battalionGenSummary(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.summary = true; }
       if(_want21589('mindmap')){ factories.push({ pdfName, part: 'mindmap', fn: () => battalionGenPills(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.mindmap = true; }
       if(_want21589('questions')){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { qctx: _qctx127, coursePath: coursePath }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.127: contexto do passo dedicado (ou inline na fábrica se a montagem falhou)  // ★ v2.15.121: contexto pré-montado · ★ v2.15.125: espera enquanto a amostra KB está pendente com retries por gastar
+      if(_want21589('flashcards')){ factories.push({ pdfName, part: 'flashcards', fn: () => battalionGenFlashcards(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.flashcards = true; }  // ★ v2.15.130: passo próprio de flashcards (conceito do material)
     }
 
     // ★ v1.0.103 Task 20-2 Fix #10: sequential processing — era `Promise.allSettled(tasks)`
@@ -13833,7 +13855,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       job.attempts115 = job.attempts115 || {};
       if ((job.attempts115[_attKey115] || 0) >= 3) {
         results.push({ status: 'rejected', reason: Object.assign(new Error('tentativas esgotadas nesta parte'), { code: 'ATTEMPTS_EXHAUSTED' }), pdfName: factory.pdfName, part: factory.part });
-        if (job.parts && job.parts[factory.part] && job.parts[factory.part].state !== 'done') job.parts[factory.part] = battalionPartState21589('failed', 'generate_failed', 'Tentativas esgotadas nesta parte.');
+        if (job.parts && job.parts[factory.part] && job.parts[factory.part].state !== 'done' && job.parts[factory.part].state !== 'failed') job.parts[factory.part] = battalionPartState21589('failed', 'generate_failed', 'Tentativas esgotadas nesta parte.');  // ★ v2.15.130: já 'failed' com o motivo real de tentativa anterior — o esgotamento não o apaga (princípio .116)
         await persistJob();
         continue;
       }
@@ -13849,7 +13871,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
         if (job.parts){
           if (value && value.skipped && value.skipped.part){
             job.parts[factory.part] = battalionPartState21589('skipped', value.skipped.reason, value.skipped.message);
-          } else if (value && value.patch && ((factory.part === 'summary' && value.patch.summary) || (factory.part === 'mindmap' && value.patch.mindmap) || (factory.part === 'questions' && value.patch.questions))){
+          } else if (value && value.patch && ((factory.part === 'summary' && value.patch.summary) || (factory.part === 'mindmap' && value.patch.mindmap) || (factory.part === 'questions' && value.patch.questions) || (factory.part === 'flashcards' && value.patch.flashcards))){
             job.parts[factory.part] = battalionPartState21589('done');
           }
         }
@@ -13870,7 +13892,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     }
     // ★ v2.15.115: só conta como tentada a parte que CORREU neste passo
     //   (as restantes ficam 'missing', nunca 'failed' sem terem corrido).
-    for (const _part115 of ['summary', 'mindmap', 'questions']) { _attemptedParts21589[_part115] = results.some(function(r){ return r.part === _part115; }); }
+    for (const _part115 of ['summary', 'mindmap', 'questions', 'flashcards']) { _attemptedParts21589[_part115] = results.some(function(r){ return r.part === _part115; }); }
 
     // ★ v84-FIX-BATTALION BUG 2: UM ÚNICO read-modify-write para o cache ISA.
     const _FC_SENTINEL115 = { __fcTimeout115: true };
@@ -13916,6 +13938,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
         if(patch.summary) entry.types.add('resumo');
         if(patch.mindmap) entry.types.add('flashcards');
         if(patch.questions) entry.types.add('questoes');
+        if(patch.flashcards) entry.types.add('cards');
       }
     }
     const processedNames = Object.keys(perPdf).filter(n => perPdf[n].types.size > 0);
@@ -13926,18 +13949,19 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
     // ★ v2.15.89: estado POR PARTE (summary/mindmap/questions) — a
     //   base e o job anterior em onlyMissing, senao tudo 'missing'.
     //   done > skipped > failed > missing (preservado em onlyMissing).
-    const parts21589 = (onlyMissing && _resumeParts21589) ? JSON.parse(JSON.stringify(_resumeParts21589)) : { summary: battalionPartState21589('missing'), mindmap: battalionPartState21589('missing'), questions: battalionPartState21589('missing') };
-    for(const pn of processedNames){ for(const t of perPdf[pn].types){ if(t === 'resumo') parts21589.summary = battalionPartState21589('done'); if(t === 'flashcards') parts21589.mindmap = battalionPartState21589('done'); if(t === 'questoes') parts21589.questions = battalionPartState21589('done'); } }
+    const parts21589 = (onlyMissing && _resumeParts21589) ? JSON.parse(JSON.stringify(_resumeParts21589)) : { summary: battalionPartState21589('missing'), mindmap: battalionPartState21589('missing'), questions: battalionPartState21589('missing'), flashcards: battalionPartState21589('missing') };
+    for(const pn of processedNames){ for(const t of perPdf[pn].types){ if(t === 'resumo') parts21589.summary = battalionPartState21589('done'); if(t === 'flashcards') parts21589.mindmap = battalionPartState21589('done'); if(t === 'questoes') parts21589.questions = battalionPartState21589('done'); if(t === 'cards') parts21589.flashcards = battalionPartState21589('done'); } }
     for(const pn of Object.keys(partSkip21589)){ for(const part of Object.keys(partSkip21589[pn])){ if(parts21589[part].state !== 'done') parts21589[part] = partSkip21589[pn][part]; } }
-    for(const part of ['summary', 'mindmap', 'questions']){
+    for(const part of ['summary', 'mindmap', 'questions', 'flashcards']){
       if(parts21589[part].state === 'done' || parts21589[part].state === 'skipped') continue;
       if(_attemptedParts21589[part]){
         // ★ v2.15.113: timeout distingue-se de falhanço comum e a
         //   excepção da parte fica na mensagem (não some no genérico).
         const _rej113 = results.find(function(r){ return r.part === part && r.status === 'rejected'; });
-        if(_timeoutParts113 && _timeoutParts113.has(part)) parts21589[part] = battalionPartState21589('failed', 'timeout', 'A geracao de ' + (part === 'summary' ? 'resumo' : part === 'mindmap' ? 'pilulas' : 'questoes') + ' excedeu o tempo limite e foi interrompida.');
+        if(_timeoutParts113 && _timeoutParts113.has(part)) parts21589[part] = battalionPartState21589('failed', 'timeout', 'A geracao de ' + (part === 'summary' ? 'resumo' : part === 'mindmap' ? 'pilulas' : part === 'flashcards' ? 'flashcards' : 'questoes') + ' excedeu o tempo limite e foi interrompida.');
+        else if(_rej113 && _rej113.reason && _rej113.reason.code === 'ATTEMPTS_EXHAUSTED' && parts21589[part].state === 'failed' && parts21589[part].message){ /* ★ v2.15.130: esgotamento — mantém o motivo real já registado */ }
         else if(_rej113) parts21589[part] = battalionPartState21589('failed', 'generate_failed', String((_rej113.reason && _rej113.reason.message) || _rej113.reason || 'erro').slice(0, 160));
-        else parts21589[part] = battalionPartState21589('failed', 'generate_failed', 'A geracao de ' + (part === 'summary' ? 'resumo' : part === 'mindmap' ? 'pilulas' : 'questoes') + ' foi tentada e nao produziu conteudo.');
+        else parts21589[part] = battalionPartState21589('failed', 'generate_failed', 'A geracao de ' + (part === 'summary' ? 'resumo' : part === 'mindmap' ? 'pilulas' : part === 'flashcards' ? 'flashcards' : 'questoes') + ' foi tentada e nao produziu conteudo.');
       }
     }
     job.parts = parts21589;
@@ -14443,18 +14467,56 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
     const dateStr=Date.now();
     if(parsed && Array.isArray(parsed)){
       await gdiSaveMaterialToSubfolder(gd0, folderId, 'questoes', safeLesson+'_'+safePdf+'_'+dateStr+'.json', parsed);
-      // ★ cria cards SEM letras — só pergunta + resposta (correctText em vez de 'A) opção')
-      const cards=parsed.map(q=>({
-        f: q.statement||'',
-        b: (q.correctText||'')+(q.explanation?'\n\n💡 '+q.explanation:'')+(q.legalText?'\n\n⚖️ '+q.legalText:'')+(q.fundamentacao?'\n\n📚 '+q.fundamentacao:''),
-        subject:lesson, type:q.type||'mc'
-      }));
-      await gdiSaveMaterialToSubfolder(gd0, folderId, 'cards', safeLesson+'_'+safePdf+'_'+dateStr+'.json', cards);
+      // ★ v2.15.130: REMOVIDA a conversão 1:1 das questões em "cards"
+      //   (frente = enunciado, verso = resposta certa) — flashcards são
+      //   cartões de CONCEITO do material, gerados no passo próprio
+      //   battalionGenFlashcards (regra do Elton 2026-12-06).
       const sim={ title:safeLesson+' - Simulado auto-gerado', date:dateStr, questions:parsed.slice(0,5).map((q,i)=>({id:i,...q})), source:'battalion' };
       await gdiSaveMaterialToSubfolder(gd0, folderId, 'simulados', safeLesson+'_'+dateStr+'.json', sim);
     }
   }catch(_){}
   return { keyPrefix, patch };
+}
+
+async function battalionGenFlashcards(keyPrefix, lesson, pdfName, pdfText, gd0, folderId){
+  // ★ v2.15.130: flashcards de CONCEITO gerados do MATERIAL — produto
+  //   próprio do batalhão, com passo próprio. NÃO são uma conversão das
+  //   questões (a conversão 1:1 que vivia em battalionGenQuestions foi
+  //   removida; regra do Elton 2026-12-06: flashcards ≠ questões).
+  // ★ Skip de lei revogada: mesmo comportamento visível das questões —
+  //   a parte fica 'skipped' com o motivo, nunca 'generate_failed'.
+  const _skip21589 = battalionRevokedLawSkip21589(pdfText);
+  if(_skip21589){
+    console.log('[Battalion] '+keyPrefix+' desatualizado — PULANDO flashcards (' + _skip21589.reason + ')');
+    return { keyPrefix: keyPrefix, patch: {}, skipped: { part: 'flashcards', reason: _skip21589.reason, law: _skip21589.law, message: _skip21589.message } };
+  }
+  const _material130 = String(pdfText || '').slice(0, 15000);
+  // ★ PROMPT: cartões de conceito — definição, distinção, prazo/número,
+  //   excepção, completar a regra, artigo → efeito. Verso conciso com a
+  //   regra e a âncora legal. NUNCA enunciados de questões.
+  const PROMPT='Você é um professor de concurso público brasileiro. Gere de 8 a 12 flashcards de CONCEITO a partir do material abaixo, em JSON array.\n\nFORMATO OBRIGATÓRIO (só o array, sem comentários):\n[\n  { "f": "frente do cartão (pergunta curta de conceito)", "b": "verso (resposta concisa com a regra)" }\n]\n\nTIPOS DE FRENTE (mistura vários):\n- definição: "O que é ...?"\n- distinção: "Qual a diferença entre X e Y?"\n- prazo/número: "Qual o prazo de ...?"\n- excepção: "Quando NÃO se aplica ...?"\n- completar a regra: "Complete: ..."\n- artigo → efeito: "O que dispõe o art. ... sobre ...?"\n\nREGRAS DURAS:\n1. Flashcards de CONCEITO — NÃO são questões: nunca copies enunciados de questões nem transformes perguntas de prova em cartões.\n2. SEM alternativas A) B) C) D) — a frente é uma pergunta directa e o verso é a resposta.\n3. SÓ conteúdo do material abaixo — nada de inventar regras, prazos ou artigos que não estejam no material.\n4. Verso conciso (máx. ~280 caracteres): a regra + a âncora legal (artigo/lei) quando o material a tiver.\n5. Só lei VIGENTE: Lei 14.133/2021 em vez de 8.666/1993, CPC/2015 em vez de CPC/1973.\n\nMaterial:\n'+_material130;
+  const messages = [{role:'system', content:'Você gera flashcards de estudo em JSON.'}, {role:'user', content:PROMPT}];
+  let result = await callUnifiedAi(messages, null, { role: 'questoes' });  // ★ papel 'questoes' (modelos rápidos p/ JSON), como as questões
+  if(!result || !result.ok || !result.response) throw new Error('Flashcards sem IA: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 300));  // ★ padrão .116: motivo real visível na parte
+  const parsed = extractAiJsonArray(result.response, function(it){ return it && typeof it.f === 'string' && typeof it.b === 'string'; });
+  const cards = [];
+  if(Array.isArray(parsed)){
+    for(const c of parsed){
+      if(!c || typeof c.f !== 'string' || typeof c.b !== 'string') continue;
+      const f = c.f.trim().slice(0, 300), b = c.b.trim().slice(0, 600);
+      if(!f || !b) continue;
+      cards.push({ f: f, b: b });
+      if(cards.length >= 14) break;
+    }
+  }
+  if(!cards.length) throw new Error('Flashcards sem cartoes validos na resposta da IA');
+  try{
+    const safeLesson=(lesson||'curso').replace(/[^a-zA-Z0-9_-]/g,'_').slice(0,40);
+    const safePdf=(pdfName||'aula').replace(/[^a-zA-Z0-9_-]/g,'_').slice(0,40);
+    const dateStr=Date.now();
+    await gdiSaveMaterialToSubfolder(gd0, folderId, 'cards', safeLesson+'_'+safePdf+'_'+dateStr+'.json', cards);
+  }catch(_){}
+  return { keyPrefix, patch: { flashcards: cards } };
 }
 
 // ═══ fim BATALHÃO ═══
