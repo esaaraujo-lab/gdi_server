@@ -2917,7 +2917,8 @@
                 return;
               }
               try {
-                const r = await fetch('/api/ai/mindmap/generate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName, coursePath: lessonPath, sourceText, force: true }) });
+                const _ws215112 = Shell._weakStrong215112(); // ★ v2.15.112: fracos/fortes do aluno (fonte: Mapa de Fracos)
+                const r = await fetch('/api/ai/mindmap/generate', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ lessonName, coursePath: lessonPath, sourceText, force: true, weakSubjects: _ws215112.weakSubjects, strongSubjects: _ws215112.strongSubjects }) });
                 const d = await r.json();
                 if (d && d.ok && d.tree) { st.tree = d.tree; st.author = d.author || 'Meggy'; st.collapsed = new Set(); render(); return; }
                 bodyEl.innerHTML = '<div style="padding:16px;"><div style="color:#f0a35e;font-size:13px;margin-bottom:10px;">' + esc((d && d.error) || 'Não foi possível gerar o mapa agora.') + '</div><button id="mm-try" style="background:#7c4dff;border:none;color:#fff;border-radius:8px;padding:8px 14px;cursor:pointer;font-size:13px;font-weight:600;">Tentar outra vez</button></div>';
@@ -3111,9 +3112,15 @@
                   //   guarda o campo 'flashcards' — sem isto o joiner caía
                   //   sempre na geração completa mesmo com as questões já
                   //   em cache (ver E11).
-                  if (type === 'isa-flashcards' && _jc && Array.isArray(_jc.questions) && _jc.questions.length) {
-                    const _fc = autoCreateFlashcards(_jc.questions);
-                    if (_fc.length) { Shell._renderFlashcardDeck(bodyEl, { flashcards: _fc, lessonName: lessonName, questions: _jc.questions }); return; }
+                  if (type === 'isa-flashcards' && _jc) {
+                    // ★ v2.15.130: cartões de conceito guardados pela worker têm
+                    //   prioridade; derivar das questões é só recurso p/ aulas antigas.
+                    const _stored130 = Array.isArray(_jc.flashcards) ? _jc.flashcards.filter(c => c && c.f && c.b).map(c => ({ f: c.f, b: c.b, subject: lessonName, type: 'concept' })) : [];
+                    if (_stored130.length) { Shell._renderFlashcardDeck(bodyEl, { flashcards: _stored130, lessonName: lessonName, questions: _jc.questions || [] }); return; }
+                    if (Array.isArray(_jc.questions) && _jc.questions.length) {
+                      const _fc = autoCreateFlashcards(_jc.questions);
+                      if (_fc.length) { Shell._renderFlashcardDeck(bodyEl, { flashcards: _fc, lessonName: lessonName, questions: _jc.questions }); return; }
+                    }
                   }
                   // A geração anterior falhou sem salvar — gera de novo abaixo.
                 }
@@ -3153,11 +3160,19 @@
                 //   em Flashcards caía SEMPRE no generateAll inteiro
                 //   (30-60 s+) mesmo com as 10 questões já em cache. Com
                 //   questões em cache, deriva e renderiza direto, sem /api/ai.
-                if (type === 'isa-flashcards' && cached && Array.isArray(cached.questions) && cached.questions.length) {
-                  const _fcFromCache = autoCreateFlashcards(cached.questions);
-                  if (_fcFromCache.length) {
-                    Shell._renderFlashcardDeck(bodyEl, { flashcards: _fcFromCache, lessonName: lessonName, questions: cached.questions });
+                if (type === 'isa-flashcards' && cached) {
+                  // ★ v2.15.130: idem joiner — cartões guardados primeiro.
+                  const _stored130b = Array.isArray(cached.flashcards) ? cached.flashcards.filter(c => c && c.f && c.b).map(c => ({ f: c.f, b: c.b, subject: lessonName, type: 'concept' })) : [];
+                  if (_stored130b.length) {
+                    Shell._renderFlashcardDeck(bodyEl, { flashcards: _stored130b, lessonName: lessonName, questions: cached.questions || [] });
                     return;
+                  }
+                  if (Array.isArray(cached.questions) && cached.questions.length) {
+                    const _fcFromCache = autoCreateFlashcards(cached.questions);
+                    if (_fcFromCache.length) {
+                      Shell._renderFlashcardDeck(bodyEl, { flashcards: _fcFromCache, lessonName: lessonName, questions: cached.questions });
+                      return;
+                    }
                   }
                 }
 
@@ -8368,6 +8383,63 @@ el.scrollTop = 0;
       },
       // ★ v2.2: modal para colar o conteúdo programático depois da criação
       // ★ v2.8 Fase B: modal do plano — ver o plano dia a dia ou montar um novo
+      // ★ v2.15.112 (frente): PDF do plano de estudo — janela de
+      //   impressão formatada (mesmo padrão do PDF do resumo/mapa:
+      //   window.open + documento print-friendly + print automático),
+      //   com as disciplinas por PESO (summary.disciplines ordenadas
+      //   por peso/pct) e o cronograma dia a dia (plan.days). Dados =
+      //   os que a frente já tem de GET /api/plans/:id — sem endpoint
+      //   novo.
+      _v215PlanPdf215112(p) {
+        if (!p) return;
+        const s = p.summary || {};
+        const esc = (x) => Shell._esc(x == null ? '' : String(x));
+        const incLabel215112 = { altissima: 'Altíssima', alta: 'Alta', media: 'Média', baixa: 'Baixa' };
+        const wOf = (d) => (d && d.peso != null ? Number(d.peso) : (d && d.pct != null ? Number(d.pct) : 0));
+        const discs = (Array.isArray(s.disciplines) ? s.disciplines.slice() : []).sort((a, b) => (wOf(b) - wOf(a)) || ((b.horas || 0) - (a.horas || 0)));
+        let rows = '';
+        discs.forEach((d, i) => {
+          const nTop = Array.isArray(d.topicos) ? d.topicos.length : (d.topicos || 0);
+          rows += '<tr><td>' + (i + 1) + '</td><td><b>' + esc(d.nome) + '</b>' + (d.fromEdital ? ' <span class="tag">edital</span>' : '') + (d.intensivo ? ' <span class="tag">intensivo</span>' : '') + '</td><td>' + esc(incLabel215112[d.incidencia] || d.incidencia || '—') + '</td><td>' + (d.peso != null ? esc(d.peso) : '—') + '</td><td>' + (d.horas != null ? esc(d.horas) + 'h' : '—') + '</td><td>' + (d.pct != null ? esc(d.pct) + '%' : '—') + '</td><td>' + nTop + '</td></tr>';
+        });
+        let days = '';
+        (Array.isArray(p.days) ? p.days : []).forEach(dy => {
+          days += '<div class="day"><div class="dayh">Dia ' + dy.day + ' · ' + esc(dy.date) + ' · ' + (dy.minutos || 0) + ' min</div>';
+          (Array.isArray(dy.sessions) ? dy.sessions : []).forEach(ss => { days += '<div class="ses">' + (ss.tipo === 'revisao' ? '🔁 ' : '📚 ') + esc(ss.disciplina) + ' — ' + esc(ss.topico) + ' <span class="min">(' + (ss.minutos || 0) + ' min)</span></div>'; });
+          days += '</div>';
+        });
+        const titulo = 'Plano de estudo — ' + (p.banca || '');
+        const html = '<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>' + esc(titulo) + '</title><style>' +
+          '@page{margin:1.6cm;size:A4;}' +
+          '*{box-sizing:border-box;}' +
+          'body{font-family:Helvetica,Arial,sans-serif;color:#1a1a1a;line-height:1.55;margin:0 auto;padding:20px;max-width:210mm;}' +
+          'h1{font-size:21px;color:#c026d3;border-bottom:2px solid #ff8b9f;padding-bottom:8px;margin:0 0 6px;}' +
+          '.meta{font-size:12px;color:#666;margin-bottom:20px;}' +
+          'h2{font-size:15px;margin:22px 0 8px;border-left:3px solid #ff8b9f;padding-left:10px;}' +
+          'table{width:100%;border-collapse:collapse;font-size:12px;}' +
+          'th,td{border:1px solid #ddd;padding:6px 8px;text-align:left;vertical-align:top;}' +
+          'th{background:#faf0f5;}' +
+          '.tag{font-size:10px;background:#eef;border:1px solid #ccd;border-radius:8px;padding:0 6px;color:#445;}' +
+          '.day{margin-bottom:12px;page-break-inside:avoid;}' +
+          '.dayh{font-size:12.5px;font-weight:700;color:#0e7c86;margin-bottom:3px;}' +
+          '.ses{font-size:12.5px;padding:1px 0 1px 14px;}' +
+          '.min{color:#888;}' +
+          '.bar{margin-bottom:16px;} .bar button{background:#c026d3;color:#fff;border:none;border-radius:8px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer;}' +
+          '@media print{.bar{display:none} body{padding:0}}' +
+          '</style></head><body>' +
+          '<div class="bar"><button onclick="window.print()">Imprimir / Guardar PDF</button></div>' +
+          '<h1>🎯 ' + esc(titulo) + '</h1>' +
+          '<div class="meta">' + (s.totalDays || 0) + ' dias · ' + (s.dailyHours || 0) + 'h/dia · ' + (s.totalHours || 0) + 'h no total · ' + (s.altaSharePct || 0) + '% nas disciplinas de incidência alta/altíssima' + (p.origin === 'meggy-ai' ? ' · 🐩 Gerado pela Meggy' : '') + '</div>' +
+          '<h2>Disciplinas por peso</h2>' +
+          (rows ? '<table><thead><tr><th>#</th><th>Disciplina</th><th>Incidência</th><th>Peso</th><th>Horas</th><th>% do plano</th><th>Tópicos</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p>Sem disciplinas no resumo do plano.</p>') +
+          '<h2>Dia a dia</h2>' + (days || '<p>Sem dias no plano.</p>') +
+          '<script>window.onload=function(){setTimeout(function(){window.print();},300);};</script>' +
+          '</body></html>';
+        const w = window.open('', '_blank');
+        if (!w) { Shell.views._v215Toast('Permita pop-ups para gerar o PDF do plano'); return; }
+        w.document.open(); w.document.write(html); w.document.close();
+      },
+
       showPlanModal(planId, concursoId, opts) {
         let modal = document.getElementById('plan-modal');
         if (modal) modal.remove();
@@ -8381,6 +8453,7 @@ el.scrollTop = 0;
             '<div class="meggy-modal-content" style="max-width:640px;width:100%;max-height:90vh;overflow-y:auto;background:#161b22;border:1px solid rgba(255,255,255,0.08);border-radius:14px;">' +
               '<div class="meggy-modal-header" style="display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,0.06);">' +
                 '<div class="meggy-modal-title" style="font-size:15px;font-weight:600;color:#e6edf3;">🎯 Plano de estudo</div>' +
+                '<span style="flex:1"></span><button id="pm-pdf215112" class="meggy-header-btn" style="font-size:12px;" title="Gerar PDF do plano">🖨️ Gerar PDF</button>' +
                 '<button id="pm-x" style="background:none;border:none;color:#9aa4b8;font-size:22px;cursor:pointer;line-height:1;padding:0 4px;">×</button>' +
               '</div>' +
               '<div id="pm-body" style="padding:16px;"><div style="padding:20px;text-align:center;color:#6b7488;font-size:12px;">Carregando plano...</div></div>' +
@@ -8417,6 +8490,9 @@ el.scrollTop = 0;
             h += '</div>';
             bodyEl.innerHTML = h;
             Shell.views._v215WirePlayButtons(bodyEl, concursoId);
+            // ★ v2.15.112 (frente): botão PDF do plano (peça 1)
+            const _pb215112 = document.getElementById('pm-pdf215112');
+            if (_pb215112) _pb215112.onclick = () => Shell.views._v215PlanPdf215112(p);
           }).catch(() => { const b = document.getElementById('pm-body'); if (b) b.innerHTML = '<div style="color:#ff6b6b;font-size:13px;">Erro ao carregar o plano.</div>'; });
           return;
         }
@@ -9408,6 +9484,39 @@ el.scrollTop = 0;
       return Shell._esc(txt).replace(/\n/g, '<br>');
     },
 
+    // ★ v2.15.112 (frente): fracos/fortes do aluno p/ o mapa mental —
+    //   MESMA fonte do Mapa de Fracos (study-advanced.js, renderRadar):
+    //   localStorage 'gdi-questions-v1' (questões com subject) +
+    //   'gdi-q-srs-v1' (estado SRS por questão; box>0 = acertada).
+    //   Denominador = questões com estado SRS (efectivamente
+    //   respondidas); fracos = acerto <60% (a régua do Mapa de
+    //   Fracos), fortes = acerto ≥80%; top 5 de cada. Sem dados →
+    //   arrays vazios (o worker trata os campos como opcionais).
+    _weakStrong215112() {
+      const out = { weakSubjects: [], strongSubjects: [] };
+      try {
+        const qs = JSON.parse(localStorage.getItem('gdi-questions-v1') || '[]');
+        const srs = JSON.parse(localStorage.getItem('gdi-q-srs-v1') || '{}');
+        if (!Array.isArray(qs) || !qs.length || !srs || typeof srs !== 'object') return out;
+        const by = {};
+        qs.forEach(q => {
+          if (!q || q.id == null) return;
+          const st = srs[q.id];
+          if (!st) return;
+          const s = q.subject || 'Geral';
+          if (!by[s]) by[s] = { graded: 0, correct: 0 };
+          by[s].graded++;
+          if (st.box > 0) by[s].correct++;
+        });
+        const rows = Object.keys(by).map(s => ({ s: s, graded: by[s].graded, acc: by[s].graded ? by[s].correct / by[s].graded : 0 }));
+        const sig = rows.filter(r => r.graded >= 2);
+        const use = sig.length ? sig : rows.filter(r => r.graded >= 1);
+        out.weakSubjects = use.filter(r => r.acc < 0.6).sort((a, b) => a.acc - b.acc).slice(0, 5).map(r => r.s);
+        out.strongSubjects = use.filter(r => r.acc >= 0.8).sort((a, b) => b.acc - a.acc).slice(0, 5).map(r => r.s);
+      } catch (_) {}
+      return out;
+    },
+
     // ★ v2.15.48: listas canónicas do banco de questões (disciplinas +
     //   assuntos por disciplina) — cache em memória + pedido em voo
     //   partilhado; falhar devolve listas vazias (a geração continua).
@@ -9735,6 +9844,31 @@ el.scrollTop = 0;
       }
     },
 
+    // ★ v2.15.112 (frente): aviso GRANDE de lei revogada/substituída.
+    //   O worker (.112+) calcula kbLawWarning112 e grava-o no patch do
+    //   resumo do batalhão; o merge (Object.assign) persiste-o na
+    //   entrada do cache ISA — a frente lê-o de fullCache.lawWarning
+    //   ({law, successor, kind, warning}) vindo de GET /api/ai/cache.
+    //   LIMITE: entradas gravadas pela rota directa POST /api/ai/cache
+    //   passam por sanitizeIsaCacheEntry, que NÃO preserva o campo —
+    //   nesses casos não há aviso (registado nas notas da .112-front).
+    _lawWarningHtml215112(fullCache) {
+      const lw = fullCache && fullCache.lawWarning;
+      if (!lw) return '';
+      const law = (typeof lw === 'object' && lw.law) || '';
+      const successor = (typeof lw === 'object' && lw.successor) || '';
+      const kind = (typeof lw === 'object' && lw.kind) || '';
+      const warning = typeof lw === 'string' ? lw : (lw.warning || '');
+      if (!warning && !law) return '';
+      const title = kind === 'revogada' ? '⚠️ LEI REVOGADA' : '⚠️ LEI SUBSTITUÍDA';
+      let line = '';
+      if (law) line = '<div style="font-size:14px;margin-top:5px;color:#ffe1e1;"><b>' + Shell._esc(law) + '</b>' + (successor ? ' — substituída por <b>' + Shell._esc(successor) + '</b>' : '') + '</div>';
+      return '<div style="background:linear-gradient(135deg,rgba(255,60,60,.20),rgba(255,150,0,.14));border:2px solid #ff5252;border-radius:12px;padding:14px 16px;margin-bottom:14px;">' +
+        '<div style="font-size:17px;font-weight:800;color:#ff6b6b;letter-spacing:.02em;">' + title + '</div>' + line +
+        (warning ? '<div style="font-size:13px;line-height:1.55;color:#ffd7d7;margin-top:5px;">' + Shell._esc(warning) + '</div>' : '') +
+        '</div>';
+    },
+
     // _renderISAResult: toolbar production-faithful (gradient pink→cyan, 4 buttons, cache badge, chain badge)
     async _renderISAResult(type, content, bodyEl, lessonName, fromCache, fullCache) {
       const isaField = type.replace('isa-', '');
@@ -9779,6 +9913,7 @@ el.scrollTop = 0;
         }
       }
 
+      const _lawWarn215112 = (type === 'isa-summary' || type === 'isa-mindmap') ? Shell._lawWarningHtml215112(fullCache) : ''; // ★ v2.15.112: aviso de lei no topo do resumo/pílulas
       // TTS state
       let ttsPlaying = false;
       let ttsUtter = null;
@@ -9835,7 +9970,7 @@ el.scrollTop = 0;
         ? '<div id="gdi-isa-qfeedback21551" class="meggy-chain-badge" style="background:rgba(93,222,218,.08);border-color:rgba(93,222,218,.35);color:#5ddeda;"><i class="bi bi-funnel"></i> <b>Geração:</b> ' + Shell._esc(fullCache.__qFeedback21551) + '</div>'
         : '';
       bodyEl.innerHTML = '<div class="gdi-mat-isa-result" style="max-width:760px;margin:0 auto;">' +
-        chainBadge + _qFb21551 +
+        chainBadge + _lawWarn215112 + _qFb21551 +
         '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;padding:12px 16px;background:linear-gradient(135deg,rgba(255,139,159,.12),rgba(93,222,218,.06));border:1px solid rgba(255,139,159,.2);border-radius:14px;flex-wrap:wrap;">' +
           '<div style="display:flex;align-items:center;gap:8px;min-width:0;">' +
             '<i class="bi ' + icon + '" style="color:#ff8b9f;font-size:20px;flex:none;"></i>' +
