@@ -1,0 +1,7 @@
+<!-- CARTAO -->
+**Trata de:** Capítulo II DO TEMPO E DO LUGAR DOS ATOS PROCESSUAIS Seção I Do tempo — capítulo de Processo civil.
+**Conceitos-chave:** Capítulo IV, DO CUMPRIMENTO DE SENTENÇA QUE RECONHEÇA A EXIGIBILIDADE DE OBRIGAÇÃO .
+<!-- /CARTAO -->
+### Capítulo IV
+
+### DO CUMPRIMENTO DE SENTENÇA QUE RECONHEÇA A EXIGIBILIDADE DE OBRIGAÇÃO DE PRESTAR

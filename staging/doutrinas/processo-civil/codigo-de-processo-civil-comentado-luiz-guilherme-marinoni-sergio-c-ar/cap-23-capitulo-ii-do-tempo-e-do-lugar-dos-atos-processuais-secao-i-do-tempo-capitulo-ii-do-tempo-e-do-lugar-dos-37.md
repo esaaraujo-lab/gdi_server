@@ -1,0 +1,23 @@
+<!-- CARTAO -->
+**Trata de:** Capítulo II DO TEMPO E DO LUGAR DOS ATOS PROCESSUAIS Seção I Do tempo — capítulo de Processo civil.
+**Conceitos-chave:** Capítulo II DO TEMPO E DO LUGAR DOS ATOS PROCESSUAIS Seção I Do tempo.
+<!-- /CARTAO -->
+
+**14. Recurso Inutilmente Sobrestado.** Pode acontecer, ainda, de o recurso ser inutilmente sobrestado, tendo em conta a sua intempestividade. Nesse caso, poderá o interessado requerer o seu imediato não conhecimento ao presidente ou vice-presidente ao tribunal de origem (art. 1.035, § 6.º, CPC). Se houver indeferimento, dessa decisão caberá agravo interno (art. 1.035, § 7.º, primeira parte, CPC).
+
+**15. Não Reconhecimento.** A decisão que nega a existência de repercussão geral tem eficácia panprocessual, valendo para todos os recursos que versem sobre idêntica controvérsia (art. 1.035, § 8.º, CPC). Nesse caso, a Presidência do Supremo Tribunal Federal está autorizada a não conhecer liminarmente o recurso extraordinário, indeferindo-o (arts. 13, V, _c_, e 327, _caput_, RISTF). Idêntica prerrogativa compete ao relator do recurso, acaso a Presidência não o tenha feito desde logo (art. 327, § 1.º, RISTF). Dessa decisão caberá agravo (art. 327, § 2.º, RISTF). Reconhecida a inexistência de repercussão geral da questão debatida no recurso extraordinário, ainda, dispensa-se o recorrente, em sendo o caso, de interpor simultaneamente recurso extraordinário e recurso especial do acórdão local que se assenta em fundamento constitucional e infraconstitucional (súmula 126, STJ – “é inadmissível recurso especial, quando o acórdão recorrido assenta em fundamentos constitucional e infraconstitucional, qualquer deles suficiente, por si só, para mantê-lo, e a parte vencida não manifesta recurso extraordinário).
+Basta, nesse caso, insurgir-se contra a decisão por recurso especial. Com o reconhecimento de inexistência de repercussão geral, o tribunal de origem está autorizado a não conhecer dos recursos extraordinários sobrestados na origem (art. 1.030, I, _a_, CPC).
+
+**16. Reconhecimento.** O recurso que tiver a repercussão geral reconhecida deverá ser julgado no prazo de um ano e terá preferência sobre os demais feitos, ressalvados os que envolvam réu preso e o pedido de _habeas corpus (art. 1.035, § 9.º, CPC)._ A inobservância do prazo de um ano, porém, com a revogação do § 10 do art. 1.035, CPC, pela Lei 13.256/2016, não acarreta retomada automática do trâmite de processamento dos recursos sobrestados.
+
+**17. Aplicação do Precedente para Inadmissibilidade Recursal.** A segunda parte do § 7.º do art.
+1.035, CPC, refere que caberá agravo interno da decisão “que aplicar entendimento firmado em regime de repercussão geral ou em julgamento de recursos repetitivos”. Que decisão é essa? Se é a decisão de inadmissibilidade do presidente ou do vice-presidente do tribunal de origem, então a previsão é desnecessária, porque já contemplada (art. 1.030, I, e § 2.º, CPC). Se é a decisão do relator no STF, igualmente, porque aí rege a espécie a regra geral (art. 1.021, CPC). Pela colocação da matéria, parece que se trata da primeira hipótese. Percebendo o presidente ou vice-presidente do tribunal de origem que a questão recorrida já foi decidida pelo STF, cumpre inadmitir o recurso (arts. 1.030, I, CPC). Dessa decisão caberá agravo interno, acaso a parte entenda que é o caso de demonstrar distinção entre as questões ou os casos decididos (arts. 1.030, § 2.º, e 1.035, § 7.º, segunda parte, CPC). Não reconhecida a distinção, https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=b8bfab3cf87947f0c7e1966929… 17/18 caberá agravo em recurso extraordinário (interpretação conforme a Constituição dos arts. 1.030, § 2.º e 1.035, § 7.º, segunda parte, CPC – conforme ao art. 102, III, CF/1988).
+
+**18. Súmula.** A súmula da decisão sobre a repercussão geral constará de ata, que será publicada no diário oficial e valerá como acórdão.
+
+https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=b8bfab3cf87947f0c7e1966929… 18/18
+
+Sem Nome
+
+Sem Nome Subseção II. Do julgamento dos recursos extraordinário e especial repetitivos Lei 13.105, de 16 de março de 2015 Parte Especial.
+Livro III. DOS PROCESSOS NOS TRIBUNAIS E DOS MEIOS DE IMPUGNAÇÃO DAS DECISÕES JUDICIAIS TÍTULO II. DOS RECURSOS Capítulo VI. DOS RECURSOS PARA O SUPREMO TRIBUNAL FEDERAL E PARA O SUPERIOR TRIBUNAL DE JUSTIÇA Seção II. Do recurso extraordinário e do recurso especial
