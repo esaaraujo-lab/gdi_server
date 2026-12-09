@@ -1,0 +1,9 @@
+<!-- CARTAO -->
+**Trata de:** Capítulo XXV — Ações Especiais Admissíveis no Processo do Trabalho — capítulo de Direito Processual do Trabalho.
+**Conceitos-chave:** reparatória, Tendências.
+<!-- /CARTAO -->
+**e** **_d),_** **que** **acabou** **com** **a** **antiga** **polêmica** **a** **respeito** **da** **competência** **da** **Justiça** **do** **Trabalho** **para** **a** **referida** **ação** **coletiva,** **não** **há** mais **dúvida** **de** **que** **a** **jurisdição** **trabalhista** **passa** **a** **abarcar** **um** **_terceiro_** **_sistema,_** **que** **é** **o** **vocacionado** **à** **_tutela_** **_preventiva_** **_e_**
+### _reparatória_
+**_dos_** **_direitos_** **_ou_** **_interesses_** **_metaindividuais,_** **a** **saber:** **os** **difusos,** **os** **coletivos** **_stricto_** **_sensu_** **e** **os** **individuais** **homogêneos.** **O** fundamento **desse** **novo** **sistema** **de** **acesso** **coletivo** **ao** **judiciário** **trabalhista** **repousa** **nos** **princípios** **constitucionais** **da** indeclinabilidade **da** **jurisdição** **(CF,** **art.** **52,** **XXXV)** **e** **do** **devido** **processo** **legal** **(idem,** **LIV** **e** **LV)** **...”** **(LEITE,** **Carlos** **Henrique** **Bezerra.**
+### Tendências
+**do** **direito** **processual** **do** **trabalho** **e** **a** **tutela** **dos** **interesses** **difusos.** **_Revista_** **_do_** **_MPT,_** **São** **Paulo,** **n.** **20** **_et_** **_seq.,_** **p.** **31,** **set.** **2000).** **Reformulamos,** **assim,** **a** **posição** **que** **assumimos** **anteriormente** **quando** **sustentávamos** **que** **a** **aplicação** **subsidiária,** **_in_** **_casu,_** seria **da** **LACP,** **do** **CDC** **(Título** **III),** **da** **LOMPU,** **da** **LONMP** **(cf.** **_Ministério_** **_Público_** **_do_** **_Trabalho._** **São** **Paulo:** **LTr,** **1998.** **p.** **104).**
