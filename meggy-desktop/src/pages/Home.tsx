@@ -1612,7 +1612,12 @@ function PlayerView({
   const [altError, setAltError] = useState<string | null>(null);
   const [altRetry, setAltRetry] = useState(0);
   const [altDisabled, setAltDisabled] = useState(false);
-  const useAltPlayer = !isAudio && !altDisabled && (isLegacyVideo || nativeFailed);
+  // ★ v1.9.22: no macOS o <video> do WKWebView (AVFoundation) lê TS e os
+  // restantes formatos — o leitor avançado (mpv) não é preciso e o IPC
+  // dele falha no Mac (timeout a ligar ao IPC do mpv, 2026-12-08).
+  // Ordem do Elton 2026-12-08: no Mac só o webplayer. O mpv fica só
+  // para Windows/Linux (o Chromium/WebView2 não lê TS).
+  const useAltPlayer = desktopPlatform() !== "macos" && !isAudio && !altDisabled && (isLegacyVideo || nativeFailed);
   const useAltRef = useRef(false);
   useAltRef.current = useAltPlayer;
 
@@ -1854,17 +1859,35 @@ function PlayerView({
     let startupTimer: number | undefined;
     let everRunning = false;
     (async () => {
-      let start = 0;
-      try {
-        const state = await getUserState();
+      // ★ v1.9.22: a posição guardada NÃO pode bloquear o arranque do mpv —
+      // o GET /userstate tem 30 s de timeout e nenhum retry, e o watchdog
+      // de 15 s só começa DEPOIS do mpv_start. Corrida de 5 s: se a posição
+      // chegar a tempo, arranca nela; senão arranca do início e, se a
+      // posição chegar atrasada (até 15 s depois do arranque), faz seek
+      // para ela. O fetch tem 1 retry, também com timeout curto.
+      const readStart = (state: unknown) => {
         const resume = ((state as Record<string, unknown>)?.resume as Record<string, unknown>) || {};
         // ★ v1.9.16: mesma leitura dos cartões e do <video> — por CAMINHO
         // primeiro (é a chave que a app e o site gravam) e normalizada
         // (o site grava {t}; sem isto o mpv arrancava do zero ou falhava
         // ao receber o objecto onde esperava um número).
-        start = resumeSeconds(resume[lessonPathOf(currentFile, currentFolderPath)] ?? resume[currentFile.link!]);
-        if (start <= 5) start = 0;
-      } catch (_) { /* sem posição guardada — começa do início */ }
+        const s = resumeSeconds(resume[lessonPathOf(currentFile, currentFolderPath)] ?? resume[currentFile.link!]);
+        return s > 5 ? s : 0;
+      };
+      const withTimeout = <T,>(p: Promise<T>, ms: number): Promise<T> =>
+        Promise.race([p, new Promise<T>((_, rej) => window.setTimeout(() => rej(new Error("timeout")), ms))]);
+      const fetchStart = async (): Promise<number> => {
+        try { return readStart(await withTimeout(getUserState(), 5000)); }
+        catch (_) {
+          try { return readStart(await withTimeout(getUserState(), 5000)); }
+          catch (_) { return 0; }
+        }
+      };
+      const startedAt = Date.now();
+      const startPromise = fetchStart();
+      let start = 0;
+      try { start = await withTimeout(startPromise, 5000); }
+      catch (_) { /* posição lenta — arranca do início; o seek tardio trata dela */ }
       if (cancelled) return;
       try {
         // ★ v1.9.11: com ficheiro baixado, o mpv toca o caminho local bruto.
@@ -1879,6 +1902,16 @@ function PlayerView({
       if (cancelled) {
         invoke("mpv_stop").catch(() => {});
         return;
+      }
+      // ★ v1.9.22: arranque sem posição + posição atrasada — faz seek se ela
+      // chegar pouco depois do arranque (nunca depois de 15 s, para não
+      // saltar por cima do que o aluno já viu).
+      if (start === 0) {
+        startPromise.then((late) => {
+          if (cancelled || late <= 5) return;
+          if (Date.now() - startedAt > 15000) return;
+          invoke("mpv_command", { args: ["seek", late, "absolute"] }).catch(() => {});
+        });
       }
       // ★ v1.9.21: o mpv_start resolver não prova que o leitor abriu — o
       // arranque pode falhar depois (URL 404, IPC sem resposta) sem o
