@@ -1,0 +1,10 @@
+<!-- CARTAO -->
+**Trata de:** Preliminares — capítulo de Processo penal.
+<!-- /CARTAO -->
+EUGENIO PACELLI CURSODE PROCESSO PENAL revistae edicao atualizada PACOTE ANTICRIME Lei 13.964,de24.12.2019 atlas Atualizacoes no site:
+en www.eugeniopacelli.com.br
+
+Grupo Editorial Nacional OGEN|GrupoEditorialNacional-maiorplataformaeditorialbrasileiranosegmento cientifico,tecnicoeprofissional-publica conteuidos nas areas de concursos,cienciasjuri-dicas,humanas,exatas,dasaudeesociaisaplicadas,alemdeproverservicosdirecionados aeducacaocontinuada.
+AseditorasqueintegramoGEN,dasmaisrespeitadasnomercadoeditorial,construiram catalogosinigualaveis,com obrasdecisivasparaaformacaoacademicaeoaperfeicoamento devariasgeracoesdeprofissionaise estudantes,tendosetornadosinonimodequalidade eseriedade.
+AmissaodoGENedosnucleosdeconteuidoqueocompoeméproveramelhorinformacao cientificaedistribui-lademaneiraflexiveleconveniente,aprecosjustos,gerandobeneficios eservindoaautores,docentes,livreiros,funcionarios,colaboradoreseacionistas.
+Nossocomportamentoéticoincondicionalenossaresponsabilidadesocialeambiental saoreforcadospelanaturezaeducacionaldenossaatividadeedaosustentabilidadeao crescimentocontinuoearentabilidadedogrupo.
