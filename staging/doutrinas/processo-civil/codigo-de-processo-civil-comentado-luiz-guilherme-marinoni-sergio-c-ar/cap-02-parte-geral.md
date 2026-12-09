@@ -1,0 +1,7 @@
+<!-- CARTAO -->
+**Trata de:** Parte Geral — capítulo de Processo civil.
+**Conceitos-chave:** Parte Geral.
+<!-- /CARTAO -->
+## Parte Geral
+
+### 1. Parte geral e parte especial. O Código está dividido em parte geral e parte especial. A divisão entre parte geral e parte especial serve tradicionalmente para evidenciar a existência de normas e institutos que servem para compreensão e estruturação de todo o processo civil, enquanto outras normas e institutos possuem um alcance circunscrito apenas a determinadas espécies procedimentais ou atendem a finalidades especificadas adscritas à tutela jurisdicional dos direitos. No entanto, existem várias matérias disciplinadas ao longo da parte especial que na verdade possuem aplicação geral: a disciplina dos recursos, por exemplo, obviamente tem caráter geral, nada obstante esteja inserida na parte especial. Nada obstante, a necessidade de o Código ser visto como um sistema – ainda que em permanente reconstrução e mesmo em alguns casos construção – faz com que a ligação entre a parte geral e a parte especial coloque-se não apenas no fluxo que pode ser visto pela lógica tradicional da parte geral para a parte especial, mas também em uma interdependência de sentido que atua igualmente na direção da parte especial para a parte geral. Com isso, as disposições da parte especial também têm o condão de colaborar na interpretação e aplicação do Código como um todo. Trata-se de exigência ligada à racionalidade do direito, especialmente no que tange à necessidade de coerência (art. 926, CPC).
