@@ -18724,7 +18724,7 @@ async function handlePlansList(request, url){
         try { const _jc = await fbMergeTableRows('concursos', [], { rowDefaults: { username: user }, insertFilter: function(r){ return r.username === user; }, freshJournal: true }); for (const _c of (_jc || [])){ if (_c && _c.id !== undefined && _c.id !== null) _aliveConcursos.add(String(_c.id)); } } catch (_) {} // ★ v2.15.83: fusão fresca — o concurso pode só existir no journal acabado de gravar
       } else { _aliveConcursos = new Set(); }
     } catch (_) { _aliveConcursos = null; }
-    const plans = _prs.map(x => { let crossed = false; try { crossed = !!JSON.parse(x.plan || '').crossed; } catch (_) {} return { id: x.id, concursoId: x.concurso_id, banca: x.banca, name: x.name, examDate: x.exam_date, dailyHours: x.daily_hours, totalDays: x.total_days, origin: x.origin || 'deterministico', editalSource: x.edital_source || null, editalUrl: x.edital_url || null, bancaProfile: x.banca_profile || null, crossed, orphaned: x.concurso_id ? (_aliveConcursos ? !_aliveConcursos.has(String(x.concurso_id)) : false) : false, createdAt: x.created_at }; });
+    const plans = _prs.map(x => { let crossed = false; try { crossed = !!JSON.parse(x.plan || '').crossed; } catch (_) {} return { id: x.id, concursoId: x.concurso_id, banca: x.banca, name: x.name, examDate: x.exam_date, dailyHours: x.daily_hours, totalDays: x.total_days, origin: x.origin || 'deterministico', editalSource: x.edital_source || null, editalUrl: x.edital_url || null, bancaProfile: x.banca_profile || null, plan: x.plan, crossed, orphaned: x.concurso_id ? (_aliveConcursos ? !_aliveConcursos.has(String(x.concurso_id)) : false) : false, createdAt: x.created_at }; });
     return new Response(JSON.stringify({ ok: true, plans }), { headers: CORS_JSON });
   } catch (e) {
     const _snap=await loadTableSnapshot('study_plans');
@@ -19090,6 +19090,54 @@ function planAiFailReason(resp){
 function planAiModelId(m){ return String(m || '').replace(/^cf:/, ''); }
 
 // POST /api/plans/generate — gera o plano com a Meggy (IA) e salva em D1
+// ★ v2.15.131 (Fix B): cópia do plano na pasta do concurso (Drive), por
+//   aluno — regra do Elton 2026-12-06 15:06: o plano salva-se para o
+//   utilizador (conta, study_plans) E na pasta do concurso, quando o
+//   concurso tem pasta. Resolução: concurso_sources (a 1ª fonte por
+//   sort_order — um concurso pode ter várias fontes; a cópia vai para a
+//   pasta da fonte primária) → course_path → parseCoursePath →
+//   navegação por segmentos a partir da raiz do drive (o mesmo padrão
+//   do handleCourseAdd). Subpasta 'Planos' via find-or-create genérico
+//   (gdiSharedMeggyDeepSubfolderId serve qualquer pasta-pai) e escrita
+//   com upsert por nome (gdiWriteFolderDotfile: procura por nome →
+//   PATCH se existir, cria se não — regenerar substitui o ficheiro do
+//   mesmo aluno). NUNCA lança: qualquer falha vira console.warn e a
+//   resposta da geração fica intacta.
+async function planCopyToConcursoFolder131(st, d1, concursoId, user, planJson){
+  try {
+    if (!concursoId || !planJson) return;
+    const srcRows = await fb61ReadAll(st, d1, 'SELECT course_path FROM concurso_sources WHERE concurso_id = ? ORDER BY sort_order, rowid', [concursoId], 'concurso_sources', function(r){ return String(r.concurso_id) === String(concursoId); });
+    const coursePath = (srcRows && srcRows.length) ? String(srcRows[0].course_path || '') : '';
+    if (!coursePath){ console.warn('[v2.15.131] plano ' + concursoId + ' sem pasta de concurso (concurso_sources vazio) — cópia no Drive saltada'); return; }
+    const parsed = (typeof parseCoursePath === 'function') ? parseCoursePath(coursePath) : null;
+    if (!parsed){ console.warn('[v2.15.131] course_path inválido p/ cópia do plano: ' + coursePath); return; }
+    const gd = gds[parsed.driveIndex] || gds[0];
+    if (!gd){ console.warn('[v2.15.131] sem drive p/ cópia do plano (' + coursePath + ')'); return; }
+    let folderId = (gd.root && gd.root.id) || gd.rid || gd.rootId || null;
+    if (!folderId){ try { folderId = await gdiUserFolderId(gd); } catch (_) {} }
+    if (!folderId){ console.warn('[v2.15.131] raiz do drive irresolúvel p/ cópia do plano (' + coursePath + ')'); return; }
+    const parts = String(parsed.subPath || '').split('/').filter(Boolean);
+    if (!parts.length){ console.warn('[v2.15.131] course_path sem subpasta p/ cópia do plano: ' + coursePath); return; }
+    const opts = await gd.requestOptions();
+    for (const part of parts){
+      let dec = part; try { dec = decodeURIComponent(part); } catch (_) {}
+      const q = "'" + folderId + "' in parents and name = '" + driveEscape(dec) + "' and trashed = false and mimeType = 'application/vnd.google-apps.folder'";
+      const r = await fetch('https://www.googleapis.com/drive/v3/files?' + enQuery({ includeItemsFromAllDrives: 'true', supportsAllDrives: 'true', q, fields: 'files(id)', pageSize: '1' }), opts);
+      if (!r.ok){ console.warn('[v2.15.131] navegação p/ a pasta do concurso falhou em "' + dec + '" (HTTP ' + r.status + ') — cópia do plano saltada'); return; }
+      const j = await r.json();
+      if (!j.files || !j.files[0]){ console.warn('[v2.15.131] segmento "' + dec + '" não encontrado no Drive — cópia do plano saltada'); return; }
+      folderId = j.files[0].id;
+    }
+    const planosId = await gdiSharedMeggyDeepSubfolderId(gd, folderId, 'Planos');
+    if (!planosId){ console.warn('[v2.15.131] subpasta Planos irresolúvel — cópia do plano saltada'); return; }
+    const fileName = ('Plano - ' + String(user || 'aluno').replace(/[\/\\]/g, '_') + '.json').slice(0, 180);
+    const wr = await gdiWriteFolderDotfile(gd, planosId, fileName, planJson);
+    if (!wr || !wr.ok) console.warn('[v2.15.131] escrita da cópia do plano falhou: ' + ((wr && wr.reason) || 'sem resposta'));
+  } catch (e) {
+    try { console.warn('[v2.15.131] cópia do plano p/ a pasta do concurso falhou: ' + String((e && e.message) || e).slice(0, 120)); } catch (_) {}
+  }
+}
+
 async function handlePlanGenerate(request){
   const user = await gdiSessionUser(request);
   if (!user) return new Response(JSON.stringify({ ok: false, error: 'auth' }), { status: 401, headers: CORS_JSON });
@@ -19343,6 +19391,7 @@ async function handlePlanGenerate(request){
     const _bpVal = bancaProfile ? bancaProfile.banca : null;
     await fb61Write(_st, function(){ return d1.prepare('INSERT INTO study_plans (id,username,concurso_id,banca,name,exam_date,daily_hours,total_days,plan,origin,edital_source,edital_url,banca_profile,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)').bind(planId, user, concursoId, finalBanca, planDoc.name, finalExamDate, dailyHours, plan.summary.totalDays, _pJson, origin, editalSource, editalUrl, _bpVal, now, now).run(); }, { id: fbOpId(), ts: now, table: 'study_plans', action: 'insert', key: { id: planId }, row: { id: planId, username: user, concurso_id: concursoId, banca: finalBanca, name: planDoc.name, exam_date: finalExamDate, daily_hours: dailyHours, total_days: plan.summary.totalDays, plan: _pJson, origin: origin, edital_source: editalSource, edital_url: editalUrl, banca_profile: _bpVal, created_at: now, updated_at: now } });
     if (_st.ops.length && !(await fb61Flush(_st))) return new Response(JSON.stringify({ ok: false, error: D1_QUOTA_MSG_21561 }), { status: 503, headers: CORS_JSON });
+    await planCopyToConcursoFolder131(_st, d1, concursoId, user, _pJson); // ★ v2.15.131 (Fix B): cópia na pasta do concurso (Drive), por aluno — nunca falha a geração
     return new Response(JSON.stringify({ ok: true, planId, concursoId, origin, editalSource, editalNote, crossed, fallback, fallbackReason, model: aiModel, summary: plan.summary, days: plan.days, bancaProfile, career: career112 || null, careers: careers112.map(function(c){ return c.name; }), journalFallback: _st.on ? true : undefined }), { headers: CORS_JSON });
   } catch (e) {
     return new Response(JSON.stringify({ ok: false, error: fbErrorText21561(e) }), { status: 500, headers: CORS_JSON });
