@@ -1,0 +1,112 @@
+<!-- CARTAO -->
+**Trata de:** RECONHECIMENTO DOS FILHOS — capítulo de Direito Civil.
+**Conceitos-chave:** RECONHECIMENTO DOS FILHOS.
+<!-- /CARTAO -->
+     Formas — 11.4 Consentimento — 11.5 Impugnação — Leitura RECONHECIMENTO DOS FILHOS Sumário: 11.1. Distinções legais — 11.2. Reconhecimento
+
+BP w NH Julie Cristine Delenski, O novo direito da filiação, 24.
+   Sílvio Venosa, Direito Civil: Direito de Família, 304.
+   Silvio Rodrigues, Direito Civil: Direito de Família, 318.
+já concebido, pode o genitor não esperar o nascimento para reconhecê-lo.
+da origem genética. É um ato espontâneo, solene, público e incondicional.
+Como gera o estado de filiação, é irretratável e indisponível. Não pode estar É possível o reconhecimento antes do nascimento, não sem condicionar o reconhecimento à sobrevivência do nascituro. Como a lei resguarda seus direitos (CC 2.º). Com receio de falecer antes do nascimento do filho Mesmo que o filho nasça sem vida, o reconhecimento existiu e foi válido, devendo proceder-se ao registro do seu nascimento (LRP 53).
+  O reconhecimento voluntário da paternidade não depende da prova sujeito a termo, sendo descabido o estabelecimento de qualquer condição tunc, retroagindo à data da concepção.
+   No entanto, os filhos fruto de inseminação artificial heteróloga, em que o sêmen é de doador anônimo, dispõem da condição de filho por O reconhecimento espontâneo ou judicial do filho tem eficácia declaratória, constatando uma situação preexistente. Isto é, tem efeito ex deliberação legal (CC 1.597 V).
+   Somente os filhos havidos no casamento não precisam ser reconheci estável e lhe emprestar menos valor do que a uma certidão de casamento.
+ o parentesco entre pai e mãe não casados. Na verdade, conforme Silvio estranha ao Direito.?
+ 11.2. RECONHECIMENTO VOLUNTÁRIO dos, pois gozam da presunção legal de serem filhos dos cônjuges. Apesar de a união estável ter status de entidade familiar, merecedora da tutela do Estado, os filhos precisam ser reconhecidos. Pacífica a doutrina em afirmar que não há presunção legal da paternidade, nem mesmo se os genitores admitir dita presunção. Não se pode desprezar uma sentença de união paternidade." Ou seja, é o ato de reconhecimento do filho que estabelece Venosa, enquanto não houver o reconhecimento, a filiação biológica é viverem em longa união estável.? Porém, havendo prova pré-constituída da união, como contrato de convivência ou decisão judicial declarando sua vigência no período coincidente com a época da concepção, é imperioso MANUAL DE DIREITO DAS FAMÍLIAS + Maria Berenice Dias
+
+   Ainda que o casamento seja nulo, retroagindo a anulação à data de | Totalmente desnecessária a norma que reconhece o estado de filiação, mesmo que tenha havido a anulação do casamento dos pais (CC 1.617). O sua celebração, pela má-fé dos cônjuges (CC 1.563), produz todos os efeitos | qualquer punição em decorrência da postura dos pais. Se um dos cônjuges estado civil dos pais nenhuma influência tem com referência à prole. Basta atentar à regra constitucional que iguala todos os filhos (CR 227 $ 6.º).
+com relação aos filhos (CC 1.561 $ 2.º), até porque eles não podem sofrer | estava de boa-fé, o casamento é declarado putativo e tem validade até sua desconstituição (CC 1.561).
+     de cas o N (CC 1.613). É ato livre, pessoal, irrevogável e de eficácia erga omnes Não cimento, se ele deixou descendente (CC 1.609 parágrafo único e ECA alguém sem pai registral, qualquer um que o reconhecesse como filho iria sucessórios.
+é um negócio jurídico, é um ato jurídico stricto sensu. Assim, inadmissível arrependimento. O pai é livre para manifestar sua vontade, mas os efeitos Também pode ocorrer na via administrativa, por registro tardio, mediante a presença de todos e de duas testemunhas.
+  É possível o reconhecimento do filho posteriormente ao seu fale 26 parágrafo único). Ou seja, o filho precisa ter sucessores. A exigência se explica, porque poderia facilmente dar margem a fraudes. Falecendo adquirir a qualidade de seu herdeiro ou beneficiário. De qualquer forma, se, ainda assim, for levado a efeito registro póstumo, não haverá efeitos do reconhecimento são os estabelecidos na lei. Ele não pode impugnar a particular.
+paternidade depois, a não ser na hipótese de erro ou falsidade do registro.
+  Ainda que seja um ato personalíssimo do declarante, admissível que o registro seja levado a efeito por procurador com poderes especiais (LRP 59). A procuração pode ser outorgada por instrumento público ou Cap. 11 + RECONHECIMENTO DOS FILHOS 243 Outro dispositivo para lá de inútil: o filho fica sob a guarda de quem o reconheceu (CC 1.612). É claro que o filho registrado exclusivamente por um dos genitores, necessariamente ele será o seu guardião. Constituem uma família monoparental.
+lar conjugal se não houver o consentimento do seu cônjuge (CC 1.611).
+  Mais um absurdo: se o genitor for casado, o filho não pode residir no
+6. Arnaldo Rizzardo, Direito de Família, 607.
+5. Paulo Lôbo, Código Civil comentado..., 99.
+
+ 11.2.1. Legitimidade
+7. Paulo Lôbo, Código Civil comentado... 100.
+ou companheiro, instaura-se um procedimento informal, que não dispõe implantação de óvulo fecundado no útero de quem não é a mãe biológica — surge a figura da mãe gestacional. É ela que leva a gestação a termo Indicando a mãe, no ato do registro, como pai quem não é seu marido dos requisitos de uma ação judicial (Lei 8.560/1992). Simplesmente se desencadeia o procedimento investigatório.
+  Na hipótese de gestação por substituição - técnica que permite a e é o seu nome que consta na Declaração de Nascido Vivo. Apresentado termo de compromisso firmado pela doadora temporária do útero, trazendo esta informação, seu nome não será inscrito no registro. Constará o nome da mãe que não é a mãe biológica. É a mãe afetiva. Comprovado que a gestação foi fruto de inseminação artificial, havendo prova do Quando o genitor é casado, para reconhecer o filho havido fora do casamento, não necessita da anuência do seu cônjuge. A relação de filiação irradia-se perante todos os parentes, mas é claro que não alcança o consorte.”
+  A mãe pode registrar o filho somente em seu nome. Não é obrigada a informar quem é pai. Quer por não saber quem é ele, ou por não querer que o filho tenha o nome dele. Não há como forçá-la. Mesmo que ela seja casada ou viva em união estável com o genitor.
+registrar o filho em nome de ambos os genitores, mediante a apresentação Vivendo os genitores em união estável, havendo prova da vigência da união à época da concepção, indispensável reconhecer a possibilidade de o declarante proceder ao registro do filho também em nome do companheiro.
+ao registro do filho, no prazo de até 45 dias do seu nascimento (LRP 52 e 2.º). Quer o pai, quer a mãe pode comparecer sozinho ao registro civil e da certidão de casamento. Sem a comprovação de que o outro genitor é seu cônjuge, o filho não pode ser registrado em nome dos dois.
+   Compete ao pai ou à mãe, em conjunto ou isoladamente, proceder familiar (CR 227).
+ 244 + Maria Berenice Dias A norma é escancaradamente inconstitucional. Nada justifica a necessida de da vênia marital, pois deve prevalecer o melhor interesse da criança, MANUAL DE DIREITO DAS FAMÍLIAS sendo-lhe assegurado, com prioridade absoluta, o direto à convivência
+
+    e, ET.
+11.2.2. Capacidade
+ 8. CNJ- Provimento 63/2017.
+ 10. Idem, ibidem.
+no Machado. No caso de reconhecimento da paternidade, é necessária reconhecimento. Quando a mãe é absolutamente incapaz, com a apre a genitora esteja acompanhada de sua representante legal.'º filho, seja pelo pai, seja pela mãe.
+  O dispositivo que impede ser o filho reconhecido por outrem, quando está registrado em nome de ambos os pais (CC 1.604), foi relativizado. Na ação declaratória de parentalidade biológica ou socioafetiva, quando o filho multiparentalidade.
+   Provimento do Conselho Nacional de Justiça”! admite que se proce
+ 9. Bruno Mangini Machado, Da filiação e do reconhecimento dos filhos, 760.
+ 11. CNJ- Provimento 63/2017, substancialmente alterado pelo Provimento 83/2019.
+  Quando o genitor é menor de 16 anos, cabe distinção feita por Bru autorização judicial. O representante do genitor não pode proceder ao sentação da Declaração de Nascido Vivo, possível o registro, contanto que Quando um ou ambos os genitores estão sujeitos à curatela, é necessário atentar aos seus limites, não havendo impedimento ao registro do tem vínculo de filiação com o pai registral, possível o reconhecimento da da, junto ao Cartório do Registro Civil, o registro voluntário de filiação socioafetiva, de quem tiver mais de 12 anos de idade. É indispensável a concordância dos pais registrais e o consentimento do filho para o reconhecimento da multiparentalidade, ou paterna ou materna. Somente é possível administrativamente o registro de um ascendente. O expediente, Não há qualquer referência na lei à capacidade do pai para proceder testar (CC 1.860 parágrafo único), e pode inserir cláusula testamentária de reconhecimento de filho (CC 1.609 III), não há motivo para se exigir que seja assistido, para proceder ao registro.”
+ao reconhecimento do filho. Se o genitor é relativamente capaz, não precisa ser assistido por seu representante no ato do registro. Como é apto para consentimento informado de todos, é possível o registro em nome da a necessidade de demanda judicial.
+mãe biológica. O registro é feito diretamente junto ao registro civil, sem Cap. 11 + RECONHECIMENTO DOS FILHOS | 245
+
+11.3. FORMAS O registro da filiação socioafetiva com relação a mais de um ascendente depende de demanda judicial.
+        MANUAL DE DIREITO DAS FAMÍLIAS Maria Berenice Dias + Ministério Público. O registro depende do parecer for favorável.
+com as provas da existência do vínculo socioafetivo, deve ser submetido ao O reconhecimento deve ser feito diretamente perante o oficial do ` registro civil. O Conselho Nacional de Justiça uniformizou os modelos de certidão de nascimento, determinando a inclusão da naturalidade, da residência e o CPF dos pais e dos filhos.!?
+1.607). Ou seja, os genitores, ainda que não casados e mesmo não mantendo O registro pode ser procedido em conjunto ou separadamente (CC gistro do filho em nome de ambos. É o que ocorre nas parcerias parentais, galidade entre os dois. São pais, mas não são um par. Formam duas famílias monoparentais. No assento, contudo, não deve haver a indicação do estado união estável, podem comparecer juntos ao cartório para proceder ao re quando duas pessoas desejam ter filhos sem estabelecerem vínculo de conju civil dos pais (Lei 8.560/1992 5.º). A explicitação não foi reproduzida no Código Civil, mas continua em vigor. Como existe a possibilidade de o reconhecimento ser levado a efeito em separado, não há qualquer impedimento para que os genitores o façam em momentos distintos. Não são lavrados dois registros. É somente acrescentada a filiação no registro já realizado. Assim, pode o pai reconhecer o filho já registrado pela mãe. Porém, é necessária O reconhecimento também pode ser feito por escritura pública ou escrito particular (CC 1.609 II). Qualquer documento de autoria indiscutível Há possibilidade de a declaração ser inserida no pacto antenupcial (CC serve. Até mensagem via internet cuja autenticidade possa ser comprovada.
+1.653). Mesmo que não ocorra o casamento - o que torna ineficaz o pacto =, O reconhecimento do filho é hígido e eficaz (CC 1.609 II e 1.610).
+a concordância dela. Ainda que não conste da lei tal exigência, é a solução que melhor atende ao interesse do próprio filho. Demonstrando-se injustificável a resistência da mãe em concordar com o reconhecimento, cabe ao juiz suprir a manifestação de vontade e autorizar o registro.
+        12. CNJ- Provimento 63/2017.
+“SE Afirmada a paternidade de modo claro, seja no documento que for apresentado em cartório, o oficial deve proceder à devida averbação no assento de nascimento. Mas antes precisa dar ciência ao genitor registral.
+
+h
+ 14. Idem, 116.
+ 13. JCJF - Enunciado 643: O rompimento do testamento (art. 1.973 do Código Civil) se
+   refere exclusivamente às disposições de caráter patrimonial, mantendo-se válidas e eficazes as de caráter extrapatrimonial, como o reconhecimento de filho e o perdão ao indigno.
+prova para eventual ação declaratória da parentalidade.
+tação expressa e direta perante o juiz, mesmo que não seja objeto único e seus funerais ou doações de pouca monta. Mesmo que não se trate de um Era vedado, de modo expresso, o reconhecimento de filho na ata do casamento (Lei 8.560/1992 3.º). Dita proibição não foi reproduzida objeto da legislação especial é de se reconhecer que a vedação não persiste.
+Assim, ainda que não mais se possa falar em “legitimação” de filho, em que, em boa hora, foi excluída.
+   Afirmando alguém, em juízo, de forma expressa e direta, que é pai ou mãe de determinada pessoa, a declaração tem validade. Desnecessário a paternidade na presença de qualquer magistrado, este deve tomar a declaração a termo e encaminhá-la ao juiz competente, que determina a averbação no assento de nascimento.
+Faltando clareza à declaração, cabe suscitar incidente de dúvida (LRP 198).
+Ainda que não se proceda ao registro, serve o documento como meio de Possível o reconhecimento da paternidade até via codicilo (CC 1.881):
+escrito particular datado e assinado, em que alguém faz deliberações sobre testamento, é um escrito particular e vale como tal (CC 1.609 II).
+no Código Civil. O silêncio do legislador, por certo, afasta a injustificável proibição. Como esse tema não diz respeito ao procedimento investigatório face da igualdade constitucional, nada impede o reconhecimento na ata do casamento. Como pode ser feito em qualquer documento e por manifes principal do ato que o contém (CC 1.609), não se justificava a limitação que a afirmativa seja feita ao juiz da vara dos registros públicos. Afirmada morte. Pode ser levado a efeito em qualquer das espécies de testamento suas vicissitudes. Em outras palavras, a validade do reconhecimento não O testamento é o modo voluntário mais utilizado para o reconhecimento de filhos extramatrimoniais. O genitor não compromete a “paz (CC 1.862 e 1.886). Mesmo que o testamento seja revogado, anulado ou rompido,” a filiação que foi reconhecida é válida (CC 1.610). O testamento é mero suporte instrumental do reconhecimento, não ficando sujeito às depende da eficácia ou até mesmo da sobrevivência do instrumento."”
+familiar”, mas não deixa de reconhecer o filho, nem que seja após a sua Cap. 11 - RECONHECIMENTO DOS FILHOS (247
+
+11.4. CONSENTIMENTO
+15. CNJ- Provimentos 12/2010 e 16/2012.
+16. Belmiro Pedro Welter, Inconstitucionalidade do processo de adoção judicial, 81.
+  Para o reconhecimento de filho maior de idade, é indispensável sua concordância (CC 1.614). Não estabelece a lei a forma de manifestação do consentimento. Igualmente, nada é referido sobre a discordância do filho, se pode ser imotivada ou se precisa ser justificada. Em face de falta de especificidade, há que se admitir que a negativa pode ser imotivada.
+  O reconhecimento dos filhos menores de 18 anos não depende de seu consentimento (CC 1.614). A dispensa é injustificável. Basta lembrar razão deve ter o direito de se manifestar, ao menos se já for adolescente. O ordenamento jurídico precisa ser interpretado com lógica, com coerência, que, na adoção, é necessário o consentimento do adolescente (ECA 45 § 2.º). Somente não é ouvido se ainda for criança, ou seja, se tiver menos de 12 anos de idade. Assim, no ato de seu reconhecimento, com muito mais com unidade constitucional, principalmente com base no superprincípio ma, nada justifica o registro de um adolescente sem que lhe seja dada a oportunidade de se manifestar.
+da proteção absoluta e integral da criança e do adolescente.! Dessa fortério Público precisa ingressar com a ação investigatória de paternidade e Isso porque, negando-se aquele que foi indicado como genitor de nada acontece. Não é determinada a inserção do seu nome no assento de ele terá que ser citado. E, mesmo que haja pedido de alimentos, só serão devidos a partir da citação.
+proceder ao registro do filho e se recusando a realizar o exame do DNA, nascimento. O procedimento termina. Dele nada se aproveita. O MinisVez por outra o Conselho Nacional de Justiça tenta criar mecanismos para Admitindo o réu, na ação investigatória de paternidade, a procedên cia do pedido, trata-se de reconhecimento voluntário. Ocorre a extinção do havidos fora do casamento — tanto o reconhecimento voluntário como o co pelo ECA (26) e pelo Código Civil (1.609). Ainda assim, nunca funcionou.
+ampliar o número de registros." Todos infrutíferos.
+processo com resolução de mérito (CPC 487 III a) e a sentença é averbada no registro de nascimento do investigante.
+   Os procedimentos de averiguação oficiosa da paternidade de filhos acto — são regulados pela Lei 8.560/1992. Suas normas foram incorporadas 248 MANUAL DE DIREITO DAS FAMÍLIAS + Maria Berenice Dias
+
+11.5. IMPUGNAÇÃO
+ 17. Paulo Lôbo, Código Civil comentado... 129.
+ 18. Gustavo Tepedino, Temas de Direito Civil, 567.
+paternidade.”
+   Cuida-se do exercício do direito constitucional de liberdade, não dade biológica. É a chamada denúncia vazia. Cabe figurar a hipótese de o filho ter constituído com o companheiro da mãe uma filiação socioafetiva. Não pode prevalecer o reconhecimento do genitor biológico sobre o vínculo construído pela convivência familiar e que assumiu as vestes da art. 27 do ECA, que diz ser imprescritível o direito ao reconhecimento do estado de filiação. Ora, o fato de ter havido o reconhecimento voluntário E T E R havendo necessidade de comprovar erro, falsidade ou inexistência da ver A limitação temporal - quatro anos - entra em rota de colisão com o da paternidade não pode afetar o direito do filho de impugná-lo. Não há ou testamento, somente será averbada a filiação se houver a manifestação não possa se opor, recomendável dar ciência à genitora.
+favorável do filho. O reconhecimento de filho maior é ato complexo e apenas consuma seus efeitos quando do seu consentimento. São dois atos investigação de paternidade às avessas. Esse é dos dispositivos que mais gera Sem a concordância, não há como se proceder ao registro, mesmo que a paternidade esteja comprovada por exame de DNA. Basta atentar que tem haver suprimento judicial do consentimento para esse fim. Ainda que ela Comparecendo ambos - pai e filho - perante o cartório do registro, antes de proceder à averbação, o oficial deve colher a manifestação expressa do filho. Efetuado o reconhecimento por escritura pública, escrito particular distintos e complementares.”
+   Pelo prazo decadencial de quatro anos, a partir da maioridade, pode o filho impugnar o seu reconhecimento (CC 1.614). Trata-se do direito de não ter como genitor quem o reconheceu como filho. É quase uma ação de polêmica em sede doutrinária, dando ensejo a decisões judiciais díspares.
+Ainda que a norma se encontre no capítulo que trata do reconhecimento dos filhos extramatrimoniais, descabido não assegurar o mesmo direito ao filho havido na constância do casamento, sob pena de se lhe oferecer o filho o direito de impugnar a paternidade (CC 1.614). Não é possível tratamento desigual.'* Cap. 11 - RECONHECIMENTO DOS FILHOS | 249
+
+LEITURA COMPLEMENTAR pai registral, que sabia da inexistência do vínculo biológico, não se anula registro civil.?
+COMEL, Denise Damo. Paternidade responsável. 2. ed. Curitiba: Juruá, 2009.
+   Reconhecida a existência de um vínculo de filiação afetiva com o o registro.” Caso o filho tenha mais de 12 anos e com a concordância de todos, possível o registro da filiação multiparental, diretamente junto ao que é imprescritível a ação negatória de paternidade (CC 1.601). O lapso por que limitar o direito de investigar a paternidade ao exíguo prazo da impugnação da filiação. Não cabem dois pesos e duas medidas, uma vez Como a pretensão investigatória é imprescritível, o eventual registro da paternidade não pode obstaculizar o seu exercício. Reconhecida a filiação, a desconstituição do registro é um singelo efeito anexo da sentença.
+decadencial não se amolda ao novo direito de filiação e não pode subsistir.
+ 250 | MANUAL DE DIREITO DAS FAMÍLIAS + Maria Berenice Dias reito de família — Abandono afetivo e alimentos. Revista Brasileira de Direito TARTUCE, Flávio. O princípio da solidariedade e algumas de suas aplicações ao di das Famílias e Sucessões. Porto Alegre, Magister; Belo Horizonte, IBDFAM,
+        22. CNJ- Provimento 63/2017.
+      WELTER, Belmiro Pedro. Coisa julgada na investigação de paternidade. 3. ed. Porto Alegre: Síntese, 2010.
+         é irrevogável e irretratável, podendo ser anulado somente quando demonstrada
+        20. Sílvio Venosa, Direito Civil: Direito de Família, 313.
+         Ação negatória de paternidade. Registro voluntário. Ausência de vício de consen         timento. Irrevogabilidade. Reconhecimento da paternidade socioafetiva. 1) O re         conhecimento civil da paternidade, nos termos do artigo 1.609, do Código Civil, a existência de vício de consentimento. 2) Quando a parte reconhece a filiação de forma livre, consciente e espontânea, estabelecendo com o menor um vínculo so          cioafetivo, não há que se falar em anulação do registro civil. 3) Apelo não provido.
+         (TJAP — APL 0007345-60.2017.8.03.0002, Rel. Des. Gilberto Pinheiro, p. 15/07/2019).
+            n. 30. p. 5-34, out.-nov. 2012.
+      VELOSO, Zeno. Direito brasileiro da filiação e da paternidade. São Paulo: Malhei “O ros, 1997.
+
+12.1. UMA JUSTIFICATIVA Chamar de investigação de paternidade todas as demandas que procuram a identificação dos vínculos de filiação demonstra certo ranço cultural. A expressão “investigação” tem colorido policialesco. Assim, na chamada ação “investigatória de paternidade”, parece que deve o juiz bancar Referências legais: CC 1.601 e 1.614; CPC 178 II, 693 a 699; ECA 27; Lei 6.015/1973 (Lei dos Registros Públicos - LRP) 102 3.º; Lei 8.560/1992 2.º $$ 4.º a 6.º, e 7.º; Lei 5.478/1968 (Lei de Alimentos - LA) 13 § 2.º; Lei 12.004/2009; Lei 12.010/2009 5.º; Lei 12.662/2012; CNJ - Provimentos 12/2010, 16/2012 e 63/2017.
+  DECLARAÇÃO DA PARENTALIDADE Exame de DNA — 12.12. Desistência da ação — 12.13. Prescrição negatória de paternidade — 12.16. Ação anulatória de registro impugnação de parentalidade ou desconstitutiva do registro — socioafetiva — 12.25. Reconhecimento de multiparentalidade — 12.26. Alimentos — Leitura complementar.
