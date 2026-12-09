@@ -14118,6 +14118,7 @@ FORMATO MARKDOWN (o gancho acima vem antes de tudo):
 
   const messages = [{role:'system', content:SYSTEM_PROMPT + '\n\n' + PROTOCOLO_GERACAO_112}, {role:'user', content:'Resuma esta aula ('+pdfName+') do curso '+lesson+'. Material:\n\n'+pdfText}];
   let result = await callOpenRouterParallel(messages, {models: ['google/gemini-flash-1.5','meta-llama/llama-3.1-8b-instruct:free','mistralai/mistral-7b-instruct:free']});
+  if(result && result.content && !result.response) result = { ok: true, response: result.content, model: result.model };  // ★ v2.15.116: forma do vencedor OpenRouter
   if(!result) result = await callUnifiedAi(messages, null);
   if(!result || !result.ok || !result.response) return null;
   // ★ v2.15.6-hook: o resumo ABRE com o gancho da aula (prévia do assunto);
@@ -14278,6 +14279,7 @@ Formato:
 
   const messages = [{role:'system', content:SYSTEM_PROMPT}, {role:'user', content:'Crie 15 bullets de revisão para esta aula ('+pdfName+') do curso '+lesson+'.\n\n'+pdfText}];
   let result = await callOpenRouterParallel(messages, {models: ['mistralai/mistral-7b-instruct:free','qwen/qwen-2.5-7b-instruct:free','google/gemma-2-9b-it:free']});
+  if(result && result.content && !result.response) result = { ok: true, response: result.content, model: result.model };  // ★ v2.15.116: forma do vencedor OpenRouter
   if(!result) result = await callUnifiedAi(messages, null);
   if(!result || !result.ok || !result.response) return null;
   // ★ v2.15.11-B17-batalhao-pilulas: recusa não vira pílulas — sem cache,
@@ -14358,8 +14360,9 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   const PROMPT='Você é um examinador de concurso público brasileiro. Gere 10 questões em JSON array.\n\nFORMATO OBRIGATÓRIO (sem letras nas respostas):\n[\n  {\n    "type": "mc",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Enunciado da questão em forma de pergunta.",\n    "options": ["texto da opção 1 sem letra", "texto da opção 2 sem letra", "texto da opção 3 sem letra", "texto da opção 4 sem letra"],\n    "correct": 0,\n    "correctText": "texto da resposta correta (sem letra A) B) etc)",\n    "legalText": "dispositivo legal aplicável (ex: art. 5º, CF; Lei 14.133/2021)",\n    "explanation": "porque a resposta certa está certa (a regra/conceito que decide a questão)",\n    "fundamentacao": "justificativa completa: porque a certa está certa E porque CADA opção errada está errada, nomeando o erro concreto de cada uma (conceito trocado, excepção ignorada, prazo ou sujeito errado, armadilha da banca)"\n  },\n  {\n    "type": "tf",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Afirmação para julgar certo ou errado.",\n    "correct": 1,\n    "correctText": "Errado",\n    "legalText": "...",\n    "explanation": "...",\n    "fundamentacao": "..."\n  }\n]\n\nREGRAS CRÍTICAS:\n1. NÃO incluir prefixos "A)", "B)", "C)", "D)" nas opções — só o texto\n2. correctText é a resposta em texto puro\n3. Para type "tf", correctText deve ser "Certo" ou "Errado"\n4. legalText sempre com lei ATUAL (não use leis revogadas como 8.666)\n5. Use legislação vigente (Lei 14.133/2021 em vez de 8.666, CPC 2015 em vez de 1973)\n6. Sem comentários, só JSON array\n7. EXPLICAÇÕES COMPLETAS (obrigatório): em TODAS as questões, "explanation" explica porque a certa está certa e "fundamentacao" explica porque CADA errada está errada — questão sem isto é inválida.'+qbBlock21548+kbRealBlock112+'\n\nMaterial:\n'+pdfText; // ★ v2.15.112: explicações completas + modelo real
   const messages = [{role:'system', content:'Você gera questões de concurso em JSON.'}, {role:'user', content:PROMPT}];
   let result = await callOpenRouterParallel(messages, {models: ['qwen/qwen-2.5-7b-instruct:free','deepseek/deepseek-chat:free','meta-llama/llama-3.1-8b-instruct:free']});
+  if(result && result.content && !result.response) result = { ok: true, response: result.content, model: result.model };  // ★ v2.15.116: forma do vencedor OpenRouter
   if(!result) result = await callUnifiedAi(messages, null);
-  if(!result || !result.ok || !result.response) return null;
+  if(!result || !result.ok || !result.response) throw new Error('Questoes sem IA: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 300));  // ★ v2.15.116: motivo real visível na parte (antes: null silencioso)
   // ★ v84-FIX-BATTALION BUG 2: retorna patch (parent faz único RMW após allSettled).
   let parsed=null;
   parsed=extractAiJsonArray(result.response,function(it){ return it&&typeof it==='object'&&typeof it.statement==='string'; }); if(!parsed) console.warn('[AI] LLM response JSON parse failed, using raw text');  // ★ v1.0.102 FIX (Agent 8 E7): log warning para diagnóstico — antes era catch(_) silencioso
@@ -16389,8 +16392,8 @@ function kbParseRevokedLaws112(vigText){
       continue;
     }
     if (/revogad/i.test(line)){
-      const m = /Lei\s+n?[ºo]?\s*([\d.]+)\/(\d{4})/.exec(line);
-      if (m) push(m[1], m[2], null, 'revogada');
+      const ms = [...line.matchAll(/Lei\s+n?[ºo]?\s*([\d.]+)\/(\d{4})/g)];
+      if (ms.length) push(ms[0][1], ms[0][2], ms.length >= 2 ? 'Lei nº ' + ms[ms.length - 1][1] + '/' + ms[ms.length - 1][2] : null, 'revogada');  // ★ v2.15.116: sucessora citada no fundamento (tabela de registos verificados)
     }
   }
   return out;
@@ -21300,7 +21303,7 @@ const TTS_CACHE_TTL = 30 * 24 * 3600; // 30 dias
 const TTS_EDGE_TIMEOUT_MS = 60000;
 // ★ TrustedClientToken — token PÚBLICO do Microsoft Edge (não é segredo).
 // Fonte: edge-tts / lan4104-tts. Nunca vai para o cofre.
-const TTS_EDGE_TRUSTED_CLIENT_TOKEN = '***REMOVED***';
+const TTS_EDGE_TRUSTED_CLIENT_TOKEN = '6A5AA1D4EAFF4E9FB37E23D68491D6F4';
 // ★ Piso móvel do handshake Sec-MS-GEC (out/2026 a Microsoft migrou p/ v2;
 // edge-tts 7.3.0+). Se o Edge voltar a dar 403, subir esta constante
 // acompanhando o edge-tts upstream. Formato: "<versão>-<build Edge>".
