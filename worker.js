@@ -1,5 +1,3 @@
-import { AsyncLocalStorage as _ALS119 } from 'node:async_hooks';  // ★ v2.15.119-DIAG
-const _als119 = new _ALS119();
 // ═════════════════════════════════════════════════════════════════════════
 // GDI INDEX — WORKER LIMPO (base v2.15.93) — VERSÃO PÚBLICA, SEM SEGREDOS
 // ═════════════════════════════════════════════════════════════════════════
@@ -199,10 +197,6 @@ const uiConfig = {
 };
 const player_config = { player: "plyr", videojs_version: "8.23.7", plyr_io_version: "3.7.8", jwplayer_version: "8.16.2", shaka_version: "4.11.7" };
 
-// ★ v2.15.118-DIAG: contador de fetches (subpedidos via fetch) por isolate
-let _subreqCount118 = 0;
-try { const _origFetch118 = globalThis.fetch.bind(globalThis); globalThis.fetch = function(...a118){ _subreqCount118++; try { const _s119 = _als119.getStore(); if (_s119) _s119.n++; } catch(_){} return _origFetch118(...a118); }; } catch(_){}
-function _fetchN119(){ try { const _s119 = _als119.getStore(); return _s119 ? _s119.n : -1; } catch(_){ return -1; } }  // ★ v2.15.119-DIAG
 const gds = [];
 let _gdsInitialized = false;  // ★ v1.0.102 FIX (Agent 5 R1): flag module-scoped para evitar init duplicado quando dois requests chegam juntos com gds.length===0
 const drive_list = authConfig.roots.map(it => it.id);
@@ -13663,7 +13657,6 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
   if(!gd0) return;
   const job = { jobId: jobId || ('battalion:' + courseKey + ':' + Date.now()), module: courseKey, total: Array.isArray(pdfList) ? pdfList.length : 0, processed: 0, skipped: [], finished: false, done: false, updatedAt: Date.now(), error: null, onlyMissing: !!onlyMissing, parts: null };
   const persistJob = async () => { try { job.updatedAt = Date.now(); await battalionJobWrite(job); } catch(_){} }; // ★ v2.15.113: persist protegido — falhar a escrita do job NUNCA mata o job
-  job.diag119 = { stepEntryFetch: _fetchN119(), isolateFetch: _subreqCount118 };  // ★ v2.15.119-DIAG
   // ★ v2.15.115: ler o job anterior ANTES do 1.º persist — em retoma
   //   (mesmo jobId, job por terminar) o estado acumulado (processed,
   //   skipped, parts, tentativas) semeia ESTE job e a run comporta-se
@@ -13816,7 +13809,6 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       try {
         // ★ v2.15.113: timeout DURO por parte (150s) — uma parte que
         //   pendura fica 'failed' (reason 'timeout') e o job avança.
-        job.diag119 = job.diag119 || {}; job.diag119.beforeFactoryFetch = _fetchN119(); job.diag119.factoryPart = factory.part;  // ★ v2.15.119-DIAG
         const value = await battalionWithTimeout113(factory.fn(), factory.part);
         results.push({ status: 'fulfilled', value, pdfName: factory.pdfName, part: factory.part });
         // ★ v2.15.113: estado da parte actualizado JÁ (o cálculo
@@ -14318,7 +14310,6 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   o motivo volta no resultado p/ o job o registar por parte.
   //   (O chamador genqueue le qs.patch.questions — patch vazio aqui
   //   mantem questionsOk=false, como com o null antigo.)
-  const _fqEntry118 = _fetchN119();  // ★ v2.15.119-DIAG
   const _skip21589 = battalionRevokedLawSkip21589(pdfText);
   if(_skip21589){
     console.log('[Battalion] '+keyPrefix+' desatualizado — PULANDO questões (' + _skip21589.reason + ')');
@@ -14329,7 +14320,7 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   concurso_disciplinas) + disciplinas/assuntos já no banco. Best-effort:
   //   sem D1 ou sem listas, o prompt fica o legado.
   let qbBlock21548 = '';
-  try{
+  if (false) { // ★ v2.15.120-DIAG: ablação — classificação D1 desligada p/ isolar o gasto de subpedidos
     const _d1q = (typeof meggyD1Binding === 'function') ? meggyD1Binding() : null;
     if(_d1q){
       let _hintDisc = (bankHint && bankHint.disciplina) || '';
@@ -14346,12 +14337,12 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
         qbBlock21548 = '\n\nCLASSIFICAÇÃO (obrigatório em CADA questão):\n- "disciplina": escolhe UMA desta lista: ' + _lists.disciplines.slice(0, 40).join('; ') + (_canonHint ? '\n- Esta aula é provavelmente de "' + _canonHint + '" — usa essa disciplina salvo erro evidente.' : '') + '\n- "assunto": o tópico específico da questão, curto (ex.: "Crimes contra a pessoa").' + (_tops.length ? '\n- Assuntos já usados nesta disciplina: ' + _tops.slice(0, 30).join('; ') + ' — prefere um destes se servir.' : '');
       }
     }
-  }catch(_){}
+  }
   // ★ v2.15.112: questões REAIS da disciplina (quando a base as
   //   tem) como modelo de estilo/nível + protocolo de geração. Sem
   //   KB ou sem ficheiro da disciplina, o prompt fica o .111.
   let kbRealBlock112 = '\n\n' + PROTOCOLO_GERACAO_112;
-  try {
+  if (false) { // ★ v2.15.120-DIAG: ablação — buscas KB desligadas p/ isolar o gasto de subpedidos
     const _ctxTxt112 = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
     let _disc112 = '';
     const _hay112 = normalizeDiscName(_ctxTxt112);
@@ -14367,7 +14358,7 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
         }
       }
     }
-  } catch (_) {}
+  }
   // ★ PROMPT: questões SEM letras A) B) C) D) — só pergunta + resposta correta
   const PROMPT='Você é um examinador de concurso público brasileiro. Gere 10 questões em JSON array.\n\nFORMATO OBRIGATÓRIO (sem letras nas respostas):\n[\n  {\n    "type": "mc",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Enunciado da questão em forma de pergunta.",\n    "options": ["texto da opção 1 sem letra", "texto da opção 2 sem letra", "texto da opção 3 sem letra", "texto da opção 4 sem letra"],\n    "correct": 0,\n    "correctText": "texto da resposta correta (sem letra A) B) etc)",\n    "legalText": "dispositivo legal aplicável (ex: art. 5º, CF; Lei 14.133/2021)",\n    "explanation": "porque a resposta certa está certa (a regra/conceito que decide a questão)",\n    "fundamentacao": "justificativa completa: porque a certa está certa E porque CADA opção errada está errada, nomeando o erro concreto de cada uma (conceito trocado, excepção ignorada, prazo ou sujeito errado, armadilha da banca)"\n  },\n  {\n    "type": "tf",\n    "disciplina": "Direito Penal",\n    "assunto": "Crimes contra a pessoa",\n    "statement": "Afirmação para julgar certo ou errado.",\n    "correct": 1,\n    "correctText": "Errado",\n    "legalText": "...",\n    "explanation": "...",\n    "fundamentacao": "..."\n  }\n]\n\nREGRAS CRÍTICAS:\n1. NÃO incluir prefixos "A)", "B)", "C)", "D)" nas opções — só o texto\n2. correctText é a resposta em texto puro\n3. Para type "tf", correctText deve ser "Certo" ou "Errado"\n4. legalText sempre com lei ATUAL (não use leis revogadas como 8.666)\n5. Use legislação vigente (Lei 14.133/2021 em vez de 8.666, CPC 2015 em vez de 1973)\n6. Sem comentários, só JSON array\n7. EXPLICAÇÕES COMPLETAS (obrigatório): em TODAS as questões, "explanation" explica porque a certa está certa e "fundamentacao" explica porque CADA errada está errada — questão sem isto é inválida.'+qbBlock21548+kbRealBlock112+'\n\nMaterial:\n'+pdfText; // ★ v2.15.112: explicações completas + modelo real
   const messages = [{role:'system', content:'Você gera questões de concurso em JSON.'}, {role:'user', content:PROMPT}];
@@ -14377,7 +14368,7 @@ async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, f
   //   a perna OpenRouter e começa pela CF (a que responde hoje). O
   //   tecto de 50 subpedidos/invocação é o recurso escasso do batalhão.
   let result = await callUnifiedAi(messages, null);
-  if(!result || !result.ok || !result.response) throw new Error('Questoes sem IA [fetch-inv ' + _fqEntry118 + '->' + _fetchN119() + ']: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 260));  // ★ v2.15.116: motivo real visível na parte (antes: null silencioso)
+  if(!result || !result.ok || !result.response) throw new Error('Questoes sem IA: ' + String((result && result.error) || 'cascata sem resposta').slice(0, 300));  // ★ v2.15.116: motivo real visível na parte (antes: null silencioso)
   // ★ v84-FIX-BATTALION BUG 2: retorna patch (parent faz único RMW após allSettled).
   let parsed=null;
   parsed=extractAiJsonArray(result.response,function(it){ return it&&typeof it==='object'&&typeof it.statement==='string'; }); if(!parsed) console.warn('[AI] LLM response JSON parse failed, using raw text');  // ★ v1.0.102 FIX (Agent 8 E7): log warning para diagnóstico — antes era catch(_) silencioso
@@ -27633,7 +27624,6 @@ export default {
     // ★ v1.0.102 FIX (Agent 20 Bug 1): só atualiza se mudou (evita overwrite desnecessário
     // em isolates que manipulam múltiplas requests — ainda assim não é 100% race-safe,
     // ver comentário na declaração de _env acima).
-    try { _als119.enterWith({ n: 0 }); } catch(_){}  // ★ v2.15.119-DIAG: contador por invocação
     if (_env !== env) _env = env || null;
     if (_ctx !== ctx) _ctx = ctx || null;
     // ★ v1.0.88: Copia vars do env para globalThis — compatibilidade com código existente
