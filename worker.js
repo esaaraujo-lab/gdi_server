@@ -14340,6 +14340,27 @@ Formato:
 //   subpedidos/tempo do passo fica p/ a chamada de IA).
 async function battalionQuestionsCtx121(lesson, pdfName, bankHint){
   let qb = '';
+  let kb = '\n\n' + PROTOCOLO_GERACAO_112;  // ★ v2.15.129 (_kbFirst129): KB ANTES da classificação — prioridade de orçamento p/ o fetch; a classificação (D1/snapshot) pode gastar dezenas de subrequests e matava o fetch da KB
+  let _sampleOk125 = false, _paths125 = 0;  // ★ v2.15.125: amostra entrou? havia ficheiro esperado?
+  try {
+    const _ctxTxt112 = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
+    let _disc112 = '';
+    const _hay112 = normalizeDiscName(_ctxTxt112);
+    for (const _c112 of PLAN_DISC_CANON111){ if (_hay112.indexOf(normalizeDiscName(_c112)) >= 0){ _disc112 = _c112; break; } }
+    const _paths112 = kbRealSamplePaths112(_ctxTxt112, _disc112);
+    _paths125 = _paths112.length;  // ★ v2.15.125
+    if (_paths112.length){
+      const _kbCtxQ112 = kb112NewCtx();
+      for (const _p112 of _paths112){
+        const _t112 = await kbGet112(_p112, _kbCtxQ112, 12000);  // ★ v2.15.122c: ficheiros de questões são grandes (dezenas de KB) — 12s de fôlego
+        if (_t112){
+          const _sample112 = kbSampleQuestions112(_t112, 4, 5000);
+          if (_sample112){ _sampleOk125 = true; kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
+        }
+      }
+    }
+  } catch (_) {}
+
   try{
     const _d1q = (typeof meggyD1Binding === 'function') ? meggyD1Binding() : null;
     if(_d1q){
@@ -14361,26 +14382,6 @@ async function battalionQuestionsCtx121(lesson, pdfName, bankHint){
   // ★ v2.15.112: questões REAIS da disciplina (quando a base as
   //   tem) como modelo de estilo/nível + protocolo de geração. Sem
   //   KB ou sem ficheiro da disciplina, o prompt fica o .111.
-  let kb = '\n\n' + PROTOCOLO_GERACAO_112;
-  let _sampleOk125 = false, _paths125 = 0;  // ★ v2.15.125: amostra entrou? havia ficheiro esperado?
-  try {
-    const _ctxTxt112 = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
-    let _disc112 = '';
-    const _hay112 = normalizeDiscName(_ctxTxt112);
-    for (const _c112 of PLAN_DISC_CANON111){ if (_hay112.indexOf(normalizeDiscName(_c112)) >= 0){ _disc112 = _c112; break; } }
-    const _paths112 = kbRealSamplePaths112(_ctxTxt112, _disc112);
-    _paths125 = _paths112.length;  // ★ v2.15.125
-    if (_paths112.length){
-      const _kbCtxQ112 = kb112NewCtx();
-      for (const _p112 of _paths112){
-        const _t112 = await kbGet112(_p112, _kbCtxQ112, 12000);  // ★ v2.15.122c: ficheiros de questões são grandes (dezenas de KB) — 12s de fôlego
-        if (_t112){
-          const _sample112 = kbSampleQuestions112(_t112, 4, 5000);
-          if (_sample112){ _sampleOk125 = true; kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
-        }
-      }
-    }
-  } catch (_) {}
   return { qb: qb, kb: kb, kbPending: (_paths125 > 0 && !_sampleOk125), kbTries: 0 };  // ★ v2.15.125
 }
 
@@ -16294,7 +16295,6 @@ const KB112_MAX_FETCH = 6;
 const KB113_FETCH_TIMEOUT_MS = 4000; // ★ v2.15.113: timeout duro do fetch da KB (AbortController)
 const _kb112Mem = new Map();
 function kb112NewCtx(){ return { used: 0 }; }
-function _kbDbg128(path, outcome, extra){ try { const kv = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null; if (kv) kv.put('kbdebug:' + path, JSON.stringify({ outcome, extra: String(extra || ''), ts: Date.now() }), { expirationTtl: 3600 }).catch(()=>{}); } catch(_){} }  // ★ v2.15.128-DIAG
 async function kbGet112(path, ctx, timeoutMs122){  // ★ v2.15.122c: timeout opcional por chamada (ficheiros grandes da base)
   if (!path) return null;
   const now = Date.now();
@@ -16310,23 +16310,20 @@ async function kbGet112(path, ctx, timeoutMs122){  // ★ v2.15.122c: timeout op
     //   à GitHub raw pendurava a geração inteira (batalhão congelado).
     //   Timeout/erro = null: degradação silenciosa, como o resto da KB.
     let t = null;
-    let _stRaw128 = 0, _stMir128 = 0, _errKb128 = '';  // ★ v2.15.128-DIAG
-    const _fetchKb122 = async (base122, slot128) => {
+    const _fetchKb122 = async (base122) => {
       const _ac113 = (typeof AbortController !== 'undefined') ? new AbortController() : null;
       const _tm113 = _ac113 ? setTimeout(function(){ try { _ac113.abort(); } catch(_){} }, timeoutMs122 || KB113_FETCH_TIMEOUT_MS) : null;  // ★ v2.15.122c
       try {
         const r = await fetch(base122 + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' }, signal: _ac113 ? _ac113.signal : undefined });
-        if (slot128 === 1) _stRaw128 = r ? r.status : -1; else _stMir128 = r ? r.status : -1;
         if (r && r.ok) return await r.text();
-      } catch (_e128) { if (slot128 === 1) _stRaw128 = -2; else _stMir128 = -2; if (!_errKb128) _errKb128 = String((_e128 && _e128.message) || _e128).slice(0, 140); }
+      } catch (_) {}
       finally { if (_tm113) clearTimeout(_tm113); }
       return null;
     };
-    t = await _fetchKb122(KB112_BASE, 1);
-    if (!t) t = await _fetchKb122(KB122_MIRROR, 2);  // ★ v2.15.122b: raw falhou → espelho
-    if (t === null) { _kbDbg128(path, 'fetch-null', 'raw=' + _stRaw128 + ' mir=' + _stMir128 + ' err=' + _errKb128); return null; }
-    if (!t || t.length < 20) { _kbDbg128(path, 'fetch-short', 'len=' + (t ? t.length : 0) + ' raw=' + _stRaw128 + ' mir=' + _stMir128 + ' err=' + _errKb128); return null; }
-    _kbDbg128(path, 'fetch-ok', 'len=' + t.length + ' raw=' + _stRaw128 + ' mir=' + _stMir128);
+    t = await _fetchKb122(KB112_BASE);
+    if (!t) t = await _fetchKb122(KB122_MIRROR);  // ★ v2.15.122b: raw falhou → espelho
+    if (t === null) return null;
+    if (!t || t.length < 20) return null;
     _kb112Mem.set(path, { ts: now, text: t });
     if (typeof caches !== 'undefined' && caches.default){
       try { await caches.default.put(KB112_BASE + path, new Response(t, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=600' } })); } catch(_){}
