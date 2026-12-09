@@ -2085,7 +2085,16 @@ function sanitizeIsaCacheEntry(body){
   if(typeof mindmap === 'string' && !isIsaValidContent('mindmap', mindmap)){ refused.push('mindmap'); mindmap = null; }
   if(typeof questions === 'string' && !isIsaValidContent('questions', questions)){ refused.push('questions'); questions = null; }
   else if(Array.isArray(questions) && !isIsaValidContent('questions', questions)){ refused.push('questions'); questions = null; }
-  return { summary, mindmap, questions, lessonName: b.lessonName || '', refused };
+  // ★ v2.15.122: lawWarning preservado (saneado) — antes caía aqui e os
+  //   resumos do fluxo directo perdiam o aviso de lei revogada ao gravar.
+  let lawWarning = null;
+  if (b.lawWarning && typeof b.lawWarning === 'object') {
+    const _lw122 = b.lawWarning;
+    const _s122 = (v, n) => (typeof v === 'string' && v) ? v.slice(0, n) : '';
+    const _law122 = _s122(_lw122.law, 80), _warn122 = _s122(_lw122.warning, 300);
+    if (_law122 || _warn122) lawWarning = { law: _law122, successor: _s122(_lw122.successor, 80), kind: _s122(_lw122.kind, 24), warning: _warn122 };
+  }
+  return { summary, mindmap, questions, lessonName: b.lessonName || '', refused, lawWarning };
 }
 
 // ★ v2.15.11-B12-detector-recusa (batalhão): saneia UM patch do batalhão
@@ -13579,6 +13588,7 @@ async function handleBattalion(request, event){
   const pdfList = Array.isArray(body.pdfs) ? body.pdfs.slice(0, 50) : [];
   const lessonName = String(body.lessonName || courseKey).slice(0, 200);
   const onlyMissing = body.onlyMissing === true || body.onlyMissing === 'true';  // ★ v2.15.89 (Ronda 23): re-corre SO as partes em falta de um job done
+  const battalionMode122 = (body.mode === 'inedita') ? 'inedita' : null;  // ★ v2.15.122: modo inédita (opcional; sem mode = comportamento de sempre)
   if(!courseKey && !pdfList.length) return new Response(JSON.stringify({ok:false, error:'missing courseKey or pdfs'}), {status:400, headers:cors});
 
   // ★ v2.15.3 (item 3): cria o registro do job ANTES de disparar o
@@ -13600,12 +13610,12 @@ async function handleBattalion(request, event){
   if(onlyMissing){
     try{ const _pj21589 = await battalionJobRead(courseKey); if(_pj21589 && _pj21589.done === true) _carry21589 = _pj21589; }catch(_){}
   }
-  const job = { jobId: (_carry21589 && _carry21589.jobId) || ('battalion:' + (courseKey || 'sem-chave') + ':' + Date.now()), module: courseKey, total: pdfList.length, processed: (_carry21589 && _carry21589.processed) || 0, skipped: (_carry21589 && Array.isArray(_carry21589.skipped)) ? _carry21589.skipped.slice() : [], finished: false, done: !!(_carry21589 && _carry21589.done === true), updatedAt: Date.now(), error: null, onlyMissing: onlyMissing, coursePath: coursePath, lessonName: lessonName, parts: (_carry21589 && _carry21589.parts) || null }; // ★ v2.15.115: coursePath/lessonName no registo (re-accionar pelo status)  // ★ v2.15.89: onlyMissing + estado por parte
+  const job = { jobId: (_carry21589 && _carry21589.jobId) || ('battalion:' + (courseKey || 'sem-chave') + ':' + Date.now()), module: courseKey, total: pdfList.length, processed: (_carry21589 && _carry21589.processed) || 0, skipped: (_carry21589 && Array.isArray(_carry21589.skipped)) ? _carry21589.skipped.slice() : [], finished: false, done: !!(_carry21589 && _carry21589.done === true), updatedAt: Date.now(), error: null, onlyMissing: onlyMissing, mode: battalionMode122, coursePath: coursePath, lessonName: lessonName, parts: (_carry21589 && _carry21589.parts) || null }; // ★ v2.15.115: coursePath/lessonName no registo (re-accionar pelo status)  // ★ v2.15.89: onlyMissing + estado por parte
   await battalionJobWrite(job);
   // ★ v2.15.115: guarda os PDFs (com texto) numa chave KV própria —
   //   é o que permite ao poll de estado RE-ACCIONAR o trabalho quando
   //   a execução de fundo é cortada pela plataforma a meio.
-  try { const _kv115 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null; if (_kv115 && pdfList.length) await _kv115.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify({ coursePath: coursePath, lessonName: lessonName, pdfs: pdfList }), { expirationTtl: 7 * 24 * 3600 }); } catch(_){}
+  try { const _kv115 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null; if (_kv115 && pdfList.length) await _kv115.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify({ coursePath: coursePath, lessonName: lessonName, pdfs: pdfList, mode: battalionMode122 }), { expirationTtl: 7 * 24 * 3600 }); } catch(_){}
 
   // ★ dispara processamento em background (event.waitUntil mantém o worker vivo após resposta)
   if(event && event.waitUntil){
@@ -13765,7 +13775,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       const _storedQ121 = _kvQ121 ? await _kvQ121.get('battalion-job:' + courseKey + ':pdfs', 'json') : null;
       if (_storedQ121 && _storedQ121.qctx) _qctx121 = _storedQ121.qctx;
       if (!_qctx121 && job.parts && battalionMissingParts21589(job.parts).indexOf('questions') >= 0 && pdfList && pdfList.length) {
-        const _asm121 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath });
+        const _asm121 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath, mode: (_storedQ121 && _storedQ121.mode === 'inedita') ? 'inedita' : null });  // ★ v2.15.122: mode guardado entra na montagem (bloco inédita no qctx)
         if (_asm121 && (_asm121.qb || _asm121.kb)) {
           _qctx121 = _asm121;
           if (_kvQ121 && _storedQ121) { const _rec121 = Object.assign({}, _storedQ121, { qctx: _asm121 }); try { await _kvQ121.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_rec121), { expirationTtl: 7 * 24 * 3600 }); } catch(_){} }
@@ -14354,7 +14364,7 @@ async function battalionQuestionsCtx121(lesson, pdfName, bankHint){
     if (_paths112.length){
       const _kbCtxQ112 = kb112NewCtx();
       for (const _p112 of _paths112){
-        const _t112 = await kbGet112(_p112, _kbCtxQ112);
+        const _t112 = await kbGet112(_p112, _kbCtxQ112, 12000);  // ★ v2.15.122c: ficheiros de questões são grandes (dezenas de KB) — 12s de fôlego
         if (_t112){
           const _sample112 = kbSampleQuestions112(_t112, 4, 5000);
           if (_sample112){ kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
@@ -16269,12 +16279,13 @@ async function handleConcursoCreate(request){
 //   partilhado pelo chamador); falha da KB degrada SEMPRE para o
 //   comportamento .111 — nunca quebra uma geração.
 const KB112_BASE = 'https://raw.githubusercontent.com/esaaraujo-lab/gdi_server/main/';
+const KB122_MIRROR = 'https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/';  // ★ v2.15.122b: espelho CDN do mesmo repo — fallback quando o raw falha
 const KB112_TTL_MS = 600000;
 const KB112_MAX_FETCH = 6;
 const KB113_FETCH_TIMEOUT_MS = 4000; // ★ v2.15.113: timeout duro do fetch da KB (AbortController)
 const _kb112Mem = new Map();
 function kb112NewCtx(){ return { used: 0 }; }
-async function kbGet112(path, ctx){
+async function kbGet112(path, ctx, timeoutMs122){  // ★ v2.15.122c: timeout opcional por chamada (ficheiros grandes da base)
   if (!path) return null;
   const now = Date.now();
   const hit = _kb112Mem.get(path);
@@ -16289,13 +16300,19 @@ async function kbGet112(path, ctx){
     //   à GitHub raw pendurava a geração inteira (batalhão congelado).
     //   Timeout/erro = null: degradação silenciosa, como o resto da KB.
     let t = null;
-    const _ac113 = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    const _tm113 = _ac113 ? setTimeout(function(){ try { _ac113.abort(); } catch(_){} }, KB113_FETCH_TIMEOUT_MS) : null;
-    try {
-      const r = await fetch(KB112_BASE + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' }, signal: _ac113 ? _ac113.signal : undefined });
-      if (r && r.ok) t = await r.text();
-    } catch (_) { return null; }
-    finally { if (_tm113) clearTimeout(_tm113); }
+    const _fetchKb122 = async (base122) => {
+      const _ac113 = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+      const _tm113 = _ac113 ? setTimeout(function(){ try { _ac113.abort(); } catch(_){} }, timeoutMs122 || KB113_FETCH_TIMEOUT_MS) : null;  // ★ v2.15.122c
+      try {
+        const r = await fetch(base122 + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' }, signal: _ac113 ? _ac113.signal : undefined });
+        if (r && r.ok) return await r.text();
+      } catch (_) {}
+      finally { if (_tm113) clearTimeout(_tm113); }
+      return null;
+    };
+    t = await _fetchKb122(KB112_BASE);
+    if (!t) t = await _fetchKb122(KB122_MIRROR);  // ★ v2.15.122b: raw falhou → espelho
+    if (t === null) return null;
     if (!t || t.length < 20) return null;
     _kb112Mem.set(path, { ts: now, text: t });
     if (typeof caches !== 'undefined' && caches.default){
