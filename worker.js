@@ -13774,11 +13774,23 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       const _kvQ121 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null;
       const _storedQ121 = _kvQ121 ? await _kvQ121.get('battalion-job:' + courseKey + ':pdfs', 'json') : null;
       if (_storedQ121 && _storedQ121.qctx) _qctx121 = _storedQ121.qctx;
+      const _hadQctx125 = !!_qctx121;  // ★ v2.15.125: contexto já vinha do registo (passo fresco pode remontar)
       if (!_qctx121 && job.parts && battalionMissingParts21589(job.parts).indexOf('questions') >= 0 && pdfList && pdfList.length) {
         const _asm121 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath, mode: (_storedQ121 && _storedQ121.mode === 'inedita') ? 'inedita' : null });  // ★ v2.15.122: mode guardado entra na montagem (bloco inédita no qctx)
         if (_asm121 && (_asm121.qb || _asm121.kb)) {
           _qctx121 = _asm121;
           if (_kvQ121 && _storedQ121) { const _rec121 = Object.assign({}, _storedQ121, { qctx: _asm121 }); try { await _kvQ121.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_rec121), { expirationTtl: 7 * 24 * 3600 }); } catch(_){} }
+        }
+      }
+      // ★ v2.15.125: amostra KB pendente (a montagem na invocação do POST
+      //   morre sem subrequests) — remonta NESTE passo fresco; até 3
+      //   tentativas, depois segue só com o protocolo.
+      if (_hadQctx125 && _qctx121 && _qctx121.kbPending && (_qctx121.kbTries || 0) < 3 && job.parts && battalionMissingParts21589(job.parts).indexOf('questions') >= 0 && pdfList && pdfList.length) {
+        const _reasm125 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath, mode: (_storedQ121 && _storedQ121.mode === 'inedita') ? 'inedita' : null });
+        if (_reasm125 && (_reasm125.qb || _reasm125.kb)) {
+          _reasm125.kbTries = (_qctx121.kbTries || 0) + 1;
+          _qctx121 = _reasm125;
+          if (_kvQ121 && _storedQ121) { const _rec125 = Object.assign({}, _storedQ121, { qctx: _reasm125 }); try { await _kvQ121.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_rec125), { expirationTtl: 7 * 24 * 3600 }); } catch(_){} }
         }
       }
     } catch(_){}
@@ -13811,7 +13823,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       // ★ v1.0.103 Task 20-2 Fix #10: factories (não promises) — para execução sequencial.
       if(_want21589('summary')){ factories.push({ pdfName, part: 'summary', fn: () => battalionGenSummary(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.summary = true; }
       if(_want21589('mindmap')){ factories.push({ pdfName, part: 'mindmap', fn: () => battalionGenPills(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.mindmap = true; }
-      if(_want21589('questions')){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { qctx: _qctx121, coursePath: coursePath }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.121: contexto pré-montado
+      if(_want21589('questions') && !(_qctx121 && _qctx121.kbPending && (_qctx121.kbTries || 0) < 3)){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { qctx: _qctx121, coursePath: coursePath }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.121: contexto pré-montado · ★ v2.15.125: espera enquanto a amostra KB está pendente com retries por gastar
     }
 
     // ★ v1.0.103 Task 20-2 Fix #10: sequential processing — era `Promise.allSettled(tasks)`
@@ -14355,24 +14367,26 @@ async function battalionQuestionsCtx121(lesson, pdfName, bankHint){
   //   tem) como modelo de estilo/nível + protocolo de geração. Sem
   //   KB ou sem ficheiro da disciplina, o prompt fica o .111.
   let kb = '\n\n' + PROTOCOLO_GERACAO_112;
+  let _sampleOk125 = false, _paths125 = 0;  // ★ v2.15.125: amostra entrou? havia ficheiro esperado?
   try {
     const _ctxTxt112 = String(lesson || '') + ' ' + String(pdfName || '') + ' ' + String((bankHint && bankHint.coursePath) || '');
     let _disc112 = '';
     const _hay112 = normalizeDiscName(_ctxTxt112);
     for (const _c112 of PLAN_DISC_CANON111){ if (_hay112.indexOf(normalizeDiscName(_c112)) >= 0){ _disc112 = _c112; break; } }
     const _paths112 = kbRealSamplePaths112(_ctxTxt112, _disc112);
+    _paths125 = _paths112.length;  // ★ v2.15.125
     if (_paths112.length){
       const _kbCtxQ112 = kb112NewCtx();
       for (const _p112 of _paths112){
         const _t112 = await kbGet112(_p112, _kbCtxQ112, 12000);  // ★ v2.15.122c: ficheiros de questões são grandes (dezenas de KB) — 12s de fôlego
         if (_t112){
           const _sample112 = kbSampleQuestions112(_t112, 4, 5000);
-          if (_sample112){ kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
+          if (_sample112){ _sampleOk125 = true; kb += '\n\nQUESTÕES REAIS DESTA DISCIPLINA (modelo de estilo e nível da banca — NÃO copies enunciados; gera questões NOVAS no mesmo padrão, só do material abaixo):\n' + _sample112; if (bankHint && bankHint.mode === 'inedita'){ const _ined112 = kbIneditaBlock112(_sample112); if (_ined112) kb += _ined112; } break; } // ★ v2.15.112 Fase 2: hook de inédita (só com pedido)
         }
       }
     }
   } catch (_) {}
-  return { qb: qb, kb: kb };
+  return { qb: qb, kb: kb, kbPending: (_paths125 > 0 && !_sampleOk125), kbTries: 0 };  // ★ v2.15.125
 }
 
 async function battalionGenQuestions(keyPrefix, lesson, pdfName, pdfText, gd0, folderId, bankHint){
@@ -16285,44 +16299,39 @@ const KB112_MAX_FETCH = 6;
 const KB113_FETCH_TIMEOUT_MS = 4000; // ★ v2.15.113: timeout duro do fetch da KB (AbortController)
 const _kb112Mem = new Map();
 function kb112NewCtx(){ return { used: 0 }; }
-function _kbDbg123(path, outcome, extra){ try { const kv = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null; if (kv) kv.put('kbdebug:' + path, JSON.stringify({ outcome, extra: String(extra || ''), ts: Date.now() }), { expirationTtl: 3600 }).catch(()=>{}); } catch(_){} }  // ★ v2.15.123-DIAG
 async function kbGet112(path, ctx, timeoutMs122){  // ★ v2.15.122c: timeout opcional por chamada (ficheiros grandes da base)
   if (!path) return null;
   const now = Date.now();
   const hit = _kb112Mem.get(path);
-  if (hit && (now - hit.ts) < KB112_TTL_MS) { _kbDbg123(path, 'mem', hit.text.length); return hit.text; }
+  if (hit && (now - hit.ts) < KB112_TTL_MS) return hit.text;
   if (ctx && ctx.used >= KB112_MAX_FETCH) return null;
   if (ctx) ctx.used++;
   try {
     if (typeof caches !== 'undefined' && caches.default){
-      try { const cr = await caches.default.match(KB112_BASE + path); if (cr){ const t = await cr.text(); if (t && t.length >= 20){ _kb112Mem.set(path, { ts: now, text: t }); _kbDbg123(path, 'cache', t.length); return t; } } } catch(_){}
+      try { const cr = await caches.default.match(KB112_BASE + path); if (cr){ const t = await cr.text(); if (t && t.length >= 20){ _kb112Mem.set(path, { ts: now, text: t }); return t; } } } catch(_){}
     }
     // ★ v2.15.113: fetch com TIMEOUT DURO de 4s — um fetch pendurado
     //   à GitHub raw pendurava a geração inteira (batalhão congelado).
     //   Timeout/erro = null: degradação silenciosa, como o resto da KB.
     let t = null;
-    let _stRaw123 = 0, _stMir123 = 0;  // ★ v2.15.123-DIAG
-    let _errKb124 = '';  // ★ v2.15.124-DIAG: mensagem do erro do fetch
-    const _fetchKb122 = async (base122, slot122) => {
+    const _fetchKb122 = async (base122) => {
       const _ac113 = (typeof AbortController !== 'undefined') ? new AbortController() : null;
       const _tm113 = _ac113 ? setTimeout(function(){ try { _ac113.abort(); } catch(_){} }, timeoutMs122 || KB113_FETCH_TIMEOUT_MS) : null;  // ★ v2.15.122c
       try {
         const r = await fetch(base122 + path, { headers: { 'User-Agent': 'MeggyBot/1.0 (base de conhecimento)' }, signal: _ac113 ? _ac113.signal : undefined });
-        if (slot122 === 1) _stRaw123 = r ? r.status : -1; else _stMir123 = r ? r.status : -1;
         if (r && r.ok) return await r.text();
-      } catch (_e124) { if (slot122 === 1) _stRaw123 = -2; else _stMir123 = -2; if (!_errKb124) _errKb124 = String((_e124 && _e124.message) || _e124).slice(0, 140); }  // ★ v2.15.124-DIAG
+      } catch (_) {}
       finally { if (_tm113) clearTimeout(_tm113); }
       return null;
     };
-    t = await _fetchKb122(KB112_BASE, 1);
-    if (!t) t = await _fetchKb122(KB122_MIRROR, 2);  // ★ v2.15.122b: raw falhou → espelho
-    if (t === null) { _kbDbg123(path, 'fetch-null', 'raw=' + _stRaw123 + ' mir=' + _stMir123 + ' err=' + _errKb124); return null; }  // ★ v2.15.124-DIAG
-    if (!t || t.length < 20) { _kbDbg123(path, 'fetch-short', 'len=' + (t ? t.length : 0) + ' raw=' + _stRaw123 + ' mir=' + _stMir123); return null; }
+    t = await _fetchKb122(KB112_BASE);
+    if (!t) t = await _fetchKb122(KB122_MIRROR);  // ★ v2.15.122b: raw falhou → espelho
+    if (t === null) return null;
+    if (!t || t.length < 20) return null;
     _kb112Mem.set(path, { ts: now, text: t });
     if (typeof caches !== 'undefined' && caches.default){
       try { await caches.default.put(KB112_BASE + path, new Response(t, { headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=600' } })); } catch(_){}
     }
-    _kbDbg123(path, 'fetch-ok', 'len=' + t.length + ' raw=' + _stRaw123 + ' mir=' + _stMir123);
     return t;
   } catch (_) { return null; }
 }
