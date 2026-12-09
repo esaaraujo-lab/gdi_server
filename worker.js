@@ -13766,33 +13766,18 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       }
     }
     await persistJob();
-    // ★ v2.15.121: contexto das questões montado UMA vez por job — no
-    //   primeiro passo em que as questões ainda faltam — e guardado no
-    //   registo KV dos PDFs; os passos seguintes lêem-no pronto.
-    let _qctx121 = null;
+    // ★ v2.15.126: SEM montagem de contexto no runner — a montagem na
+    //   invocação do POST/poll morria sem subrequests (handler de estado
+    //   + preâmbulo do passo gastam o orçamento de 50 antes do fetch da
+    //   KB; provado .123-.125). A fábrica de questões monta o contexto
+    //   INLINE, na sua própria invocação (uma parte por passo, orçamento
+    //   fresco), pelo caminho que já existia p/ chamadores sem qctx.
+    //   O runner só lê o mode guardado no registo (.122) e passa-o.
+    let _mode126 = null;
     try {
-      const _kvQ121 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null;
-      const _storedQ121 = _kvQ121 ? await _kvQ121.get('battalion-job:' + courseKey + ':pdfs', 'json') : null;
-      if (_storedQ121 && _storedQ121.qctx) _qctx121 = _storedQ121.qctx;
-      const _hadQctx125 = !!_qctx121;  // ★ v2.15.125: contexto já vinha do registo (passo fresco pode remontar)
-      if (!_qctx121 && job.parts && battalionMissingParts21589(job.parts).indexOf('questions') >= 0 && pdfList && pdfList.length) {
-        const _asm121 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath, mode: (_storedQ121 && _storedQ121.mode === 'inedita') ? 'inedita' : null });  // ★ v2.15.122: mode guardado entra na montagem (bloco inédita no qctx)
-        if (_asm121 && (_asm121.qb || _asm121.kb)) {
-          _qctx121 = _asm121;
-          if (_kvQ121 && _storedQ121) { const _rec121 = Object.assign({}, _storedQ121, { qctx: _asm121 }); try { await _kvQ121.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_rec121), { expirationTtl: 7 * 24 * 3600 }); } catch(_){} }
-        }
-      }
-      // ★ v2.15.125: amostra KB pendente (a montagem na invocação do POST
-      //   morre sem subrequests) — remonta NESTE passo fresco; até 3
-      //   tentativas, depois segue só com o protocolo.
-      if (_hadQctx125 && _qctx121 && _qctx121.kbPending && (_qctx121.kbTries || 0) < 3 && job.parts && battalionMissingParts21589(job.parts).indexOf('questions') >= 0 && pdfList && pdfList.length) {
-        const _reasm125 = await battalionQuestionsCtx121(lessonName, String((pdfList[0] && pdfList[0].name) || '').slice(0, 100), { coursePath: coursePath, mode: (_storedQ121 && _storedQ121.mode === 'inedita') ? 'inedita' : null });
-        if (_reasm125 && (_reasm125.qb || _reasm125.kb)) {
-          _reasm125.kbTries = (_qctx121.kbTries || 0) + 1;
-          _qctx121 = _reasm125;
-          if (_kvQ121 && _storedQ121) { const _rec125 = Object.assign({}, _storedQ121, { qctx: _reasm125 }); try { await _kvQ121.put('battalion-job:' + courseKey + ':pdfs', JSON.stringify(_rec125), { expirationTtl: 7 * 24 * 3600 }); } catch(_){} }
-        }
-      }
+      const _kvQ126 = (typeof meggyKvBinding === 'function') ? meggyKvBinding() : null;
+      const _storedQ126 = _kvQ126 ? await _kvQ126.get('battalion-job:' + courseKey + ':pdfs', 'json') : null;
+      if (_storedQ126 && _storedQ126.mode === 'inedita') _mode126 = 'inedita';
     } catch(_){}
     // para cada PDF: 3 chamadas (agora SEQUENCIAIS — ver Fix #10 abaixo)
     const factories = [];
@@ -13823,7 +13808,7 @@ async function runBattalionInBackground(courseKey, coursePath, lessonName, pdfLi
       // ★ v1.0.103 Task 20-2 Fix #10: factories (não promises) — para execução sequencial.
       if(_want21589('summary')){ factories.push({ pdfName, part: 'summary', fn: () => battalionGenSummary(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.summary = true; }
       if(_want21589('mindmap')){ factories.push({ pdfName, part: 'mindmap', fn: () => battalionGenPills(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId) }); _attemptedParts21589.mindmap = true; }
-      if(_want21589('questions') && !(_qctx121 && _qctx121.kbPending && (_qctx121.kbTries || 0) < 3)){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { qctx: _qctx121, coursePath: coursePath }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.121: contexto pré-montado · ★ v2.15.125: espera enquanto a amostra KB está pendente com retries por gastar
+      if(_want21589('questions')){ factories.push({ pdfName, part: 'questions', fn: () => battalionGenQuestions(keyPrefix, lessonName, pdfName, pdfText, gd0, folderId, { coursePath: coursePath, mode: _mode126 }) }); _attemptedParts21589.questions = true; }  // ★ v2.15.126: contexto monta inline na fábrica (mode .122 incluído)  // ★ v2.15.121: contexto pré-montado · ★ v2.15.125: espera enquanto a amostra KB está pendente com retries por gastar
     }
 
     // ★ v1.0.103 Task 20-2 Fix #10: sequential processing — era `Promise.allSettled(tasks)`
