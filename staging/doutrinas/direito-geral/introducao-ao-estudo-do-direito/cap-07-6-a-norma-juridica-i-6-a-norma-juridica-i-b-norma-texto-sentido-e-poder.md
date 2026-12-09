@@ -1,0 +1,36 @@
+<!-- CARTAO -->
+**Livro:** Introdução ao Estudo do Direito — Alysson Leandro Mascaro
+**Capítulo:** 6. A Norma Jurídica I — 6. A Norma Jurídica I
+**Trata de:** Norma, Texto, Sentido e Poder — 6. A Norma Jurídica I — 6. A Norma Jurídica I (capítulo de Direito Geral).
+**Conceitos-chave:** Norma, Texto, Sentido e Poder
+<!-- /CARTAO -->
+## Norma, Texto, Sentido e Poder
+
+Embora numa faculdade de direito vá se estudar um vasto conjunto de normas jurídicas escritas, elas não são apenas desse tipo. É o mundo contemporâneo, com suas necessidades de segurança social e de controle técnico, que consolidou como o tipo mais comum de normas aquele que é expresso de maneira escrita, publicado por meio competente (no Brasil, em _Diário Oficial_ ). Mas podemos encontrar inúmeras normas jurídicas estatais não escritas. Quando se está dirigindo e à frente se encontra uma placa determinando a conversão à esquerda, está-se diante de uma norma jurídica estatal que não se vale do léxico gramatical. Quando o guarda apita ou abre as mãos na rua, também se considera seu mandamento uma norma jurídica, que apreendemos por meio dos gestos e sons.
+
+A possibilidade de que a norma jurídica não seja apenas escrita se soma ao contexto geral das demais dificuldades de sua identificação. Por que um motorista há de parar seu carro quando enxerga o gesto de um policial de trânsito? Como é que se identifica uma norma, e como é que se a reconhece? E se o guarda não fosse de fato alguém competente para emitir aquela norma? E se fosse um homem do povo fingindo-se de guarda? Tais interrogações levam o pensador do direito a tentar entender a forma pela qual as normas são identificadas como jurídicas na sociedade.
+
+Existem normas jurídicas que não são escritas. Revelam-se por meio de signos, sinais, dísticos específicos. Em sua maioria, no entanto, elas se apresentam como escritas. Mas daí decorre outro problema de identificação, este ainda mais profundo: a norma jurídica é o texto no qual ela está escrita? Traduzindo de outra maneira: se nós queimássemos todos os exemplares do Código Civil de tal modo que não restasse mais nenhum à nossa disposição, acabaríamos, portanto, com esse conjunto de normas?
+
+Essa questão demonstra uma singeleza de iniciante, mas, ao mesmo tempo, o grau de complexidade da reflexão sobre a norma jurídica.
+Certamente a norma jurídica não é somente o texto que, impresso e reimpresso, passa a ser divulgado e lido pelas pessoas, embora essa seja sua forma mais canônica de expressão. No Brasil, a fim de dirimir eventuais dúvidas a esse respeito, utilizam-se os _Diários Oficiais_ para promulgar as leis e torná-las públicas. Em outros países, alguns procedimentos formais também são utilizados para consolidar o texto oficial das leis.
+
+No entanto, não se pode confundir a norma com os textos que a exprimem. Essa questão tem grande importância no quadro do direito contemporâneo, em especial no que diz respeito à interpretação das normas.
+Um texto normativo é apenas uma expressão gramatical da norma. Mas a norma jurídica só é viva a partir do momento em que é lida, compreendida, interpretada, aplicada, aceita ou rejeitada. Na sua relação com os sujeitos e os fatos ela se corporifica.
+
+Mas também é importante dizer que esse complexo que identifica a norma jurídica não é separável a não ser em termos didáticos. A norma que se revela num texto não é um núcleo essencial de sua identificação mais importante que a interpretação que se lhe corresponde. Não se pode dizer que a interpretação de uma norma jurídica seja um procedimento que se origina depois do texto normativo. Pelo contrário, é em conjunto que tal fenômeno se apresenta. Aquele que conhece um texto normativo está já o interpretando, captando o seu sentido. Por isso, não se pode dizer que a norma tenha um núcleo textual que depois se vivifica. Ela é um complexo de poder, imposição, recepção, compreensão, hermenêutica e aplicação, que passa pelo texto, mas é maior que ele.
+
+O jurista dá a essa interpretação um sentido concreto de suas circunstâncias: ele interpreta a norma de acordo com suas posições, seus interesses, suas necessidades. Se é um advogado, a sua leitura da norma jurídica é voltada à defesa de seu cliente. Se é um juiz, conhece a norma já mergulhado no contexto de ter de decidir uma certa demanda. Se é um teórico do direito, busca expor seus quadrantes científicos. Do texto normativo há de se construir seu sentido a partir de uma complexidade situacional.
+
+A norma jurídica, assim, não é o simples texto normativo, nem o simples apito do guarda ou a simples placa, mas o sentido que deles resulta. Esse é um processo necessariamente hermenêutico.
+
+Mas, claro está, esse sentido normativo não é uma mera construção da idiossincrasia do técnico em direito ou do cidadão que se submete às normas. O sentido é dado num todo existencial: o advogado se reconhece como intérprete da norma a benefício de dado interesse, devendo dialogar ou se portar em face de alguém ou de alguma visão majoritária ou não. A construção do sentido da norma jurídica não é apenas um ato de vontade subjetivo, mas sim uma construção em vista de uma forma de opinião já estabelecida e reiterada pelo poder. O cidadão comum que se depara com uma placa de trânsito a reconhece a partir de sua condição e situação existencial e sua posição na rede social dos poderes. Ainda que ele queira interpretar a placa de trânsito ao seu modo, ele sabe que assim não interpretará o policial que lhe autuará.
+
+Embora muitos juristas já hoje saibam que a norma jurídica não se resume ao texto da norma, resultando sim de um sentido normativo, são poucos os que reconhecem que esse sentido normativo resulta de um mergulho existencial nas relações de poder da sociedade. O miserável interpreta e capta o sentido da norma em posição às vezes totalmente diversa daquela do desembargador, mas sabendo que o poder da fixação hermenêutica da norma vai deste àquele.
+
+A textualidade da norma se revela em conjunto com uma série de outras relações sociais subjacentes. O sentido do poder não está apenas no texto;
+verifica-se também nas mensagens por detrás do texto. Se o sentido do poder está no texto, dada a sua tecnicidade, a compreensão das determinações das normas jurídicas, em muitas vezes, escapa àqueles que não são técnicos em direito. Ao mesmo tempo, as palavras, em direito, têm um sentido muito específico, que não é o mesmo da linguagem comum.
+
+O poder que impõe a norma está muito além da própria literalidade da norma e da especificidade de seu léxico. O policial, quando determina que o negro pobre pare a fim de ser averiguado, expressou e impôs uma norma, constituindo uma dominação. Mas essa norma está envolvida num contexto muito maior que o da sua própria expressão verbal, gramatical. O preconceito, o revólver, a face do policial, o contexto da situação, tudo isso pode representar muito mais do mando normativo do que apenas a verbalização do “pare”.
+
+A hermenêutica jurídica, estudada em capítulo futuro, observa que a norma não se reduz ao texto normativo. É muito mais ampla, porque os contextos reais, vividos, sociais, existenciais, são o fator preponderante da construção e da imposição do sentido normativo e de sua interpretação.
