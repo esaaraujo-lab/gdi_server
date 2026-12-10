@@ -8611,6 +8611,29 @@ el.scrollTop = 0;
 
     // ═══ Meggy AI Drawer ═══
     meggyAIDrawerOpen: false,
+    // ★ v2.15.135 FIX 3: o chat do drawer mantém o assunto da conversa.
+    //   Antes, o send() mandava sempre messages: [] e cada turno era
+    //   estanque (provado ao vivo: 2º turno "Não sei." sem histórico).
+    //   A conversa vive em _drawerChatHist (só turnos reais, texto cru;
+    //   a saudação e o "Pensando..." ficam fora; cap 20 = 10 trocas) e
+    //   o send() manda os últimos 10 — o mesmo tecto do worker
+    //   (handleAi: body.messages.slice(-10)). O widget já fazia isto.
+    _drawerChatHist: [],
+    _drawerHistPush(role, content) {
+      try {
+        const t = String(content || '').trim();
+        if (!t) return;
+        if (!Array.isArray(Shell._drawerChatHist)) Shell._drawerChatHist = [];
+        Shell._drawerChatHist.push({ role: role, content: t.slice(0, 4000) });
+        if (Shell._drawerChatHist.length > 20) Shell._drawerChatHist = Shell._drawerChatHist.slice(-20);
+      } catch (_) {}
+    },
+    _drawerHistMessages() {
+      try {
+        const h = Array.isArray(Shell._drawerChatHist) ? Shell._drawerChatHist : [];
+        return h.slice(-10).map(function(m){ return { role: m.role, content: String(m.content).slice(0, 4000) }; });
+      } catch (_) { return []; }
+    },
     openMeggyAIDrawer() {
       let drawer = document.getElementById('meggy-ai-drawer');
       if (!drawer) {
@@ -8932,6 +8955,26 @@ el.scrollTop = 0;
         body.innerHTML = '<div class="meggy-ai-chat-messages" id="meggy-ai-messages"><div class="meggy-ai-msg bot">Oi! Sou a <b>Meggy</b> 🐩 — sua poodle tutora de estudos.<br><br>Posso ajudar com:<br>• Explicar um tema da aula<br>• Tirar dúvidas<br>• Sugerir um plano de estudos<br><br>Para gerar resumos, questões e flashcards, abra uma aula e use as abas <b>Resumo Meggy</b>, <b>Questões</b>, <b>Pílulas</b> ou <b>Flashcards</b> no player. 🐾</div></div>' +
         '<div class="meggy-ai-chips" id="meggy-ai-chips"></div>' +
         '<div class="meggy-ai-chat-input"><textarea id="meggy-ai-input" placeholder="Pergunte algo à Meggy..." rows="2"></textarea><button id="meggy-ai-send"><i class="bi bi-send"></i></button></div>';
+        // ★ v2.15.135 FIX 3: repor a conversa ao reabrir o drawer — o
+        //   render reconstruía só a saudação e apagava os turnos do DOM.
+        //   Só turnos reais (a saudação não entra no histórico).
+        (async function(){
+          try {
+            const _h135 = Shell._drawerHistMessages();
+            if (!_h135.length) return;
+            await Shell._ensureMdLibs();
+            const _m135 = document.getElementById('meggy-ai-messages');
+            if (!_m135) return;
+            _h135.forEach(function(m){
+              const _d = document.createElement('div');
+              _d.className = 'meggy-ai-msg ' + (m.role === 'user' ? 'user' : 'bot');
+              if (m.role === 'user') { _d.textContent = m.content; }
+              else { try { _d.innerHTML = Shell._renderMd(m.content); } catch (_) { _d.textContent = m.content; } }
+              _m135.appendChild(_d);
+            });
+            _m135.scrollTop = _m135.scrollHeight;
+          } catch (_) {}
+        })();
         const send = async () => {
         const msg = document.getElementById('meggy-ai-input').value.trim();
         if (!msg) return;
@@ -8945,6 +8988,7 @@ el.scrollTop = 0;
         const msgs = document.getElementById('meggy-ai-messages');
         msgs.innerHTML += '<div class="meggy-ai-msg user">' + Shell._esc(msg) + '</div>';
         document.getElementById('meggy-ai-input').value = '';
+        Shell._drawerHistPush('user', msg); // ★ v2.15.135 FIX 3: o turno entra no histórico antes do fetch
         // ★ v2.15.6-drawer-hook round 4: referência ao elemento (nunca
         //    id) — o id "meggy-ai-typing" duplicava na 2ª pergunta:
         //    getElementById devolvia o div da 1ª resposta e o 2º
@@ -8979,7 +9023,7 @@ el.scrollTop = 0;
           }
         }
         try {
-          const r = await fetch('/api/ai', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({message: _sendMsg, messages: [], context: Shell._drawerPageContext()}) });
+          const r = await fetch('/api/ai', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({message: _sendMsg, messages: Shell._drawerHistMessages(), context: Shell._drawerPageContext()}) });
           const d = await r.json();
           const resp = d.response || 'Sem resposta';
           // ★ v2.15.5 item 10: renderer único — sem marked, o vendored
@@ -8997,6 +9041,7 @@ el.scrollTop = 0;
           const shownResp = (Shell._isDrawerSummaryRequest(msg) && Shell._hasDrawerLesson()) ? Shell._ensureDrawerHook(resp, Shell._drawerLessonName(), '') : resp;
           const html = Shell._renderMd(shownResp);
           typingEl.innerHTML = html;
+          Shell._drawerHistPush('assistant', resp); // ★ v2.15.135 FIX 3: a resposta entra no histórico
         } catch (e) { typingEl.textContent = 'Erro: ' + e.message; }
         finally { send._busy = false; if (sendBtn) sendBtn.disabled = false; }
         msgs.scrollTop = msgs.scrollHeight;
