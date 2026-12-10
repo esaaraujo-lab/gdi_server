@@ -10,6 +10,7 @@ informativo: 1193
 assuntos: ["Repartição de Competências"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/1193/competencia-para-legislar-sobre-a-prestacao-de-servicos-publicos-de-transporte-rodoviario-intermunicipal-de-passageiros
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Competência para legislar sobre a prestação de serviços públicos de transporte rodoviário intermunicipal de passageiros

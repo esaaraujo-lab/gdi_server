@@ -10,6 +10,7 @@ informativo: 1218
 assuntos: ["Repartição de Competências"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/1218/indenizacao-automatica-para-os-consumidores-afetados-por-interrupcoes-no-fornecimento-de-energia-eletrica-no-ambito-estadual
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Indenização automática para os consumidores afetados por interrupções no fornecimento de energia elétrica no âmbito estadual

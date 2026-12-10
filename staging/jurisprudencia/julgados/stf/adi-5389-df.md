@@ -10,6 +10,7 @@ informativo: 1155
 assuntos: ["Benefícios em Espécie"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/1155/beneficios-previdenciarios-alteracoes-na-disciplina-da-pensao-por-morte-do-seguro-desemprego-e-do-seguro-defeso
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Benefícios previdenciários: alterações na disciplina da pensão por morte, do seguro-desemprego e do seguro-defeso

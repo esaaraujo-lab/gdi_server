@@ -10,6 +10,7 @@ informativo: 1230
 assuntos: ["Repartição de Competências"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/1230/lei-municipal-transporte-coletivo-urbano-contratacao-emergencial-de-veiculos-de-aplicativo-compensacao-das-despesas-com-creditos-da-concessionaria-e-caducidade-da-concessao
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Lei municipal: transporte coletivo urbano, contratação emergencial de veículos de aplicativo, compensação das despesas com créditos da concessionária e caducidade da concessão
@@ -22,7 +23,7 @@ Lei municipal que viabiliza a utilização das OTTCs para garantir a continuidad
 
 Não há incompatibilidade entre o preceito questionado e a disciplina estabelecida pela Lei nº 12.587/2012, que institui a Política Nacional de Mobilidade Urbana, pois as OTTCs atuam na intermediação ou no agenciamento do serviço de transporte privado de passageiros por meio de plataformas digitais; portanto, inserem-se no conceito da modalidade de transporte remunerado privado individual de passageiros, contemplada no ordenamento nacional (art. 4º, X).
 
-A norma impugnada não desborda da competência municipal para organizar e prestar o serviço público local (CF/1988, art. 30, V), uma vez que não institui nova categoria de transporte e apenas viabiliza a utilização das OTTCs como instrumento destinado a garantir a continuidade de um serviço público essencial. No entanto, a contratação de serviços pelo Poder Público deve observar, de forma estrita, as normas gerais que regem as licitações e os contratos administrativos.
+A norma impugnada não desborda da competência municipal para organizar e prestar o serviço de transporte público local (CF/1988, art. 30, V), uma vez que não institui nova categoria de transporte e apenas viabiliza a utilização das OTTCs como instrumento destinado a garantir a continuidade de um serviço público essencial. No entanto, a contratação de serviços pelo Poder Público deve observar, de forma estrita, as normas gerais que regem as licitações e os contratos administrativos.
 
 A disciplina das sanções em contratos administrativos encontra fundamento na competência privativa da União para legislar sobre normas gerais de licitações e contratos, matéria regida pelas Leis nº 14.133/2021 (Lei de Licitações e Contratos Administrativos) e nº 8.987/1995 (Lei das Concessões de Serviços Públicos). Embora a Administração Pública detenha prerrogativas para fiscalizar a execução contratual, aplicar penalidades e, em casos extremos, extinguir unilateralmente o vínculo, esses poderes não são ilimitados. Além disso, a aplicação de penalidades exige a comprovação de inadimplemento contratual imputável à concessionária e a observância do devido processo administrativo, com garantia dos postulados constitucionais do contraditório e da ampla defesa.
 

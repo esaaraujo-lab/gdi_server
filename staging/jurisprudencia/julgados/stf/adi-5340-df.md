@@ -10,6 +10,7 @@ informativo: 1155
 assuntos: ["Benefícios em Espécie"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/1155/seguro-desemprego-majoracao-dos-prazos-de-carencia
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Seguro-desemprego: majoração dos prazos de carência
