@@ -10,6 +10,7 @@ informativo: 911
 assuntos: ["Prisão domiciliar"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/911/prisao-domiciliar
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # A prisão domiciliar comporta classificação quadripartite, sendo a prisão domiciliar substitutiva do cárcere construída por analogia a partir dos arts. 317 a 318-B do CPP, e não do art. 117 da LEP

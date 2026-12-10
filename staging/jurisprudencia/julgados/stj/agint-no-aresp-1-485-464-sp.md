@@ -10,6 +10,7 @@ informativo: 848
 assuntos: ["Improbidade Administrativa"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/848/improbidade-dolosa-pos-lei-14-230-2021-condenacao-e-responsabilidade-solidaria-art-942-cc
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Improbidade dolosa pós Lei 14.230 2021 condenação e responsabilidade solidária art 942 CC

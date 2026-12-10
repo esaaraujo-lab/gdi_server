@@ -10,6 +10,7 @@ informativo: 894
 assuntos: ["Denúncia oferecida contra Governador de Estado"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/894/da-autonomia-dos-delitos-de-corrupcao-fraude-a-licitacao-e-lavagem-de-capitais-inexistencia-de-bis-in-idem-e-inaplicabilidade-do-principio-da-consuncao
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Da autonomia dos delitos de corrupção, fraude à licitação e lavagem de capitais: Inexistência de bis in idem e inaplicabilidade do princípio da consunção

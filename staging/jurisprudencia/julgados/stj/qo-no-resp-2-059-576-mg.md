@@ -10,6 +10,7 @@ informativo: 906
 assuntos: ["Temas Repetitivos 1154 e 1241"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/906/valoracao-da-natureza-e-da-quantidade-de-drogas-na-dosimetria-da-pena
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Valoração da natureza e da quantidade de drogas na dosimetria da pena
