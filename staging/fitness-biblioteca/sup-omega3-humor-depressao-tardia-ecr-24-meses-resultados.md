@@ -2,7 +2,7 @@
 id: sup-omega3-humor-depressao-tardia-ecr-24-meses-resultados
 temas: [ómega-3 depressão tardia ensaio 24 meses resultados, sanjaya omega-3 idosos depressão, omega-3 late-life depression trial results, ómega-3 cognição depressão idosos ensaio]
 personas: [fitness-bibi, fitness-vovo]
-actualizado: 2026-12-06
+actualizado: 2026-12-10
 tipo: suplemento — informação geral, nunca prescrição nem recomendação pessoal
 ---
 
@@ -21,7 +21,7 @@ tipo: suplemento — informação geral, nunca prescrição nem recomendação p
 
 - Psiquiatras relatam que o ómega-3 é o suplemento que os doentes mais tomam por conta própria para o humor — e que a resposta honesta é: em quem já está deprimido pode haver um efeito pequeno como adjuvante (EPA em dose baixa), mas para prevenir a depressão em idosos saudáveis a prova maior diz que não rende. Isto é prática clínica, não resultado de ensaio.
 
-**Limites desta ficha:** o ensaio de Sanjaya é de um único centro, numa revista indonésia de baixo impacto (*Scientia Psychiatrica*), e os números das AIVD (actividades instrumentais) não constam do resumo lido — o texto integral continua por ler; não há dados de desistências nem de adesão no resumo; o efeito de 2,1 pontos no ADAS-Cog é estatisticamente significativo mas de relevância clínica incerta; a meta de 2025 tem heterogeneidade alta. Ómega-3 em depressão é assunto de psiquiatra — nunca substituir nem juntar nada ao tratamento por conta própria.
+**Limites desta ficha:** o ensaio de Sanjaya é de um único centro, numa revista indonésia de baixo impacto (*Scientia Psychiatrica*), e os números das AIVD (actividades instrumentais) não constam do resumo lido — o texto integral continua por ler: procurado de novo a **2026-12-10** em três buscas (sem DOI nem acesso livre indexado; a revista não aparece no PubMed), por isso **não há dados de desistências, de adesão nem de AIVD** — nada disso foi inventado aqui; o efeito de 2,1 pontos no ADAS-Cog é estatisticamente significativo mas de relevância clínica incerta; a meta de 2025 tem heterogeneidade alta. Ómega-3 em depressão é assunto de psiquiatra — nunca substituir nem juntar nada ao tratamento por conta própria.
 
 **Fontes:**
 - Sanjaya S et al., *Scientia Psychiatrica* 2025;6(2):736–47 (ECR, n=360, 24 meses: ADAS-Cog-INA −2,1 pontos, p=0,018; MoCA-INA +1,5, p=0,025; GDS-30 −2,5, p=0,011; BDNF p=0,008; hs-CRP p=0,072 NS).

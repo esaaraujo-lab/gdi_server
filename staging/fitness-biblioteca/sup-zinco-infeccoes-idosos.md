@@ -1,0 +1,34 @@
+---
+id: sup-zinco-infeccoes-idosos
+temas: [zinco infecções idosos, zinc infections elderly, zinco pneumonia idosos, zinco infecções respiratórias idosos, zinco deficiência infecções]
+personas: [fitness-bibi, fitness-vovo]
+actualizado: 2026-12-10
+tipo: suplemento — informação geral, nunca prescrição nem recomendação pessoal
+---
+
+# Zinco e infecções em idosos — 🟡 menos infecções em quem tem deficiência (o único ensaio com infecções como desfecho primário é pequeno); ❌ sem prova de prevenção na população geral
+
+**Pergunta-tipo:** "Zinco previne infecções em idosos?" / "Zinco evita constipações e pneumonia?" / "Vale a pena tomar zinco todos os dias?"
+
+**Resposta baseada em evidência:**
+
+- 🟡 **O único ensaio com infecções como desfecho primário — pequeno, mas com efeito grande:** Prasad et al. 2007 (*Am J Clin Nutr*, ECR duplo-cego): **49 idosos saudáveis de 55–87 anos** (centro de idosos, zinco plasmático no início mais baixo do que em adultos jovens) receberam **45 mg/dia de gluconato de zinco ou placebo durante 12 meses**, com as infecções registadas diariamente num calendário de bolso. A incidência média de infecções por pessoa foi de **0,29 no zinco vs. 1,4 no placebo (p<0,01)** — **7 infecções no total no grupo do zinco vs. 35 no placebo** — e **17 pessoas no zinco vs. 3 no placebo passaram o ano sem nenhuma infecção**. O zinco também baixou o TNF-α e os marcadores de stress oxidativo. É um ensaio pequeno (49 pessoas), com infecções auto-relatadas, e os participantes partiam de zinco baixo — não prova nada para idosos com zinco normal.
+- 🟡 **O ensaio grande institucionalizado — zinco + selénio em doses nutricionais:** MIN.VIT.AOX 1999 (*Arch Intern Med*, n=**725 idosos institucionalizados >65 anos**, 25 centros em França, factorial 2×2, **2 anos**): oligoelementos (sulfato de zinco + sulfureto de selénio) vs. vitaminas (beta-caroteno, vitamina C, vitamina E) vs. ambos vs. placebo. Os grupos com oligoelementos tiveram **mais doentes sem nenhuma infecção respiratória** durante o estudo, mas o resultado ficou no limiar da significância (**p=0,06**), e os títulos de anticorpos após a vacina da gripe foram mais altos com oligoelementos. Não houve efeito nas infecções urinárias nem na sobrevivência aos 2 anos. É zinco + selénio juntos, em doses nutricionais — não se isola o zinco.
+- 🟡 **Pneumonia em lares — associação, não prova:** Meydani et al. 2007 (observacional, **~600 residentes de lares** em Boston, 33 instituições, 1 ano): quem tinha zinco plasmático normal (**≥70 mcg/dL**) teve **mais de 50% menos probabilidade de desenvolver pneumonia** do que quem tinha zinco baixo, recuperou mais depressa e precisou de **cerca de metade das prescrições de antibióticos**; a mortalidade por todas as causas foi **30% mais baixa**. É observacional — o zinco baixo pode ser só um marcador de pior saúde geral, não a causa.
+- 🟡 **Nas metas, o zinco não previne constipações na população geral, mas encurta-as:** Cochrane 2024 (Nault et al., 34 ECR, n=8.526): na prevenção, o zinco **não reduziu o risco de constipação (RR 0,93; IC 95% 0,85–1,01; certeza baixa)**; no tratamento, encurtou a duração em **2,37 dias**, mas com heterogeneidade extrema (I²=97%, certeza baixa) — a direcção é robusta, o tamanho não. Hunter et al. 2021 (28 ECR, n=5.446) encontrou **5 infecções respiratórias a menos por cada 100 pessoas-mês (NNT 20, certeza moderada)**. Abioye et al. 2021 (*BMJ Global Health*): o zinco não reduziu o risco de infecção respiratória aguda (RR 1,06; IC 0,95–1,18) mas encurtou os sintomas em **−47% (IC −73% a −21%; p=0,0004)**. Estas metas misturam adultos de todas as idades — os idosos são uma minoria.
+- ❌ **A distinção que decide tudo — deficiência vs. população geral:** os benefícios nas infecções aparecem nos ensaios em que os participantes **tinham deficiência de zinco no início** (Prasad, MIN.VIT.AOX) ou zinco plasmático baixo (Meydani). Em idosos com zinco suficiente, a suplementação mostra pouco ou nenhum benefício — e doses **acima de 50 mg/dia** podem **suprimir a função das células T** e roubar o cobre. Cerca de **30–50% dos >65 anos** têm ingestão de zinco abaixo da necessidade média estimada — ou seja, a deficiência é comum, mas não universal. Ver `sup-zinco-imunidade-idosos` (o ensaio de Prasad em detalhe, os marcadores imunitários, o AREDS e a vista).
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Nutricionistas relatam que o zinco é o mineral que mais pedem para medir em idosos com infecções repetidas — e que a primeira pergunta é sempre o que a pessoa come (carne, marisco e leguminosas são as fontes) e que medicamentos toma. Isto é prática clínica, não resultado de ensaio.
+
+**Limites desta ficha:** só há **um** ensaio pequeno com infecções como desfecho primário em idosos (Prasad, n=49, infecções auto-relatadas); o ensaio grande (MIN.VIT.AOX) testou zinco + selénio juntos e ficou em p=0,06; o estudo da pneumonia é observacional; as metas misturam idades e usam sobretudo pastilhas em doses altas no tratamento da constipação, não a suplementação diária em idosos; não há nenhum ensaio grande de zinco diário com pneumonia ou hospitalização por infecção como desfecho primário em idosos. As doses dos ensaios são **o que os estudos usaram**, não uma dose para copiar — o zinco interage com antibióticos (quinolonas, tetraciclinas) e é tema de médico ou farmacêutico.
+
+**Fontes:**
+- Prasad AS et al. Zinc supplementation decreases incidence of infections in the elderly: effect of zinc on generation of cytokines and oxidative stress. *Am J Clin Nutr* 2007;85(3):837–44 (ECR, n=49, 55–87 anos, 45 mg/dia, 12 meses: 0,29 vs. 1,4 infecções/pessoa, p<0,01; 7 vs. 35 infecções no total; 17 vs. 3 sem infecção).
+- Girodon F et al. Impact of trace elements and vitamin supplementation on immunity and infections in institutionalized elderly patients: a randomized controlled trial. MIN. VIT. AOX. geriatric network. *Arch Intern Med* 1999;159(7):748–54 (n=725, 2 anos: mais doentes sem infecções respiratórias com oligoelementos, p=0,06; anticorpos pós-vacina da gripe mais altos; sem efeito na sobrevivência).
+- Meydani SN et al. 2007 (observacional, ~600 residentes de lares: zinco normal ≥70 mcg/dL — pneumonia >50% menos provável, duração mais curta, metade dos antibióticos, mortalidade −30%).
+- Nault D et al. Zinc for the common cold. *Cochrane Database Syst Rev* 2024 (34 ECR, n=8.526: prevenção RR 0,93 NS; duração −2,37 dias, I²=97%, certeza baixa).
+- Hunter J et al. 2021 (28 ECR, n=5.446: 5 infecções respiratórias a menos por 100 pessoas-mês, NNT 20, certeza moderada).
+- Abioye AI et al. Effect of micronutrient supplements on influenza and other respiratory tract infections among adults. *BMJ Global Health* 2021;6:e003176 (zinco: risco de infecção RR 1,06 NS; duração dos sintomas −47%, p=0,0004).
+- Ver também `sup-zinco-imunidade-idosos`, `sup-vitamina-d-infeccoes-respiratorias-idosos` e `corpo-imunidade-exercicio`.

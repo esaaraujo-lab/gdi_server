@@ -445,6 +445,21 @@ fichas: 263
 | vovo-depressao-exercicio-idosos.md | 60+ | vovo | depressão exercício idosos, exercise depression older adults, depressão tardia exercício, caminhada depressão, força depressão idosos |
 | vovo-fragilidade-avaliacao-idosos.md | 60+ | vovo | fragilidade avaliação, frailty assessment, fenótipo Fried, velocidade marcha 0.8, SPPB, escala fragilidade clínica, pré-frágil |
 | vovo-polifarmacia-quedas-exercicio.md | 60+ | vovo | polifarmácia quedas idosos, polypharmacy falls, desprescrição idosos, deprescribing, medicamentos quedas, Beers STOPP |
+| corpo-artrose-maos-revisoes-2024-2025.md | corpo/movimento | bibi, vovo | artrose mãos revisões 2024 2025, hand osteoarthritis exercise 2024, artrose mãos preensão pinça, exercícios mão artrose ganhos, Kjeken Huang |
+| corpo-fibromialgia-idosos-ensaios.md | corpo/movimento | bibi, vovo | fibromialgia idosos ensaios, fibromyalgia older adults trials, fibromialgia 60 anos exercício, fibromialgia pós-menopausa treino, Taylor scoping review |
+| corpo-ombro-artrose-exercicio.md | corpo/movimento | bibi, vovo | artrose ombro exercício, glenohumeral osteoarthritis exercise, artrose glenoumeral, ombro artrose fisioterapia, dor ombro idosos |
+| nutri-ferro-suplementacao-frageis-funcional.md | nutrição | bibi, vovo | ferro suplementação frágeis funcional, iron supplementation frail older adults function, ferro marcha fadiga idosos, ferro intravenoso idosos ensaio, IRONCARE |
+| nutri-laticinios-idosos-comunidade.md | nutrição | bibi, vovo | lacticínios idosos comunidade, dairy community-dwelling older adults, leite iogurte queijo quedas fracturas comunidade, lacticínios músculo idosos, Iuliano comunidade |
+| nutri-soja-isoflavonas-osso-pos-menopausa.md | nutrição | bibi, vovo | soja isoflavonas osso, soy isoflavones bone postmenopausal, isoflavonas DMO pós-menopausa, genisteína osso, soja fracturas osteoporose |
+| sup-creatina-osso-longo-prazo.md | suplementos | bibi, vovo | creatina osso longo prazo, creatine bone long-term trial, creatina densidade óssea 2 anos, creatina fracturas, creatina geometria femoral |
+| sup-zinco-infeccoes-idosos.md | suplementos | bibi, vovo | zinco infecções idosos, zinc infections elderly, zinco pneumonia idosos, zinco infecções respiratórias idosos, zinco deficiência infecções |
+| treino-caminhada-nordica-idosos.md | treino | bibi, vovo | caminhada nórdica idosos, nordic walking idosos, bastões caminhada idosos, caminhada com bastões equilíbrio, caminhada nórdica quedas |
+| treino-danca-frageis-institucionalizados.md | treino | bibi, vovo | dança frágeis institucionalizados, dança lar idosos, dança salão lar, dança demência institucionalizados, dança quedas lar, EXDASE, dança fragilidade |
+| treino-forca-isometrica-pressao-24h.md | treino | bibi, vovo | isométrico pressão 24h, wall sit pressão ambulatória, handgrip pressão 24 horas, exercício isométrico hipertensão, Edwards 2023, Schneider 2026, Xin 2026, pressão ambulatória |
+| treino-hiit-parkinson-idosos.md | treino | bibi, vovo | HIIT parkinson idosos, treino intervalado parkinson, alta intensidade parkinson, SPARX parkinson, HIIT marcha parkinson, VO2 parkinson |
+| vovo-depressao-tardia-ensaios.md | 60+ | vovo | depressão tardia ensaios exercício, late-life depression exercise trials, exercício depressão diagnosticada idosos, depressão ≥65 exercício modalidades, Mather exercício depressão idosos |
+| vovo-fragilidade-escalas-comparacao.md | 60+ | vovo | fragilidade escalas comparação, frailty scales comparison, Fried SPPB Clinical Frailty Scale índice fragilidade predição, escalas fragilidade mortalidade internamento quedas |
+| vovo-polifarmacia-desprescricao-exercicio-quedas.md | 60+ | vovo | polifarmácia desprescrição exercício quedas, deprescribing exercise falls trial, Campbell psicotrópicos exercício quedas, STRIDE desprescrição exercício, ensaio combinado desprescrição exercício |
 
 ## Regras de uso (resumo — o desenho manda)
 
