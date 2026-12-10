@@ -44,6 +44,7 @@ divergência, vale este índice e os ficheiros ligados.
   `questoes/<banca>/<exame>/<disciplina>.md` (um ficheiro por
   disciplina, secções por assunto; cada questão com enunciado,
   alternativas, resposta certa e proveniência: exame, edição, nº).
+- **Índice do ramo:** [questoes/INDICE.md](questoes/INDICE.md) — roteamento banca → exame → disciplinas, com o nº real de questões por ficheiro (3.665 questões em 40 exames, 5 bancas, verificado 2026-12-10).
 - **Regra de geração da Meggy:** ao gerar questões de uma matéria, a
   Meggy usa as duas fontes — as questões **reais de prova** destas
   skills (quando existirem para a disciplina/assunto) e as questões
