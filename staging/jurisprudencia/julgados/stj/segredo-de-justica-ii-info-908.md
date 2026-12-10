@@ -9,6 +9,7 @@ informativo: 908
 assuntos: ["Importunação sexual"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/908/importunacao-sexual-sem-contato-fisico
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # Importunação sexual sem contato físico

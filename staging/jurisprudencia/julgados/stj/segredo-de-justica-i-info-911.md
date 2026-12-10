@@ -9,6 +9,7 @@ informativo: 911
 assuntos: ["Lesão corporal contra a mulher por razões da condição do sexo feminino"]
 url_fonte: https://juris.damasio.com.br/jurisprudencia/julgado/911/lesao-corporal-contra-a-mulher-por-razoes-da-condicao-do-sexo-feminino
 fonte: "Damásio Juris (julgado comentado)"
+frentes: ["advogado", "concursos"]
 ---
 
 # A ausência de exame de corpo de delito não impede o reconhecimento da materialidade da lesão corporal
