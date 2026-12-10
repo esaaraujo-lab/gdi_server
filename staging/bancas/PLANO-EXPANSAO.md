@@ -6,6 +6,58 @@ nada fecha sem verificação, nenhuma lacuna fica sem dono** — a
 fila de lacunas (secção 6) é varrida todos os dias até zerar ou
 ser decidida pelo Elton.
 
+## 0. Prioridades (reordenado 2026-12-09, ordem do Elton)
+
+Uma coisa de cada vez; a etapa só fecha com o critério de saída.
+
+**P0 — .135: interligar TUDO por assunto (aprovado 2026-12-09).**
+Doutrina, julgados, jurisprudência, decisões de colegiado,
+questões de provas, editais e leis do Brasil — tudo ligado à Meggy
+na master ramificada, interligado entre os tipos de dados e
+mesclado por assunto. O worker hoje NÃO lê `staging/doutrinas/`,
+`staging/jurisprudencia/` nem `staging/editais/` — é isso que a
+.135 liga. Regras: questões ficam e buscam-se nas suas frentes;
+só misturar mesmo cargo/nível/dificuldade; conflito doutrina ×
+jurisprudência recente apresenta os dois e diz qual prevalece.
+*Critério: provado no staging-c, §14 antes/depois, ordem de
+deploy.*
+
+**P1 — Piloto STJ, Tier A (aprovado 2026-12-09).** Assistente
+jurídico p/ advogados: Informativo do STJ → MD → catalogação por
+slug, timer diário próprio ~06:00. *Critério: 4 semanas sem
+falha; ≥95% das edições catalogadas em 48 h.* Depois: TST → STF →
+TCU → TSE (Tier A), Tier B em D1, Tier C índice.
+
+**P2 — Concursos militares (ordem 2026-12-09).** Provas e
+gabaritos da Força Aérea, Naval, Exército e afins — hoje ZERO na
+base. Mapa pronto em `MAPA-MILITARES-BIBLIOGRAFIAS.md` (16 exames,
+fontes oficiais por confirmar na ronda) — a próxima ronda começa a
+recolher pela ordem sugerida (EsPCEx → ESA → EPCAR → EEAR).
+
+**P3 — Bibliografias dos vestibulares (ordem 2026-12-09).**
+Livros e bibliografias de cada vestibular em PDF → MD com a
+técnica das doutrinas; busca por matérias e dificuldades p/
+vestibulares e militares. Listas 2027 mapeadas no mesmo ficheiro
+(Fuvest 9, Unicamp 9, UERJ 4, Unesp sem lista; UFPR/UFRGS/UEL por
+confirmar no edital).
+
+**P4 — Mega skill + masters (APROVADO 2026-12-09).** Roteador
+meggy-kb-mega + 10 masters; em vigor como roteador de entrada.
+
+**P5 — MCP (LANÇADO COM P0, ordem 2026-12-09).** Servidor MCP
+com as 8 tools do roteador + 4 do assistente jurídico, construído
+em paralelo com a .135; o endpoint de pesquisa por slug no worker
+é entrega da P0 que o MCP consome.
+
+**Em contínuo (não é etapa):** varredura diária 16:58 alimenta
+as skills (Estado vivo em cada master afectada); questões nas suas
+frentes; frente de concursos só tribunais superiores (excepção:
+questão que cite julgado regional/federal).
+
+**Dependências fora deste plano:** deploy .134 no educa bloqueado
+pelo token de produção morto (só o Elton renova); build desktop
+1.9.22 aprovada e na fila (§12 feito, teste .134 feito).
+
 ## 1. Princípios (já em vigor, não se renegociam)
 
 - Fontes oficiais públicas; ritmo moderado; sem contornar
@@ -24,12 +76,12 @@ ser decidida pelo Elton.
 FEITO E NO REPO: perfis das 6 bancas (FGV, Cebraspe, FCC, Vunesp,
 IBFC, Cesgranrio) + 29 perfis de concursos contados (2.810
 questões); provas convertidas de ~35 concursos/exames; OAB 10
-edições; leis (índice + vigência desenhada + 9 leis verificadas
-em 2026-12-05/06/07/08: 8.666/1993, 10.520/2002 e 5.869/1973 revogadas,
-14.133/2021, 13.105/2015 e 14.230/2021 em vigor, 8.429/1992 em vigor
-parcialmente alterada pela 14.230/2021, 10.406/2002 e 2.848/1940 em vigor
-parcialmente alteradas); jurisprudência amostra (20 julgados, incl. 5 de
-Direito Civil de 2026-12-05 e 5 de Direito Penal de 2026-12-06); vestibulares particulares (12 perfis +
+edições; leis (índice + vigência desenhada + 11 leis verificadas
+em 2026-12-05/06/07/08/09: 8.666/1993, 10.520/2002 e 5.869/1973 revogadas,
+14.133/2021, 13.105/2015, 14.230/2021 e 9.784/1999 em vigor, 8.429/1992 em vigor
+parcialmente alterada pela 14.230/2021, 10.406/2002, 2.848/1940 e 8.112/1990 em vigor
+parcialmente alteradas); jurisprudência amostra (25 julgados, incl. 5 de
+Direito Civil de 2026-12-05, 5 de Direito Penal de 2026-12-06 e 5 de Direito Administrativo de 2026-12-09); vestibulares particulares (12 perfis +
 Mackenzie).
 A CORRER: questões OAB completas (787; reclassificação da ed. 47
 por conteúdo em curso); questões alto nível (Q1); questões
@@ -37,6 +89,13 @@ polícias+restantes (Q2); ENAM recolha+separação (Q3); doutrinas
 livro a livro ramificadas; vestibulares ENEM e
 Fuvest/Unicamp/Unesp/UERJ; súmulas STF/STJ e TST/TSE/TCU+temas.
 DESENHADO, POR IMPLEMENTAR: worker .112 (runtime da base).
+**ACTUALIZAÇÃO 2026-12-09: .112 EM PRODUÇÃO desde 2026-12-05;
+doutrinas LOTE 2 fechado (3.556 ficheiros, 12 disciplinas);
+questões reais ~3.900; vestibulares 175 MDs (ENEM 2017–2026,
+Fuvest 2018–2027, Unicamp 2017–2025, Unesp 1.080 q, UERJ 600 q);
+julgados 25; vigência 11 registos; .133 em staging-c + meuc; .134
+em staging-c (à espera de prova de delete e ordem de deploy);
+educa ainda .129 — token de produção morto.**
 
 ## 2B. Trilhas paralelas — leis, jurisprudência e doutrinas
 
@@ -157,14 +216,14 @@ Q3 ENAM; doutrinas (12 disciplinas); vestibulares (ENEM +
 estaduais paulistas/UERJ); súmulas e temas. *Critério de saída:
 cada frente com REGISTO fechado, ficheiros commitados e md5
 verificado, lacunas na fila da secção 6.*
-**Etapa 2 — Runtime (worker .112)**: a Meggy lê a base ao vivo
+**Etapa 2 — Runtime (worker .112) (FEITA 2026-12-05)**: a Meggy lê a base ao vivo
 (fetch por camadas), plano por carreira, questões reais com
 explicações completas, alimentação cruzada (resumo/pílulas/mapa),
 mapa por contexto+histórico, estratégia de professores
 (Alfacon/Ênfase → Papa), plano alternativo de iniciante, aviso de
 lei revogada, PDF do plano na web. *Critério: provas ao vivo nos
 3 workers com o edital real da OAB e um concurso de tribunal;
-§14 cumprida.*
+§14 cumprida.* Próximo: .135 (P0).
 **Etapa 3 — Tribunais completo**: varredura órgão a órgão da
 secção 3 (superiores → TRFs → TRTs → TJs → TCEs → MPs →
 Defensorias), 1–2 órgãos por ronda da varredura diária, cada um
