@@ -460,6 +460,21 @@ fichas: 263
 | vovo-depressao-tardia-ensaios.md | 60+ | vovo | depressão tardia ensaios exercício, late-life depression exercise trials, exercício depressão diagnosticada idosos, depressão ≥65 exercício modalidades, Mather exercício depressão idosos |
 | vovo-fragilidade-escalas-comparacao.md | 60+ | vovo | fragilidade escalas comparação, frailty scales comparison, Fried SPPB Clinical Frailty Scale índice fragilidade predição, escalas fragilidade mortalidade internamento quedas |
 | vovo-polifarmacia-desprescricao-exercicio-quedas.md | 60+ | vovo | polifarmácia desprescrição exercício quedas, deprescribing exercise falls trial, Campbell psicotrópicos exercício quedas, STRIDE desprescrição exercício, ensaio combinado desprescrição exercício |
+| corpo-estenose-lombar-nordsten.md | corpo/movimento | bibi, vovo | estenose lombar nordsten, nordsten descompressão fusão, espondilolistese degenerativa cirurgia, descompressão sem fusão, estenose lombar reoperação |
+| corpo-fractura-anca-reabilitacao-idosos.md | corpo/movimento | bibi, vovo | fractura anca idosos reabilitação, fractura quadril idosos reabilitação, reabilitação após fractura anca, mobilização precoce fractura anca, regresso a casa fractura anca |
+| corpo-sarcopenia-diagnostico-criterios.md | corpo/movimento | bibi, vovo | sarcopenia diagnóstico critérios, EWGSOP2 critérios, AWGS sarcopenia, força preensão sarcopenia, SARC-F rastreio sarcopenia, massa muscular limiares |
+| nutri-fibra-idosos-dose-ensaio.md | nutrição | bibi, vovo | fibra idosos dose, psyllium dose idosos, fibra trânsito intestinal idosos, psyllium 10 g idosos, fibra lar idosos laxantes |
+| nutri-proteina-hospitalizados-idosos.md | nutrição | bibi, vovo | proteina hospitalizados idosos, NOURISH, EFFORT, suplemento proteico hospital, desnutrição hospital mortalidade, apoio nutricional internados |
+| nutri-soja-osso-fracturas-ensaio.md | nutrição | bibi, vovo | soja fracturas, isoflavonas fracturas, soja osso fracturas ensaio, soja fractura pós-menopausa, isoflavonas fractura |
+| sup-glynac-idosos-ensaios.md | suplementos | bibi, vovo | glynac idosos, glicina nac idosos, glynac glutationa, glicina n-acetilcisteína envelhecimento, glynac ensaios, glutationa idosos suplemento |
+| sup-quercetina-senoliticos-humanos.md | suplementos | bibi, vovo | senolíticos humanos, dasatinib quercetina, senolíticos alzheimer, senolíticos fibrose pulmonar, senolíticos rim diabético, células senescentes humanos, stamina, stompad |
+| sup-vitamina-b12-deficientes-declinio-cognitivo.md | suplementos | bibi, vovo | vitamina b12 deficientes declínio cognitivo, vitacog, vitaminas b homocisteína atrofia cerebral, homocisteína alta memória, b12 deficiência cognição ensaio |
+| treino-caminhada-passos-ensaio-aleatorizado.md | treino | bibi, vovo | ensaio aleatorizado passos idosos, meta passos jogo idosos, gamificação passos idosos, pedómetro ensaio idosos, STEP 4Life passos |
+| treino-forca-funcao-executiva-idosos.md | treino | bibi, vovo | treino força função executiva idosos, força cognição idosos, musculação memória idosos, resistência função executiva, força cérebro idosos |
+| treino-tai-chi-fraturas-idosos.md | treino | bibi, vovo | tai chi fracturas idosos, tai chi ossos idosos, tai chi osteoporose fracturas, tai chi densidade óssea idosos, exercício mente-corpo fracturas |
+| vovo-depressao-tardia-recaida-exercicio.md | 60+ | vovo | depressão tardia recaída exercício, exercise relapse late-life depression, manter exercício após remissão depressão, prevenção recaída depressão idosos, Babyak exercício sertralina recaída |
+| vovo-fragilidade-sprintt-multicomponente.md | 60+ | vovo | SPRINTT fragilidade sarcopenia, ensaio SPRINTT mobilidade, intervenção multicomponente fragilidade idosos, prevenir incapacidade mobilidade idosos, exercício nutrição fragilidade sarcopenia |
+| vovo-pre-habilitacao-protocolo-mortalidade.md | 60+ | vovo | pré-habilitação protocolo óptimo, prehabilitation optimal protocol mortality, pré-habilitação mortalidade idosos, melhor exercício antes cirurgia, aeróbio pulmonar funcional pré-habilitação, duração pré-habilitação semanas |
 
 ## Regras de uso (resumo — o desenho manda)
 
