@@ -1,0 +1,30 @@
+---
+id: vovo-fragilidade-sprintt-multicomponente
+temas: [SPRINTT fragilidade sarcopenia, ensaio SPRINTT mobilidade, intervenção multicomponente fragilidade idosos, prevenir incapacidade mobilidade idosos, exercício nutrição fragilidade sarcopenia]
+personas: [fitness-vovo]
+actualizado: 2026-12-11
+tipo: idosos — informação geral, nunca prescrição nem recomendação pessoal
+---
+
+# SPRINTT — ✅ exercício + nutrição atrasam a perda da mobilidade em idosos frágeis com sarcopenia; 🟡 o efeito é pequeno e só aparece em quem já está mais limitado
+
+**Pergunta-tipo:** "O que é o ensaio SPRINTT?" / "Exercício com nutrição evita que um idoso frágil deixe de andar?" / "A intervenção multicomponente funciona na fragilidade?"
+
+**Resposta baseada em evidência:**
+
+- ✅ **O resultado principal — menos 22% no risco de incapacidade de mobilidade (Bernabei et al., *BMJ* 2022, ECR, n=1.519, idade média 78,9 anos, 16 centros em 11 países europeus, seguimento médio 26,4 meses):** em idosos da comunidade com fragilidade física e sarcopenia e SPPB de 3–7 (n=1.205), a incapacidade de mobilidade (não conseguir andar 400 m em menos de 15 minutos) ocorreu em **283/605 (46,8%)** no grupo da intervenção multicomponente contra **316/600 (52,7%)** no controlo — **HR 0,78 (IC 0,67–0,92; p=0,005)**. É um **efeito pequeno**: a diferença absoluta é de **5,9 pontos percentuais** (cerca de 17 idosos tratados para evitar um caso de incapacidade). A intervenção era exercício de intensidade moderada **2× por semana no centro e até 4× por semana em casa**, ajustado com dados de actimetria, mais **aconselhamento nutricional personalizado**; o controlo recebia educação mensal sobre envelhecimento saudável. (Nota: o ensaio é do *BMJ* 2022, não do *Lancet* — é por vezes citado por engano com a revista errada.)
+- 🟡 **O travão — o efeito desaparece nos menos limitados e na incapacidade persistente (Bernabei et al. 2022, mesmo ensaio):** a incapacidade de mobilidade **persistente** (não andar 400 m em duas ocasiões seguidas) foi de **21,0% vs. 25,0% (HR 0,79; IC 0,62–1,01; p=0,06)** — na mesma direcção, mas **sem significância estatística**. E nos participantes com **SPPB de 8–9** (n=314, os menos limitados), não houve benefício nenhum: **29,7% vs. 23,9% (HR 1,25; IC 0,79–1,95; p=0,34)**. Ou seja, a intervenção rende em quem já tem a função física mais baixa (SPPB 3–7) — em quem ainda está bem, não se provou nada.
+- ✅ **O corpo respondeu — função, força e massa muscular (Bernabei et al. 2022, desfechos secundários):** a diferença na SPPB a favor da intervenção foi de **+0,8 pontos aos 24 meses (IC 0,5–1,1; p<0,001)** e **+1,0 ponto aos 36 meses (IC 0,5–1,6; p<0,001)** — um ganho pequeno mas real numa escala de 0–12. Nas mulheres, o declínio da força de preensão aos 24 meses foi **0,9 kg menor** (IC 0,1–1,6; p=0,028) e a perda de massa magra apendicular foi **0,24 kg menor aos 24 meses** e **0,49 kg menor aos 36 meses** (p<0,001 nos dois). São efeitos **pequenos** — décimas de quilo e um ponto na SPPB — mas coerentes com o resultado principal.
+- 🟡 **Segurança — sem sinal de dano, mas a população é de alto risco (Bernabei et al. 2022):** os acontecimentos adversos graves foram **39,2% na intervenção vs. 36,0% no controlo (RR 1,09; IC 0,94–1,26)** — sem diferença. O número alto nos dois grupos reflecte a idade e a fragilidade da população (71,6% mulheres, idade média 78,9 anos), não a intervenção.
+- 🟡 **Quem beneficia mais depende das outras doenças (análise post-hoc, *Nature Aging* 2026, mesmo ensaio):** o benefício variou com o padrão de multimorbilidade — no padrão **psiquiátrico, HR 0,65 (IC 0,47–0,92)**; no **cardiometabólico, 0,91 (IC 0,61–1,37, NS)**; no **respiratório, 1,29 (IC 0,71–2,37, NS)**. Para incapacidade de mobilidade **ou morte**, o HR global foi **0,78 (IC 0,66–0,92)**. É uma análise post-hoc — gera hipóteses, não prova que o padrão de doenças decida quem responde.
+
+**Prática e relatos (PRÁTICA/RELATO — não é evidência):**
+
+- Geriatras relatam que o SPRINTT mudou a conversa na consulta — passou a haver um ensaio grande a dizer que fragilidade e sarcopenia se tratam com exercício + nutrição antes de a pessoa deixar de andar — mas que o programa do ensaio (duas sessões semanais no centro durante anos, com actímetro) é difícil de reproduzir fora de um projecto de investigação, e que na prática o que se consegue é uma versão mais curta e menos vigiada. Isto é prática clínica, não resultado de ensaio.
+
+**Limites desta ficha:** os participantes sabiam em que grupo estavam (só os avaliadores estavam cegos); o controlo recebeu educação mensal — um controlo activo, não "nada"; o benefício só se provou na SPPB 3–7 e a incapacidade persistente não atingiu significância; os ganhos de SPPB, força e massa muscular são pequenos; não há desfechos de mortalidade, quedas nem fracturas como resultado principal; a análise por padrões de multimorbilidade é post-hoc. É um ensaio, não uma prescrição — a dose e a combinação exactas decidem-se com o médico e o fisioterapeuta.
+
+**Fontes:**
+- Bernabei R et al. Multicomponent intervention to prevent mobility disability in frail older adults: randomised controlled trial (SPRINTT project). *BMJ* 2022;377:e068788 (n=1.519, idade média 78,9 anos, 16 centros, 11 países; SPPB 3–7: incapacidade de mobilidade 46,8% vs. 52,7%, HR 0,78, IC 0,67–0,92, p=0,005; persistente 21,0% vs. 25,0%, HR 0,79, p=0,06; SPPB 8–9: HR 1,25, NS; SPPB +0,8 aos 24 meses e +1,0 aos 36 meses; força de preensão nas mulheres +0,9 kg; massa magra apendicular nas mulheres +0,24 kg aos 24 meses e +0,49 kg aos 36 meses; acontecimentos adversos graves 39,2% vs. 36,0%, RR 1,09 — resumo lido directamente).
+- Multimorbidity patterns influence mobility disability prevention in frail older adults from the SPRINTT trial. *Nat Aging* 2026;6:1967–1978 (análise post-hoc: incapacidade de mobilidade ou morte HR 0,78, IC 0,66–0,92; padrão psiquiátrico 0,65; cardiometabólico 0,91, NS; respiratório 1,29, NS).
+- Ver também `treino-forca-fragilidade-reversao-idosos`, `vovo-fragilidade-avaliacao-idosos` e `vovo-fragilidade-escalas-comparacao`.
