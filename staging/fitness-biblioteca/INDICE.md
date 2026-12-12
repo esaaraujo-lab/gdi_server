@@ -475,6 +475,21 @@ fichas: 263
 | vovo-depressao-tardia-recaida-exercicio.md | 60+ | vovo | depressão tardia recaída exercício, exercise relapse late-life depression, manter exercício após remissão depressão, prevenção recaída depressão idosos, Babyak exercício sertralina recaída |
 | vovo-fragilidade-sprintt-multicomponente.md | 60+ | vovo | SPRINTT fragilidade sarcopenia, ensaio SPRINTT mobilidade, intervenção multicomponente fragilidade idosos, prevenir incapacidade mobilidade idosos, exercício nutrição fragilidade sarcopenia |
 | vovo-pre-habilitacao-protocolo-mortalidade.md | 60+ | vovo | pré-habilitação protocolo óptimo, prehabilitation optimal protocol mortality, pré-habilitação mortalidade idosos, melhor exercício antes cirurgia, aeróbio pulmonar funcional pré-habilitação, duração pré-habilitação semanas |
+| corpo-canelite-corredores.md | corpo/movimento | bibi, vovo | canelite, medial tibial stress syndrome, shin splints, dor na canela corrida, dor tibial medial |
+| corpo-dor-sacroiliaca-exercicio.md | corpo/movimento | bibi, vovo | dor sacroilíaca, sacroiliac joint pain, dor na nádega, pelvic girdle pain, dor lombar baixa |
+| corpo-epicondilite-medial-cotovelo-golfista.md | corpo/movimento | bibi, vovo | cotovelo de golfista, medial epicondylitis, epicondilite medial, dor interna cotovelo, golfer elbow |
+| nutri-frutos-vermelhos-idosos-cognicao.md | nutrição | bibi, vovo | frutos vermelhos cognição idosos, mirtilos memória idosos, berries cognitive decline older adults, morangos demência, anthocyanins cognition elderly |
+| nutri-nozes-idosos-cognicao-cardiovascular.md | nutrição | bibi, vovo | nozes idosos coração, frutos secos cognição idosos, nuts older adults cognition, nozes colesterol LDL, walnuts cardiovascular mortality |
+| nutri-ovos-idosos-musculo-colesterol.md | nutrição | bibi, vovo | ovos idosos músculo, ovos colesterol idosos, eggs older adults muscle, ovo inteiro síntese proteica, eggs cholesterol cardiovascular |
+| sup-acido-folico-cognicao-idosos.md | suplementos | bibi, vovo | ácido fólico cognição idosos, folic acid cognitive decline, folato memória homocisteína, folic acid dementia prevention, vitamina B9 cérebro envelhecimento |
+| sup-calcio-suplemento-risco-cardiovascular-idosos.md | suplementos | bibi, vovo | cálcio suplemento risco cardiovascular, calcium supplement myocardial infarction, cálcio dieta vs suplemento coração, calcium supplement heart risk older adults, cálcio idosos enfarte |
+| sup-luteina-zeaxantina-olhos-idosos.md | suplementos | bibi, vovo | luteína zeaxantina degeneração macular, lutein zeaxanthin AREDS2, suplemento olhos idosos, macular degeneration supplement, beta-caroteno pulmão fumadores |
+| treino-ioga-idosos-equilibrio-quedas.md | treino | bibi, vovo | ioga idosos equilíbrio, yoga older adults balance, ioga quedas idosos, yoga falls prevention, Iyengar idosos |
+| treino-pilates-idosos-equilibrio-forca.md | treino | bibi, vovo | pilates idosos equilíbrio, pilates older adults balance, pilates força idosos, pilates falls risk, pilates solo idosos |
+| treino-qigong-idosos-equilibrio.md | treino | bibi, vovo | qigong idosos equilíbrio, qigong older adults balance, baduanjin idosos, eight brocades balance, qigong quedas |
+| vovo-cuidadores-demencia-exercicio.md | 60+ | vovo | cuidadores demência exercício, exercício cuidador depressão, cuidador sono carga, caregiver exercise dementia, burden caregivers physical activity |
+| vovo-delirium-prevencao-exercicio-hospitalizados.md | 60+ | vovo | delirium idosos hospitalizados, prevenção delirium HELP, mobilização precoce idosos, Hospital Elder Life Program, delirium prevention older inpatients |
+| vovo-exercicio-constipacao-idosos.md | 60+ | vovo | constipação idosos exercício, prisão de ventre idosos actividade física, caminhada constipação, exercício aeróbio intestino idosos, exercise constipation older adults |
 
 ## Regras de uso (resumo — o desenho manda)
 
