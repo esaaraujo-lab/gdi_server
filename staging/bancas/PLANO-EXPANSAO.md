@@ -6,9 +6,10 @@ nada fecha sem verificação, nenhuma lacuna fica sem dono** — a
 fila de lacunas (secção 6) é varrida todos os dias até zerar ou
 ser decidida pelo Elton.
 
-## 0. Prioridades (reordenado 2026-12-09, ordem do Elton)
+## 0. Prioridades (reordenado 2026-12-09, actualizado 2026-12-10, ordem do Elton)
 
 Uma coisa de cada vez; a etapa só fecha com o critério de saída.
+Ordem: P0 → P1 → P2 → P3; P4 em vigor; P5 corre com o P0.
 
 **P0 — .135: interligar TUDO por assunto (aprovado 2026-12-09).**
 Doutrina, julgados, jurisprudência, decisões de colegiado,
@@ -19,44 +20,128 @@ mesclado por assunto. O worker hoje NÃO lê `staging/doutrinas/`,
 .135 liga. Regras: questões ficam e buscam-se nas suas frentes;
 só misturar mesmo cargo/nível/dificuldade; conflito doutrina ×
 jurisprudência recente apresenta os dois e diz qual prevalece.
-*Critério: provado no staging-c, §14 antes/depois, ordem de
-deploy.*
+Inclui (ordem 2026-12-10 10:47): **todos os índices completos**
+(doutrinas, jurisprudência, leis, editais, questões, súmulas/temas,
+disciplinas — auditoria e construção em curso, com gerador
+retomável e contagens verificadas) e o **índice de doutrinadores**
+(construído 2026-12-10: 38 autores, 41 livros, 12 disciplinas;
+por commitar e ligar). *Dependências: índices commitados no repo;
+decisão do Elton sobre o desenho da ligação (secção 8 do plano do
+assistente jurídico). Critério: índices ao vivo no repo + worker
+a lê-los por slug, provado no staging-c, §14 antes/depois, ordem
+de deploy.*
 
-**P1 — Piloto STJ, Tier A (aprovado 2026-12-09).** Assistente
-jurídico p/ advogados: Informativo do STJ → MD → catalogação por
-slug, timer diário próprio ~06:00. *Critério: 4 semanas sem
-falha; ≥95% das edições catalogadas em 48 h.* Depois: TST → STF →
-TCU → TSE (Tier A), Tier B em D1, Tier C índice.
+**P1 — Piloto STJ, Tier A (aprovado 2026-12-09; EM CURSO).**
+Assistente jurídico p/ advogados: Informativo do STJ → MD →
+catalogação por slug, timer diário próprio ~06:00. Estado
+2026-12-10: catálogo 62 julgados (56 STJ + 6 STF, Info 913);
+os 64 ficheiros do piloto + 9 da varredura estão a ser commitados
+no LOTE 3 (6 blocos, 10:41–). *Critério: 4 semanas sem falha;
+≥95% das edições catalogadas em 48 h.* Depois: TST → STF → TCU →
+TSE (Tier A), Tier B em D1, Tier C índice.
 
-**P2 — Concursos militares (ordem 2026-12-09).** Provas e
-gabaritos da Força Aérea, Naval, Exército e afins — hoje ZERO na
-base. Mapa pronto em `MAPA-MILITARES-BIBLIOGRAFIAS.md` (16 exames,
-fontes oficiais por confirmar na ronda) — a próxima ronda começa a
-recolher pela ordem sugerida (EsPCEx → ESA → EPCAR → EEAR).
+**P2 — Concursos militares (ordem 2026-12-09; POR COMEÇAR).**
+Provas e gabaritos da Força Aérea, Naval, Exército e afins — hoje
+ZERO na base. Mapa pronto em `MAPA-MILITARES-BIBLIOGRAFIAS.md`
+(16 exames, fontes oficiais por confirmar na ronda) — a próxima
+ronda começa a recolher pela ordem sugerida (EsPCEx → ESA → EPCAR
+→ EEAR). *Dependência: P0 não bloqueia; recolha pela varredura
+diária. Critério: primeiro exame com prova+gabarito convertidos e
+catalogados por assunto/dificuldade N1–N3.*
 
-**P3 — Bibliografias dos vestibulares (ordem 2026-12-09).**
-Livros e bibliografias de cada vestibular em PDF → MD com a
-técnica das doutrinas; busca por matérias e dificuldades p/
+**P3 — Bibliografias dos vestibulares (ordem 2026-12-09; POR
+COMEÇAR).** Livros e bibliografias de cada vestibular em PDF → MD
+com a técnica das doutrinas; busca por matérias e dificuldades p/
 vestibulares e militares. Listas 2027 mapeadas no mesmo ficheiro
 (Fuvest 9, Unicamp 9, UERJ 4, Unesp sem lista; UFPR/UFRGS/UEL por
-confirmar no edital).
+confirmar no edital). *Critério: primeira obra em domínio público
+convertida, catalogada e ligada por disciplina/assunto.*
 
-**P4 — Mega skill + masters (APROVADO 2026-12-09).** Roteador
-meggy-kb-mega + 10 masters; em vigor como roteador de entrada.
+**P4 — Mega skill + masters (APROVADO 2026-12-09; EM VIGOR,
+reestruturado 2026-12-10).** Skill master única `meggy-kb-mega`:
+7 ramos de conteúdo (questões, livros, julgados, súmulas,
+doutrinadores, leis, editais) + 10 masters por tarefa (ordem do
+Elton 2026-12-10 10:40). Os índices novos entram na skill à medida
+que forem criados. *Critério: em vigor; fecha quando todos os
+ramos tiverem índice completo e números actuais na skill.*
 
-**P5 — MCP (LANÇADO COM P0, ordem 2026-12-09).** Servidor MCP
-com as 8 tools do roteador + 4 do assistente jurídico, construído
-em paralelo com a .135; o endpoint de pesquisa por slug no worker
-é entrega da P0 que o MCP consome.
+**P5 — MCP (LANÇADO COM P0, ordem 2026-12-09; SCAFFOLD PRONTO).**
+Servidor MCP com as 8 tools do roteador + 4 do assistente
+jurídico, construído em paralelo com a .135; scaffold local
+verificado (smoke 13/13, 2026-12-09). *Dependência: o endpoint de
+pesquisa por slug no worker é entrega da P0 que o MCP consome.
+Critério: tools a lerem o endpoint do worker em vez do espelho
+local, sem inventar.*
+
+**P6 — Meggy autónoma + 8 personas (ordem 2026-12-10 10:51;
+DRAFT ENTREGUE 2026-12-10 10:54, por rever).** A Meggy aprende e
+evolui sozinha: tutora, assistente jurídico, advogado, juiz,
+promotor, professor, concurseiro e o examinador da banca (que
+escolhe qual questão cai na prova). Skill
+`~/workspace/custom-skills/meggy-autonoma/SKILL.md` (172 linhas)
++ `PERSONAS.md` (334 linhas), com cross-referência na
+meggy-kb-mega. Ciclo autónomo em 8 passos: Detectar (log em
+`LACUNAS.md`) → Buscar (só fontes públicas/gratuitas; 403/captcha/
+429 → parar e reportar, nunca contornar) → Verificar (duas fontes
+ou uma oficial) → Converter → Catalogar por slug → Registar
+("Estado vivo" + fila de commits na mesma ronda) → Fila → Aprender
+(resposta registada alimenta calibragem, evocação, FSRS e mapa de
+fracos). O agente nunca commita nem deploya (§2). Personas: tutora
+(grounding + mantém o assunto, FIX 4b), assistente jurídico
+(entendimento vigente, mais recentes primeiro), advogado
+(fundamentação da peça, dois lados), juiz (só o vigente
+fundamenta), promotor (tese antecipando o contraditório),
+professor (do zero, doutrina por capítulo), concurseiro (regista
+cada resposta, mapa de fracos, fila FSRS — é ele que faz a Meggy
+aprender), examinador da banca (questões prováveis por incidência
++ perfil + edital + jurisprudência recente, marcadas `PROVÁVEL —
+previsão, não questão real`). Secção 6 liga o ciclo às propostas
+P1–P8 da análise DB/ML: sem fine-tuning, o ganho está no
+retrieval + nos dados. *Em falta: `LACUNAS.md` ainda não existe
+(cria-se quando o ciclo arrancar); skill
+`assistente-juridico-master` (§5 do plano) por redigir — a persona
+2 delega a ela quando existir. Dependências: P0 (índices +
+ligação por assunto) e P4 (skill master); execução depende de
+P1–P8 da P7 (worker .135, registo de respostas, FSRS) e dos
+timers existentes. Critério: draft revisto pelo Elton; primeiro
+ciclo completo (lacuna detectada → ficheiro na fila de commits,
+sem tocar produção) provado em staging.*
+
+**P7 — Tutora com grounding + dados do aluno (análise DB/ML,
+2026-12-10; relatório `ANALISE-DB-ML.md`).** Achado central
+verificado: a tutora (`/api/ai/stream`) recebe o histórico mas
+**não chama a ponte KB** — responde só do modelo (NVIDIA nemotron
+550B); é por isso que dá doutrinadores de outros ramos. O FIX 4b
+da .135 trata o sintoma; o grounding é a cura. Ordem do
+relatório (números dele, não deste plano): **RAG por slug** (P1
+do relatório — cartão do assunto + doutrinadores + 1–2 questões
+reais no stream, tecto 6 fetches/4 s, falha declarada sem fonte)
+**é parte do grounding da P0**; **registar cada resposta do
+aluno** (P3 do relatório — uma linha por resposta: questão, banca,
+disciplina, certa/errada) anda **em paralelo com o RAG** e é
+pré-requisito de tudo o resto; depois **evocação por disciplina**
+(P2), **honestidade dos dados** (P8: B4 + dedupe + LIMIT 500);
+só com dados de P3: **FSRS no servidor** (P4 — skill `fsrs` como
+está escrita: `user_reviews` + `review_log`, 4 notas, retenção
+0.9, `ts-fsrs` vendado), **dificuldade calibrada** (P5) e **mapa
+de fracos** (P6); **similaridade** (P7 do relatório) só no fim.
+Não fazer: treinar/fine-tunar modelo próprio, estado de revisão
+em KV, SM-2, inventar contagem de evocação, tocar produção.
+*Critério: RAG provado em staging-c (resposta com fonte citada);
+registo de respostas a correr; FSRS só depois de haver dados
+reais.*
 
 **Em contínuo (não é etapa):** varredura diária 16:58 alimenta
 as skills (Estado vivo em cada master afectada); questões nas suas
 frentes; frente de concursos só tribunais superiores (excepção:
 questão que cite julgado regional/federal).
 
-**Dependências fora deste plano:** deploy .134 no educa bloqueado
-pelo token de produção morto (só o Elton renova); build desktop
-1.9.22 aprovada e na fila (§12 feito, teste .134 feito).
+**Dependências fora deste plano:** deploy do worker no educa —
+a integração Git foi configurada pelo Elton (repo privado GDI
+study); o teste .134 só provou que o push não chegou em 10 min,
+não o porquê — falta ver no dashboard dele (repo/branch ligados,
+build do eeee2d6); token de produção morto (401). Desktop 1.9.23
+entregue 2026-12-09 (CI #79 verde, DMG enviado).
 
 ## 1. Princípios (já em vigor, não se renegociam)
 

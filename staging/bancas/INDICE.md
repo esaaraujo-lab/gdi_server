@@ -103,8 +103,8 @@ cobrado, contado das provas reais.
 
 Estado (2026-12-05): ENEM 2017–2026 ✓ (gabaritos 180/180 ×10) ·
 Fuvest 2018–2027 ✓ (incidência por disciplina: por classificar —
-a 1ª fase não imprime blocos) · Unicamp 2017–2025 ✓ (prova 2026 e
-gabarito 2018 em falta — lacunas no REGISTO) · Unesp 2018–2027 ✓
+a 1ª fase não imprime blocos) · Unicamp 2017–2026 ✓ (gabarito 2018 em
+falta — lacuna no REGISTO) · Unesp 2018–2027 ✓
 (1.080 questões; gabarito 2022 Exatas/Humanidades em falta) ·
 UERJ 2018–2027 ✓ (600 questões contadas) · Particulares: 12
 perfis ✓ (bolsa integral confirmada em 9; Mackenzie com provas
