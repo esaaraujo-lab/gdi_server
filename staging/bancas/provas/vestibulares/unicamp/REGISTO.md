@@ -20,19 +20,21 @@ Notas de conversão:
 
 ## Por edição
 
-### 2026 — gabarito OK; PROVA EM LACUNA
+### 2026 — completa (prova resolvida 2026-12-11)
 - Gabarito (4 ficheiros, um por par de modelos): uploads/2025/10/
   Q_X-gabarito.pdf (60.513 B), R_Y-gabarito.pdf (60.509 B),
   S_Z-gabarito.pdf (60.499 B), T_W-gabarito.pdf (61.674 B) →
   [unicamp-2026-gabarito.md](unicamp-2026-gabarito.md)
-- Prova — LACUNA: os cadernos ligados na página oficial
-  (vest2026/F1/f12026Q_X.pdf e restantes modelos) devolvem **404**; o
-  único caderno alternativo oficial (uploads/2026/06/F1_2026_Prova-Q.pdf,
-  7.882.756 B) está **corrompido no servidor** (0 páginas; xref inválido
-  confirmado por pdfinfo/pymupdf). Nada convertido; repetir em ronda
-  futura quando a Comvest corrigir. **Nova tentativa 2026-12-07: ambos
-  os URLs ainda 404** (o alternativo já nem devolve o ficheiro
-  corrompido — 404 com página de erro de ~95 KB). Lacuna mantém-se.
+- Prova: vest2026/F1/f12026Q_X.pdf (8.732.984 B, 27 pp., modelo Q) →
+  [unicamp-2026-fase1.md](unicamp-2026-fase1.md) — 72 questões
+  (conversão pdf2md verificada: mesmo formato da 2025; alternativas
+  a)–d) presentes; PDF apagado após conversão). Histórico: o subdomínio
+  www2.comvest.unicamp.br devolvia 404 até 2026-12-10 e nem responde
+  (000) a 2026-12-11; o mesmo caminho no host www.comvest.unicamp.br
+  devolve 200 — a prova estava lá, só o www2 estava quebrado. O
+  caderno alternativo (uploads/2026/06/F1_2026_Prova-Q.pdf) fica por
+  verificar. Restantes modelos (R/S/T) não descarregados — o modelo Q
+  chega para o banco (gabarito Q_X já convertido).
 - 2ª fase: existe (não descarregada).
 
 ### 2025 — completa
@@ -109,7 +111,5 @@ Notas de conversão:
 - 2ª fase: existe (não descarregada).
 
 ## Resumo das lacunas
-1. **2026 — prova**: cadernos oficiais 404 + ficheiro alternativo
-   corrompido no servidor da Comvest.
-2. **2018 — gabarito**: PDF oficial digitalizado sem texto; OCR
+1. **2018 — gabarito**: PDF oficial digitalizado sem texto; OCR
    inconfiável.
