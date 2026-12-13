@@ -490,6 +490,21 @@ fichas: 263
 | vovo-cuidadores-demencia-exercicio.md | 60+ | vovo | cuidadores demência exercício, exercício cuidador depressão, cuidador sono carga, caregiver exercise dementia, burden caregivers physical activity |
 | vovo-delirium-prevencao-exercicio-hospitalizados.md | 60+ | vovo | delirium idosos hospitalizados, prevenção delirium HELP, mobilização precoce idosos, Hospital Elder Life Program, delirium prevention older inpatients |
 | vovo-exercicio-constipacao-idosos.md | 60+ | vovo | constipação idosos exercício, prisão de ventre idosos actividade física, caminhada constipação, exercício aeróbio intestino idosos, exercise constipation older adults |
+| corpo-escoliose-idosos-exercicio.md | corpo/movimento | bibi, vovo | escoliose idosos, escoliose degenerativa, Schroth adultos, coluna torta exercício, scoliosis older adults |
+| corpo-joanete-exercicio.md | corpo/movimento | bibi, vovo | joanete, hallux valgus, dedão torto exercício, bunion exercise, separador de dedos |
+| corpo-ligamento-cruzado-prevencao.md | corpo/movimento | bibi, vovo | ligamento cruzado anterior, LCA prevenção, ACL prevention, joelho torção prevenção, treino neuromuscular joelho |
+| nutri-azeite-idosos-cardiovascular.md | nutrição | bibi, vovo | azeite idosos, azeite coração, olive oil cardiovascular, azeite extra virgem, gordura mediterrânica |
+| nutri-leguminosas-idosos.md | nutrição | bibi, vovo | leguminosas idosos, feijão lentilha grão-de-bico, pulses mortality, feijão coração, legumes secos proteína |
+| nutri-peixe-idosos-cognicao-demencia.md | nutrição | bibi, vovo | peixe idosos cognição, peixe demência, fish dementia, peixe Alzheimer, ómega-3 comida |
+| sup-espermidina-idosos-cognicao.md | suplementos | bibi, vovo | espermidina idosos, spermidine memória, espermidina longevidade, germe de trigo cognição |
+| sup-resveratrol-idosos.md | suplementos | bibi, vovo | resveratrol idosos, resveratrol memória, resveratrol músculo, vinho tinto suplemento, longevidade suplemento |
+| sup-vitamina-b6-idosos.md | suplementos | bibi, vovo | vitamina B6 idosos, B6 neuropatia, piridoxina limite, B6 memória, complexo B idosos |
+| treino-ciclismo-idosos-mortalidade.md | treino | bibi, vovo | ciclismo idosos, bicicleta depois dos 60, cycling older adults, bicicleta coração, pedalar mortalidade |
+| treino-escadas-idosos-cardiovascular.md | treino | bibi, vovo | subir escadas idosos, escadas coração, stair climbing older adults, escadas mortalidade, degraus exercício |
+| treino-natacao-idosos-equilibrio-osso.md | treino | bibi, vovo | natação idosos, hidroginástica idosos, exercício aquático equilíbrio, swimming older adults, piscina idosos osso |
+| vovo-exercicio-funcao-sexual-idosos.md | 60+ | bibi, vovo | exercício função sexual idosos, disfunção eréctil exercício, aerobic exercise erectile function, vida sexual depois dos 60 |
+| vovo-exercicio-glaucoma-pressao-ocular.md | 60+ | bibi, vovo | exercício glaucoma, pressão intraocular exercício, glaucoma idosos treino, intraocular pressure exercise |
+| vovo-exercicio-vacina-gripe-idosos.md | 60+ | bibi, vovo | exercício vacina gripe idosos, vacina resposta exercício, influenza vaccination exercise, imunidade vacina idosos |
 
 ## Regras de uso (resumo — o desenho manda)
 

@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-12
-total: **402 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-13
+total: **417 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,22 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-13 15:01 (rotação: ciclismo, natação/aquático e escadas em idosos, LCA, joanete, escoliose degenerativa, azeite, peixe e cognição, leguminosas, resveratrol, espermidina, vitamina B6, vacina da gripe e exercício, glaucoma e exercício, função sexual e exercício)
+
+**+15 fichas** (biblioteca de 402 → 417 fichas; 45.179 bytes nas fichas novas). **Actualizações de 1 ficha existente:** `med-orforglipron-europa` — **NOVIDADE: FDA aprovou o Foundayo (orforglipron) para diabetes tipo 2 a 11 dez 2026** (sínteses secundárias de 12 dez 2026); Comissão Europeia continua sem decidir a 13 dez 2026 (~21 dez 2026 pelo prazo de 67 dias); CagriSema continua sem decisão da FDA anunciada a 12 dez 2026 (janela Q4 2026 até 31 dez). Nenhuma ficha ⚠ de interacções foi editada; não há fichas novas de interacções a aguardar revisão (a ficha da B6 regista o limite de segurança/neuropatia, sem desenvolver interacções).
+
+**Treino (3):** `treino-ciclismo-idosos-mortalidade` (🟡 coortes: mortalidade total RR 0,77 e cardiovascular RR 0,76, *Sports Med* 2021, n=478.847; óptimo cardiovascular ~15 MET-h/semana; sem ensaio de mortalidade/quedas), `treino-natacao-idosos-equilibrio-osso` (🟡 equilíbrio comparável a terra, Kim 2020; alcance +6,36 cm qualidade baixa, Melo 2023, n=395; osso coluna SMD 0,30; quedas ❌ por provar), `treino-escadas-idosos-cardiovascular` (🟡 mortalidade cardiovascular RR 0,61 e total RR 0,76, Paddock 2026, n=480.479, observacional; potência +13,7% em ECR pequeno n=46 [SÍNTESE SECUNDÁRIA]).
+
+**Corpo (3):** `corpo-ligamento-cruzado-prevencao` (✅ treino neuromuscular −50% LCA, OR 0,50, Webster & Hewett 2018; RR 0,46 em 2026), `corpo-joanete-exercicio` (🟡 exercício −3,32° de ângulo, +taping −6,72°, rede 2025, 11 ECR, n=401), `corpo-escoliose-idosos-exercicio` (🟡 dor/função; ❌ endireitar curva do adulto sem prova; Monticone 2016 n=130 via síntese secundária).
+
+**Nutrição (3):** `nutri-azeite-idosos-cardiovascular` (🟡 doença cardiovascular RR 0,85, mortalidade RR 0,85, *Food Funct* 2024, n=2,71M; satura ~20 g/dia), `nutri-peixe-idosos-cognicao-demencia` (🟡 défice cognitivo/demência RR 0,82, Alzheimer RR 0,80, 35 estudos observacionais, 2024), `nutri-leguminosas-idosos` (🟡 mortalidade total HR 0,94, 32 coortes, n=1,14M; LDL −0,17 mmol/L em ensaios [SÍNTESE SECUNDÁRIA]; diabetes ❌).
+
+**Suplementos (3):** `sup-resveratrol-idosos` (❌ cognição sem efeito, meta 2023, 6 ensaios; 🟡 sinal pequeno isolado/com exercício), `sup-espermidina-idosos-cognicao` (❌ SmartAge n=100, 12 meses, desfecho principal nulo p=0,47), `sup-vitamina-b6-idosos` (🟡 cognição efeito muito pequeno no conjunto B; ⚠ neuropatia por excesso, limite EFSA 12 mg/dia [SÍNTESE SECUNDÁRIA]).
+
+**Idosos (3):** `vovo-exercicio-vacina-gripe-idosos` (🟡 exercício crónico anticorpos SMD 0,49, *Vaccines* 2022; ❌ agudo no dia não estabelecido, revisão 2026), `vovo-exercicio-glaucoma-pressao-ocular` (🟡 sessão baixa pressão intraocular logo a seguir, g −0,81, I²=96,7%; ❌ longo prazo/visão por provar), `vovo-exercicio-funcao-sexual-idosos` (✅ aeróbio +2,8 pontos IIEF-EF, 11 ECR, n=1.147; +4,9 na disfunção grave).
+
+**Ficam para a ronda seguinte:** medicamentos (decisão FDA da CagriSema — Q4 2026 termina a 31 dez 2026, reconfirmar e actualizar no próprio dia se sair; orforglipron — decisão da Comissão Europeia ~21 dez 2026; TRIUMPH-3, TRANSCEND-T2D-2 e TRIUMPH-5 artigos revistos por pares; amicretina fase 3 — primeiros resultados só 2.º sem. 2028), e continuar a rotação por temas ainda sem ficha nas 5 áreas (a busca nunca pára), mais a revisão bibliográfica fina dos pontos 63–77 do registo honesto e das sínteses secundárias desta ronda (escadas/Van Roie, escoliose adulta, B6/EFSA, leguminosas/LDL).
 
 ## Ronda diária — 2026-12-12 15:01 (rotação: ioga, pilates e qigong em idosos, dor sacroilíaca, canelite, epicondilite medial, nozes, ovos e frutos vermelhos em idosos, luteína/zeaxantina, cálcio suplemento e risco cardiovascular, ácido fólico e cognição, delirium hospitalar, exercício e constipação, cuidadores de demência)
 
