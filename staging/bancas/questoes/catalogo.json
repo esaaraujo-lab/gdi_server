@@ -1,0 +1,3232 @@
+{
+ "fonte": "banco curado staging/bancas/questoes/<banca>/<exame>/<disciplina>.md (gabarito confirmado; roteamento banca->exame no INDICE.md)",
+ "total_questoes": 3665,
+ "total_disciplinas": 139,
+ "bancas": {
+  "fgv": 1525,
+  "cebraspe": 868,
+  "vunesp": 605,
+  "fcc": 426,
+  "cesgranrio": 241
+ },
+ "anos": {
+  "2021": 275,
+  "2022": 745,
+  "2023": 623,
+  "2024": 572,
+  "2025": 398,
+  "2026": 135,
+  "sem-ano": 917
+ },
+ "disciplinas": [
+  {
+   "slug": "administracao-financeira-e-orcamentaria",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tcu-auditor-2022/administracao-financeira-e-orcamentaria.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "administracao-geral",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "sem-ano": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/administracao-geral.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "administracao-geral-e-publica",
+   "total": 42,
+   "bancas": {
+    "cebraspe": 42
+   },
+   "anos": {
+    "2024": 42
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/tse-unificado-2024/administracao-geral-e-publica.md",
+     "questoes": 42
+    }
+   ]
+  },
+  {
+   "slug": "administracao-publica",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2022": 2,
+    "sem-ano": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/administracao-publica.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/administracao-publica.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "analise-das-demonstracoes-contabeis",
+   "total": 2,
+   "bancas": {
+    "fgv": 2
+   },
+   "anos": {
+    "2022": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tcu-auditor-2022/analise-das-demonstracoes-contabeis.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "analise-de-dados",
+   "total": 18,
+   "bancas": {
+    "fgv": 18
+   },
+   "anos": {
+    "2022": 18
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tcu-auditor-2022/analise-de-dados.md",
+     "questoes": 18
+    }
+   ]
+  },
+  {
+   "slug": "arquivologia",
+   "total": 7,
+   "bancas": {
+    "cebraspe": 7
+   },
+   "anos": {
+    "2025": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/arquivologia.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "atendimento-bancario",
+   "total": 10,
+   "bancas": {
+    "cesgranrio": 10
+   },
+   "anos": {
+    "2024": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/atendimento-bancario.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "atualidades",
+   "total": 20,
+   "bancas": {
+    "vunesp": 14,
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 6,
+    "2024": 10,
+    "2025": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/atualidades.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/atualidades.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/atualidades.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/atualidades.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "atualidades-do-mercado-financeiro",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2023": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/atualidades-do-mercado-financeiro.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "auditoria",
+   "total": 16,
+   "bancas": {
+    "fgv": 16
+   },
+   "anos": {
+    "2021": 8,
+    "sem-ano": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/auditoria.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/auditoria.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "auditoria-fiscal",
+   "total": 15,
+   "bancas": {
+    "fcc": 15
+   },
+   "anos": {
+    "2022": 15
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/auditoria-fiscal.md",
+     "questoes": 15
+    }
+   ]
+  },
+  {
+   "slug": "auditoria-governamental",
+   "total": 7,
+   "bancas": {
+    "fgv": 7
+   },
+   "anos": {
+    "2022": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tcu-auditor-2022/auditoria-governamental.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "banco-de-dados",
+   "total": 8,
+   "bancas": {
+    "fgv": 8
+   },
+   "anos": {
+    "2022": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/banco-de-dados.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "bancos-de-dados-ce-tecnologia-da-informacao",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2024": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/bancos-de-dados-ce-tecnologia-da-informacao.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "caracteristicas-do-municipio-de-sao-paulo",
+   "total": 7,
+   "bancas": {
+    "vunesp": 7
+   },
+   "anos": {
+    "2023": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/prefsp-fiscal-posturas-2023/caracteristicas-do-municipio-de-sao-paulo.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "ciencia-de-dados-ce-tecnologia-da-informacao",
+   "total": 12,
+   "bancas": {
+    "cebraspe": 12
+   },
+   "anos": {
+    "2024": 12
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/ciencia-de-dados-ce-tecnologia-da-informacao.md",
+     "questoes": 12
+    }
+   ]
+  },
+  {
+   "slug": "codigo-de-etica-dos-servidores-do-trt15",
+   "total": 1,
+   "bancas": {
+    "fcc": 1
+   },
+   "anos": {
+    "2025": 1
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/codigo-de-etica-dos-servidores-do-trt15.md",
+     "questoes": 1
+    }
+   ]
+  },
+  {
+   "slug": "comercio-internacional",
+   "total": 8,
+   "bancas": {
+    "fgv": 8
+   },
+   "anos": {
+    "sem-ano": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/comercio-internacional.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "comportamentos-eticos-e-compliance",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/comportamentos-eticos-e-compliance.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "conhecimento-socioambiental-compliance-e-etica-i",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/conhecimento-socioambiental-compliance-e-etica-i.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-bancarios",
+   "total": 36,
+   "bancas": {
+    "cesgranrio": 36
+   },
+   "anos": {
+    "2023": 10,
+    "2024": 26
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/conhecimentos-bancarios.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/conhecimentos-bancarios.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/conhecimentos-bancarios.md",
+     "questoes": 13
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-de-informatica",
+   "total": 15,
+   "bancas": {
+    "cesgranrio": 15
+   },
+   "anos": {
+    "2023": 15
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/conhecimentos-de-informatica.md",
+     "questoes": 15
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-de-tecnologia-da-informacao-e-comunicacao",
+   "total": 4,
+   "bancas": {
+    "cesgranrio": 4
+   },
+   "anos": {
+    "2024": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/conhecimentos-de-tecnologia-da-informacao-e-comunicacao.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-e-comportamentos-digitais",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/conhecimentos-e-comportamentos-digitais.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-especificos-administracao-e-afo",
+   "total": 30,
+   "bancas": {
+    "fgv": 30
+   },
+   "anos": {
+    "2022": 30
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/senado-analista-administracao-2022/conhecimentos-especificos-administracao-e-afo.md",
+     "questoes": 30
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-especificos-auditoria-de-tecnologia-da-informacao",
+   "total": 82,
+   "bancas": {
+    "cebraspe": 82
+   },
+   "anos": {
+    "2026": 82
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/tcu-auditor-2026/conhecimentos-especificos-auditoria-de-tecnologia-da-informacao.md",
+     "questoes": 82
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-especificos-processo-legislativo",
+   "total": 30,
+   "bancas": {
+    "fgv": 30
+   },
+   "anos": {
+    "2022": 30
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/senado-analista-processo-legislativo-2022/conhecimentos-especificos-processo-legislativo.md",
+     "questoes": 30
+    }
+   ]
+  },
+  {
+   "slug": "conhecimentos-gerais",
+   "total": 15,
+   "bancas": {
+    "vunesp": 15
+   },
+   "anos": {
+    "2026": 15
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/pmsp-soldado-2026/conhecimentos-gerais.md",
+     "questoes": 15
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade",
+   "total": 49,
+   "bancas": {
+    "cebraspe": 49
+   },
+   "anos": {
+    "2021": 15,
+    "2025": 34
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-agente-2021/contabilidade.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/contabilidade.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/contabilidade.md",
+     "questoes": 14
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-de-custos",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2022": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/contabilidade-de-custos.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas",
+   "total": 12,
+   "bancas": {
+    "cebraspe": 12
+   },
+   "anos": {
+    "2024": 12
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas.md",
+     "questoes": 12
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-do-setor-publico",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tcu-auditor-2022/contabilidade-do-setor-publico.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-geral",
+   "total": 17,
+   "bancas": {
+    "fgv": 9,
+    "fcc": 8
+   },
+   "anos": {
+    "2021": 9,
+    "2022": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/contabilidade-geral.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/contabilidade-geral.md",
+     "questoes": 9
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-geral-e-contabilidade-de-custos",
+   "total": 14,
+   "bancas": {
+    "fgv": 14
+   },
+   "anos": {
+    "2023": 14
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/contabilidade-geral-e-contabilidade-de-custos.md",
+     "questoes": 14
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-geral-e-de-custos",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2021": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/contabilidade-geral-e-de-custos.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-geral-e-publica",
+   "total": 8,
+   "bancas": {
+    "fgv": 8
+   },
+   "anos": {
+    "sem-ano": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/contabilidade-geral-e-publica.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "contabilidade-publica",
+   "total": 11,
+   "bancas": {
+    "fcc": 9,
+    "fgv": 2
+   },
+   "anos": {
+    "2021": 2,
+    "2022": 9
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/contabilidade-publica.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/contabilidade-publica.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "controle-externo",
+   "total": 7,
+   "bancas": {
+    "fgv": 6,
+    "fcc": 1
+   },
+   "anos": {
+    "2022": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/controle-externo.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/controle-externo.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "criminologia",
+   "total": 2,
+   "bancas": {
+    "cebraspe": 2
+   },
+   "anos": {
+    "2025": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/criminologia.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "direito-administrativo",
+   "total": 227,
+   "bancas": {
+    "fgv": 114,
+    "cebraspe": 66,
+    "vunesp": 32,
+    "fcc": 15
+   },
+   "anos": {
+    "2021": 13,
+    "2022": 56,
+    "2023": 20,
+    "2024": 49,
+    "2025": 31,
+    "sem-ano": 58
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/inss-tecnico-2022/direito-administrativo.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2021/direito-administrativo.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/direito-administrativo.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-administrativo.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/direito-administrativo.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "cebraspe/prf-2021/direito-administrativo.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "cebraspe/tse-unificado-2024/direito-administrativo.md",
+     "questoes": 33
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/direito-administrativo.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/camara-contador-2023/direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-administrativo.md",
+     "questoes": 50
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/direito-administrativo.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/direito-administrativo.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "fgv/senado-analista-administracao-2022/direito-administrativo.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fgv/senado-analista-processo-legislativo-2022/direito-administrativo.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/direito-administrativo.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/direito-administrativo.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-administrativo.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/direito-administrativo.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/direito-administrativo.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/direito-administrativo.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "direito-administrativo-conhecimentos-basicos",
+   "total": 8,
+   "bancas": {
+    "cebraspe": 8
+   },
+   "anos": {
+    "2024": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/direito-administrativo-conhecimentos-basicos.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "direito-administrativo-e-etica-no-servico-publico",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2023": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/direito-administrativo-e-etica-no-servico-publico.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "direito-ambiental",
+   "total": 24,
+   "bancas": {
+    "fgv": 20,
+    "cebraspe": 4
+   },
+   "anos": {
+    "2025": 4,
+    "sem-ano": 20
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-ambiental.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-ambiental.md",
+     "questoes": 20
+    }
+   ]
+  },
+  {
+   "slug": "direito-civil",
+   "total": 92,
+   "bancas": {
+    "fgv": 71,
+    "vunesp": 11,
+    "fcc": 7,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 3,
+    "2022": 11,
+    "2023": 3,
+    "2024": 8,
+    "2025": 7,
+    "sem-ano": 60
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/direito-civil.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-civil.md",
+     "questoes": 60
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/direito-civil.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/direito-civil.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-civil.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/direito-civil.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "direito-civil-direito-empresarial-e-nocoes-de-direito-penal",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2023": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/direito-civil-direito-empresarial-e-nocoes-de-direito-penal.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "direito-constitucional",
+   "total": 178,
+   "bancas": {
+    "fgv": 103,
+    "vunesp": 32,
+    "cebraspe": 30,
+    "fcc": 13
+   },
+   "anos": {
+    "2021": 7,
+    "2022": 39,
+    "2023": 18,
+    "2024": 18,
+    "2025": 31,
+    "sem-ano": 65
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/inss-tecnico-2022/direito-constitucional.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/direito-constitucional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-constitucional.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/direito-constitucional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "cebraspe/prf-2021/direito-constitucional.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "cebraspe/tse-unificado-2024/direito-constitucional.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/direito-constitucional.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/direito-constitucional.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-constitucional.md",
+     "questoes": 57
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/direito-constitucional.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/direito-constitucional.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/direito-constitucional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "fgv/senado-analista-administracao-2022/direito-constitucional.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "fgv/senado-analista-processo-legislativo-2022/direito-constitucional.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/direito-constitucional.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/direito-constitucional.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-constitucional.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/direito-constitucional.md",
+     "questoes": 12
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/direito-constitucional.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/direito-constitucional.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/direito-constitucional.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "direito-constitucional-e-regimento-interno-da-camara-dos-deputados",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2023": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/camara-contador-2023/direito-constitucional-e-regimento-interno-da-camara-dos-deputados.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "direito-da-crianca-e-do-adolescente",
+   "total": 19,
+   "bancas": {
+    "fgv": 19
+   },
+   "anos": {
+    "sem-ano": 19
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/oab-1fase/direito-da-crianca-e-do-adolescente.md",
+     "questoes": 19
+    }
+   ]
+  },
+  {
+   "slug": "direito-do-consumidor",
+   "total": 18,
+   "bancas": {
+    "fgv": 18
+   },
+   "anos": {
+    "2022": 2,
+    "sem-ano": 16
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/oab-1fase/direito-do-consumidor.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-do-consumidor.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "direito-do-trabalho",
+   "total": 67,
+   "bancas": {
+    "fgv": 58,
+    "fcc": 9
+   },
+   "anos": {
+    "2022": 8,
+    "2025": 9,
+    "sem-ano": 50
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/direito-do-trabalho.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-do-trabalho.md",
+     "questoes": 50
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-do-trabalho.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "direito-eleitoral",
+   "total": 29,
+   "bancas": {
+    "fgv": 20,
+    "cebraspe": 9
+   },
+   "anos": {
+    "2024": 9,
+    "sem-ano": 20
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/tse-unificado-2024/direito-eleitoral.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-eleitoral.md",
+     "questoes": 20
+    }
+   ]
+  },
+  {
+   "slug": "direito-empresarial",
+   "total": 54,
+   "bancas": {
+    "fgv": 47,
+    "fcc": 4,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 6,
+    "2022": 8,
+    "2025": 3,
+    "sem-ano": 37
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-empresarial.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/direito-empresarial.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-empresarial.md",
+     "questoes": 37
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/direito-empresarial.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-empresarial.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "direito-financeiro",
+   "total": 33,
+   "bancas": {
+    "fgv": 20,
+    "fcc": 10,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2022": 10,
+    "2025": 3,
+    "sem-ano": 20
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-financeiro.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/direito-financeiro.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-financeiro.md",
+     "questoes": 20
+    }
+   ]
+  },
+  {
+   "slug": "direito-internacional",
+   "total": 26,
+   "bancas": {
+    "fgv": 20,
+    "cebraspe": 6
+   },
+   "anos": {
+    "2025": 6,
+    "sem-ano": 20
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-internacional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-internacional.md",
+     "questoes": 20
+    }
+   ]
+  },
+  {
+   "slug": "direito-penal",
+   "total": 134,
+   "bancas": {
+    "fgv": 64,
+    "cebraspe": 37,
+    "vunesp": 30,
+    "fcc": 3
+   },
+   "anos": {
+    "2021": 16,
+    "2022": 4,
+    "2023": 12,
+    "2024": 14,
+    "2025": 28,
+    "sem-ano": 60
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-agente-2021/direito-penal.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/direito-penal.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-penal.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/direito-penal.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "cebraspe/prf-2021/direito-penal.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/direito-penal.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-penal.md",
+     "questoes": 60
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/direito-penal.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-penal.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/direito-penal.md",
+     "questoes": 12
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/direito-penal.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/direito-penal.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/direito-penal.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "direito-previdenciario",
+   "total": 91,
+   "bancas": {
+    "cebraspe": 58,
+    "fgv": 29,
+    "fcc": 4
+   },
+   "anos": {
+    "2022": 53,
+    "2025": 10,
+    "sem-ano": 28
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/inss-tecnico-2022/direito-previdenciario.md",
+     "questoes": 52
+    },
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-previdenciario.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/direito-previdenciario.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-previdenciario.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/direito-previdenciario.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-previdenciario.md",
+     "questoes": 1
+    }
+   ]
+  },
+  {
+   "slug": "direito-processual-civil",
+   "total": 35,
+   "bancas": {
+    "vunesp": 20,
+    "fgv": 7,
+    "cebraspe": 4,
+    "fcc": 4
+   },
+   "anos": {
+    "2022": 7,
+    "2024": 15,
+    "2025": 13
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-processual-civil.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/direito-processual-civil.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/direito-processual-civil.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-processual-civil.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/direito-processual-civil.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/direito-processual-civil.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/direito-processual-civil.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "direito-processual-do-trabalho",
+   "total": 11,
+   "bancas": {
+    "fcc": 9,
+    "fgv": 2
+   },
+   "anos": {
+    "2022": 2,
+    "2025": 9
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/direito-processual-do-trabalho.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/direito-processual-do-trabalho.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "direito-processual-penal",
+   "total": 48,
+   "bancas": {
+    "vunesp": 32,
+    "cebraspe": 16
+   },
+   "anos": {
+    "2021": 5,
+    "2023": 11,
+    "2024": 16,
+    "2025": 16
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-processual-penal.md",
+     "questoes": 11
+    },
+    {
+     "caminho": "cebraspe/prf-2021/direito-processual-penal.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/direito-processual-penal.md",
+     "questoes": 11
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/direito-processual-penal.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/direito-processual-penal.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/direito-processual-penal.md",
+     "questoes": 9
+    }
+   ]
+  },
+  {
+   "slug": "direito-tributario",
+   "total": 127,
+   "bancas": {
+    "fgv": 104,
+    "fcc": 20,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 32,
+    "2022": 20,
+    "2023": 12,
+    "2025": 3,
+    "sem-ano": 60
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direito-tributario.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/direito-tributario.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "fgv/oab-1fase/direito-tributario.md",
+     "questoes": 50
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/direito-tributario.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/direito-tributario.md",
+     "questoes": 32
+    },
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/direito-tributario.md",
+     "questoes": 12
+    }
+   ]
+  },
+  {
+   "slug": "direitos-humanos",
+   "total": 55,
+   "bancas": {
+    "cebraspe": 23,
+    "fgv": 20,
+    "vunesp": 12
+   },
+   "anos": {
+    "2021": 5,
+    "2023": 12,
+    "2025": 18,
+    "sem-ano": 20
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-agente-2025/direitos-humanos.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "cebraspe/pf-delegado-2025/direitos-humanos.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/direitos-humanos.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "cebraspe/prf-2021/direitos-humanos.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/oab-1fase/direitos-humanos.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/direitos-humanos.md",
+     "questoes": 12
+    }
+   ]
+  },
+  {
+   "slug": "economia-do-setor-publico",
+   "total": 4,
+   "bancas": {
+    "fgv": 4
+   },
+   "anos": {
+    "2022": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tcu-auditor-2022/economia-do-setor-publico.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "economia-e-financas-publicas",
+   "total": 16,
+   "bancas": {
+    "fcc": 10,
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 10,
+    "sem-ano": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/economia-e-financas-publicas.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/economia-e-financas-publicas.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "engenharia-de-software-ce-tecnologia-da-informacao",
+   "total": 23,
+   "bancas": {
+    "cebraspe": 23
+   },
+   "anos": {
+    "2024": 23
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/engenharia-de-software-ce-tecnologia-da-informacao.md",
+     "questoes": 23
+    }
+   ]
+  },
+  {
+   "slug": "estatistica",
+   "total": 30,
+   "bancas": {
+    "cebraspe": 15,
+    "fgv": 10,
+    "fcc": 5
+   },
+   "anos": {
+    "2021": 11,
+    "2022": 12,
+    "2025": 4,
+    "sem-ano": 3
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-agente-2021/estatistica.md",
+     "questoes": 11
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/estatistica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/estatistica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/estatistica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/estatistica.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/estatistica.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "estatistica-e-econometria-ce-economia-e-financas",
+   "total": 11,
+   "bancas": {
+    "cebraspe": 11
+   },
+   "anos": {
+    "2024": 11
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/estatistica-e-econometria-ce-economia-e-financas.md",
+     "questoes": 11
+    }
+   ]
+  },
+  {
+   "slug": "etica-e-cidadania",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2021": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/prf-2021/etica-e-cidadania.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "etica-e-filosofia",
+   "total": 2,
+   "bancas": {
+    "fgv": 2
+   },
+   "anos": {
+    "2023": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/etica-e-filosofia.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "etica-no-servico-publico",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2022": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/inss-tecnico-2022/etica-no-servico-publico.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "etica-profissional",
+   "total": 80,
+   "bancas": {
+    "fgv": 80
+   },
+   "anos": {
+    "sem-ano": 80
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/oab-1fase/etica-profissional.md",
+     "questoes": 80
+    }
+   ]
+  },
+  {
+   "slug": "ferramentas-aplicadas-ao-trabalho",
+   "total": 11,
+   "bancas": {
+    "vunesp": 11
+   },
+   "anos": {
+    "2023": 11
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/prefsp-fiscal-posturas-2023/ferramentas-aplicadas-ao-trabalho.md",
+     "questoes": 11
+    }
+   ]
+  },
+  {
+   "slug": "filosofia-do-direito",
+   "total": 18,
+   "bancas": {
+    "fgv": 18
+   },
+   "anos": {
+    "sem-ano": 18
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/oab-1fase/filosofia-do-direito.md",
+     "questoes": 18
+    }
+   ]
+  },
+  {
+   "slug": "financas-ce-economia-e-financas",
+   "total": 15,
+   "bancas": {
+    "cebraspe": 15
+   },
+   "anos": {
+    "2024": 15
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/financas-ce-economia-e-financas.md",
+     "questoes": 15
+    }
+   ]
+  },
+  {
+   "slug": "fisica-aplicada",
+   "total": 5,
+   "bancas": {
+    "cebraspe": 5
+   },
+   "anos": {
+    "2021": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/prf-2021/fisica-aplicada.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "fluencia-de-dados",
+   "total": 9,
+   "bancas": {
+    "fgv": 9
+   },
+   "anos": {
+    "sem-ano": 9
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/fluencia-de-dados.md",
+     "questoes": 9
+    }
+   ]
+  },
+  {
+   "slug": "fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas",
+   "total": 28,
+   "bancas": {
+    "cebraspe": 28
+   },
+   "anos": {
+    "2024": 28
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas.md",
+     "questoes": 28
+    }
+   ]
+  },
+  {
+   "slug": "fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos",
+   "total": 5,
+   "bancas": {
+    "cebraspe": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "gestao-em-ti-ce-tecnologia-da-informacao",
+   "total": 2,
+   "bancas": {
+    "cebraspe": 2
+   },
+   "anos": {
+    "2024": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/gestao-em-ti-ce-tecnologia-da-informacao.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "governanca-e-normas-de-tic",
+   "total": 5,
+   "bancas": {
+    "fgv": 5
+   },
+   "anos": {
+    "2022": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/governanca-e-normas-de-tic.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "historia-e-geografia-de-mato-grosso",
+   "total": 12,
+   "bancas": {
+    "fgv": 12
+   },
+   "anos": {
+    "2023": 12
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/historia-e-geografia-de-mato-grosso.md",
+     "questoes": 12
+    }
+   ]
+  },
+  {
+   "slug": "informatica",
+   "total": 103,
+   "bancas": {
+    "cebraspe": 76,
+    "vunesp": 27
+   },
+   "anos": {
+    "2021": 27,
+    "2022": 1,
+    "2024": 19,
+    "2025": 56
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/inss-tecnico-2022/informatica.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2021/informatica.md",
+     "questoes": 23
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/informatica.md",
+     "questoes": 24
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/informatica.md",
+     "questoes": 24
+    },
+    {
+     "caminho": "cebraspe/prf-2021/informatica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/informatica.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/informatica.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/informatica.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "informatica-e-dados",
+   "total": 9,
+   "bancas": {
+    "fgv": 9
+   },
+   "anos": {
+    "2023": 9
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/camara-contador-2023/informatica-e-dados.md",
+     "questoes": 9
+    }
+   ]
+  },
+  {
+   "slug": "infraestrutura-de-ti",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2022": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/infraestrutura-de-ti.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "infraestrutura-em-ti-ce-tecnologia-da-informacao",
+   "total": 14,
+   "bancas": {
+    "cebraspe": 14
+   },
+   "anos": {
+    "2024": 14
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/infraestrutura-em-ti-ce-tecnologia-da-informacao.md",
+     "questoes": 14
+    }
+   ]
+  },
+  {
+   "slug": "inovacao-e-atualidades-do-mercado-financeiro",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/inovacao-e-atualidades-do-mercado-financeiro.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "legislacao",
+   "total": 5,
+   "bancas": {
+    "fcc": 5
+   },
+   "anos": {
+    "2023": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt18-tecnico-2023/legislacao.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "legislacao-aduaneira",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "sem-ano": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/legislacao-aduaneira.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "legislacao-de-transito",
+   "total": 23,
+   "bancas": {
+    "cebraspe": 23
+   },
+   "anos": {
+    "2021": 23
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/prf-2021/legislacao-de-transito.md",
+     "questoes": 23
+    }
+   ]
+  },
+  {
+   "slug": "legislacao-especial",
+   "total": 45,
+   "bancas": {
+    "cebraspe": 28,
+    "vunesp": 17
+   },
+   "anos": {
+    "2021": 6,
+    "2023": 9,
+    "2024": 8,
+    "2025": 22
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/pf-agente-2025/legislacao-especial.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "cebraspe/pf-delegado-2025/legislacao-especial.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/legislacao-especial.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "cebraspe/prf-2021/legislacao-especial.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/legislacao-especial.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/legislacao-especial.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "legislacao-interna",
+   "total": 5,
+   "bancas": {
+    "vunesp": 5
+   },
+   "anos": {
+    "2025": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/legislacao-interna.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "legislacao-municipal-especifica",
+   "total": 24,
+   "bancas": {
+    "vunesp": 24
+   },
+   "anos": {
+    "2023": 24
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/prefsp-fiscal-posturas-2023/legislacao-municipal-especifica.md",
+     "questoes": 24
+    }
+   ]
+  },
+  {
+   "slug": "legislacao-tributaria",
+   "total": 32,
+   "bancas": {
+    "fcc": 24,
+    "fgv": 8
+   },
+   "anos": {
+    "2022": 24,
+    "sem-ano": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/legislacao-tributaria.md",
+     "questoes": 24
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/legislacao-tributaria.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "legislacao-tributaria-estadual",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2023": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/legislacao-tributaria-estadual.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "lingua-estrangeira-ingles",
+   "total": 3,
+   "bancas": {
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 3
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/prf-2021/lingua-estrangeira-ingles.md",
+     "questoes": 3
+    }
+   ]
+  },
+  {
+   "slug": "lingua-inglesa",
+   "total": 43,
+   "bancas": {
+    "fgv": 33,
+    "cesgranrio": 10
+   },
+   "anos": {
+    "2022": 24,
+    "2023": 6,
+    "2024": 5,
+    "sem-ano": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/lingua-inglesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/lingua-inglesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/camara-contador-2023/lingua-inglesa.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/lingua-inglesa.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "fgv/senado-analista-administracao-2022/lingua-inglesa.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "fgv/senado-analista-processo-legislativo-2022/lingua-inglesa.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/lingua-inglesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/lingua-inglesa.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "lingua-inglesa-i",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/lingua-inglesa-i.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "lingua-portuguesa",
+   "total": 382,
+   "bancas": {
+    "vunesp": 109,
+    "fgv": 88,
+    "cebraspe": 84,
+    "fcc": 76,
+    "cesgranrio": 25
+   },
+   "anos": {
+    "2021": 41,
+    "2022": 113,
+    "2023": 110,
+    "2024": 66,
+    "2025": 42,
+    "sem-ano": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/inss-tecnico-2022/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2021/lingua-portuguesa.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "cebraspe/prf-2021/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "cebraspe/tse-unificado-2024/lingua-portuguesa.md",
+     "questoes": 18
+    },
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/lingua-portuguesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "cesgranrio/transpetro-tecnico-quimico-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fcc/dpeam-assistente-2022/lingua-portuguesa.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/lingua-portuguesa.md",
+     "questoes": 25
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/lingua-portuguesa.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "fcc/trt18-tecnico-2023/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "fgv/camara-contador-2023/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/senado-analista-administracao-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/senado-analista-processo-legislativo-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/lingua-portuguesa.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "vunesp/pcsp-escrivao-2023/lingua-portuguesa.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "vunesp/pcsp-investigador-2023/lingua-portuguesa.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "vunesp/prefsp-fiscal-posturas-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/lingua-portuguesa.md",
+     "questoes": 23
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/lingua-portuguesa.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/lingua-portuguesa.md",
+     "questoes": 20
+    }
+   ]
+  },
+  {
+   "slug": "lingua-portuguesa-conhecimentos-basicos",
+   "total": 7,
+   "bancas": {
+    "cebraspe": 7
+   },
+   "anos": {
+    "2024": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/lingua-portuguesa-conhecimentos-basicos.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "lingua-portuguesa-e-interpretacao-de-texto",
+   "total": 20,
+   "bancas": {
+    "vunesp": 20
+   },
+   "anos": {
+    "2026": 20
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/pmsp-soldado-2026/lingua-portuguesa-e-interpretacao-de-texto.md",
+     "questoes": 20
+    }
+   ]
+  },
+  {
+   "slug": "lingua-portuguesa-i",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/lingua-portuguesa-i.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "matematica",
+   "total": 27,
+   "bancas": {
+    "vunesp": 18,
+    "cesgranrio": 9
+   },
+   "anos": {
+    "2023": 9,
+    "2024": 7,
+    "2025": 2,
+    "2026": 9
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/matematica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "cesgranrio/transpetro-tecnico-quimico-2023/matematica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "vunesp/pmsp-soldado-2026/matematica.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/matematica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/matematica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/matematica.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "matematica-e-raciocinio-logico",
+   "total": 8,
+   "bancas": {
+    "fcc": 8
+   },
+   "anos": {
+    "2023": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt18-tecnico-2023/matematica-e-raciocinio-logico.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "matematica-financeira",
+   "total": 20,
+   "bancas": {
+    "cesgranrio": 15,
+    "fgv": 5
+   },
+   "anos": {
+    "2022": 5,
+    "2023": 5,
+    "2024": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/matematica-financeira.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/matematica-financeira.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/matematica-financeira.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/tcu-auditor-2022/matematica-financeira.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "medicina-legal",
+   "total": 3,
+   "bancas": {
+    "vunesp": 3
+   },
+   "anos": {
+    "2023": 3
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/medicina-legal.md",
+     "questoes": 3
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-basicas-de-informatica",
+   "total": 4,
+   "bancas": {
+    "vunesp": 4
+   },
+   "anos": {
+    "2026": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/pmsp-soldado-2026/nocoes-basicas-de-informatica.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-administracao",
+   "total": 10,
+   "bancas": {
+    "fcc": 10
+   },
+   "anos": {
+    "2022": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/dpeam-assistente-2022/nocoes-de-administracao.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-administracao-publica",
+   "total": 15,
+   "bancas": {
+    "fcc": 10,
+    "vunesp": 5
+   },
+   "anos": {
+    "2023": 8,
+    "2025": 2,
+    "2026": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/nocoes-de-administracao-publica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "fcc/trt18-tecnico-2023/nocoes-de-administracao-publica.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "vunesp/pmsp-soldado-2026/nocoes-de-administracao-publica.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-criminologia",
+   "total": 26,
+   "bancas": {
+    "vunesp": 26
+   },
+   "anos": {
+    "2023": 26
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/nocoes-de-criminologia.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "vunesp/pcsp-escrivao-2023/nocoes-de-criminologia.md",
+     "questoes": 14
+    },
+    {
+     "caminho": "vunesp/pcsp-investigador-2023/nocoes-de-criminologia.md",
+     "questoes": 9
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-direito",
+   "total": 74,
+   "bancas": {
+    "vunesp": 74
+   },
+   "anos": {
+    "2023": 74
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/pcsp-escrivao-2023/nocoes-de-direito.md",
+     "questoes": 30
+    },
+    {
+     "caminho": "vunesp/pcsp-investigador-2023/nocoes-de-direito.md",
+     "questoes": 29
+    },
+    {
+     "caminho": "vunesp/prefsp-fiscal-posturas-2023/nocoes-de-direito.md",
+     "questoes": 15
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-direito-administrativo",
+   "total": 31,
+   "bancas": {
+    "fcc": 31
+   },
+   "anos": {
+    "2022": 23,
+    "2023": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/dpeam-assistente-2022/nocoes-de-direito-administrativo.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/nocoes-de-direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fcc/trt18-tecnico-2023/nocoes-de-direito-administrativo.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-direito-constitucional",
+   "total": 34,
+   "bancas": {
+    "fcc": 34
+   },
+   "anos": {
+    "2022": 27,
+    "2023": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/dpeam-assistente-2022/nocoes-de-direito-constitucional.md",
+     "questoes": 17
+    },
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/nocoes-de-direito-constitucional.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "fcc/trt18-tecnico-2023/nocoes-de-direito-constitucional.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-direito-do-trabalho",
+   "total": 7,
+   "bancas": {
+    "fcc": 7
+   },
+   "anos": {
+    "2023": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt18-tecnico-2023/nocoes-de-direito-do-trabalho.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-direito-financeiro",
+   "total": 8,
+   "bancas": {
+    "fcc": 8
+   },
+   "anos": {
+    "2022": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/nocoes-de-direito-financeiro.md",
+     "questoes": 8
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-informatica",
+   "total": 29,
+   "bancas": {
+    "vunesp": 21,
+    "cesgranrio": 5,
+    "fcc": 3
+   },
+   "anos": {
+    "2023": 21,
+    "2024": 5,
+    "2025": 3
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/nocoes-de-informatica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/nocoes-de-informatica.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "vunesp/pcsp-delegado-2023/nocoes-de-informatica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "vunesp/pcsp-escrivao-2023/nocoes-de-informatica.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "vunesp/pcsp-investigador-2023/nocoes-de-informatica.md",
+     "questoes": 9
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-legislacao-especifica-do-estado-de-goias",
+   "total": 7,
+   "bancas": {
+    "fcc": 7
+   },
+   "anos": {
+    "2022": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/nocoes-de-legislacao-especifica-do-estado-de-goias.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-logica",
+   "total": 8,
+   "bancas": {
+    "vunesp": 8
+   },
+   "anos": {
+    "2023": 8
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/pcsp-escrivao-2023/nocoes-de-logica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "vunesp/pcsp-investigador-2023/nocoes-de-logica.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-logica-e-estatistica-conhecimentos-basicos",
+   "total": 10,
+   "bancas": {
+    "cebraspe": 10
+   },
+   "anos": {
+    "2024": 10
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/nocoes-de-logica-e-estatistica-conhecimentos-basicos.md",
+     "questoes": 10
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-de-probabilidade-e-estatistica",
+   "total": 9,
+   "bancas": {
+    "cesgranrio": 9
+   },
+   "anos": {
+    "2024": 9
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/nocoes-de-probabilidade-e-estatistica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "cesgranrio/caixa-tecnico-2024/nocoes-de-probabilidade-e-estatistica.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "nocoes-sobre-direitos-das-pessoas-com-deficiencia",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2025": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/nocoes-sobre-direitos-das-pessoas-com-deficiencia.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "normas-da-corregedoria-geral-da-justica",
+   "total": 5,
+   "bancas": {
+    "vunesp": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/normas-da-corregedoria-geral-da-justica.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "orcamento-publico",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2022": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/orcamento-publico.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft",
+   "total": 4,
+   "bancas": {
+    "fgv": 4
+   },
+   "anos": {
+    "2022": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "processo-civil",
+   "total": 60,
+   "bancas": {
+    "fgv": 60
+   },
+   "anos": {
+    "sem-ano": 60
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/oab-1fase/processo-civil.md",
+     "questoes": 60
+    }
+   ]
+  },
+  {
+   "slug": "processo-do-trabalho",
+   "total": 50,
+   "bancas": {
+    "fgv": 50
+   },
+   "anos": {
+    "sem-ano": 50
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/oab-1fase/processo-do-trabalho.md",
+     "questoes": 50
+    }
+   ]
+  },
+  {
+   "slug": "processo-penal",
+   "total": 60,
+   "bancas": {
+    "fgv": 60
+   },
+   "anos": {
+    "sem-ano": 60
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/oab-1fase/processo-penal.md",
+     "questoes": 60
+    }
+   ]
+  },
+  {
+   "slug": "qualidade-do-atendimento-e-diversidade",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/qualidade-do-atendimento-e-diversidade.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "quimica-de-petroleo",
+   "total": 34,
+   "bancas": {
+    "cesgranrio": 34
+   },
+   "anos": {
+    "2023": 34
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/transpetro-tecnico-quimico-2023/quimica-de-petroleo.md",
+     "questoes": 34
+    }
+   ]
+  },
+  {
+   "slug": "raciocinio-logico",
+   "total": 42,
+   "bancas": {
+    "cebraspe": 24,
+    "vunesp": 16,
+    "fgv": 2
+   },
+   "anos": {
+    "2021": 9,
+    "2022": 1,
+    "2023": 2,
+    "2024": 12,
+    "2025": 18
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/inss-tecnico-2022/raciocinio-logico.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2021/raciocinio-logico.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "cebraspe/pf-agente-2025/raciocinio-logico.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "cebraspe/pf-escrivao-2025/raciocinio-logico.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "cebraspe/prf-2021/raciocinio-logico.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/raciocinio-logico.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2024/raciocinio-logico.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "vunesp/tjsp-escrevente-2025/raciocinio-logico.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "vunesp/tjsp-oficial-justica-2024/raciocinio-logico.md",
+     "questoes": 5
+    }
+   ]
+  },
+  {
+   "slug": "raciocinio-logico-e-matematica-financeira",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2021": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/raciocinio-logico-e-matematica-financeira.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "raciocinio-logico-matematico",
+   "total": 27,
+   "bancas": {
+    "fgv": 21,
+    "fcc": 6
+   },
+   "anos": {
+    "2022": 18,
+    "2023": 4,
+    "2025": 1,
+    "sem-ano": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/raciocinio-logico-matematico.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/raciocinio-logico-matematico.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "fgv/camara-contador-2023/raciocinio-logico-matematico.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/receita-federal-2023-auditor/raciocinio-logico-matematico.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "fgv/senado-analista-administracao-2022/raciocinio-logico-matematico.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/senado-analista-processo-legislativo-2022/raciocinio-logico-matematico.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "fgv/trt16-analista-judiciaria-2022/raciocinio-logico-matematico.md",
+     "questoes": 3
+    }
+   ]
+  },
+  {
+   "slug": "raciocinio-logico-quantitativo",
+   "total": 7,
+   "bancas": {
+    "vunesp": 7
+   },
+   "anos": {
+    "2023": 7
+   },
+   "ficheiros": [
+    {
+     "caminho": "vunesp/prefsp-fiscal-posturas-2023/raciocinio-logico-quantitativo.md",
+     "questoes": 7
+    }
+   ]
+  },
+  {
+   "slug": "redes-de-computadores-e-seguranca-da-informacao",
+   "total": 12,
+   "bancas": {
+    "fgv": 12
+   },
+   "anos": {
+    "2022": 12
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tjdft-analista-suporte-ti-2022/redes-de-computadores-e-seguranca-da-informacao.md",
+     "questoes": 12
+    }
+   ]
+  },
+  {
+   "slug": "regimento-interno-do-trt15",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2025": 2
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/trt15-analista-judiciaria-2025/regimento-interno-do-trt15.md",
+     "questoes": 2
+    }
+   ]
+  },
+  {
+   "slug": "seguranca-da-informacao-ce-tecnologia-da-informacao",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2024": 4
+   },
+   "ficheiros": [
+    {
+     "caminho": "cebraspe/bcb-analista-2024/seguranca-da-informacao-ce-tecnologia-da-informacao.md",
+     "questoes": 4
+    }
+   ]
+  },
+  {
+   "slug": "sistema-normativo-anticorrupcao",
+   "total": 3,
+   "bancas": {
+    "fgv": 3
+   },
+   "anos": {
+    "2022": 3
+   },
+   "ficheiros": [
+    {
+     "caminho": "fgv/tcu-auditor-2022/sistema-normativo-anticorrupcao.md",
+     "questoes": 3
+    }
+   ]
+  },
+  {
+   "slug": "tecnicas-de-auditoria",
+   "total": 6,
+   "bancas": {
+    "fcc": 6
+   },
+   "anos": {
+    "2022": 6
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/tecnicas-de-auditoria.md",
+     "questoes": 6
+    }
+   ]
+  },
+  {
+   "slug": "tecnologia-da-informacao",
+   "total": 64,
+   "bancas": {
+    "fcc": 36,
+    "fgv": 28
+   },
+   "anos": {
+    "2021": 9,
+    "2022": 36,
+    "2023": 19
+   },
+   "ficheiros": [
+    {
+     "caminho": "fcc/sefazpe-auditor-2022/tecnologia-da-informacao.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fcc/tcego-analista-ti-2022/tecnologia-da-informacao.md",
+     "questoes": 27
+    },
+    {
+     "caminho": "fgv/sefaz-es-auditor-2021/tecnologia-da-informacao.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "fgv/sefaz-mt-fte-2023/tecnologia-da-informacao.md",
+     "questoes": 19
+    }
+   ]
+  },
+  {
+   "slug": "vendas-e-negociacao",
+   "total": 29,
+   "bancas": {
+    "cesgranrio": 29
+   },
+   "anos": {
+    "2023": 14,
+    "2024": 15
+   },
+   "ficheiros": [
+    {
+     "caminho": "cesgranrio/basa-tecnico-2024/vendas-e-negociacao.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "cesgranrio/bb-escriturario-2023/vendas-e-negociacao.md",
+     "questoes": 14
+    }
+   ]
+  }
+ ]
+}
