@@ -9,11 +9,11 @@ Cada perfil (`<inst>.md`) traz formato, edições recolhidas e incidência por d
 |---|---|---|---|---|---|
 | ENEM | 2017–2026 (10) | 180 | 1800 (180/edição × 10 edições (frontmatter)) | sim | [enem.md](enem.md) |
 | Fuvest (USP) | 2018–2027 (10) | 90 | 900 (total declarado no perfil) | sim | [fuvest.md](fuvest.md) |
-| Unicamp | 2017–2025 (9) | 72 | 792 (total declarado no perfil) | sim | [unicamp.md](unicamp.md) |
+| Unicamp | 2017–2026 (10) | 72 | 864 (total declarado no perfil) | sim | [unicamp.md](unicamp.md) |
 | Unesp | 2018–2027 (10) | 90 | 1080 (90 × 12 cadernos (10 edições; 2021/2022 com 2 cadernos)) | sim | [unesp.md](unesp.md) |
 | UERJ | 2018–2027 (10) | 60 | 600 (total declarado no perfil) | sim | [uerj.md](uerj.md) |
 
-Notas: Unicamp — 90 questões em 2017–2020, 72 desde 2021 (2021 contado nos dois dias); prova 2026 e gabarito 2018 em falta. Fuvest — incidência por disciplina por classificar (a 1ª fase não imprime blocos).
+Notas: Unicamp — 90 questões em 2017–2020, 72 desde 2021 (2021 contado nos dois dias); prova 2026 resolvida 2026-12-11, gabarito 2018 em falta. Fuvest — incidência por disciplina por classificar (a 1ª fase não imprime blocos).
 
 ## Particulares com bolsas
 

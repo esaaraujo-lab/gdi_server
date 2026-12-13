@@ -11,7 +11,7 @@ formato: 1ª fase interdisciplinar (objectiva) + 2ª fase discursiva
 - **Excepção 2021:** 1ª fase em dois dias, cadernos distintos por grupo de cursos (72 questões por dia).
 - **Disciplinas mais cobradas (aprox., 2017–2025):** Língua Portuguesa, Biologia, Matemática, Química, História.
 - **Provas e gabaritos:** pasta `provas/vestibulares/unicamp/` — ver [REGISTO](../provas/vestibulares/unicamp/REGISTO.md).
-- **Cobertura desta base:** provas 2017–2025; gabaritos 2017, 2019–2026. Lacunas: prova 2026 e gabarito 2018 (razões no REGISTO).
+- **Cobertura desta base:** provas 2017–2026; gabaritos 2017, 2019–2026. Lacuna: gabarito 2018 (razão no REGISTO).
 
 ## Incidência por disciplina — APROXIMADA
 
