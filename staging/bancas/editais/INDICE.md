@@ -40,11 +40,20 @@ editais/
 | 48º Exame de Ordem Unificado | exame profissional | FGV | `fgv/oab-48-2026/edital.md` + `conteudo.md` | semeado 2026-12-06 |
 | _(a varredura diária alimenta este ramo)_ | | | | |
 
-## A vigiar — editais iminentes, ainda por publicar (verificado 2026-12-08)
+## A vigiar — editais iminentes, ainda por publicar (verificado 2026-12-13)
 
 Nenhum destes editais foi publicado até hoje — só entram no ramo quando
 o documento oficial sair (nunca por notícia de previsão). Fontes das
 previsões: blogue Gran Cursos / Qconcursos Folha / Monster Concursos.
+Novidades da verificação de 2026-12-10: contrato ANPD–Cebraspe assinado
+em 01/12/2026, provas previstas para 18/04/2027; no Bacen, as 20 vagas de
+Procurador terão edital separado do de Auditor/Técnico.
+Novidade 2026-12-11: a ANPD mantém 18/12/2026 e as 50 vagas deverão
+repartir-se por especialidades, ainda por definir no edital (fala-se em
+quatro). Verificação 2026-12-12: nenhum edital novo publicado — ANPD
+continua previsto para 18/12/2026 (Cebraspe contratado, 50 vagas,
+provas 18/04/2027). Verificação 2026-12-13: sem alteração — edital
+da ANPD ainda não publicado, previsão mantida para 18/12/2026.
 
 | Concurso | Banca | Previsão de publicação | Vagas |
 |---|---|---|---|
