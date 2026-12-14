@@ -6123,13 +6123,80 @@
           correct = Math.max(0, 'ABCDE'.indexOf(g));
         }
         const prov = [it.banca, it.ano, it.instituicao, it.cargo].filter(Boolean).join(' · ');
+        const letras215 = (alts && !Array.isArray(alts) && typeof alts === 'object')
+          ? Object.keys(alts).sort()
+          : (Array.isArray(alts) ? alts.map((_, i) => 'abcde'[i] || String(i)) : []);
         return {
           statement: it.enunciado || '', options: options, correct: correct,
           explanation: 'Questão real · ' + prov + ' · ' + (it.proveniencia || 'BrasilConcursos 2018'),
           type: 'mc', author: 'Real', id: (it.id != null ? 'col-' + it.id : null),
           disciplina: it.disciplina || '', topic: '', assunto: '',
           source: 'colecao', tipo: 'real', proveniencia: it.proveniencia || 'BrasilConcursos 2018',
+          questaoId: (it.id != null ? String(it.id) : ''), banca: it.banca || '', ano: it.ano || '',
+          gabarito: String(it.gabarito || '').trim().toLowerCase(), letras: letras215,
         };
+      },
+      // ★ Registo de respostas (.143) + simulado só-de-reais: helpers
+      //   puros (harness test-colecao-fonte.js). Registo é
+      //   fire-and-forget: rota ausente (educa sem .143) ou falha de
+      //   rede nunca quebra o quiz.
+      _colecaoRespostaBody(q, chosen, origem) {
+        if (!q || q.source !== 'colecao' || !q.questaoId) return null;
+        const letras = (Array.isArray(q.letras) && q.letras.length) ? q.letras : ['a', 'b', 'c', 'd', 'e'];
+        const resp = letras[chosen];
+        if (!resp || !q.gabarito) return null;
+        return {
+          questaoId: q.questaoId, disciplina: q.disciplina || '', banca: q.banca || '',
+          ano: q.ano || '', fonte: 'real-colecao', respostaAluno: resp,
+          gabarito: q.gabarito, origem: origem || 'web-colecao',
+        };
+      },
+      _colecaoRegistar(q, chosen, origem, fetchFn) {
+        const body = Shell.views._colecaoRespostaBody(q, chosen, origem);
+        if (!body) return Promise.resolve(false);
+        const f = fetchFn || (typeof fetch === 'function' ? fetch : null);
+        if (!f) return Promise.resolve(false);
+        try {
+          return Promise.resolve(f('/api/questoes/resposta', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body), cache: 'no-store',
+          })).then(r => !!(r && r.ok)).catch(() => false);
+        } catch (_) { return Promise.resolve(false); }
+      },
+      _colecaoResumoTexto(resumo) {
+        if (!resumo || !resumo.ok) return '';
+        if (!resumo.total) return 'Ainda sem respostas registadas da colecção — responde e o teu progresso aparece aqui.';
+        const pct = Math.round((resumo.certas || 0) / resumo.total * 100);
+        let txt = 'O teu registo na colecção: ' + resumo.certas + '/' + resumo.total + ' certas (' + pct + '%)';
+        const por = Array.isArray(resumo.porDisciplina) ? resumo.porDisciplina.slice(0, 3) : [];
+        if (por.length) txt += ' · ' + por.map(d => d.disciplina + ' ' + d.certas + '/' + d.total).join(' · ');
+        return txt;
+      },
+      // lotes da rota -> simulado: dedupe por questaoId, tecto n
+      _simReaisMerge(lotes, n) {
+        const vistos = new Set(); const out = [];
+        for (const lote of (lotes || [])) {
+          for (const q of (lote || [])) {
+            const k = q.questaoId || q.id;
+            if (!k || vistos.has(k)) continue;
+            vistos.add(k); out.push(q);
+            if (out.length >= n) return out;
+          }
+        }
+        return out;
+      },
+      // respostas: array de chosen|null -> placar (gabarito só aqui,
+      //   na submissão; sem resposta conta errada mas não regista)
+      _simReaisScore(qs, respostas) {
+        let score = 0, respondidas = 0;
+        const detalhe = (qs || []).map((q, i) => {
+          const chosen = respostas ? respostas[i] : null;
+          const certa = chosen != null && chosen === q.correct;
+          if (chosen != null) respondidas++;
+          if (certa) score++;
+          return { chosen: chosen, certa: certa };
+        });
+        return { score: score, total: (qs || []).length, respondidas: respondidas, detalhe: detalhe };
       },
       // bloco UI da fonte colecção (Questões e Simulado partilham)
       async _renderColecaoFonte(el, rootId, modo) {
@@ -6164,9 +6231,14 @@
             nav.map(d => '<option value="' + esc(d.slug) + '">' + esc(d.nome) + ' (' + d.total + ')</option>').join('') + '</select>' +
           '<select id="' + rootId + '-banca" style="' + SEL + '" disabled><option value="">Todas as bancas</option></select>' +
           '<select id="' + rootId + '-ano" style="' + SEL + '" disabled><option value="">Todos os anos</option></select>' +
-          '<input id="' + rootId + '-n" type="number" min="1" max="20" value="10" style="width:70px;background:rgba(255,255,255,.06);border:1px solid #30363d;color:#e6edf3;border-radius:8px;padding:8px 10px;font-size:13px;text-align:center;">' +
+          '<input id="' + rootId + '-n" type="number" min="1" max="' + (modo === 'simulado' ? '80' : '20') + '" value="' + (modo === 'simulado' ? '20' : '10') + '" style="width:70px;background:rgba(255,255,255,.06);border:1px solid #30363d;color:#e6edf3;border-radius:8px;padding:8px 10px;font-size:13px;text-align:center;">' +
           '<button id="' + rootId + '-go" class="meggy-header-btn" style="background:linear-gradient(135deg,#ff8b9f,#c026d3);color:#fff;border:none;font-size:13px;"><i class="bi bi-play-fill"></i> ' + (modo === 'simulado' ? 'Iniciar com a colecção' : 'Praticar da colecção') + '</button>' +
-          '</div><div id="' + rootId + '-msg" style="color:#9aa4b8;font-size:12px;margin-top:6px;"></div>';
+          '</div><div id="' + rootId + '-msg" style="color:#9aa4b8;font-size:12px;margin-top:6px;"></div>' +
+          '<div id="' + rootId + '-resumo" style="color:#9aa4b8;font-size:12px;margin-top:4px;"></div>';
+        getJson('/api/questoes/respostas/resumo').then(r => {
+          const elR = root.querySelector('#' + rootId + '-resumo');
+          if (elR) elR.textContent = Shell.views._colecaoResumoTexto(r);
+        });
         const disc = root.querySelector('#' + rootId + '-disc');
         const banca = root.querySelector('#' + rootId + '-banca');
         const ano = root.querySelector('#' + rootId + '-ano');
@@ -6181,20 +6253,139 @@
         };
         go.onclick = async () => {
           if (!disc.value) { msg.textContent = 'Escolhe a disciplina primeiro.'; return; }
+          const quer = Math.min(modo === 'simulado' ? 80 : 20, Math.max(1, parseInt(nIn.value, 10) || 10));
           go.disabled = true; msg.textContent = 'A buscar questões reais...';
-          const d = await getJson(Shell.views._colecaoUrl({ disciplina: disc.value, banca: banca.value, ano: ano.value, n: nIn.value }), 20000);
+          const lotes = [];
+          let juntas = 0;
+          while (juntas < quer) {
+            const d = await getJson(Shell.views._colecaoUrl({ disciplina: disc.value, banca: banca.value, ano: ano.value, n: Math.min(20, quer - juntas) }), 20000);
+            const lote = (d && d.ok && Array.isArray(d.questoes)) ? d.questoes.map(it => Shell.views._colecaoToQuestion(it)).filter(q => q.statement && q.options && q.options.length) : [];
+            if (!lote.length) break;
+            lotes.push(lote);
+            juntas = Shell.views._simReaisMerge(lotes, quer).length;
+            if (lote.length < Math.min(20, quer)) break;
+          }
           go.disabled = false;
-          const qs = (d && d.ok && Array.isArray(d.questoes)) ? d.questoes.map(it => Shell.views._colecaoToQuestion(it)).filter(q => q.statement && q.options && q.options.length) : [];
+          const qs = Shell.views._simReaisMerge(lotes, quer);
           if (!qs.length) { msg.innerHTML = '<span style="color:#ff8b8b;">Sem questões devolvidas (rota indisponível ou filtro sem resultados). Tenta outra disciplina/banca.</span>'; return; }
-          msg.textContent = '';
+          msg.textContent = qs.length < quer ? ('Só ' + qs.length + ' questões reais neste filtro.') : '';
           const nome = (nav.find(x => x.slug === disc.value) || {}).nome || disc.value;
+          const titulo = nome + (banca.value ? ' · ' + banca.value : '') + (ano.value ? ' · ' + ano.value : '');
+          if (modo === 'simulado') {
+            // simulado só-de-reais: gabarito retido até à submissão
+            Shell.views._showSimReais(el, { lessonName: titulo, questions: qs });
+            return;
+          }
           Shell.views._showQuiz(el, {
-            lessonName: nome + (banca.value ? ' · ' + banca.value : '') + (ano.value ? ' · ' + ano.value : ''),
+            lessonName: titulo,
             author: 'Real', questions: qs,
-            backView: modo === 'simulado' ? 'simulado' : undefined,
-            onAnswer: (qq, ok) => { try { if (typeof window.__gdiBankAnswer21548 === 'function') window.__gdiBankAnswer21548(qq, ok); } catch (_) {} },
+            onAnswer: (qq, ok, chosen) => {
+              Shell.views._colecaoRegistar(qq, chosen, 'questoes-colecao');
+              try { if (typeof window.__gdiBankAnswer21548 === 'function') window.__gdiBankAnswer21548(qq, ok); } catch (_) {}
+            },
           });
         };
+      },
+
+      // ★ Simulado só-de-reais: gabarito retido até à submissão.
+      //   Seleccionar não pinta certo/errado nem mostra explicação;
+      //   pode mudar a escolha antes de submeter. Na submissão:
+      //   placar + gabarito/proveniência por questão + registo das
+      //   respondidas (POST /api/questoes/resposta, fire-and-forget).
+      _showSimReais(el, entry) {
+        const questions = entry.questions || [];
+        const esc = Shell.views._esc;
+        const respostas = questions.map(() => null);
+        let current = 0;
+        const t0 = Date.now();
+        const renderQ = () => {
+          const q = questions[current];
+          if (!q) return;
+          const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+          const respondidas = respostas.filter(r => r != null).length;
+          el.innerHTML = '<div class="meggy-view-header">' +
+              '<button class="meggy-header-btn" id="meggy-simreais-back" style="font-size:13px;"><i class="bi bi-arrow-left"></i> Voltar</button>' +
+              '<h1 class="meggy-view-title" style="font-size:16px;">📝 Simulado real · ' + esc(entry.lessonName || '') + '</h1>' +
+            '</div>' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:13px;color:#9aa4b8;">' +
+              '<span>Questão ' + (current + 1) + ' de ' + questions.length + ' · Real</span>' +
+              '<span>Respondidas: <strong style="color:#5ddeda;">' + respondidas + '</strong>/' + questions.length + '</span>' +
+            '</div>' +
+            '<div class="meggy-quiz-card">' +
+              '<div class="meggy-quiz-statement">' + esc(q.statement || '') + '</div>' +
+              '<div class="meggy-quiz-options" id="meggy-simreais-options">' +
+                (q.options || []).map((opt, idx) =>
+                  '<div class="meggy-quiz-option" data-idx="' + idx + '"' +
+                  (respostas[current] === idx ? ' style="border-color:#5ddeda;background:rgba(93,221,218,.12);"' : '') + '>' +
+                  '<span class="meggy-quiz-option-letter">' + (letters[idx] || (idx + 1)) + '</span>' +
+                  '<span class="meggy-quiz-option-text">' + esc(opt) + '</span></div>').join('') +
+              '</div>' +
+              '<div style="color:#9aa4b8;font-size:12px;margin-top:8px;">Gabarito só depois de submeter o simulado.</div>' +
+            '</div>' +
+            '<div class="meggy-flashcard-nav">' +
+              '<button class="meggy-header-btn" id="meggy-simreais-prev" ' + (current === 0 ? 'disabled' : '') + '><i class="bi bi-chevron-left"></i> Anterior</button>' +
+              (current < questions.length - 1
+                ? '<button class="meggy-header-btn" id="meggy-simreais-next" style="background:linear-gradient(135deg,#ff8b9f,#c026d3);color:#fff;border:none;">Próxima <i class="bi bi-chevron-right"></i></button>'
+                : '<button class="meggy-header-btn" id="meggy-simreais-submit" style="background:linear-gradient(135deg,#ff8b9f,#c026d3);color:#fff;border:none;">Submeter <i class="bi bi-check"></i></button>') +
+            '</div>' +
+            (current < questions.length - 1 ? '<div style="text-align:right;margin-top:8px;"><button class="meggy-header-btn" id="meggy-simreais-submit" style="font-size:13px;">Submeter agora</button></div>' : '');
+          el.querySelectorAll('#meggy-simreais-options .meggy-quiz-option').forEach(opt => {
+            opt.onclick = () => { respostas[current] = parseInt(opt.dataset.idx, 10); renderQ(); };
+          });
+          document.getElementById('meggy-simreais-back').onclick = () => Shell.views.simulado(el);
+          const prev = document.getElementById('meggy-simreais-prev');
+          if (prev) prev.onclick = () => { if (current > 0) { current--; renderQ(); } };
+          const next = document.getElementById('meggy-simreais-next');
+          if (next) next.onclick = () => { if (current < questions.length - 1) { current++; renderQ(); } };
+          const submit = document.getElementById('meggy-simreais-submit');
+          if (submit) submit.onclick = () => {
+            const faltam = respostas.filter(r => r == null).length;
+            if (faltam && typeof confirm === 'function' && !confirm(faltam + ' questão(ões) sem resposta contam como erradas e não são registadas. Submeter mesmo assim?')) return;
+            Shell.views._showSimReaisResult(el, entry, respostas, Math.round((Date.now() - t0) / 1000));
+          };
+          el.scrollTop = 0;
+        };
+        renderQ();
+      },
+      _showSimReaisResult(el, entry, respostas, segundos) {
+        const questions = entry.questions || [];
+        const esc = Shell.views._esc;
+        const r = Shell.views._simReaisScore(questions, respostas);
+        // registo das respondidas (sem resposta não regista)
+        questions.forEach((q, i) => {
+          if (respostas[i] != null) {
+            Shell.views._colecaoRegistar(q, respostas[i], 'simulado-reais');
+            try { if (typeof window.__gdiBankAnswer21548 === 'function') window.__gdiBankAnswer21548(q, r.detalhe[i].certa); } catch (_) {}
+          }
+        });
+        try {
+          const sims = JSON.parse(localStorage.getItem('gdi-simulados-v1') || '[]');
+          sims.push({ lessonName: 'Simulado real · ' + (entry.lessonName || ''), total: r.total, hits: r.score, segundos: segundos, fonte: 'real-colecao', at: Date.now() });
+          localStorage.setItem('gdi-simulados-v1', JSON.stringify(sims.slice(-100)));
+        } catch (_) {}
+        const pct = r.total > 0 ? Math.round(r.score / r.total * 100) : 0;
+        const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
+        el.innerHTML = '<div class="meggy-view-header">' +
+            '<button class="meggy-header-btn" id="meggy-simreais-back" style="font-size:13px;"><i class="bi bi-arrow-left"></i> Voltar</button>' +
+            '<h1 class="meggy-view-title" style="font-size:16px;">📝 Simulado real · ' + esc(entry.lessonName || '') + '</h1>' +
+          '</div>' +
+          '<div class="meggy-quiz-result">' +
+            '<div class="meggy-quiz-result-emoji">' + (pct >= 80 ? '🏆' : pct >= 50 ? '👍' : '📚') + '</div>' +
+            '<div class="meggy-quiz-result-score">' + r.score + ' / ' + r.total + '</div>' +
+            '<div class="meggy-quiz-result-pct">' + pct + '% de acerto · ' + r.respondidas + ' respondidas registadas</div>' +
+          '</div>' +
+          questions.map((q, i) => {
+            const d = r.detalhe[i];
+            return '<div class="meggy-quiz-card" style="margin-bottom:12px;">' +
+              '<div style="font-size:13px;margin-bottom:6px;">' + (d.certa ? '✓' : '✗') + ' Questão ' + (i + 1) +
+              ' · tua resposta: <strong>' + (d.chosen != null ? letters[d.chosen] : '—') + '</strong>' +
+              ' · gabarito: <strong>' + letters[q.correct] + '</strong></div>' +
+              '<div class="meggy-quiz-statement">' + esc(q.statement || '') + '</div>' +
+              '<div style="color:#9aa4b8;font-size:12px;margin-top:6px;">' + esc(q.explanation || '') + '</div>' +
+            '</div>';
+          }).join('');
+        document.getElementById('meggy-simreais-back').onclick = () => Shell.views.simulado(el);
+        el.scrollTop = 0;
       },
 
       questoes(el) {
