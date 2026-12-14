@@ -63,15 +63,20 @@ STRIP_SUF = ['-conhecimentos-basicos', '-i']
 CE_RE = re.compile(r'-ce-[a-z-]+$')  # sufixo de área do exame (ex.: -ce-tecnologia-da-informacao)
 
 # Pasta de doutrina por palavra-chave do slug-base (12 pastas reais).
+# ORDEM IMPORTA: processual/processo ANTES de civil/penal ('civil' casava
+# direito-processual-civil -> direito-civil, errado). Sem catch-all
+# 'direito' -> direito-geral: a pasta só tem Mascaro (filosofia/teoria);
+# apontar eleitoral/trabalho/etc. para lá injectava autor errado (.139).
 DOUTRINA = [
- ('administrativo', 'administrativo'), ('constitucional', 'constitucional'),
- ('ambiental', 'direito-ambiental'), ('civil', 'direito-civil'),
- ('consumidor', 'direito-do-consumidor'), ('previdenciario', 'direito-previdenciario'),
  ('processual-do-trabalho', 'direito-processual-do-trabalho'),
  ('processo-do-trabalho', 'direito-processual-do-trabalho'),
  ('processual-civil', 'processo-civil'), ('processo-civil', 'processo-civil'),
  ('processual-penal', 'processo-penal'), ('processo-penal', 'processo-penal'),
- ('penal', 'direito-penal'), ('direito', 'direito-geral'),
+ ('administrativo', 'administrativo'), ('constitucional', 'constitucional'),
+ ('ambiental', 'direito-ambiental'), ('civil', 'direito-civil'),
+ ('consumidor', 'direito-do-consumidor'), ('previdenciario', 'direito-previdenciario'),
+ ('penal', 'direito-penal'),
+ ('filosofia', 'direito-geral'), ('teoria-geral-do-direito', 'direito-geral'),
 ]
 
 def candidatos(slug, col):

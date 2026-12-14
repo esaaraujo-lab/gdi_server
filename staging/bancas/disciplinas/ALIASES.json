@@ -182,7 +182,7 @@
   },
   "direito-da-crianca-e-do-adolescente": {
    "colecao": "direito-da-crianca-e-do-adolescente",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "exacto"
   },
   "direito-do-consumidor": {
@@ -192,27 +192,27 @@
   },
   "direito-do-trabalho": {
    "colecao": "direito-do-trabalho",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "exacto"
   },
   "direito-eleitoral": {
    "colecao": "direito-eleitoral",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "exacto"
   },
   "direito-empresarial": {
    "colecao": "direito-comercial-empresarial",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "manual"
   },
   "direito-financeiro": {
    "colecao": "direito-economico-financeiro",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "manual"
   },
   "direito-internacional": {
    "colecao": null,
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "sem-equivalente"
   },
   "direito-penal": {
@@ -227,7 +227,7 @@
   },
   "direito-processual-civil": {
    "colecao": "direito-processual-civil",
-   "doutrina": "direito-civil",
+   "doutrina": "processo-civil",
    "via": "exacto"
   },
   "direito-processual-do-trabalho": {
@@ -242,12 +242,12 @@
   },
   "direito-tributario": {
    "colecao": "direito-tributario",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "exacto"
   },
   "direitos-humanos": {
    "colecao": "direitos-humanos",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "exacto"
   },
   "economia-do-setor-publico": {
@@ -272,7 +272,7 @@
   },
   "etica-e-filosofia": {
    "colecao": "filosofia-e-etica",
-   "doutrina": null,
+   "doutrina": "direito-geral",
    "via": "manual"
   },
   "etica-no-servico-publico": {
@@ -422,12 +422,12 @@
   },
   "nocoes-de-direito-do-trabalho": {
    "colecao": "direito-do-trabalho",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "normalizado"
   },
   "nocoes-de-direito-financeiro": {
    "colecao": "direito-economico-financeiro",
-   "doutrina": "direito-geral",
+   "doutrina": null,
    "via": "normalizado+manual"
   },
   "nocoes-de-informatica": {
@@ -457,7 +457,7 @@
   },
   "processo-civil": {
    "colecao": "direito-processual-civil",
-   "doutrina": "direito-civil",
+   "doutrina": "processo-civil",
    "via": "manual"
   },
   "processo-do-trabalho": {
