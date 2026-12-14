@@ -1,0 +1,712 @@
+{
+ "gerado_por": "bancas-db/disciplinas/gerar-aliases.py (idempotente)",
+ "ordem": "Elton 2026-12-13 — pré-requisito P0 (PLANO-INTEGRACAO-P0.md)",
+ "totais": {
+  "base": 139,
+  "colecao": 241,
+  "pastas_doutrina": 12,
+  "resolvidos": 98,
+  "sem_equivalente": 4,
+  "ambiguos": 37
+ },
+ "aliases": {
+  "administracao-financeira-e-orcamentaria": {
+   "colecao": "administracao-financeira-e-orcamentaria",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "administracao-geral": {
+   "colecao": "administracao-geral",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "administracao-geral-e-publica": {
+   "colecao": "administracao-geral",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "administracao-publica": {
+   "colecao": "administracao-publica",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "analise-das-demonstracoes-contabeis": {
+   "colecao": "analise-de-balancos",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "arquivologia": {
+   "colecao": "arquivologia",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "atualidades": {
+   "colecao": null,
+   "doutrina": null,
+   "via": "sem-equivalente"
+  },
+  "auditoria": {
+   "colecao": "auditoria",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "auditoria-fiscal": {
+   "colecao": "auditoria",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "auditoria-governamental": {
+   "colecao": "auditoria-governamental",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "banco-de-dados": {
+   "colecao": "banco-de-dados-ti",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "bancos-de-dados-ce-tecnologia-da-informacao": {
+   "colecao": "banco-de-dados-ti",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "comercio-internacional": {
+   "colecao": "comercio-internacional-exterior",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "conhecimentos-bancarios": {
+   "colecao": "conhecimentos-bancarios",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "conhecimentos-de-informatica": {
+   "colecao": "informatica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "conhecimentos-de-tecnologia-da-informacao-e-comunicacao": {
+   "colecao": "informatica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "conhecimentos-especificos-administracao-e-afo": {
+   "colecao": "administracao-financeira-e-orcamentaria",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "conhecimentos-especificos-auditoria-de-tecnologia-da-informacao": {
+   "colecao": "auditoria",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "conhecimentos-gerais": {
+   "colecao": "conhecimentos-gerais",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "contabilidade": {
+   "colecao": "contabilidade-geral",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "contabilidade-de-custos": {
+   "colecao": "contabilidade-de-custos",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "contabilidade-do-setor-publico": {
+   "colecao": "contabilidade-publica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "contabilidade-geral": {
+   "colecao": "contabilidade-geral",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "contabilidade-geral-e-de-custos": {
+   "colecao": "contabilidade-geral",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "contabilidade-geral-e-publica": {
+   "colecao": "contabilidade-geral",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "contabilidade-publica": {
+   "colecao": "contabilidade-publica",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "controle-externo": {
+   "colecao": "controle-externo",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "criminologia": {
+   "colecao": "criminologia",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "direito-administrativo": {
+   "colecao": "direito-administrativo",
+   "doutrina": "administrativo",
+   "via": "exacto"
+  },
+  "direito-administrativo-conhecimentos-basicos": {
+   "colecao": "direito-administrativo",
+   "doutrina": "administrativo",
+   "via": "normalizado"
+  },
+  "direito-administrativo-e-etica-no-servico-publico": {
+   "colecao": "direito-administrativo",
+   "doutrina": "administrativo",
+   "via": "composto-unico"
+  },
+  "direito-ambiental": {
+   "colecao": "direito-ambiental",
+   "doutrina": "direito-ambiental",
+   "via": "exacto"
+  },
+  "direito-civil": {
+   "colecao": "direito-civil",
+   "doutrina": "direito-civil",
+   "via": "exacto"
+  },
+  "direito-constitucional": {
+   "colecao": "direito-constitucional",
+   "doutrina": "constitucional",
+   "via": "exacto"
+  },
+  "direito-da-crianca-e-do-adolescente": {
+   "colecao": "direito-da-crianca-e-do-adolescente",
+   "doutrina": "direito-geral",
+   "via": "exacto"
+  },
+  "direito-do-consumidor": {
+   "colecao": "direito-do-consumidor",
+   "doutrina": "direito-do-consumidor",
+   "via": "exacto"
+  },
+  "direito-do-trabalho": {
+   "colecao": "direito-do-trabalho",
+   "doutrina": "direito-geral",
+   "via": "exacto"
+  },
+  "direito-eleitoral": {
+   "colecao": "direito-eleitoral",
+   "doutrina": "direito-geral",
+   "via": "exacto"
+  },
+  "direito-empresarial": {
+   "colecao": "direito-comercial-empresarial",
+   "doutrina": "direito-geral",
+   "via": "manual"
+  },
+  "direito-financeiro": {
+   "colecao": "direito-economico-financeiro",
+   "doutrina": "direito-geral",
+   "via": "manual"
+  },
+  "direito-internacional": {
+   "colecao": null,
+   "doutrina": "direito-geral",
+   "via": "sem-equivalente"
+  },
+  "direito-penal": {
+   "colecao": "direito-penal",
+   "doutrina": "direito-penal",
+   "via": "exacto"
+  },
+  "direito-previdenciario": {
+   "colecao": "direito-previdenciario",
+   "doutrina": "direito-previdenciario",
+   "via": "exacto"
+  },
+  "direito-processual-civil": {
+   "colecao": "direito-processual-civil",
+   "doutrina": "direito-civil",
+   "via": "exacto"
+  },
+  "direito-processual-do-trabalho": {
+   "colecao": "direito-processual-do-trabalho",
+   "doutrina": "direito-processual-do-trabalho",
+   "via": "exacto"
+  },
+  "direito-processual-penal": {
+   "colecao": "direito-processual-penal",
+   "doutrina": "processo-penal",
+   "via": "exacto"
+  },
+  "direito-tributario": {
+   "colecao": "direito-tributario",
+   "doutrina": "direito-geral",
+   "via": "exacto"
+  },
+  "direitos-humanos": {
+   "colecao": "direitos-humanos",
+   "doutrina": "direito-geral",
+   "via": "exacto"
+  },
+  "economia-do-setor-publico": {
+   "colecao": "economia",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "engenharia-de-software-ce-tecnologia-da-informacao": {
+   "colecao": "engenharia-de-software-ti",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "estatistica": {
+   "colecao": "estatistica",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "etica-e-cidadania": {
+   "colecao": "etica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "etica-e-filosofia": {
+   "colecao": "filosofia-e-etica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "etica-no-servico-publico": {
+   "colecao": "etica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "etica-profissional": {
+   "colecao": "etica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "filosofia-do-direito": {
+   "colecao": "filosofia-e-sociologia-do-direito",
+   "doutrina": "direito-geral",
+   "via": "manual"
+  },
+  "financas-ce-economia-e-financas": {
+   "colecao": "financas",
+   "doutrina": null,
+   "via": "normalizado"
+  },
+  "fisica-aplicada": {
+   "colecao": "fisica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "informatica": {
+   "colecao": "informatica",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "informatica-e-dados": {
+   "colecao": "informatica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "legislacao": {
+   "colecao": null,
+   "doutrina": null,
+   "via": "sem-equivalente"
+  },
+  "legislacao-de-transito": {
+   "colecao": "legislacao-de-transito",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "legislacao-especial": {
+   "colecao": null,
+   "doutrina": null,
+   "via": "sem-equivalente"
+  },
+  "legislacao-municipal-especifica": {
+   "colecao": "legislacao-municipal",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "legislacao-tributaria": {
+   "colecao": "legislacao-tributaria",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "legislacao-tributaria-estadual": {
+   "colecao": "legislacao-tributaria",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "lingua-estrangeira-ingles": {
+   "colecao": "ingles",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "lingua-inglesa": {
+   "colecao": "ingles",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "lingua-inglesa-i": {
+   "colecao": "ingles",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "lingua-portuguesa": {
+   "colecao": "portugues",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "lingua-portuguesa-conhecimentos-basicos": {
+   "colecao": "portugues",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "lingua-portuguesa-e-interpretacao-de-texto": {
+   "colecao": "portugues",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "lingua-portuguesa-i": {
+   "colecao": "portugues",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "matematica": {
+   "colecao": "matematica",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "matematica-financeira": {
+   "colecao": "matematica-financeira",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "medicina-legal": {
+   "colecao": "medicina-legal",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "nocoes-basicas-de-informatica": {
+   "colecao": "informatica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "nocoes-de-administracao": {
+   "colecao": "administracao-geral",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "nocoes-de-administracao-publica": {
+   "colecao": "administracao-publica",
+   "doutrina": null,
+   "via": "normalizado"
+  },
+  "nocoes-de-criminologia": {
+   "colecao": "criminologia",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "nocoes-de-direito-administrativo": {
+   "colecao": "direito-administrativo",
+   "doutrina": "administrativo",
+   "via": "normalizado"
+  },
+  "nocoes-de-direito-constitucional": {
+   "colecao": "direito-constitucional",
+   "doutrina": "constitucional",
+   "via": "normalizado"
+  },
+  "nocoes-de-direito-do-trabalho": {
+   "colecao": "direito-do-trabalho",
+   "doutrina": "direito-geral",
+   "via": "normalizado"
+  },
+  "nocoes-de-direito-financeiro": {
+   "colecao": "direito-economico-financeiro",
+   "doutrina": "direito-geral",
+   "via": "normalizado+manual"
+  },
+  "nocoes-de-informatica": {
+   "colecao": "informatica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "nocoes-de-logica": {
+   "colecao": "raciocinio-logico",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "nocoes-de-logica-e-estatistica-conhecimentos-basicos": {
+   "colecao": "estatistica",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "nocoes-de-probabilidade-e-estatistica": {
+   "colecao": "estatistica",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "orcamento-publico": {
+   "colecao": "administracao-financeira-e-orcamentaria",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "processo-civil": {
+   "colecao": "direito-processual-civil",
+   "doutrina": "direito-civil",
+   "via": "manual"
+  },
+  "processo-do-trabalho": {
+   "colecao": "direito-processual-do-trabalho",
+   "doutrina": "direito-processual-do-trabalho",
+   "via": "manual"
+  },
+  "processo-penal": {
+   "colecao": "direito-processual-penal",
+   "doutrina": "processo-penal",
+   "via": "manual"
+  },
+  "qualidade-do-atendimento-e-diversidade": {
+   "colecao": "atendimento-ao-publico",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "quimica-de-petroleo": {
+   "colecao": "quimica",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "raciocinio-logico": {
+   "colecao": "raciocinio-logico",
+   "doutrina": null,
+   "via": "exacto"
+  },
+  "raciocinio-logico-matematico": {
+   "colecao": "raciocinio-logico",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "raciocinio-logico-quantitativo": {
+   "colecao": "raciocinio-logico",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "redes-de-computadores-e-seguranca-da-informacao": {
+   "colecao": "redes-de-computadores-ti",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "regimento-interno-do-trt15": {
+   "colecao": "regimento-interno",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "seguranca-da-informacao-ce-tecnologia-da-informacao": {
+   "colecao": "seguranca-da-informacao-ti",
+   "doutrina": null,
+   "via": "manual"
+  },
+  "tecnicas-de-auditoria": {
+   "colecao": "auditoria",
+   "doutrina": null,
+   "via": "composto-unico"
+  },
+  "tecnologia-da-informacao": {
+   "colecao": "informatica",
+   "doutrina": null,
+   "via": "manual"
+  }
+ },
+ "colecao_sem_base": [
+  "administracao-de-recursos-materiais",
+  "administracao-enade",
+  "agrimensura",
+  "agronomia",
+  "agropecuaria",
+  "algoritmos-e-estrutura-de-dados-ti",
+  "analise-laboratorial",
+  "analises-clinicas",
+  "arqueologia",
+  "arquitetura",
+  "arquitetura-de-computadores-ti",
+  "arquitetura-de-software-ti",
+  "artes",
+  "artes-enem",
+  "artes-graficas",
+  "atuarial",
+  "audio-e-video",
+  "auditoria-de-obras-publicas",
+  "aviacao-civil",
+  "biblioteconomia",
+  "biologia",
+  "biologia-enem",
+  "biologia-sae",
+  "biomedicina",
+  "bioquimica",
+  "caldeiraria",
+  "censo",
+  "ciencias-da-natureza-e-suas-tecnologias",
+  "ciencias-exatas",
+  "ciencias-humanas-e-suas-tecnologias",
+  "circuitos-eletricos",
+  "comunicacao-social",
+  "cpa-10",
+  "cpa-20",
+  "criminalistica",
+  "desenho-tecnico",
+  "designer-grafico",
+  "direito-agrario",
+  "direito-enade",
+  "direito-internacional-privado",
+  "direito-internacional-publico",
+  "direito-notarial-e-registral",
+  "direito-penal-militar",
+  "direito-processual-penal-militar",
+  "direito-sanitario",
+  "direito-urbanistico",
+  "direitos-difusos-e-coletivos",
+  "economia-brasileira",
+  "economia-internacional",
+  "educacao-fisica",
+  "educacao-fisica-enem",
+  "eletricidade",
+  "eletroeletronica",
+  "eletromecanica",
+  "eletronica",
+  "enfermagem",
+  "engenharia-aeronautica",
+  "engenharia-ambiental",
+  "engenharia-cartografica",
+  "engenharia-civil",
+  "engenharia-clinica",
+  "engenharia-da-computacao-ti",
+  "engenharia-de-alimentos",
+  "engenharia-de-automacao-e-controle",
+  "engenharia-de-avaliacoes",
+  "engenharia-de-materiais",
+  "engenharia-de-minas",
+  "engenharia-de-pesca",
+  "engenharia-de-producao",
+  "engenharia-de-qualidade",
+  "engenharia-de-telecomunicacoes",
+  "engenharia-de-transito",
+  "engenharia-eletrica",
+  "engenharia-eletronica",
+  "engenharia-florestal",
+  "engenharia-industrial",
+  "engenharia-mecanica",
+  "engenharia-mecatronica",
+  "engenharia-metalurgica",
+  "engenharia-quimica",
+  "engenharia-sanitaria",
+  "enologia",
+  "ensino-religioso",
+  "epidemiologia",
+  "espanhol",
+  "espanhol-enem",
+  "estatuto-da-advocacia-e-da-oab",
+  "etica-na-administracao-publica",
+  "farmacia",
+  "financas-publicas",
+  "fisioterapia",
+  "fitossanidade",
+  "fonoaudiologia",
+  "fotografia",
+  "frances",
+  "gastronomia",
+  "geografia",
+  "geografia-sae",
+  "geologia",
+  "geoprocessamento",
+  "geracao-transmissao-e-distribuicao-de-energia-eletrica",
+  "gerencia-de-projetos",
+  "gestao-de-investimento",
+  "gestao-de-pessoas",
+  "gestao-de-recursos-humanos-enade",
+  "gestao-financeira",
+  "gestao-financeira-enade",
+  "governanca-de-ti-ti",
+  "histologia",
+  "historia",
+  "historia-do-brasil",
+  "historia-e-geografia-de-estados-e-municipios",
+  "hotelaria-hospitalidade-e-lazer",
+  "indigenismo",
+  "ingles-enem",
+  "ingles-sae",
+  "instalacoes-eletricas",
+  "instrumentacao-cirurgica",
+  "italiano",
+  "jornalismo",
+  "legislacao-estadual",
+  "legislacao-federal",
+  "linguagens-e-codigos-e-suas-tecnologias",
+  "literatura",
+  "logistica",
+  "logistica-enade",
+  "macroeconomia",
+  "maquinas-eletricas",
+  "marketing",
+  "marketing-enade",
+  "matematica-atuarial",
+  "matematica-enem",
+  "mecanica",
+  "mecanica-de-autos",
+  "medicina",
+  "medicina-do-trabalho",
+  "medicina-veterinaria",
+  "meio-ambiente",
+  "metodos-quantitativos",
+  "microeconomia",
+  "modelagem-de-processos-de-negocio-bpm",
+  "museologia",
+  "musica",
+  "necropsia",
+  "nutricao",
+  "odontologia",
+  "operacao-de-guindaste-e-maquinas-agricolas",
+  "operacao-de-processo-de-agua-e-esgoto",
+  "organizacao-judiciaria",
+  "patologia",
+  "pedagogia",
+  "politica-internacional",
+  "politicas-sociais-e-de-infra-estrutura-no-brasil",
+  "portugues-sae",
+  "primeiros-socorros",
+  "principios-normas-e-atribuicoes-institucionais",
+  "processos-gerenciais-enade",
+  "programacao-ti",
+  "programacao-visual",
+  "psicologia",
+  "publicidade-e-propaganda",
+  "radiologia",
+  "redacao-oficial",
+  "registros-publicos",
+  "relacoes-publicas",
+  "restauracao",
+  "saneamento",
+  "saude-publica",
+  "secretariado",
+  "seguranca-e-saude-no-trabalho",
+  "seguranca-publica",
+  "servico-social",
+  "servicos-gerais",
+  "sistema-financeiro-nacional",
+  "sistemas-de-informacao-ti",
+  "sistemas-operacionais-ti",
+  "sociologia",
+  "soldagem",
+  "tecnica-desportiva",
+  "telecomunicacoes",
+  "teoria-e-normas-de-seguranca",
+  "teoria-geral-do-processo",
+  "terapia-ocupacional",
+  "toxicologia",
+  "turismo",
+  "web-designer"
+ ]
+}

@@ -1,0 +1,41 @@
+# ALIASES — ambíguos por rever (gerado por gerar-aliases.py)
+
+Slugs-base sem resolução segura automática. Revisão manual: acrescentar ao MANUAL do gerador e regenerar. Nunca adivinhar no worker.
+
+- `analise-de-dados` — sem-candidato
+- `atendimento-bancario` — sem-candidato
+- `atualidades-do-mercado-financeiro` — sem-candidato
+- `caracteristicas-do-municipio-de-sao-paulo` — sem-candidato
+- `ciencia-de-dados-ce-tecnologia-da-informacao` — sem-candidato
+- `codigo-de-etica-dos-servidores-do-trt15` — sem-candidato
+- `comportamentos-eticos-e-compliance` — sem-candidato
+- `conhecimento-socioambiental-compliance-e-etica-i` — sem-candidato · doutrina: direito-ambiental
+- `conhecimentos-e-comportamentos-digitais` — sem-candidato
+- `conhecimentos-especificos-processo-legislativo` — sem-candidato
+- `contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas` — ambiguo:economia,financas
+- `contabilidade-geral-e-contabilidade-de-custos` — ambiguo:contabilidade-de-custos,contabilidade-geral
+- `direito-civil-direito-empresarial-e-nocoes-de-direito-penal` — ambiguo:direito-civil,direito-penal · doutrina: direito-civil
+- `direito-constitucional-e-regimento-interno-da-camara-dos-deputados` — ambiguo:direito-constitucional,regimento-interno · doutrina: constitucional
+- `economia-e-financas-publicas` — ambiguo:economia,financas,financas-publicas
+- `estatistica-e-econometria-ce-economia-e-financas` — ambiguo:economia,estatistica,financas
+- `ferramentas-aplicadas-ao-trabalho` — sem-candidato
+- `fluencia-de-dados` — sem-candidato
+- `fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas` — ambiguo:economia,financas,macroeconomia,microeconomia
+- `fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos` — ambiguo:macroeconomia,microeconomia
+- `gestao-em-ti-ce-tecnologia-da-informacao` — sem-candidato
+- `governanca-e-normas-de-tic` — sem-candidato
+- `historia-e-geografia-de-mato-grosso` — ambiguo:geografia,historia
+- `infraestrutura-de-ti` — sem-candidato
+- `infraestrutura-em-ti-ce-tecnologia-da-informacao` — sem-candidato
+- `inovacao-e-atualidades-do-mercado-financeiro` — sem-candidato
+- `legislacao-aduaneira` — sem-candidato
+- `legislacao-interna` — sem-candidato
+- `matematica-e-raciocinio-logico` — ambiguo:matematica,raciocinio-logico
+- `nocoes-de-direito` — sem-candidato · doutrina: direito-geral
+- `nocoes-de-legislacao-especifica-do-estado-de-goias` — sem-candidato
+- `nocoes-sobre-direitos-das-pessoas-com-deficiencia` — sem-candidato · doutrina: direito-geral
+- `normas-da-corregedoria-geral-da-justica` — sem-candidato
+- `organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft` — ambiguo:organizacao-judiciaria,regimento-interno
+- `raciocinio-logico-e-matematica-financeira` — ambiguo:matematica,matematica-financeira,raciocinio-logico
+- `sistema-normativo-anticorrupcao` — sem-candidato
+- `vendas-e-negociacao` — sem-candidato
