@@ -40,7 +40,7 @@ editais/
 | 48º Exame de Ordem Unificado | exame profissional | FGV | `fgv/oab-48-2026/edital.md` + `conteudo.md` | semeado 2026-12-06 |
 | _(a varredura diária alimenta este ramo)_ | | | | |
 
-## A vigiar — editais iminentes, ainda por publicar (verificado 2026-12-13)
+## A vigiar — editais iminentes, ainda por publicar (verificado 2026-12-14)
 
 Nenhum destes editais foi publicado até hoje — só entram no ramo quando
 o documento oficial sair (nunca por notícia de previsão). Fontes das
@@ -54,6 +54,9 @@ quatro). Verificação 2026-12-12: nenhum edital novo publicado — ANPD
 continua previsto para 18/12/2026 (Cebraspe contratado, 50 vagas,
 provas 18/04/2027). Verificação 2026-12-13: sem alteração — edital
 da ANPD ainda não publicado, previsão mantida para 18/12/2026.
+Verificação 2026-12-14: sem alteração — edital da ANPD ainda não
+publicado (fontes de concursos consultadas nesta ronda mantêm a
+previsão de 18/12/2026, Cebraspe, 50 vagas).
 
 | Concurso | Banca | Previsão de publicação | Vagas |
 |---|---|---|---|
