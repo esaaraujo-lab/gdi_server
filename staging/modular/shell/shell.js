@@ -6087,6 +6087,116 @@
         renderCard();
       },
 
+/* ★ COLECAO-FONTE-215 */
+      // ★ Fonte colecção: helpers puros (harness test-colecao-fonte.js)
+      _colecaoUrl(f) {
+        const q = new URLSearchParams();
+        if (f.disciplina) q.set('disciplina', f.disciplina);
+        if (f.banca) q.set('banca', f.banca);
+        if (f.ano) q.set('ano', String(f.ano));
+        q.set('n', String(Math.min(20, Math.max(1, parseInt(f.n, 10) || 10))));
+        return '/api/questoes?' + q.toString();
+      },
+      // catálogo -> navegação disciplina -> banca/ano com contagens
+      _colecaoNav(cat) {
+        const ds = (cat && Array.isArray(cat.disciplinas)) ? cat.disciplinas : [];
+        return ds.filter(d => d && d.slug && d.total > 0).map(d => ({
+          slug: d.slug, nome: d.disciplina || d.slug, total: d.total,
+          bancas: Object.entries(d.bancas || {}).sort((a, b) => b[1] - a[1]),
+          anos: Object.entries(d.anos || {}).sort((a, b) => String(b[0]).localeCompare(String(a[0]))),
+        })).sort((a, b) => b.total - a.total);
+      },
+      // questão real da rota -> formato do quiz; gabarito letra -> índice;
+      // proveniência sempre visível, nunca apresentada como gerada.
+      _colecaoToQuestion(it) {
+        let alts = it.alternativas;
+        if (typeof alts === 'string') { try { alts = JSON.parse(alts); } catch (_) { alts = null; } }
+        let options = null, correct = 0;
+        if (alts && !Array.isArray(alts) && typeof alts === 'object') {
+          const keys = Object.keys(alts).sort();
+          options = keys.map(k => alts[k]);
+          const g = String(it.gabarito || '').trim().toLowerCase();
+          correct = Math.max(0, keys.indexOf(g));
+        } else if (Array.isArray(alts)) {
+          options = alts;
+          const g = String(it.gabarito || '').trim().toUpperCase();
+          correct = Math.max(0, 'ABCDE'.indexOf(g));
+        }
+        const prov = [it.banca, it.ano, it.instituicao, it.cargo].filter(Boolean).join(' · ');
+        return {
+          statement: it.enunciado || '', options: options, correct: correct,
+          explanation: 'Questão real · ' + prov + ' · ' + (it.proveniencia || 'BrasilConcursos 2018'),
+          type: 'mc', author: 'Real', id: (it.id != null ? 'col-' + it.id : null),
+          disciplina: it.disciplina || '', topic: '', assunto: '',
+          source: 'colecao', tipo: 'real', proveniencia: it.proveniencia || 'BrasilConcursos 2018',
+        };
+      },
+      // bloco UI da fonte colecção (Questões e Simulado partilham)
+      async _renderColecaoFonte(el, rootId, modo) {
+        const root = el.querySelector('#' + rootId);
+        if (!root) return;
+        const esc = Shell.views._esc;
+        const SEL = 'flex:1;min-width:150px;background:rgba(255,255,255,.06);border:1px solid #30363d;color:#e6edf3;border-radius:8px;padding:8px 10px;font-size:13px;';
+        const getJson = async (url, ms) => {
+          const c = new AbortController(); const t = setTimeout(() => { try { c.abort(); } catch (_) {} }, ms || 12000);
+          try { const r = await fetch(url, { cache: 'no-store', signal: c.signal }); if (!r.ok) return null; return await r.json(); }
+          catch (_) { return null; } finally { clearTimeout(t); }
+        };
+        root.innerHTML = '<div style="color:#9aa4b8;font-size:12px;padding:4px 0;">A carregar o catálogo da colecção...</div>';
+        let nav = [];
+        const cat = await getJson('https://cdn.jsdelivr.net/gh/esaaraujo-lab/gdi_server@main/staging/bancas/colecao-500k/catalogo.json');
+        if (cat) nav = Shell.views._colecaoNav(cat);
+        if (!nav.length) {  // fallback: lista de disciplinas da própria rota
+          const lista = await getJson('/api/questoes');
+          if (lista && lista.ok && Array.isArray(lista.disciplinas)) {
+            nav = lista.disciplinas.map(d => ({ slug: d.slug, nome: d.nome || d.slug, total: d.total || 0, bancas: [], anos: [] }));
+          }
+        }
+        if (!nav.length) {  // ausência graciosa (ex.: educa sem a rota ainda)
+          root.innerHTML = '<div style="color:#9aa4b8;font-size:12px;padding:4px 0;">Fonte colecção indisponível neste servidor por agora — o banco partilhado abaixo continua a funcionar.</div>';
+          return;
+        }
+        const total = nav.reduce((s, d) => s + (d.total || 0), 0);
+        root.innerHTML =
+          '<div style="color:#9aa4b8;font-size:12px;margin-bottom:6px;">Colecção de questões reais — ' + total.toLocaleString('pt-BR') + ' questões catalogadas por disciplina → banca/ano (BrasilConcursos 2018, filtro de lei ultrapassada).</div>' +
+          '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end;">' +
+          '<select id="' + rootId + '-disc" style="' + SEL + '"><option value="">Escolhe a disciplina...</option>' +
+            nav.map(d => '<option value="' + esc(d.slug) + '">' + esc(d.nome) + ' (' + d.total + ')</option>').join('') + '</select>' +
+          '<select id="' + rootId + '-banca" style="' + SEL + '" disabled><option value="">Todas as bancas</option></select>' +
+          '<select id="' + rootId + '-ano" style="' + SEL + '" disabled><option value="">Todos os anos</option></select>' +
+          '<input id="' + rootId + '-n" type="number" min="1" max="20" value="10" style="width:70px;background:rgba(255,255,255,.06);border:1px solid #30363d;color:#e6edf3;border-radius:8px;padding:8px 10px;font-size:13px;text-align:center;">' +
+          '<button id="' + rootId + '-go" class="meggy-header-btn" style="background:linear-gradient(135deg,#ff8b9f,#c026d3);color:#fff;border:none;font-size:13px;"><i class="bi bi-play-fill"></i> ' + (modo === 'simulado' ? 'Iniciar com a colecção' : 'Praticar da colecção') + '</button>' +
+          '</div><div id="' + rootId + '-msg" style="color:#9aa4b8;font-size:12px;margin-top:6px;"></div>';
+        const disc = root.querySelector('#' + rootId + '-disc');
+        const banca = root.querySelector('#' + rootId + '-banca');
+        const ano = root.querySelector('#' + rootId + '-ano');
+        const nIn = root.querySelector('#' + rootId + '-n');
+        const go = root.querySelector('#' + rootId + '-go');
+        const msg = root.querySelector('#' + rootId + '-msg');
+        disc.onchange = () => {
+          const d = nav.find(x => x.slug === disc.value);
+          banca.innerHTML = '<option value="">Todas as bancas</option>' + (d ? d.bancas.map(b => '<option value="' + esc(b[0]) + '">' + esc(b[0]) + ' (' + b[1] + ')</option>').join('') : '');
+          ano.innerHTML = '<option value="">Todos os anos</option>' + (d ? d.anos.map(a => '<option value="' + esc(a[0]) + '">' + esc(a[0]) + ' (' + a[1] + ')</option>').join('') : '');
+          banca.disabled = ano.disabled = !d;
+        };
+        go.onclick = async () => {
+          if (!disc.value) { msg.textContent = 'Escolhe a disciplina primeiro.'; return; }
+          go.disabled = true; msg.textContent = 'A buscar questões reais...';
+          const d = await getJson(Shell.views._colecaoUrl({ disciplina: disc.value, banca: banca.value, ano: ano.value, n: nIn.value }), 20000);
+          go.disabled = false;
+          const qs = (d && d.ok && Array.isArray(d.questoes)) ? d.questoes.map(it => Shell.views._colecaoToQuestion(it)).filter(q => q.statement && q.options && q.options.length) : [];
+          if (!qs.length) { msg.innerHTML = '<span style="color:#ff8b8b;">Sem questões devolvidas (rota indisponível ou filtro sem resultados). Tenta outra disciplina/banca.</span>'; return; }
+          msg.textContent = '';
+          const nome = (nav.find(x => x.slug === disc.value) || {}).nome || disc.value;
+          Shell.views._showQuiz(el, {
+            lessonName: nome + (banca.value ? ' · ' + banca.value : '') + (ano.value ? ' · ' + ano.value : ''),
+            author: 'Real', questions: qs,
+            backView: modo === 'simulado' ? 'simulado' : undefined,
+            onAnswer: (qq, ok) => { try { if (typeof window.__gdiBankAnswer21548 === 'function') window.__gdiBankAnswer21548(qq, ok); } catch (_) {} },
+          });
+        };
+      },
+
       questoes(el) {
         // ★ v2.15.48: /questoes é UM sistema só — o BANCO de questões por
         //   disciplina → assunto. A árvore por curso (pastas → disciplina
@@ -6096,7 +6206,9 @@
         //   (autor visível) vivem aqui como filtros do banco.
         el.innerHTML = '<div class="meggy-view-header"><h1 class="meggy-view-title">❓ Questões</h1></div>' +
           '<div style="color:#9aa4b8;font-size:13px;margin-bottom:12px;">Banco de questões de todos os cursos e alunos, organizado por disciplina e assunto. Gere questões numa aula e elas entram aqui automaticamente.</div>' +
+          '<div id="meggy-colecao-q" style="margin-bottom:16px;"></div>' +
           '<div id="meggy-qbank-root"><div class="meggy-loading"><div class="spinner-border" role="status"></div><div>Carregando o banco de questões...</div></div></div>';
+        Shell.views._renderColecaoFonte(el, 'meggy-colecao-q', 'questoes');
         Shell.views._renderQuestionBank(el);
       },
 
@@ -6113,7 +6225,9 @@
       simulado(el) {
         el.innerHTML = '<div class="meggy-view-header"><h1 class="meggy-view-title">📝 Simulado</h1></div>' +
           '<div style="color:#9aa4b8;font-size:13px;margin-bottom:12px;">Monta uma prova com questões do banco (de todos os cursos e alunos), por disciplina e assunto. As tuas respostas contam para o progresso e para o mapa de fracos, como na prática por assunto.</div>' +
+          '<div id="meggy-colecao-sim" style="margin-bottom:16px;"></div>' +
           '<div id="meggy-sim-root"><div class="meggy-loading"><div class="spinner-border" role="status"></div><div>Carregando o simulado...</div></div></div>';
+        Shell.views._renderColecaoFonte(el, 'meggy-colecao-sim', 'simulado');
         Shell.views._renderSimulado(el);
       },
 
