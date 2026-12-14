@@ -11,7 +11,7 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > desta base é apresentada como "em vigor" sem verificação na fonte
 > oficial — ver [VIGENCIA.md](VIGENCIA.md).
 >
-> **Verificado até agora (2026-12-13 — 19 registos):** Lei nº 8.666/1993 **revogada**
+> **Verificado até agora (2026-12-14 — 21 registos):** Lei nº 8.666/1993 **revogada**
 > (30/12/2023, art. 193, II, Lei 14.133/2021); Lei nº 10.520/2002
 > **revogada** (30/12/2023, mesmo fundamento); Lei nº 14.133/2021
 > **em vigor**; Lei nº 5.869/1973 (CPC/1973) **revogada** (18/03/2016,
@@ -34,7 +34,10 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > de Segurança) **em vigor, parcialmente alterada** (art. 28);
 > Lei nº 7.210/1984 (Execução Penal) **em vigor, parcialmente
 > alterada** (art. 204); Lei nº 9.605/1998 (Crimes Ambientais)
-> **em vigor, parcialmente alterada** (art. 82).
+> **em vigor, parcialmente alterada** (art. 82);
+> Lei nº 8.072/1990 (Crimes Hediondos) **em vigor, parcialmente
+> alterada** (art. 12); Lei nº 9.503/1997 (CTB) **em vigor,
+> parcialmente alterada** (desde 22/01/1998, art. 340).
 > Detalhe e fontes em [VIGENCIA.md](VIGENCIA.md).
 
 ## Inventário do acervo de origem (medido em 2026-12-05, via API do GitHub)
