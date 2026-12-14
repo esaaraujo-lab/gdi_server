@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-13
-total: **417 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-14
+total: **432 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,24 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-14 15:01 (rotação: NMN/NR, astaxantina, fisetina, rhodiola, bimagrumab, setmelanotida, exercício na esclerose múltipla e na asma, cadência de corrida, fratura de stress, tendinopatia proximal dos isquiotibiais, cacau/flavanols, yoga em idosos, dor neuropática diabética, jardinagem em idosos)
+
+**+15 fichas** (biblioteca de 417 → 432 fichas; 44.049 bytes nas fichas novas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. Dieta MIND não virou ficha nova: já estava coberta em `vovo-nutricao-cognicao` (ensaio NEJM 2023 incluído) — substituída por yoga em idosos.
+
+**Suplementos (4):** `sup-nmn-nr-idosos` (❌ meta 2025, 10 ECR: massa/força/marcha nulas), `sup-astaxantina-exercicio` (🟡 desempenho SMD 0,62 com treino, 11 ECR n=346; VO2máx/contra-relógio nulos em meta posterior), `sup-fisetina-senolitico-humanos` (❌ sem ECR senolítico humano; só animais e n=10 sem controlo), `sup-rhodiola-fadiga-desempenho` (🟡 efeito pequeno: VO2máx ES 0,32, 26 ECR n=668).
+
+**Medicamentos (2):** `med-bimagrumab-obesidade` (🟡 fase 2 n=75: massa gorda −20,5%, massa magra +3,6%, 48 sem.; não aprovado p/ obesidade), `med-setmelanotida-obesidade-genetica` (✅ nicho genético POMC/LEPR: ≥10% perda em 80%/45% a ~1 ano, fase 3 braço único n=21).
+
+**Treino (3):** `treino-exercicio-esclerose-multipla` (✅ fadiga ES −0,61 aeróbio/−0,41 força, 22 ECR n=966), `treino-exercicio-asma-adultos` (🟡 controlo SMD −0,48, 11 ECR n=543; inflamação nula), `treino-corrida-cadencia-lesoes` (🟡 dor patelofemoral; prevenção de lesões certeza muito baixa).
+
+**Corpo (2):** `corpo-fratura-stress-corredores` (✅ risco: fratura anterior OR 4,99; ❌ prevenção específica sem prova), `corpo-tendinopatia-isquiotibiais-proximal` (❌ evidência muito baixa, 12 estudos n=424, nenhuma intervenção recomendável).
+
+**Nutrição (1):** `nutri-cacau-flavanols-idosos-cognicao` (❌ COSMOS-Mind n=2.262/3 anos nulo, z=0,03 p=0,28).
+
+**Idosos (3):** `vovo-yoga-idosos-equilibrio-mobilidade` (✅ equilíbrio g=0,40/mobilidade g=0,50; quedas ❌ por provar), `vovo-exercicio-dor-neuropatica-diabetica` (🟡 sintomas DM −1,05, 11 ECR n=517, certeza muito baixa), `vovo-jardinagem-idosos-saude` (🟡 QoL/função física, 15 estudos n=1.046, efeitos provavelmente inflacionados).
+
+**Ficam para a ronda seguinte:** medicamentos (decisão FDA da CagriSema — Q4 2026 termina a 31 dez 2026; orforglipron — Comissão Europeia ~21 dez 2026; TRIUMPH-3/TRANSCEND-T2D-2 artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda.
 
 ## Ronda diária — 2026-12-13 15:01 (rotação: ciclismo, natação/aquático e escadas em idosos, LCA, joanete, escoliose degenerativa, azeite, peixe e cognição, leguminosas, resveratrol, espermidina, vitamina B6, vacina da gripe e exercício, glaucoma e exercício, função sexual e exercício)
 

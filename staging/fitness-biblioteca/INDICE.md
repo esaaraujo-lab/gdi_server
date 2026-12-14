@@ -505,6 +505,21 @@ fichas: 263
 | vovo-exercicio-funcao-sexual-idosos.md | 60+ | bibi, vovo | exercício função sexual idosos, disfunção eréctil exercício, aerobic exercise erectile function, vida sexual depois dos 60 |
 | vovo-exercicio-glaucoma-pressao-ocular.md | 60+ | bibi, vovo | exercício glaucoma, pressão intraocular exercício, glaucoma idosos treino, intraocular pressure exercise |
 | vovo-exercicio-vacina-gripe-idosos.md | 60+ | bibi, vovo | exercício vacina gripe idosos, vacina resposta exercício, influenza vaccination exercise, imunidade vacina idosos |
+| corpo-fratura-stress-corredores.md | corpo/movimento | bibi, vovo | fratura de stress corredores, stress fracture running, dor óssea corrida, factores risco fratura stress |
+| corpo-tendinopatia-isquiotibiais-proximal.md | corpo/movimento | bibi, vovo | tendinopatia isquiotibiais proximal, proximal hamstring tendinopathy, dor glútea sentado correr, tendão ísquio |
+| med-bimagrumab-obesidade.md | medicamentos | bibi, vovo | bimagrumab obesidade, bimagrumab massa gorda, anticorpo ActRII emagrecimento |
+| med-setmelanotida-obesidade-genetica.md | medicamentos | bibi, vovo | setmelanotida obesidade genética, setmelanotide POMC LEPR, MC4R fome |
+| nutri-cacau-flavanols-idosos-cognicao.md | nutrição | bibi, vovo | cacau cognição, flavanóis cacau memória, chocolate amargo cérebro, COSMOS cacau, epicatequina cognição |
+| sup-astaxantina-exercicio.md | suplementos | bibi, vovo | astaxantina exercício, astaxanthin performance, astaxantina recuperação, antioxidante treino |
+| sup-fisetina-senolitico-humanos.md | suplementos | bibi, vovo | fisetina senolítico, fisetin longevidade, células senescentes suplemento |
+| sup-nmn-nr-idosos.md | suplementos | bibi, vovo | NMN idosos, NR NAD+, nicotinamida mononucleótido sarcopenia, NAD envelhecimento |
+| sup-rhodiola-fadiga-desempenho.md | suplementos | bibi, vovo | rhodiola fadiga, rhodiola desempenho, rhodiola rosea endurance, adaptogénio fadiga mental, salidroside |
+| treino-corrida-cadencia-lesoes.md | treino | bibi, vovo | cadência corrida, step rate lesões, 180 passos por minuto, corrida dor joelho cadência |
+| treino-exercicio-asma-adultos.md | treino | bibi, vovo | asma exercício adultos, asthma aerobic training, controlo asma treino, função pulmonar asma |
+| treino-exercicio-esclerose-multipla.md | treino | bibi, vovo | esclerose múltipla exercício, multiple sclerosis fatigue, treino aeróbio força esclerose, mobilidade esclerose múltipla |
+| vovo-exercicio-dor-neuropatica-diabetica.md | 60+ | bibi, vovo | dor neuropática diabética exercício, neuropatia diabética dor treino, queimação pés diabetes exercício, DPN dor força vibração |
+| vovo-jardinagem-idosos-saude.md | 60+ | bibi, vovo | jardinagem idosos saúde, terapia hortícola idosos, horta terceira idade, jardinagem depressão idosos, jardinagem qualidade de vida |
+| vovo-yoga-idosos-equilibrio-mobilidade.md | 60+ | bibi, vovo | yoga idosos, yoga equilíbrio, yoga mobilidade 60+, yoga força flexibilidade idosos, yoga quedas |
 
 ## Regras de uso (resumo — o desenho manda)
 
