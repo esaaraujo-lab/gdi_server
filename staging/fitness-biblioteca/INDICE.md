@@ -520,6 +520,21 @@ fichas: 263
 | vovo-exercicio-dor-neuropatica-diabetica.md | 60+ | bibi, vovo | dor neuropática diabética exercício, neuropatia diabética dor treino, queimação pés diabetes exercício, DPN dor força vibração |
 | vovo-jardinagem-idosos-saude.md | 60+ | bibi, vovo | jardinagem idosos saúde, terapia hortícola idosos, horta terceira idade, jardinagem depressão idosos, jardinagem qualidade de vida |
 | vovo-yoga-idosos-equilibrio-mobilidade.md | 60+ | bibi, vovo | yoga idosos, yoga equilíbrio, yoga mobilidade 60+, yoga força flexibilidade idosos, yoga quedas |
+| corpo-neuroma-morton.md | corpo/movimento | bibi, vovo | neuroma morton, dor antepé, injecção corticoide pé, neurectomia |
+| corpo-sindrome-compartimental-esforco.md | corpo/movimento | bibi, vovo | síndrome compartimental esforço, dor perna corrida, fasciotomia cecs |
+| med-mazdutide-obesidade.md | medicamentos | bibi, vovo | mazdutide obesidade, glory-1, glp-1 glucagon dual, innovent |
+| med-vk2735-obesidade.md | medicamentos | bibi, vovo | vk2735 obesidade, viking therapeutics, glp-1 gip oral, venture-oral |
+| nutri-cereja-azeda-recuperacao-sono.md | nutrição | bibi, vovo | cereja azeda recuperação, tart cherry sono, montmorency dor muscular |
+| nutri-dieta-portfolio-colesterol.md | nutrição | bibi, vovo | dieta portfolio colesterol, ldl dieta vegetal, esteróis nozes fibra viscosa |
+| sup-alfa-gpc-cognicao.md | suplementos | bibi, vovo | alfa-gpc cognição, alpha-gpc, colina alfoscerato, nootrópico foco |
+| sup-feno-grego-testosterona.md | suplementos | bibi, vovo | feno-grego testosterona, fenugreek, trigonella foenum-graecum, testofen |
+| sup-ginseng-fadiga-desempenho.md | suplementos | bibi, vovo | ginseng fadiga, panax ginseng desempenho, ginsenosídeos endurance |
+| sup-tongkat-ali-testosterona.md | suplementos | bibi, vovo | tongkat ali testosterona, eurycoma longifolia, booster testosterona, physta |
+| treino-exercicio-enxaqueca.md | treino | bibi, vovo | exercício enxaqueca, aeróbio migrânea prevenção, dias de enxaqueca |
+| treino-exercicio-epilepsia.md | treino | bibi, vovo | exercício epilepsia, crises epilépticas treino, atividade física epilepsia |
+| treino-musculos-inspiratorios.md | treino | bibi, vovo | treino músculos inspiratórios, powerbreathe, força inspiratória desempenho |
+| vovo-doenca-arterial-periferica-caminhada.md | 60+ | vovo | doença arterial periférica idosos, claudicação caminhada, exercício supervisionado pernas |
+| vovo-treino-dupla-tarefa-idosos.md | 60+ | vovo | dupla tarefa idosos, caminhar falar equilíbrio, quedas cognição treino |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -532,3 +547,8 @@ fichas: 263
    curta ("nos ensaios SURMOUNT-1…", "segundo a ISSN…").
 4. Biblioteca sem cobertura → pesquisa web (fase 3 do desenho),
    sempre rotulada como pesquisa de agora.
+
+<!-- GANCHO-146 -->
+## Ganchos .146 (gerado)
+- Nós `fitness:*`: [432 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+<!-- /GANCHO-146 -->

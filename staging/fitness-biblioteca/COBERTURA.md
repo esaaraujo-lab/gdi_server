@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-14
-total: **432 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-16
+total: **447 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,24 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-16 15:01 (rotação: tongkat ali, feno-grego, alfa-GPC, ginseng, mazdutide, VK2735, exercício na epilepsia e na enxaqueca, músculos inspiratórios, síndrome compartimental de esforço, neuroma de Morton, dieta Portfolio, cereja azeda, doença arterial periférica, dupla tarefa em idosos)
+
+**+15 fichas** (biblioteca de 432 → 447 fichas; 27.322 bytes nas fichas novas). Ronda de 2026-12-15 não correu (sem registo). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — reconfirmação:** CagriSema continua sem decisão da FDA anunciada a 13–15 dez 2026 por fontes secundárias frescas (janela Q4 2026 até 31 dez 2026; leitura directa da lista da FDA continua por fazer, ponto 76); orforglipron — Comissão Europeia ~21 dez 2026.
+
+**Suplementos (4):** `sup-tongkat-ali-testosterona` (🟡 SMD 1,35, 5 ECR, intervalo largo; ~22–30 ng/dL no maior ensaio), `sup-feno-grego-testosterona` (🟡 total SMD 0,25, certeza muito baixa; livre ❌), `sup-alfa-gpc-cognicao` (🟡 défice/demência DM 1,72 com donepezilo; saudáveis só sinal agudo), `sup-ginseng-fadiga-desempenho` (🟡 fadiga SMD 0,34; desempenho ❌ SMD −0,01).
+
+**Medicamentos (2):** `med-mazdutide-obesidade` (🟡 GLORY-1 n=610: −14,0% 6 mg a 48 sem.), `med-vk2735-obesidade` (🟡 VENTURE-Oral n=280: até −12,2% em 13 sem.; fase 3 a decorrer).
+
+**Treino (3):** `treino-exercicio-epilepsia` (❌ crises por provar; 🟡 QoL), `treino-exercicio-enxaqueca` (🟡 −0,6 dias/mês), `treino-musculos-inspiratorios` (🟡 desempenho SMD 0,64, certeza baixa).
+
+**Corpo (2):** `corpo-sindrome-compartimental-esforco` (🟡 fasciotomia satisfação 48–94%, sem ECR), `corpo-neuroma-morton` (Cochrane 2024: corticoide sem diferença clara; guiada por ecografia 🟡).
+
+**Nutrição (2):** `nutri-dieta-portfolio-colesterol` (✅ LDL −17%, −0,73 mmol/L), `nutri-cereja-azeda-recuperacao-sono` (🟡 força ES −0,78; sono ❌ global).
+
+**Idosos (2):** `vovo-doenca-arterial-periferica-caminhada` (✅ +82 m sem dor/+120 m máxima, Cochrane), `vovo-treino-dupla-tarefa-idosos` (🟡 equilíbrio/mobilidade, 44 estudos n=2.782).
+
+**Ficam para a ronda seguinte:** medicamentos (decisão FDA da CagriSema — Q4 2026 termina a 31 dez 2026, leitura directa Drugs@FDA; orforglipron — Comissão Europeia ~21 dez 2026; TRIUMPH-3/TRANSCEND-T2D-2 artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (tongkat ali, alfa-GPC/AVC, cereja azeda/sono, neuroma de Morton guiado).
 
 ## Ronda diária — 2026-12-14 15:01 (rotação: NMN/NR, astaxantina, fisetina, rhodiola, bimagrumab, setmelanotida, exercício na esclerose múltipla e na asma, cadência de corrida, fratura de stress, tendinopatia proximal dos isquiotibiais, cacau/flavanols, yoga em idosos, dor neuropática diabética, jardinagem em idosos)
 
