@@ -535,6 +535,21 @@ fichas: 263
 | treino-musculos-inspiratorios.md | treino | bibi, vovo | treino músculos inspiratórios, powerbreathe, força inspiratória desempenho |
 | vovo-doenca-arterial-periferica-caminhada.md | 60+ | vovo | doença arterial periférica idosos, claudicação caminhada, exercício supervisionado pernas |
 | vovo-treino-dupla-tarefa-idosos.md | 60+ | vovo | dupla tarefa idosos, caminhar falar equilíbrio, quedas cognição treino |
+| corpo-covid-longa-reabilitacao.md | corpo/movimento | bibi, vovo | covid longa reabilitação exercício, long covid fadiga treino, pós-covid capacidade funcional |
+| corpo-endometriose-exercicio.md | corpo/movimento | bibi | endometriose exercício dor, atividade física endometriose qualidade vida |
+| corpo-linfedema-treino-forca.md | corpo/movimento | bibi, vovo | linfedema treino força, câncer mama linfedema peso, resistance training lymphedema |
+| nutri-aveia-beta-glucano-colesterol.md | nutrição | bibi, vovo | aveia beta-glucano colesterol, oat beta glucan LDL, fibra aveia |
+| sup-bacopa-cognicao.md | suplementos | bibi, vovo | bacopa cognição memória, bacopa monnieri, brahmi, nootrópico |
+| sup-cordyceps-desempenho.md | suplementos | bibi, vovo | cordyceps desempenho, cordyceps militaris sinensis, VO2max cogumelo |
+| sup-ginkgo-cognicao.md | suplementos | bibi, vovo | ginkgo biloba memória, ginkgo demência prevenção, EGb 761 |
+| sup-glucomanano-peso-colesterol.md | suplementos | bibi, vovo | glucomanano peso, konjac fibra, glucomannan colesterol saciedade |
+| sup-saw-palmetto-prostata.md | suplementos | bibi, vovo | saw palmetto próstata, serenoa repens hiperplasia benigna, palmetto urinário |
+| treino-exercicio-ansiedade.md | treino | bibi, vovo | exercício ansiedade, atividade física ansiedade depressão, treino saúde mental |
+| treino-exercicio-cessacao-tabagica.md | treino | bibi, vovo | exercício deixar fumar, cessação tabágica atividade física, parar de fumar treino |
+| treino-exercicio-gravidez.md | treino | bibi | exercício gravidez, treino gestante diabetes gestacional, pré-eclâmpsia atividade física |
+| treino-imersao-fria-recuperacao-hipertrofia.md | treino | bibi, vovo | imersão fria recuperação, banho gelo hipertrofia, cold water immersion DOMS |
+| treino-sauna-cardiovascular.md | treino | bibi, vovo | sauna cardiovascular, sauna finlandesa mortalidade, calor passivo coração |
+| vovo-mindfulness-idosos.md | 60+ | vovo | mindfulness idosos, meditação idosos depressão ansiedade sono, MBCT terceira idade |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -550,5 +565,5 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [432 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [447 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->

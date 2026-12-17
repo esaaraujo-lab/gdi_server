@@ -2,11 +2,11 @@
 id: med-orforglipron-europa
 temas: [orforglipron, foundayo, ema, europa, chmp, comissão europeia, união europeia, aprovação europa, wegovy comprimido, semaglutida oral europa]
 personas: [fitness-bibi, fitness-vovo]
-actualizado: 2026-12-13
+actualizado: 2026-12-17
 tipo: medicamento — só informação geral, nunca dose nem recomendação pessoal
 ---
 
-# Orforglipron (Foundayo) na Europa — parecer positivo da EMA em outubro de 2026; decisão final pendente
+# Orforglipron (Foundayo) na Europa — AUTORIZADO pela Comissão Europeia a 14 de dezembro de 2026 (anunciado a 16)
 
 **Pergunta-tipo:** "O Foundayo já está aprovado na Europa?" / "Quando chega o comprimido de GLP-1 à Europa?" / "O Wegovy em comprimido já existe na Europa?"
 
@@ -24,7 +24,9 @@ tipo: medicamento — só informação geral, nunca dose nem recomendação pess
 
 - Observadores da área leem o parecer europeu como o passo que transforma o orforglipron de "novidade americana" em opção global: sem refrigeração e sem agulha, o comprimido é o formato que mais facilmente chega a sistemas de saúde com menos infra-estrutura. A expectativa prática é que a Comissão confirme dentro de semanas e que a discussão passe logo para o preço e para quem tem acesso — não para a eficácia, já medida nos ATTAIN. Isto é interpretação, não resultado de ensaio.
 
-**Limites desta ficha:** o estado regulatório muda depressa — o parecer do CHMP é de 15 de outubro de 2026 e a decisão da Comissão estava pendente a 13 de dezembro de 2026; confirmar no site da EMA antes de afirmar que está autorizado. Os números de eficácia são os dos ensaios ATTAIN (ver ficha `med-orforglipron-attain`). Isso já é assunto de saúde — eu só posso te passar informação geral. Para o seu caso, vale conversar com um médico ou nutricionista.
+**NOVIDADE 14–16 dez 2026 [FACTO]:** a Comissão Europeia autorizou o Foundayo (orforglipron) para gestão de peso e diabetes tipo 2 em adultos a 14 de dezembro de 2026 (registo comunitário; anúncio Lilly a 16 dez 2026), cobrindo UE + Islândia/Noruega/Liechtenstein; lançamentos país a país conforme preço/reembolso, primeiros esperados ainda em 2026 [SÍNTESE SECUNDÁRIA de fontes de 16 dez 2026]. CagriSema: continua sem decisão da FDA anunciada a 12–16 dez 2026 (janela Q4 até 31 dez 2026).
+
+**Limites desta ficha:** autorização confirmada a 14 dez 2026 por registo/anúncio lidos via sínteses secundárias; disponibilidade real depende de cada país. Os números de eficácia são os dos ensaios ATTAIN (ver ficha `med-orforglipron-attain`). Isso já é assunto de saúde — eu só posso te passar informação geral. Para o seu caso, vale conversar com um médico ou nutricionista.
 
 **Fontes:**
 - European Medicines Agency. Meeting highlights from the CHMP, 12–15 October 2026: parecer positivo para o Foundayo (orforglipron), gestão de peso e diabetes tipo 2 em adultos; comprimido uma vez por dia.
@@ -38,3 +40,5 @@ tipo: medicamento — só informação geral, nunca dose nem recomendação pess
 
 *Esta ficha é informação geral sobre ensaios clínicos e regulação. Não é prescrição nem recomendação pessoal. Qualquer decisão sobre medicamentos de emagrecimento deve ser tomada com o seu médico, que conhece o seu histórico, medicação e riscos.*
 - Verificação de estado a 13 dez 2026: FDA aprovou orforglipron para diabetes tipo 2 a 11 dez 2026 (sínteses secundárias de 12 dez 2026); Comissão Europeia sem decisão anunciada; CagriSema sem decisão da FDA anunciada a 12 dez 2026.
+
+- Verificação de estado a 17 dez 2026: Comissão Europeia autorizou o Foundayo a 14 dez 2026 (anúncio Lilly 16 dez 2026; registo comunitário h2084) [SÍNTESE SECUNDÁRIA]; FDA aprovou diabetes tipo 2 a 11 dez 2026 (Drugs@FDA, lista de 15 dez 2026); CagriSema sem decisão anunciada a 12–16 dez 2026.

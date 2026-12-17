@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-16
-total: **447 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-17
+total: **462 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,22 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-17 15:01 (rotação: bacopa, cordyceps, glucomanano, ginkgo, saw palmetto, exercício na ansiedade e na gravidez, sauna, imersão fria, aveia/beta-glucano, endometriose, covid longa, linfedema, cessação tabágica, mindfulness em idosos)
+
+**+15 fichas** (biblioteca de 447 → 462 fichas; 26.585 bytes nas fichas novas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — actualização de 1 ficha existente:** `med-orforglipron-europa` — **Comissão Europeia autorizou o Foundayo a 14 dez 2026** (anúncio Lilly 16 dez; registo comunitário), peso + diabetes tipo 2; FDA diabetes 11 dez confirmado na lista Drugs@FDA de 15 dez. CagriSema continua sem decisão da FDA anunciada a 12–16 dez 2026 (janela Q4 até 31 dez 2026; leitura directa Drugs@FDA por fazer, ponto 76).
+
+**Suplementos (5):** `sup-bacopa-cognicao` (🟡 Trail B −17,9 ms, 9 ECR), `sup-cordyceps-desempenho` (🟡 sinal limítrofe; ❌ ciclistas treinados), `sup-glucomanano-peso-colesterol` (🟡 LDL −16 mg/dL; peso −0,2 a −1,3 kg), `sup-ginkgo-cognicao` (❌ saudáveis/prevenção; 🟡 demência certeza baixa, Cochrane 2026), `sup-saw-palmetto-prostata` (❌ IPSS −0,90, certeza alta).
+
+**Treino (5):** `treino-exercicio-ansiedade` (✅ ES −0,42, guarda-chuva n=128.119), `treino-exercicio-gravidez` (✅ OR 0,59–0,62), `treino-sauna-cardiovascular` (🟡 coorte Kuopio, sem ECR), `treino-imersao-fria-recuperacao-hipertrofia` (🟡 DOMS g −0,40; atenua ganhos), `treino-exercicio-cessacao-tabagica` (❌ RR 1,08, Cochrane).
+
+**Corpo (3):** `corpo-endometriose-exercicio` (🟡 dor SMD −0,36 IC cruza zero, certeza muito baixa), `corpo-covid-longa-reabilitacao` (🟡 marcha +83 m curto prazo), `corpo-linfedema-treino-forca` (✅ seguro/força; 🟡 prevenção incerta).
+
+**Nutrição (1):** `nutri-aveia-beta-glucano-colesterol` (✅ LDL −0,19 a −0,25 mmol/L).
+
+**Idosos (1):** `vovo-mindfulness-idosos` (🟡 g 0,25 global, 46 estudos).
+
+**Ficam para a ronda seguinte:** medicamentos (decisão FDA da CagriSema até 31 dez 2026, leitura directa Drugs@FDA; lançamentos UE do Foundayo país a país; TRIUMPH-3/TRANSCEND-T2D-2 artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (cordyceps 2025/2026, imersão fria, linfedema 2026, covid longa 2025).
 
 ## Ronda diária — 2026-12-16 15:01 (rotação: tongkat ali, feno-grego, alfa-GPC, ginseng, mazdutide, VK2735, exercício na epilepsia e na enxaqueca, músculos inspiratórios, síndrome compartimental de esforço, neuroma de Morton, dieta Portfolio, cereja azeda, doença arterial periférica, dupla tarefa em idosos)
 
