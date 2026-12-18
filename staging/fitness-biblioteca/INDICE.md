@@ -550,6 +550,21 @@ fichas: 263
 | treino-imersao-fria-recuperacao-hipertrofia.md | treino | bibi, vovo | imersão fria recuperação, banho gelo hipertrofia, cold water immersion DOMS |
 | treino-sauna-cardiovascular.md | treino | bibi, vovo | sauna cardiovascular, sauna finlandesa mortalidade, calor passivo coração |
 | vovo-mindfulness-idosos.md | 60+ | vovo | mindfulness idosos, meditação idosos depressão ansiedade sono, MBCT terceira idade |
+| corpo-artrite-psoriasica-exercicio.md | corpo/movimento | bibi, vovo | artrite psoriásica exercício, psoríase treino, entesite |
+| corpo-sop-exercicio.md | corpo/movimento | bibi, vovo | sop exercício, síndrome ovários poliquísticos treino, pcos |
+| nutri-alho-pressao-arterial.md | nutrição | bibi, vovo | alho pressão arterial, alho hipertensão, extrato alho envelhecido |
+| nutri-canela-glicemia.md | nutrição | bibi, vovo | canela glicemia, canela diabetes, açúcar sangue canela |
+| nutri-vinagre-glicose-pos-prandial.md | nutrição | bibi, vovo | vinagre glicose, vinagre maçã açúcar, ácido acético refeição |
+| sup-arginina-desempenho.md | suplementos | bibi, vovo | arginina desempenho, l-arginina, óxido nítrico, pump, pré-treino |
+| sup-garcinia-peso.md | suplementos | bibi, vovo | garcinia cambogia peso, ácido hidroxicítrico, hca, emagrecimento |
+| sup-same-humor.md | suplementos | bibi, vovo | same humor, s-adenosil metionina, depressão, ademetionina |
+| sup-tribulus-testosterona.md | suplementos | bibi, vovo | tribulus testosterona, tribulus terrestris, booster testosterona, libido |
+| sup-valeriana-sono.md | suplementos | bibi, vovo | valeriana sono, valeriana officinalis, insónia, dormir |
+| treino-alongamento-flexibilidade-lesoes.md | treino | bibi, vovo | alongamento lesões, flexibilidade, prevenir lesão, alongar antes treino |
+| treino-caminhada-pos-refeicao-glicose.md | treino | bibi, vovo | caminhada depois de comer, glicose pós-prandial, açúcar depois da refeição, passos refeição |
+| treino-exercicio-tdah-adultos.md | treino | bibi, vovo | exercício tdah adultos, défice atenção exercício, foco treino |
+| treino-foam-rolling-recuperacao.md | treino | bibi, vovo | foam rolling, rolo miofascial, libertação miofascial, dor muscular recuperação |
+| vovo-aparelhos-auditivos-cognicao-achieve.md | 60+ | vovo | aparelhos auditivos cognição idosos, perda auditiva demência, achieve |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -565,5 +580,5 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [447 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [462 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
