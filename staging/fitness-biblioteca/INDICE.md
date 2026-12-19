@@ -565,6 +565,21 @@ fichas: 263
 | treino-exercicio-tdah-adultos.md | treino | bibi, vovo | exercício tdah adultos, défice atenção exercício, foco treino |
 | treino-foam-rolling-recuperacao.md | treino | bibi, vovo | foam rolling, rolo miofascial, libertação miofascial, dor muscular recuperação |
 | vovo-aparelhos-auditivos-cognicao-achieve.md | 60+ | vovo | aparelhos auditivos cognição idosos, perda auditiva demência, achieve |
+| corpo-capacidade-cardiorrespiratoria-mortalidade.md | corpo/movimento | bibi, vovo | vo2max, capacidade cardiorrespiratória, aptidão física, mortalidade, mets, longevidade |
+| corpo-exercicio-diabetes-tipo2-hba1c.md | corpo/movimento | bibi, vovo | exercício diabetes tipo 2, hba1c, glicemia, aeróbio, força, controlo glicémico |
+| corpo-impacto-femoroacetabular-fisioterapia-cirurgia.md | corpo/movimento | bibi, vovo | impacto femoroacetabular, fai, dor virilha, anca, artroscopia, fisioterapia |
+| nutri-alimentos-fermentados-intestino.md | nutrição | bibi, vovo | alimentos fermentados, iogurte, kefir, kimchi, kombucha, microbioma, intestino, inflamação |
+| nutri-bebidas-acucaradas-peso-diabetes.md | nutrição | bibi, vovo | bebidas açucaradas, refrigerante, sumo, açúcar, diabetes tipo 2, peso |
+| nutri-dieta-vegetariana-vegana-atletas.md | nutrição | bibi, vovo | dieta vegetariana, vegana, plant based, desempenho, atletas, proteína vegetal |
+| sup-forskolina-peso.md | suplementos | bibi, vovo | forskolina, coleus forskohlii, emagrecer, gordura, testosterona |
+| sup-ioimbina-gordura-seguranca.md | suplementos | bibi, vovo | ioimbina, yohimbine, ioimbe, queima gordura, termogénico, erecção |
+| sup-maca-libido-desempenho.md | suplementos | bibi, vovo | maca peruana, lepidium meyenii, libido, desejo sexual, testosterona, fertilidade |
+| sup-sinefrina-laranja-amarga.md | suplementos | bibi, vovo | sinefrina, p-sinefrina, laranja amarga, citrus aurantium, termogénico, emagrecer |
+| treino-exercicio-cancro-colon-challenge.md | treino | bibi, vovo | exercício cancro, cancro do cólon, challenge, sobrevivência, quimioterapia |
+| treino-exercicio-depressao-adultos.md | treino | bibi, vovo | exercício depressão, depressão maior, caminhada, ioga, força, saúde mental |
+| treino-pausas-sedentarismo-glicose.md | treino | bibi, vovo | pausas sentado, sedentarismo, interromper estar sentado, glicose, caminhada leve, escritório |
+| vovo-mobilidade-hospitalar-idosos.md | 60+ | vovo, bibi | mobilidade hospitalar, internamento idosos, declínio funcional, levantar da cama, caminhar hospital |
+| vovo-saude-oral-nutricao-fragilidade.md | 60+ | vovo, bibi | saúde oral idosos, dentes, mastigação, prótese, nutrição, fragilidade, desnutrição |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -580,5 +595,5 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [462 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [477 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->

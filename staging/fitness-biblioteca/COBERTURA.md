@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-18
-total: **477 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-19
+total: **492 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,22 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-19 15:01 (rotação: maca, ioimbina, sinefrina, forskolina, exercício na depressão e no cancro do cólon, pausas de sedentarismo, capacidade cardiorrespiratória/mortalidade, impacto femoroacetabular, dieta vegetariana/vegana, bebidas açucaradas, fermentados, mobilidade hospitalar, saúde oral, exercício na diabetes tipo 2)
+
+**+15 fichas** (biblioteca de 477 → 492 fichas; 33910 bytes nas fichas novas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — actualização de 1 ficha existente:** `med-cagrisema-fda` — rótulo do Glemway inclui melhoria da função física e dados SELECT da semaglutida (benefício CV da combinação não estabelecido); disponibilidade EUA fim dez 2026 (telehealth) / início jan 2027 (farmácias) [SÍNTESE SECUNDÁRIA — leitura directa Drugs@FDA/rótulo pendente]. Foundayo: lançamentos UE esperados antes do fim de 2026, país a país, sem lançamento nacional confirmado a 19 dez. TRIUMPH-3/TRANSCEND-T2D-2 continuam só em comunicados (fontes de 9–10 dez 2026), sem artigo revisto por pares.
+
+**Suplementos (4):** `sup-maca-libido-desempenho` (🟡 desejo, 4 ECR n~131; ❌ testosterona/esperma), `sup-ioimbina-gordura-seguranca` (❌ gordura; ⚠ cardiovascular), `sup-sinefrina-laranja-amarga` (❌ peso, meta 18 ensaios; PA +6,37/+4,33 mmHg), `sup-forskolina-peso` (❌ peso; 2 ensaios minúsculos de 2005).
+
+**Treino (3):** `treino-exercicio-depressao-adultos` (✅ g −0,42 a −0,62, BMJ 2024, 218 ECR; certeza baixa/muito baixa), `treino-exercicio-cancro-colon-challenge` (✅ DFS HR 0,72, OS HR 0,63, n=889), `treino-pausas-sedentarismo-glicose` (✅ caminhada leve glicose ∆ −0,72/insulina −0,83; de pé só −0,31).
+
+**Corpo (3):** `corpo-capacidade-cardiorrespiratoria-mortalidade` (✅ associação elite vs. baixa HR 0,20, n=122.007, observacional), `corpo-impacto-femoroacetabular-fisioterapia-cirurgia` (🟡 cirurgia +6,8 iHOT-33 vs. fisioterapia), `corpo-exercicio-diabetes-tipo2-hba1c` (✅ HbA1c −0,67 pp; >150 min/sem −0,89).
+
+**Nutrição (3):** `nutri-dieta-vegetariana-vegana-atletas` (🟡 força sem diferença; aeróbio sinal de estudos pequenos), `nutri-bebidas-acucaradas-peso-diabetes` (✅ RR diabetes 1,25/dose; remover −0,49 kg em ensaios), `nutri-alimentos-fermentados-intestino` (🟡 1 ECR n=36, diversidade ↑, 19 proteínas inflamatórias ↓).
+
+**Idosos (2):** `vovo-mobilidade-hospitalar-idosos` (🟡 ADL SMD 0,29, certeza baixa), `vovo-saude-oral-nutricao-fragilidade` (🟡 proteína −5,2 g/dia; ≤20 dentes fragilidade OR 1,99; associação).
+
+**Ficam para a ronda seguinte:** medicamentos (leitura directa Drugs@FDA/rótulo Glemway; lançamentos UE do Foundayo país a país; TRIUMPH-3/TRANSCEND-T2D-2 artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (ioimbina, fermentados, saúde oral).
 
 ## Ronda diária — 2026-12-18 15:01 (rotação: valeriana, tribulus, arginina, SAMe, garcinia, caminhada pós-refeição, foam rolling, alongamento/lesões, exercício no TDAH adulto, SOP, artrite psoriásica, vinagre, canela, alho, aparelhos auditivos/cognição)
 
