@@ -580,6 +580,21 @@ fichas: 263
 | treino-pausas-sedentarismo-glicose.md | treino | bibi, vovo | pausas sentado, sedentarismo, interromper estar sentado, glicose, caminhada leve, escritório |
 | vovo-mobilidade-hospitalar-idosos.md | 60+ | vovo, bibi | mobilidade hospitalar, internamento idosos, declínio funcional, levantar da cama, caminhar hospital |
 | vovo-saude-oral-nutricao-fragilidade.md | 60+ | vovo, bibi | saúde oral idosos, dentes, mastigação, prótese, nutrição, fragilidade, desnutrição |
+| corpo-exercicio-gota-acido-urico.md | corpo/movimento | bibi, vovo | gota, ácido úrico, hiperuricemia, actividade física, caminhada, corrida |
+| corpo-exercicio-psoriase.md | corpo/movimento | bibi, vovo | psoríase, exercício, actividade física, PASI, artrite psoriásica, pele |
+| nutri-carne-processada-cancro-colon.md | nutrição | bibi, vovo | carne processada, embutidos, bacon, presunto, cancro colorrectal, IARC, carne vermelha |
+| nutri-cereais-integrais-cardiometabolico.md | nutrição | bibi, vovo | cereais integrais, grãos integrais, fibra, cardiovascular, mortalidade, dose-resposta |
+| nutri-gordura-saturada-substituicao-cardiovascular.md | nutrição | bibi, vovo | gordura saturada, LDL, poliinsaturada, substituição, cardiovascular, Cochrane |
+| sup-acido-alfa-lipoico-peso-neuropatia.md | suplementos | bibi, vovo | ácido alfa-lipóico, ALA, ácido tióctico, neuropatia diabética, peso, antioxidante |
+| sup-capsaicina-gasto-energetico-peso.md | suplementos | bibi, vovo | capsaicina, capsinoides, pimenta, termogénico, gasto energético, apetite, peso |
+| sup-harpagofito-dor-lombar-artrose.md | suplementos | bibi, vovo | harpagófito, garra do diabo, devil's claw, dor lombar, artrose, harpagósido |
+| sup-picnogenol-pressao-arterial.md | suplementos | bibi, vovo | picnogenol, pycnogenol, casca de pinheiro, pressão arterial, glicemia, antioxidante |
+| treino-exercicio-doenca-inflamatoria-intestinal.md | treino | bibi, vovo | doença inflamatória intestinal, Crohn, colite ulcerosa, exercício, fadiga, actividade da doença |
+| treino-exercicio-fibrilacao-auricular.md | treino | bibi, vovo | fibrilação auricular, exercício, reabilitação cardíaca, recorrência, arritmia, VO2 |
+| treino-exercicio-insuficiencia-cardiaca-hf-action.md | treino | bibi, vovo | insuficiência cardíaca, HF-ACTION, exercício aeróbio, hospitalização, mortalidade, reabilitação |
+| vovo-anemia-funcao-fisica-idosos.md | 60+ | vovo, bibi | anemia, idosos, hemoglobina, função física, mortalidade, fadiga, ferro |
+| vovo-exercicio-defeito-cognitivo-ligeiro-exert.md | 60+ | vovo, bibi | defeito cognitivo ligeiro, MCI, Alzheimer, EXERT, exercício aeróbio, cognição, idosos |
+| vovo-exercicio-doenca-renal-cronica.md | 60+ | vovo, bibi | doença renal crónica, idosos, exercício, eGFR, função física, força, rim |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -595,5 +610,5 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [477 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [492 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->

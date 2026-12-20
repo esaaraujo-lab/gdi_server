@@ -10,8 +10,8 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-19
-total: **492 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-20
+total: **507 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
@@ -156,6 +156,22 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-20 15:01 (rotação: ácido alfa-lipóico, harpagófito, picnogenol, capsaicina, exercício na fibrilação auricular, na DII e na insuficiência cardíaca, gota/ácido úrico, psoríase, cereais integrais, carne processada, gordura saturada, DRC em idosos, defeito cognitivo ligeiro/EXERT, anemia em idosos)
+
+**+15 fichas** (biblioteca de 492 → 507 fichas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — correcção em ficha existente:** `med-cagrisema-fda` tinha bullet obsoleto ("ainda não aprovada") contradizendo a aprovação FDA do Glemway a 17 dez 2026 já registada — removido; leitura directa do rótulo Drugs@FDA continua por fazer.
+
+**Suplementos (4):** `sup-acido-alfa-lipoico-peso-neuropatia` (🟡 peso −0,6 a −1,3 kg; neuropatia ≥6 meses ❌ Cochrane), `sup-harpagofito-dor-lombar-artrose` (🟡 lombar certeza baixa; ❌ artrose), `sup-picnogenol-pressao-arterial` (🟡/❌ sínteses divergem), `sup-capsaicina-gasto-energetico-peso` (🟡 +59 kcal/dia, −0,51 kg).
+
+**Treino (3):** `treino-exercicio-fibrilacao-auricular` (✅ recorrência RR 0,68, Cochrane 20 ECR), `treino-exercicio-doenca-inflamatoria-intestinal` (🟡 SMD −0,44, certeza baixa), `treino-exercicio-insuficiencia-cardiaca-hf-action` (🟡 HR 0,93 NS; ajustado 0,89).
+
+**Corpo (2):** `corpo-exercicio-gota-acido-urico` (🟡 HR 0,79 padrão regular, observacional), `corpo-exercicio-psoriase` (❌ sem prova no PASI; associação RR 0,76).
+
+**Nutrição (3):** `nutri-cereais-integrais-cardiometabolico` (✅ +90 g/dia DCV RR 0,78), `nutri-carne-processada-cancro-colon` (✅ IARC Grupo 1, RR 1,18/50 g/dia), `nutri-gordura-saturada-substituicao-cardiovascular` (✅ eventos RR 0,83, Cochrane).
+
+**Idosos (3):** `vovo-exercicio-doenca-renal-cronica` (✅ função; 🟡 eGFR divergente), `vovo-exercicio-defeito-cognitivo-ligeiro-exert` (🟡 estável 12 meses, intenso=leve), `vovo-anemia-funcao-fisica-idosos` (✅ declínio/mortalidade associados).
+
+**Ficam para a ronda seguinte:** medicamentos (leitura directa Drugs@FDA/rótulo Glemway; lançamentos UE do Foundayo país a país; TRIUMPH-3/TRANSCEND-T2D-2 artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (capsaicina, gota, DRC/eGFR).
 
 ## Ronda diária — 2026-12-19 15:01 (rotação: maca, ioimbina, sinefrina, forskolina, exercício na depressão e no cancro do cólon, pausas de sedentarismo, capacidade cardiorrespiratória/mortalidade, impacto femoroacetabular, dieta vegetariana/vegana, bebidas açucaradas, fermentados, mobilidade hospitalar, saúde oral, exercício na diabetes tipo 2)
 
