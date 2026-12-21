@@ -595,6 +595,21 @@ fichas: 263
 | vovo-anemia-funcao-fisica-idosos.md | 60+ | vovo, bibi | anemia, idosos, hemoglobina, função física, mortalidade, fadiga, ferro |
 | vovo-exercicio-defeito-cognitivo-ligeiro-exert.md | 60+ | vovo, bibi | defeito cognitivo ligeiro, MCI, Alzheimer, EXERT, exercício aeróbio, cognição, idosos |
 | vovo-exercicio-doenca-renal-cronica.md | 60+ | vovo, bibi | doença renal crónica, idosos, exercício, eGFR, função física, força, rim |
+| corpo-protese-joelho-reabilitacao-exercicio.md | corpo/movimento | bibi, vovo | prótese de joelho, artroplastia, reabilitação, exercício, idosos, função |
+| nutri-abacate-colesterol.md | nutrição | bibi, vovo | abacate, colesterol, LDL, gordura monoinsaturada |
+| nutri-hibisco-pressao-arterial.md | nutrição | bibi, vovo | hibisco, chá de hibisco, pressão arterial, hipertensão |
+| nutri-linhaca-pressao-colesterol.md | nutrição | bibi, vovo | linhaça, sementes, pressão arterial, colesterol, LDL, fibra |
+| sup-boswellia-artrose.md | suplementos | bibi, vovo | boswellia, incenso indiano, artrose, joelho, dor, rigidez |
+| sup-cha-verde-egcg-peso.md | suplementos | bibi, vovo | chá verde, EGCG, catequinas, peso, termogénico, emagrecimento |
+| sup-gengibre-dor-muscular.md | suplementos | bibi, vovo | gengibre, dor muscular, DOMS, recuperação, inflamação |
+| sup-glucosamina-condroitina-artrose.md | suplementos | bibi, vovo | glucosamina, condroitina, artrose, joelho, anca, dor articular |
+| sup-msm-artrose.md | suplementos | bibi, vovo | MSM, metilsulfonilmetano, artrose, joelho, dor articular |
+| sup-tirosina-cognicao-stress.md | suplementos | bibi, vovo | tirosina, cognição, stress, privação de sono, foco, endurance |
+| treino-bfr-oclusao.md | treino | bibi, vovo | BFR, oclusão, restrição de fluxo sanguíneo, hipertrofia, carga leve, idosos |
+| treino-descanso-entre-series.md | treino | bibi, vovo | descanso entre séries, intervalo, hipertrofia, força, volume |
+| treino-exercicio-masld-figado-gordo.md | treino | bibi, vovo | MASLD, fígado gordo, esteatose hepática, exercício, treino de força |
+| treino-falha-muscular-rir.md | treino | bibi, vovo | falha muscular, repetições em reserva, RIR, hipertrofia, força |
+| treino-frequencia-musculo.md | treino | bibi, vovo | frequência, vezes por semana, hipertrofia, força, volume semanal |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -610,5 +625,5 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [492 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [507 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
