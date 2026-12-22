@@ -610,6 +610,21 @@ fichas: 263
 | treino-exercicio-masld-figado-gordo.md | treino | bibi, vovo | MASLD, fígado gordo, esteatose hepática, exercício, treino de força |
 | treino-falha-muscular-rir.md | treino | bibi, vovo | falha muscular, repetições em reserva, RIR, hipertrofia, força |
 | treino-frequencia-musculo.md | treino | bibi, vovo | frequência, vezes por semana, hipertrofia, força, volume semanal |
+| corpo-entorse-tornozelo-reabilitacao.md | corpo/movimento | bibi, vovo | entorse, tornozelo, reabilitação, equilíbrio, recidiva |
+| corpo-isquiotibiais-nordico-prevencao.md | corpo/movimento | bibi, vovo | isquiotibiais, nórdico, prevenção, lesão muscular, futebol |
+| nutri-chia-pressao-peso.md | nutrição | bibi, vovo | chia, pressão arterial, peso, fibra, ómega-3 vegetal |
+| nutri-kiwi-sono.md | nutrição | bibi, vovo | kiwi, sono, insónia, serotonina |
+| nutri-roma-pressao-arterial.md | nutrição | bibi, vovo | romã, sumo de romã, pressão arterial, polifenóis |
+| sup-boro-testosterona-osso.md | suplementos | bibi, vovo | boro, testosterona, osso, força |
+| sup-huperzina-cognicao.md | suplementos | bibi, vovo | huperzina A, cognição, Alzheimer, memória, nootrópico |
+| sup-pea-dor-cronica.md | suplementos | bibi, vovo | PEA, palmitoiletanolamida, dor crónica, dor neuropática |
+| sup-shilajit-testosterona-forca.md | suplementos | bibi, vovo | shilajit, testosterona, força, libido |
+| treino-exercicio-menopausa-afrontamentos.md | treino | bibi, vovo | menopausa, afrontamentos, exercício, sintomas vasomotores |
+| treino-exercicio-pos-parto.md | treino | bibi, vovo | pós-parto, depressão pós-parto, exercício, peso |
+| treino-exercicio-refluxo-gerd.md | treino | bibi, vovo | refluxo, GERD, exercício, actividade física, azia |
+| treino-pickleball-idosos.md | treino | bibi, vovo | pickleball, idosos, cardio, lesões, quedas |
+| treino-respiracao-lenta-pressao-arterial.md | treino | bibi, vovo | respiração lenta, pressão arterial, pranayama, hipertensão |
+| vovo-tele-reabilitacao-exercicio.md | 60+ | bibi, vovo | telereabilitação, idosos, exercício em casa, fisioterapia remota |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -625,5 +640,5 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [507 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [522 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->

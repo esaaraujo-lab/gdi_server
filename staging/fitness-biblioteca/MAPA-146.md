@@ -2,8 +2,8 @@
 
 Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/INDICE.md`, `ramificada/<categoria>/INDICE.md`).
 
-- Antes: **507 fichas** soltas + INDICE.md/COBERTURA.md.
-- Depois: **507 nós** `fitness:<slug>`; categorias: corpo 87, med 30, nutri 81, sup 132, treino 98, vovo 79.
+- Antes: **522 fichas** soltas + INDICE.md/COBERTURA.md.
+- Depois: **522 nós** `fitness:<slug>`; categorias: corpo 88, med 30, nutri 84, sup 138, treino 103, vovo 79.
 
 ## Mapa antigo → novo
 
@@ -74,6 +74,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `corpo-ombro-instabilidade.md` | `fitness:corpo-ombro-instabilidade` | corpo |
 | `corpo-ombro-treino.md` | `fitness:corpo-ombro-treino` | corpo |
 | `corpo-piriforme.md` | `fitness:corpo-piriforme` | corpo |
+| `corpo-protese-joelho-reabilitacao-exercicio.md` | `fitness:corpo-protese-joelho-reabilitacao-exercicio` | corpo |
 | `corpo-punho-tunel-carpo.md` | `fitness:corpo-punho-tunel-carpo` | corpo |
 | `corpo-quadril-artrose-cirurgia-exercicio.md` | `fitness:corpo-quadril-artrose-cirurgia-exercicio` | corpo |
 | `corpo-quadril-artrose-exercicio.md` | `fitness:corpo-quadril-artrose-exercicio` | corpo |
@@ -126,6 +127,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `med-setmelanotida-obesidade-genetica.md` | `fitness:med-setmelanotida-obesidade-genetica` | med |
 | `med-tirzepatida-resultados.md` | `fitness:med-tirzepatida-resultados` | med |
 | `med-vk2735-obesidade.md` | `fitness:med-vk2735-obesidade` | med |
+| `nutri-abacate-colesterol.md` | `fitness:nutri-abacate-colesterol` | nutri |
 | `nutri-abordagens-dieteticas.md` | `fitness:nutri-abordagens-dieteticas` | nutri |
 | `nutri-alcool-corpo.md` | `fitness:nutri-alcool-corpo` | nutri |
 | `nutri-alcool-recuperacao.md` | `fitness:nutri-alcool-recuperacao` | nutri |
@@ -164,6 +166,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `nutri-frutos-vermelhos-idosos-cognicao.md` | `fitness:nutri-frutos-vermelhos-idosos-cognicao` | nutri |
 | `nutri-gordura-saturada-substituicao-cardiovascular.md` | `fitness:nutri-gordura-saturada-substituicao-cardiovascular` | nutri |
 | `nutri-gorduras-corpo.md` | `fitness:nutri-gorduras-corpo` | nutri |
+| `nutri-hibisco-pressao-arterial.md` | `fitness:nutri-hibisco-pressao-arterial` | nutri |
 | `nutri-hidratacao-calor.md` | `fitness:nutri-hidratacao-calor` | nutri |
 | `nutri-hidratacao-eletrólitos.md` | `fitness:nutri-hidratacao-eletrólitos` | nutri |
 | `nutri-hidratacao-idosos-deshidratacao.md` | `fitness:nutri-hidratacao-idosos-deshidratacao` | nutri |
@@ -174,6 +177,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `nutri-laticinios-idosos-comunidade.md` | `fitness:nutri-laticinios-idosos-comunidade` | nutri |
 | `nutri-laticinios-idosos-osso-musculo.md` | `fitness:nutri-laticinios-idosos-osso-musculo` | nutri |
 | `nutri-leguminosas-idosos.md` | `fitness:nutri-leguminosas-idosos` | nutri |
+| `nutri-linhaca-pressao-colesterol.md` | `fitness:nutri-linhaca-pressao-colesterol` | nutri |
 | `nutri-mediterranica-cardiovascular-idosos.md` | `fitness:nutri-mediterranica-cardiovascular-idosos` | nutri |
 | `nutri-mediterranica-diabetes-etnias.md` | `fitness:nutri-mediterranica-diabetes-etnias` | nutri |
 | `nutri-mediterranica-diabetes-hispanicos.md` | `fitness:nutri-mediterranica-diabetes-hispanicos` | nutri |
@@ -220,12 +224,14 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `sup-beta-alanina.md` | `fitness:sup-beta-alanina` | sup |
 | `sup-betaina-taurina.md` | `fitness:sup-betaina-taurina` | sup |
 | `sup-bicarbonato-glicerol.md` | `fitness:sup-bicarbonato-glicerol` | sup |
+| `sup-boswellia-artrose.md` | `fitness:sup-boswellia-artrose` | sup |
 | `sup-botanicos-testosterona.md` | `fitness:sup-botanicos-testosterona` | sup |
 | `sup-cafeina-aprofundada.md` | `fitness:sup-cafeina-aprofundada` | sup |
 | `sup-calcio-suplemento-risco-cardiovascular-idosos.md` | `fitness:sup-calcio-suplemento-risco-cardiovascular-idosos` | sup |
 | `sup-calcio-vitamina-d-dmo-pos-menopausa.md` | `fitness:sup-calcio-vitamina-d-dmo-pos-menopausa` | sup |
 | `sup-capsaicina-gasto-energetico-peso.md` | `fitness:sup-capsaicina-gasto-energetico-peso` | sup |
 | `sup-caseina-albumina.md` | `fitness:sup-caseina-albumina` | sup |
+| `sup-cha-verde-egcg-peso.md` | `fitness:sup-cha-verde-egcg-peso` | sup |
 | `sup-citrulina-oxido-nitrico.md` | `fitness:sup-citrulina-oxido-nitrico` | sup |
 | `sup-cla-carnitina.md` | `fitness:sup-cla-carnitina` | sup |
 | `sup-colageno-homens.md` | `fitness:sup-colageno-homens` | sup |
@@ -261,10 +267,12 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `sup-fisetina-senolitico-humanos.md` | `fitness:sup-fisetina-senolitico-humanos` | sup |
 | `sup-forskolina-peso.md` | `fitness:sup-forskolina-peso` | sup |
 | `sup-garcinia-peso.md` | `fitness:sup-garcinia-peso` | sup |
+| `sup-gengibre-dor-muscular.md` | `fitness:sup-gengibre-dor-muscular` | sup |
 | `sup-ginkgo-cognicao.md` | `fitness:sup-ginkgo-cognicao` | sup |
 | `sup-ginseng-fadiga-desempenho.md` | `fitness:sup-ginseng-fadiga-desempenho` | sup |
 | `sup-glicina-sono.md` | `fitness:sup-glicina-sono` | sup |
 | `sup-glucomanano-peso-colesterol.md` | `fitness:sup-glucomanano-peso-colesterol` | sup |
+| `sup-glucosamina-condroitina-artrose.md` | `fitness:sup-glucosamina-condroitina-artrose` | sup |
 | `sup-glutamina.md` | `fitness:sup-glutamina` | sup |
 | `sup-glynac-idosos-ensaios.md` | `fitness:sup-glynac-idosos-ensaios` | sup |
 | `sup-harpagofito-dor-lombar-artrose.md` | `fitness:sup-harpagofito-dor-lombar-artrose` | sup |
@@ -280,6 +288,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `sup-magnesio-sono.md` | `fitness:sup-magnesio-sono` | sup |
 | `sup-mct-oleos.md` | `fitness:sup-mct-oleos` | sup |
 | `sup-melatonina-sono.md` | `fitness:sup-melatonina-sono` | sup |
+| `sup-msm-artrose.md` | `fitness:sup-msm-artrose` | sup |
 | `sup-multivitaminicos.md` | `fitness:sup-multivitaminicos` | sup |
 | `sup-nac-exercicio-idosos.md` | `fitness:sup-nac-exercicio-idosos` | sup |
 | `sup-nitrato-beterraba.md` | `fitness:sup-nitrato-beterraba` | sup |
@@ -309,6 +318,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `sup-sinefrina-laranja-amarga.md` | `fitness:sup-sinefrina-laranja-amarga` | sup |
 | `sup-teanina-gaba-5htp.md` | `fitness:sup-teanina-gaba-5htp` | sup |
 | `sup-termogenicos-seguranca.md` | `fitness:sup-termogenicos-seguranca` | sup |
+| `sup-tirosina-cognicao-stress.md` | `fitness:sup-tirosina-cognicao-stress` | sup |
 | `sup-tongkat-ali-testosterona.md` | `fitness:sup-tongkat-ali-testosterona` | sup |
 | `sup-tribulus-testosterona.md` | `fitness:sup-tribulus-testosterona` | sup |
 | `sup-urolitina-a-idosos.md` | `fitness:sup-urolitina-a-idosos` | sup |
@@ -344,6 +354,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `treino-amplitude-musculo-longo.md` | `fitness:treino-amplitude-musculo-longo` | treino |
 | `treino-aquatico-dor-cronica.md` | `fitness:treino-aquatico-dor-cronica` | treino |
 | `treino-aquecimento.md` | `fitness:treino-aquecimento` | treino |
+| `treino-bfr-oclusao.md` | `fitness:treino-bfr-oclusao` | treino |
 | `treino-cadeia-cinetica-fechada.md` | `fitness:treino-cadeia-cinetica-fechada` | treino |
 | `treino-caminhada-idosos-passos-mortalidade.md` | `fitness:treino-caminhada-idosos-passos-mortalidade` | treino |
 | `treino-caminhada-nordica-idosos.md` | `fitness:treino-caminhada-nordica-idosos` | treino |
@@ -356,6 +367,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `treino-danca-frageis-institucionalizados.md` | `fitness:treino-danca-frageis-institucionalizados` | treino |
 | `treino-danca-idosos-quedas-cognicao.md` | `fitness:treino-danca-idosos-quedas-cognicao` | treino |
 | `treino-deload-fadiga.md` | `fitness:treino-deload-fadiga` | treino |
+| `treino-descanso-entre-series.md` | `fitness:treino-descanso-entre-series` | treino |
 | `treino-descanso-excentrico-tempo.md` | `fitness:treino-descanso-excentrico-tempo` | treino |
 | `treino-desportos-colectivos.md` | `fitness:treino-desportos-colectivos` | treino |
 | `treino-dpoc-exercicio.md` | `fitness:treino-dpoc-exercicio` | treino |
@@ -381,7 +393,9 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `treino-exercicio-fibrilacao-auricular.md` | `fitness:treino-exercicio-fibrilacao-auricular` | treino |
 | `treino-exercicio-gravidez.md` | `fitness:treino-exercicio-gravidez` | treino |
 | `treino-exercicio-insuficiencia-cardiaca-hf-action.md` | `fitness:treino-exercicio-insuficiencia-cardiaca-hf-action` | treino |
+| `treino-exercicio-masld-figado-gordo.md` | `fitness:treino-exercicio-masld-figado-gordo` | treino |
 | `treino-exercicio-tdah-adultos.md` | `fitness:treino-exercicio-tdah-adultos` | treino |
+| `treino-falha-muscular-rir.md` | `fitness:treino-falha-muscular-rir` | treino |
 | `treino-foam-rolling-recuperacao.md` | `fitness:treino-foam-rolling-recuperacao` | treino |
 | `treino-forca-artrite-reumatoide-idosos.md` | `fitness:treino-forca-artrite-reumatoide-idosos` | treino |
 | `treino-forca-artrose.md` | `fitness:treino-forca-artrose` | treino |
@@ -414,6 +428,7 @@ Originais intactos na raiz; só aditivos gerados (`ganchos.json`, `ramificada/IN
 | `treino-forca-parkinson-idosos.md` | `fitness:treino-forca-parkinson-idosos` | treino |
 | `treino-forca-pressao-idosos.md` | `fitness:treino-forca-pressao-idosos` | treino |
 | `treino-forca-renal-idosos.md` | `fitness:treino-forca-renal-idosos` | treino |
+| `treino-frequencia-musculo.md` | `fitness:treino-frequencia-musculo` | treino |
 | `treino-hiit-idosos.md` | `fitness:treino-hiit-idosos` | treino |
 | `treino-hiit-parkinson-idosos.md` | `fitness:treino-hiit-parkinson-idosos` | treino |
 | `treino-hipertrofia-volume.md` | `fitness:treino-hipertrofia-volume` | treino |
