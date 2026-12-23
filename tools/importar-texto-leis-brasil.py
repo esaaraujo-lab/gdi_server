@@ -137,6 +137,24 @@ def main():
         with open(destino, "wb") as f:
             f.write(conteudo)
         txt = conteudo.decode("utf-8", "ignore")
+        # Anexos relativos (imagens/PDF) vêm junto para o link resolver.
+        for link in sorted(set(re.findall(r"\]\(([^)]+)\)", txt))):
+            link = link.strip("<>").split("#")[0]
+            if re.match(r"^(https?:|mailto:|data:)", link) or not link:
+                continue
+            if not re.search(r"\.(png|jpe?g|gif|pdf|svg)$", link, re.I):
+                continue
+            dst_anexo = os.path.normpath(os.path.join(os.path.dirname(destino), link))
+            if os.path.isfile(dst_anexo):
+                continue
+            url_anexo = rec["ponteiro_upstream"].rsplit("/", 1)[0] + "/" + link
+            anexo = baixar({"ponteiro_upstream": url_anexo})
+            if anexo:
+                os.makedirs(os.path.dirname(dst_anexo), exist_ok=True)
+                with open(dst_anexo, "wb") as f:
+                    f.write(anexo)
+                indice_pasta(os.path.relpath(os.path.dirname(dst_anexo), ROOT),
+                             f"Anexos — {a.tipo}")
         arts = artigos(txt)
         if not ja_existia and arts:
             rel_art = f"staging/leis-brasil/federal/artigos/{a.tipo}/{ano}.jsonl"
