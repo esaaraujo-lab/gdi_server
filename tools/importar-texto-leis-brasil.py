@@ -84,6 +84,7 @@ def main():
     ap.add_argument("--ano-min", type=int, default=0)
     ap.add_argument("--ano-max", type=int, default=9999)
     ap.add_argument("--ordem", choices=["desc", "asc"], default="desc")
+    ap.add_argument("--concorrencia", type=int, default=1)
     a = ap.parse_args()
 
     indice_dir = os.path.join(RAMO, "indice")
@@ -108,12 +109,20 @@ def main():
     if not lote:
         return 0
 
-    # Sequencial e incremental: concorrência derrubou sessões;
-    # cada arquivo grava assim que baixa e verifica.
+    # Incremental: cada arquivo grava assim que baixa e verifica.
+    # Concorrência alta derrubou sessões; padrão sequencial.
     ok = falhas = artigos_total = bytes_total = 0
     alterados = set()
-    for (ano, nome_indice, rec) in lote:
-        conteudo = baixar(rec)
+    if a.concorrencia > 1:
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=a.concorrencia)
+        futuros = {ex.submit(baixar, rec): (ano, nome_indice, rec)
+                   for (ano, nome_indice, rec) in lote}
+        itens = ((futuros[f], f.result())
+                 for f in concurrent.futures.as_completed(futuros))
+    else:
+        itens = (((ano, nome_indice, rec), baixar(rec))
+                 for (ano, nome_indice, rec) in lote)
+    for (ano, nome_indice, rec), conteudo in itens:
         nome_arq = rec["ponteiro_upstream"].rsplit("/", 1)[-1]
         rel = f"staging/leis-brasil/federal/{a.tipo}/{ano}/{nome_arq}"
         destino = os.path.join(ROOT, rel)
