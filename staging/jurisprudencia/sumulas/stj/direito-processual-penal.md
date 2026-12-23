@@ -79,3 +79,4 @@ Eventual aceitação de proposta de suspensão condicional do processo não prej
 ### Súmula 676
 
 Em razão da Lei n. 13.964/2019, não é mais possível ao juiz, de ofício, decretar ou converter prisão em flagrante em prisão preventiva.
+
