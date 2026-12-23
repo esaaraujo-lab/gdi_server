@@ -11,7 +11,7 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > desta base é apresentada como "em vigor" sem verificação na fonte
 > oficial — ver [VIGENCIA.md](VIGENCIA.md).
 >
-> **Verificado até agora (2026-12-14 — 21 registos):** Lei nº 8.666/1993 **revogada**
+> **Verificado até agora (2026-12-22 — 37 registos):** Lei nº 8.666/1993 **revogada**
 > (30/12/2023, art. 193, II, Lei 14.133/2021); Lei nº 10.520/2002
 > **revogada** (30/12/2023, mesmo fundamento); Lei nº 14.133/2021
 > **em vigor**; Lei nº 5.869/1973 (CPC/1973) **revogada** (18/03/2016,
@@ -37,7 +37,30 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > **em vigor, parcialmente alterada** (art. 82);
 > Lei nº 8.072/1990 (Crimes Hediondos) **em vigor, parcialmente
 > alterada** (art. 12); Lei nº 9.503/1997 (CTB) **em vigor,
-> parcialmente alterada** (desde 22/01/1998, art. 340).
+> parcialmente alterada** (desde 22/01/1998, art. 340); Lei nº 11.343/2006
+> (Lei de Drogas) **em vigor, parcialmente alterada** (desde 08/10/2006,
+> art. 74); Lei nº 10.826/2003 (Estatuto do Desarmamento) **em vigor,
+> parcialmente alterada** (art. 37); Decreto-Lei nº 5.452/1943 (CLT)
+> **em vigor, parcialmente alterado** (desde 10/11/1943, art. 2º do
+> decreto-lei; Reforma Trabalhista Lei 13.467/2017); Lei nº 5.172/1966
+> (CTN) **em vigor, parcialmente alterada** (desde 01/01/1967, art. 218);
+> Lei Complementar nº 101/2000 (LRF) **em vigor, parcialmente alterada**
+> (desde a publicação, art. 74); Lei nº 13.709/2018 (LGPD) **em vigor,
+> parcialmente alterada** (vigência escalonada, art. 65); Lei nº
+> 13.869/2019 (Abuso de Autoridade) **em vigor, parcialmente alterada**
+> (desde 03/01/2020, art. 45); Lei nº 12.527/2011 (LAI) **em vigor,
+> parcialmente alterada** (desde 16/05/2012, art. 47); Lei nº
+> 12.846/2013 (Anticorrupção) **em vigor** (desde 29/01/2014, art. 31;
+> MP nº 703/2015 com vigência encerrada); Lei nº 12.965/2014 (Marco
+> Civil da Internet) **em vigor, parcialmente alterada** (desde
+> 23/06/2014, art. 32; art. 7º, X, pela LGPD); Lei Complementar nº
+> 123/2006 (Simples Nacional) **em vigor, parcialmente alterada**
+> (regime de tributação desde 01/07/2007, art. 88); Lei nº 8.213/1991
+> (Benefícios da Previdência Social) **em vigor, parcialmente
+> alterada** (desde a publicação, art. 155); Lei nº 8.742/1993 (LOAS)
+> **em vigor, parcialmente alterada** (desde a publicação, art. 41);
+> Lei nº 9.394/1996 (LDB) **em vigor, parcialmente alterada** (desde a
+> publicação, art. 91).
 > Detalhe e fontes em [VIGENCIA.md](VIGENCIA.md).
 
 ## Inventário do acervo de origem (medido em 2026-12-05, via API do GitHub)
@@ -189,6 +212,11 @@ ficheiro ou fora do acervo.
 - Catálogo federal principal: **montado** (58 caminhos verificados).
 - Textos integrais: **não** descarregados em massa — só os 3 exemplos
   de formato em `exemplos/`. Cada texto entra por raw, sob pedido.
-- Vigência lei a lei: **em curso** — 17 leis verificadas (8.666, 10.520, 14.133, 5.869, 13.105, 8.429, 14.230, 10.406, 2.848, 8.112, 9.784, 9.099, 8.069, 8.078, 3.689, 11.340, 12.016); próximo par da fila: 7.210 ↔ 9.605. Desenho e registos em VIGENCIA.md.
+- Vigência lei a lei: **em curso** — 37 leis verificadas (ver VIGENCIA.md; última ronda 2026-12-22: Estatuto da Pessoa Idosa e Ação Civil Pública, ambas `parcialmente-alterada`); próximos da fila: Lei nº 13.146/2015 (LBI) e Lei nº 12.850/2013 (Organizações Criminosas). A Lei nº 8.072/1990 tem vigência verificada mas ainda não tem caminho de catálogo confirmado neste índice. Desenho e registos em VIGENCIA.md.
 - Estaduais/municipais: inventário contado; catálogo por UF/município
   monta-se quando houver procura (mesma convenção de nomes).
+
+<!-- GANCHO-146 -->
+## Ganchos .146 (gerado)
+- Nós `lei:*`: [58 em ganchos.json](ganchos.json) · [MAPA-146.md](MAPA-146.md) (antigo→novo, contagens).
+<!-- /GANCHO-146 -->
