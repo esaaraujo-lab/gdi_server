@@ -11,7 +11,7 @@ arquivo no GitHub (raw → jsDelivr), com KV/assets/Drive como fallback.
 3. Pronto: em minutos (cache de 10 min) a Meggy enxerga o material.
    Nenhum deploy, nenhum refresh de assets.
 
-Gerado em 2026-12-23T03:44:04Z · 5661 arquivos
+Gerado em 2026-12-23T03:45:42Z · 5662 arquivos
 
 | Ramo | Arquivos | Índices do ramo |
 |---|---|---|
@@ -20,6 +20,6 @@ Gerado em 2026-12-23T03:44:04Z · 5661 arquivos
 | `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
 | `staging/fitness-biblioteca/` | 540 | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
 | `staging/jurisprudencia/` | 181 | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
-| `staging/leis/` | 7 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
+| `staging/leis/` | 8 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
 | `staging/modular/` | 133 | — |
 | `staging/modular-memorial/` | 36 | — |
