@@ -1,0 +1,25 @@
+# Índice Master — base de conhecimento da Meggy
+
+Um link master leva às ramificações e sub-ramificações. A Meggy lê
+`staging/INDICE-MASTER.json`, valida o caminho na árvore e busca o
+arquivo no GitHub (raw → jsDelivr), com KV/assets/Drive como fallback.
+
+## Como adicionar material novo (sem deploy)
+
+1. Commite o arquivo em `staging/<ramo>/...` na `main`.
+2. Rode `python3 tools/gerar-indice-master.py` e commite o master gerado.
+3. Pronto: em minutos (cache de 10 min) a Meggy enxerga o material.
+   Nenhum deploy, nenhum refresh de assets.
+
+Gerado em 2026-12-23T03:44:04Z · 5661 arquivos
+
+| Ramo | Arquivos | Índices do ramo |
+|---|---|---|
+| `staging/bancas/` | 1204 | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
+| `staging/core/` | 1 | — |
+| `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
+| `staging/fitness-biblioteca/` | 540 | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
+| `staging/jurisprudencia/` | 181 | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
+| `staging/leis/` | 7 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
+| `staging/modular/` | 133 | — |
+| `staging/modular-memorial/` | 36 | — |
