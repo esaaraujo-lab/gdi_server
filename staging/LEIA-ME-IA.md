@@ -26,7 +26,9 @@ Você é uma IA lendo este repositório. Comece aqui; não varra a
    curso→disciplina→banca), `bancas` (perfis, provas, editais,
    coleção), `planos` (apontador pendente), `fitness-biblioteca`,
    `memoria`, `skills`, `regras`, `modular`, `modular-memorial`,
-   `core`.
+   `core`, `leis-brasil` (depósito de leis: curado por artigo,
+   índice federal filtrável com ponteiro pinado, estadual/
+   tribunais/TCE-TCM/reguladores por índice).
 3. Cruzamento: `staging/questoes/INTERCONEXOES.json` liga cada
    disciplina a questões, doutrina, leis/vigência, jurisprudência
    e bancas/editais. Ausência é declarada (`null`/“sem
