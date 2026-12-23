@@ -47,13 +47,13 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO II. D
 
     - impedimento de atividade nociva, podendo, caso necessário, requisitar o auxílio de força policial.
 
-§ 2º O mandado de busca e apreensão de pessoas e coisas será cumprido por 2 (dois) oficiais de justiça, observando-se o disposto no [art. 846, §§ 1º a 4º](javascript:void%0x280%0x29;), se houver necessidade de arrombamento.
+§ 2º O mandado de busca e apreensão de pessoas e coisas será cumprido por 2 (dois) oficiais de justiça, observando-se o disposto no art. 846, §§ 1º a 4º, se houver necessidade de arrombamento.
 
 § 3º O executado incidirá nas penas de litigância de má-fé quando injustificadamente descumprir a ordem judicial, sem prejuízo de sua responsabilização por crime de desobediência.
 
    - Sem correspondência no [CPC/1973](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun).
 
-§ 4º No cumprimento de sentença que reconheça a exigibilidade de obrigação de fazer ou de não fazer, aplica-se o [art. 525](javascript:void%0x280%0x29;), no que couber.
+§ 4º No cumprimento de sentença que reconheça a exigibilidade de obrigação de fazer ou de não fazer, aplica-se o art. 525, no que couber.
 
 § 5º O disposto neste artigo aplica-se, no que couber, ao cumprimento de sentença que reconheça deveres de fazer e de não fazer de natureza não obrigacional.
 

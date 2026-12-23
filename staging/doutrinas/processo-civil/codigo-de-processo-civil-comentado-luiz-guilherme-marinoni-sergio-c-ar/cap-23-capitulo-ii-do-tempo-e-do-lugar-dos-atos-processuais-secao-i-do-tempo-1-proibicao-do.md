@@ -20,7 +20,7 @@ Min. Antônio de Pádua Ribeiro, j. 19.09.1996, _DJ_ 07.10.1996, p. 37.625) para
 Podem as partes, igualmente, alegá-lo por uma vez a qualquer tempo. O art. 278, CPC, tem de ser compreendido dentro de uma perspectiva preocupada com a proteção à justiça do processo, na qual não tem cabimento ligar a necessidade dessa ou daquela forma tão somente ao interesse privado das partes. Assente que a forma dos atos processuais invariavelmente serve aos fins de justiça do processo, cuja consecução carrega evidente interesse público, importa em violação de nosso sistema processual admitir que a alegação de infração à forma possa precluir pela inatividade da parte. Imprescindível que se interprete o artigo em comento, pois, em conformidade com o direito fundamental ao processo justo (art. 5.º, LIV, CF).
 Uma solução compatível com a outorga da condução do processo ao juiz em colaboração com as partes está em permitir que o juiz conheça de ofício qualquer infração à forma no processo civil e que as partes aleguem a qualquer tempo, por uma única vez, igualmente qualquer vício processual, desde que não se trate de “nulidade de algibeira”.
 
-**2. “Nulidade de Algibeira”.** _Nulidade de algibeira_ é aquela que a parte guarda para usar _se_ e _quando_ oportuno. Essa estratégia é contrária à boa-fé processual. A alegação “tardia da nulidade, somente após a ciência de resultado de mérito desfavorável e quando óbvia a ciência do referido vício muito anteriormente à arguição, configura a chamada nulidade de algibeira, manobra processual que não se coaduna com a boa-fé processual” <sup>**[3](javascript:void%0x280%0x29)**</sup>.
+**2. “Nulidade de Algibeira”.** _Nulidade de algibeira_ é aquela que a parte guarda para usar _se_ e _quando_ oportuno. Essa estratégia é contrária à boa-fé processual. A alegação “tardia da nulidade, somente após a ciência de resultado de mérito desfavorável e quando óbvia a ciência do referido vício muito anteriormente à arguição, configura a chamada nulidade de algibeira, manobra processual que não se coaduna com a boa-fé processual” <sup>**3**</sup>.
 
 **Art. 279.** É nulo o processo quando o membro do Ministério Público não for intimado a acompanhar o feito em que deva intervir.
 
@@ -118,7 +118,7 @@ I - quando se relacionarem, por conexão ou continência, com outra já ajuizada
 
 II - quando, tendo sido extinto o processo sem resolução de mérito, for reiterado o pedido, ainda que em litisconsórcio com outros autores ou que sejam parcialmente alterados os réus da demanda;
 
-III - quando houver ajuizamento de ações nos termos do [art. 55, § 3º, ao juízo prevento.](javascript:void%0x280%0x29;)
+III - quando houver ajuizamento de ações nos termos do art. 55, § 3º, ao juízo prevento.
 
 **Parágrafo único.** Havendo intervenção de terceiro, reconvenção ou outra hipótese de ampliação objetiva do processo, o juiz, de ofício, mandará proceder à respectiva anotação pelo distribuidor.
 
@@ -132,7 +132,7 @@ III - quando houver ajuizamento de ações nos termos do [art. 55, § 3º, ao ju
 
 **Parágrafo único.** Dispensa-se a juntada da procuração:
 
-I - no caso previsto no [art. 104;](javascript:void%0x280%0x29;)
+I - no caso previsto no art. 104;
 
 II - se a parte estiver representada pela Defensoria Pública;
 

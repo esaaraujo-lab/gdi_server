@@ -86,7 +86,7 @@ Nesse sentido, “A penhora da unidade habitacional que deu origem ao débito co
 
 I - quando sobre o bem pender ação fundada em direito real ou com pretensão reipersecutória, desde que a pendência do processo tenha sido averbada no respectivo registro público, se houver;
 
-II - quando tiver sido averbada, no registro do bem, a pendência do processo de execução, na forma do [art. 828;](javascript:void%0x280%0x29;)
+II - quando tiver sido averbada, no registro do bem, a pendência do processo de execução, na forma do art. 828;
 
 III - quando tiver sido averbado, no registro do bem, hipoteca judiciária ou outro ato de constrição judicial originário do processo onde foi arguida a fraude;
 

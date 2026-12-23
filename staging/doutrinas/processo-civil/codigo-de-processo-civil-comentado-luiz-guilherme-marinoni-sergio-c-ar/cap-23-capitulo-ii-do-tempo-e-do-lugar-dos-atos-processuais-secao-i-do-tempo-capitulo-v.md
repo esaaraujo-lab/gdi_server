@@ -26,9 +26,9 @@ V - a periodicidade da capitalização dos juros, se for o caso;
 
 VI - a especificação dos eventuais descontos obrigatórios realizados.
 
-§ 1º Havendo pluralidade de exequentes, cada um deverá apresentar o seu próprio demonstrativo, aplicando-se à hipótese, se for o caso, o disposto nos [§§ 1º e 2º do art. 113.](javascript:void%0x280%0x29;)
+§ 1º Havendo pluralidade de exequentes, cada um deverá apresentar o seu próprio demonstrativo, aplicando-se à hipótese, se for o caso, o disposto nos §§ 1º e 2º do art. 113.
 
-§ 2º A multa prevista no [§ 1º do art. 523](javascript:void%0x280%0x29;) não se aplica à Fazenda Pública.
+§ 2º A multa prevista no § 1º do art. 523 não se aplica à Fazenda Pública.
 
 https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=56267e9cf3e300963ffb88a0378f… 2/10
 
@@ -94,14 +94,14 @@ I - expedir-se-á, por intermédio do presidente do tribunal competente, precat�
 II - por ordem do juiz, dirigida à autoridade na pessoa de quem o ente público foi citado para o processo, o pagamento de obrigação de pequeno valor será realizado no prazo de 2 (dois) meses contado da entrega da requisição, mediante depósito na agência de banco oficial mais próxima da residência do exequente.
 
    - O STF, na ADI 5.534 ( _DJE_ 08.01.2021), por maioria e nos termos do voto do Relator, julgou parcialmente procedente o pedido formulado na ação direta, para declarar a constitucionalidade do art.
-[535, § 3º, inciso II, do Código de Processo Civil de 2015, e conferir interpretação conforme à Constituição](javascript:void%0x280%0x29;) ao art. [535, § 4º, do CPC, no sentido de que, para efeito de determinação do regime de pagamento do](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C2015%5C%5C1656&fromProview=true&fcwh=true&unit=535&unit2Scroll=LGL-2015-1656|535&mdfilter=exclude-ficha-ind-comun) valor incontroverso, deve ser observado o valor total da condenação, conforme tese firmada no RE com repercussão geral nº 1205530 (Tema 28).
+535, § 3º, inciso II, do Código de Processo Civil de 2015, e conferir interpretação conforme à Constituição ao art. [535, § 4º, do CPC, no sentido de que, para efeito de determinação do regime de pagamento do](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C2015%5C%5C1656&fromProview=true&fcwh=true&unit=535&unit2Scroll=LGL-2015-1656|535&mdfilter=exclude-ficha-ind-comun) valor incontroverso, deve ser observado o valor total da condenação, conforme tese firmada no RE com repercussão geral nº 1205530 (Tema 28).
 
 https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=56267e9cf3e300963ffb88a0378f… 5/10
 
 § 4º Tratando-se de impugnação parcial, a parte não questionada pela executada será, desde logo, objeto de cumprimento.
 
    - O STF, na ADI 5.534 ( _DJE_ 08.01.2021), por maioria e nos termos do voto do Relator, julgou parcialmente procedente o pedido formulado na ação direta, para declarar a constitucionalidade do art.
-[535, § 3º, inciso II, do Código de Processo Civil de 2015, e conferir interpretação conforme à Constituição](javascript:void%0x280%0x29;) ao art. [535, § 4º, do CPC, no sentido de que, para efeito de determinação do regime de pagamento do](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C2015%5C%5C1656&fromProview=true&fcwh=true&unit=535&unit2Scroll=LGL-2015-1656|535&mdfilter=exclude-ficha-ind-comun) valor incontroverso, deve ser observado o valor total da condenação, conforme tese firmada no RE com repercussão geral nº 1205530 (Tema 28).
+535, § 3º, inciso II, do Código de Processo Civil de 2015, e conferir interpretação conforme à Constituição ao art. [535, § 4º, do CPC, no sentido de que, para efeito de determinação do regime de pagamento do](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C2015%5C%5C1656&fromProview=true&fcwh=true&unit=535&unit2Scroll=LGL-2015-1656|535&mdfilter=exclude-ficha-ind-comun) valor incontroverso, deve ser observado o valor total da condenação, conforme tese firmada no RE com repercussão geral nº 1205530 (Tema 28).
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

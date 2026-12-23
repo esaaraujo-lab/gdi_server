@@ -40,9 +40,9 @@ Além desse Estatuto ser lei posterior, fato é que ele faz expressa referência
 
 **Art. 748.** O Ministério Público só promoverá interdição em caso de doença mental grave:
 
-[I - se as pessoas designadas nos incisos I, II e III do art. 747](javascript:void%0x280%0x29;) não existirem ou não promoverem a interdição;
+I - se as pessoas designadas nos incisos I, II e III do art. 747 não existirem ou não promoverem a interdição;
 
-II - se, existindo, forem incapazes as pessoas mencionadas nos [incisos I e II do art. 747.](javascript:void%0x280%0x29;)
+II - se, existindo, forem incapazes as pessoas mencionadas nos incisos I e II do art. 747.
 
 **1. Ministério Público.** O art. 748, CPC, está superado em razão do Estatuto da Pessoa com Deficiência (Lei 13.146/2015). Esse novo diploma alterou o art. 1.769, CC, de modo que o Ministério Público pode promover o processo de curatela nos casos de deficiência metal ou intelectual; se não existir ou não promover a curatela algum dos pais ou tutores, cônjuges ou qualquer parente; se, existindo, forem menores ou incapazes essas pessoas. Como observado no comentário 3, ao artigo anterior, deve-se considerar que, embora o novo CPC tenha expressamente revogado o art. 1.769, CC, esse dispositivo foi revigorado, com a nova redação dada pela Lei 13.146/2015.
 
@@ -109,7 +109,7 @@ _DJe_ 17.10.2019).
 **3. Representação Processual do Interditando.** O interditando, ou qualquer parente sucessível, pode constituir advogado para representação processual do interditando, para que faça a defesa de seus direitos em juízo (art. 752, §§ 2.º e 3.º, CPC). São parentes sucessíveis aqueles mencionados no art. 1.829, CC.
 Inexistindo advogado constituído nos autos, tem o juiz de convocar a Defensoria Pública para defesa do interditando em juízo – caso já não funcione como curadora especial do interditando (art. 752, § 2.º, CPC), hipótese em que cumulará ambas as funções. Não existindo Defensoria Pública, tem o juiz de nomear advogado dativo.
 
-**Art. 753.** [Decorrido o prazo previsto no art. 752, o juiz determinará a produção de prova pericial para](javascript:void%0x280%0x29;) avaliação da capacidade do interditando para praticar atos da vida civil.
+**Art. 753.** Decorrido o prazo previsto no art. 752, o juiz determinará a produção de prova pericial para avaliação da capacidade do interditando para praticar atos da vida civil.
 
 § 1º A perícia pode ser realizada por equipe composta por expertos com formação multidisciplinar.
 
@@ -169,7 +169,7 @@ Laurita Vaz, j. 22.05.2007, _DJ_ 29.06.2007, p. 692).
 
 § 2º O juiz nomeará perito ou equipe multidisciplinar para proceder ao exame do interdito e designará audiência de instrução e julgamento após a apresentação do laudo.
 
-§ 3º Acolhido o pedido, o juiz decretará o levantamento da interdição e determinará a publicação da sentença, após o trânsito em julgado, na forma do [art. 755, § 3º, ou, não sendo possível, na](javascript:void%0x280%0x29;) imprensa local e no órgão oficial, por 3 (três) vezes, com intervalo de 10 (dez) dias, seguindo-se a averbação no registro de pessoas naturais.
+§ 3º Acolhido o pedido, o juiz decretará o levantamento da interdição e determinará a publicação da sentença, após o trânsito em julgado, na forma do art. 755, § 3º, ou, não sendo possível, na imprensa local e no órgão oficial, por 3 (três) vezes, com intervalo de 10 (dez) dias, seguindo-se a averbação no registro de pessoas naturais.
 
 § 4º A interdição poderá ser levantada parcialmente quando demonstrada a capacidade do interdito para praticar alguns atos da vida civil.
 

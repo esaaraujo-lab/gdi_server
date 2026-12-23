@@ -91,7 +91,7 @@ Além desses casos, uma análise sociológica do perfil do demandado pode conduz
 
 **5. Advertência.** A eficácia material da revelia só ocorre se advertido expressamente o réu de sua possibilidade no momento de sua citação (arts. 248, § 3.º, 250, II, e 257, IV, CPC). Do contrário, não opera contra o réu a presunção de veracidade das alegações fáticas do autor.
 
-**Art. 345.** A revelia não produz o efeito mencionado no [art. 344](javascript:void%0x280%0x29;) se:
+**Art. 345.** A revelia não produz o efeito mencionado no art. 344 se:
 
 I - havendo pluralidade de réus, algum deles contestar a ação;
 
@@ -161,7 +161,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO I. DO
 
 ### Da não incidência dos efeitos da revelia
 
-**Art. 348.** Se o réu não contestar a ação, o juiz, verificando a inocorrência do efeito da revelia previsto no [art. 344,](javascript:void%0x280%0x29;) ordenará que o autor especifique as provas que pretenda produzir, se ainda não as tiver indicado.
+**Art. 348.** Se o réu não contestar a ação, o juiz, verificando a inocorrência do efeito da revelia previsto no art. 344, ordenará que o autor especifique as provas que pretenda produzir, se ainda não as tiver indicado.
 
 **1. Ineficácia material da revelia.** Se o réu não contestar a ação, o juiz, verificando que não ocorreu o efeito material da revelia (arts. 344 e 345, CPC), mandará que o autor especifique as provas que pretenda produzir, acaso já não o tenha feito na petição inicial. Sendo revel a parte e verificando o juiz que ocorreu o efeito material da revelia, então, se estiver convencido, poderá julgar o processo conforme o seu estado (arts. 355, II, CPC). Não estando convencido, deverá determinar provas de ofício (art. 370, CPC), designando, se for o caso, audiência de instrução e julgamento.
 

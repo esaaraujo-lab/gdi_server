@@ -33,7 +33,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **8. Ação Divisória e Composse.** Admite-se ação divisória para divisão da composse.
 
-**Art. 589.** Feitas as citações como preceitua o [art. 576, prosseguir-se-á na forma dos arts.](javascript:void%0x280%0x29;) [577](javascript:void%0x280%0x29;) e [578.](javascript:void%0x280%0x29;)
+**Art. 589.** Feitas as citações como preceitua o art. 576, prosseguir-se-á na forma dos arts. 577 e 578.
 
 **1. Citação.** A citação de todos os réus conhecidos deve ser feita por correio, ressalvados os casos do art. 247, CPC. A citação de interessados incertos ou desconhecidos deverá ser feita por edital (art. 576 e parágrafo único CPC).
 
@@ -109,7 +109,7 @@ Devem levar em consideração as diretrizes traçadas no art. 595, CPC.
 
   - juiz deliberará a partilha.
 
-**Parágrafo único.** Em cumprimento dessa decisão, o perito procederá à demarcação dos quinhões, observando, além do disposto nos arts. [584 e](javascript:void%0x280%0x29;) [585, as seguintes regras:](javascript:void%0x280%0x29;)
+**Parágrafo único.** Em cumprimento dessa decisão, o perito procederá à demarcação dos quinhões, observando, além do disposto nos arts. 584 e 585, as seguintes regras:
 
 I - as benfeitorias comuns que não comportarem divisão cômoda serão adjudicadas a um dos condôminos mediante compensação;
 
@@ -128,7 +128,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **Art. 597.** Terminados os trabalhos e desenhados na planta os quinhões e as servidões aparentes, o perito organizará o memorial descritivo.
 
-§ 1º Cumprido o disposto no [art. 586, o escrivão, em seguida, lavrará o auto de divisão,](javascript:void%0x280%0x29;) acompanhado de uma folha de pagamento para cada condômino.
+§ 1º Cumprido o disposto no art. 586, o escrivão, em seguida, lavrará o auto de divisão, acompanhado de uma folha de pagamento para cada condômino.
 
 § 2º Assinado o auto pelo juiz e pelo perito, será proferida sentença homologatória da divisão.
 
@@ -157,7 +157,7 @@ III - a declaração das servidões instituídas, especificados os lugares, a ex
   - conteúdo das decisões definitivas de mérito anteriores em que se decretou a extinção do condomínio e se determinou a divisão do bem, em sendo o caso, cabe ação rescisória (art. 966, CPC). Não cabe ação anulatória (STJ, 3.ª Turma, REsp 137.305/RS, rel. Min. Humberto Gomes de Barros, j. 26.04.2005, _DJ_
 10.05.2005).
 
-**Art. 598.** Aplica-se às divisões o disposto nos arts. [575](javascript:void%0x280%0x29;) a [578.](javascript:void%0x280%0x29;)
+**Art. 598.** Aplica-se às divisões o disposto nos arts. 575 a 578.
 
 **1. Aplicação Subsidiária.** O art. 589, CPC, já havia determinado a aplicação dos arts. 577 a 578, CPC, concernentes à ação demarcatória, à ação divisória. Em sintonia com aquela regra, o art. 598, CPC, determina a aplicação subsidiária dos arts. 575 a 578, CPC, que dizem respeito à legitimidade de qualquer dos condôminos para requerer a demarcação, à ação de divisão.
 

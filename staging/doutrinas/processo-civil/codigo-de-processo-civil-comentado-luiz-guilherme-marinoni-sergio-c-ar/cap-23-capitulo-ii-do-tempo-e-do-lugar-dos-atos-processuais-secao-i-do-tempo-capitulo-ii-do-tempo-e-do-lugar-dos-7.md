@@ -70,7 +70,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **5. Alegação de direito e admissão de recursos extraordinários.** Já compreendeu o Superior Tribunal de Justiça que “A regra do art. 376 do novo CPC (antigo art. 337 do CPC/73), segundo a qual a parte que alega direito local somente lhe provará teor, vigência e conteúdo se houver determinação judicial, situa-se no âmbito da teoria geral da prova e serve às instâncias ordinárias na atividade instrutória da causa, não se aplicando, todavia, ao juízo de admissibilidade de recurso dirigido ao Superior Tribunal de Justiça, que possui regra específica” (STJ, 3ª Turma. REsp 1.763.167/GO. Rel p/ acórdão Min. Nancy Andrighi. _DJe_ 26.02.20).
 
-**Art. 377.** A carta precatória, a carta rogatória e o auxílio direto suspenderão o julgamento da causa no caso previsto no [art. 313, inciso V, alínea b, quando, tendo sido requeridos antes da decisão de saneamento, a prova neles solicitada for](javascript:void%0x280%0x29;) imprescindível.
+**Art. 377.** A carta precatória, a carta rogatória e o auxílio direto suspenderão o julgamento da causa no caso previsto no art. 313, inciso V, alínea b, quando, tendo sido requeridos antes da decisão de saneamento, a prova neles solicitada for imprescindível.
 
 **Parágrafo único.** A carta precatória e a carta rogatória não devolvidas no prazo ou concedidas sem efeito suspensivo poderão ser juntadas aos autos a qualquer momento.
 

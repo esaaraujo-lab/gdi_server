@@ -98,9 +98,9 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO III. 
 
 **2. Litisconsórcio.** Trata-se de litisconsórcio necessário e unitário entre os condôminos. O que interessa para caracterização da unitariedade é a incindibilidade da relação jurídica afirmada existente entre os condôminos no plano do direito material. O fato de os demais condôminos terem o poder de participar do processo e alegar coisas diversas e mesmo contrárias àquelas afirmadas pelo demandante não faz do litisconsórcio do art. 575, CPC, litisconsórcio simples. O que interessa é que a decisão tem de ser uniforme para todos os litisconsortes – para todos os condôminos –, por conta da incindibilidade da relação jurídica de direito material afirmada em juízo.
 
-**Art. 576.** A citação dos réus será feita por correio, observado o disposto no [art. 247.](javascript:void%0x280%0x29;)
+**Art. 576.** A citação dos réus será feita por correio, observado o disposto no art. 247.
 
-**Parágrafo único.** Será publicado edital, nos termos do [inciso III do art. 259.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Será publicado edital, nos termos do inciso III do art. 259.
 
 **1. Citação.** Todos os réus certos, que tenham domicílio determinado, devem ser citados pessoalmente, por correio. Serão, porém, citados por mandado nos casos excepcionais indicados pelo art. 247, do CPC.
 Caso a demarcação seja apenas parcial, dispensa-se a citação dos confrontantes que não integram a linha demarcanda; apenas aqueles que titularizam imóveis confrontantes da linha demarcanda têm interesse no resultado da demanda (STJ, 4ª Turma. AgInt no AREsp 1.014.928/RJ, rel. Min. Raul Araújo. _DJe_ 11.09.17).

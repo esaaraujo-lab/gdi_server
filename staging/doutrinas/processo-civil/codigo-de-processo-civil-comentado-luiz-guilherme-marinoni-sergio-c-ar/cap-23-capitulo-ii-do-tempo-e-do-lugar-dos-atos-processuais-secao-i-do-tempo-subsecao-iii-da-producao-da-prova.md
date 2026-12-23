@@ -26,7 +26,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **Art. 435.** É lícito às partes, em qualquer tempo, juntar aos autos documentos novos, quando destinados a fazer prova de fatos ocorridos depois dos articulados ou para contrapô-los aos que foram produzidos nos autos.
 
-**Parágrafo único.** Admite-se também a juntada posterior de documentos formados após a petição inicial ou a contestação, bem como dos que se tornaram conhecidos, acessíveis ou disponíveis após esses atos, cabendo à parte que os produzir comprovar o motivo que a impediu de juntá-los anteriormente e incumbindo ao juiz, em qualquer caso, avaliar a conduta da parte de acordo com o [art. 5º.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Admite-se também a juntada posterior de documentos formados após a petição inicial ou a contestação, bem como dos que se tornaram conhecidos, acessíveis ou disponíveis após esses atos, cabendo à parte que os produzir comprovar o motivo que a impediu de juntá-los anteriormente e incumbindo ao juiz, em qualquer caso, avaliar a conduta da parte de acordo com o art. 5º.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -54,7 +54,7 @@ IV - manifestar-se sobre seu conteúdo.
 
 **Art. 437.** O réu manifestar-se-á na contestação sobre os documentos anexados à inicial, e o autor manifestar-se-á na réplica sobre os documentos anexados à contestação.
 
-§ 1º Sempre que uma das partes requerer a juntada de documento aos autos, o juiz ouvirá, a seu respeito, a outra parte, que disporá do prazo de 15 (quinze) dias para adotar qualquer das posturas indicadas no [art. 436.](javascript:void%0x280%0x29;)
+§ 1º Sempre que uma das partes requerer a juntada de documento aos autos, o juiz ouvirá, a seu respeito, a outra parte, que disporá do prazo de 15 (quinze) dias para adotar qualquer das posturas indicadas no art. 436.
 
 § 2º Poderá o juiz, a requerimento da parte, dilatar o prazo para manifestação sobre a prova documental produzida, levando em consideração a quantidade e a complexidade da documentação.
 

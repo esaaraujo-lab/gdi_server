@@ -30,7 +30,7 @@ CC). O cônjuge do ausente, sempre que não esteja separado judicial ou extrajud
 
 § 1º Findo o prazo previsto no edital, poderão os interessados requerer a abertura da sucessão provisória, observando-se o disposto em lei.
 
-§ 2º O interessado, ao requerer a abertura da sucessão provisória, pedirá a citação pessoal dos herdeiros presentes e do curador e, por editais, a dos ausentes para requererem habilitação, na forma dos [arts. 689 a](javascript:void%0x280%0x29;) [692.](javascript:void%0x280%0x29;)
+§ 2º O interessado, ao requerer a abertura da sucessão provisória, pedirá a citação pessoal dos herdeiros presentes e do curador e, por editais, a dos ausentes para requererem habilitação, na forma dos arts. 689 a 692.
 
 § 3º Presentes os requisitos legais, poderá ser requerida a conversão da sucessão provisória em definitiva.
 

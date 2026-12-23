@@ -132,7 +132,7 @@ Pode o juiz iniciar de ofício determinados processos de jurisdição voluntári
 
   - requerente não os ofereceu, tem o juiz o dever de determinar a juntada (art. 321, CPC). É vedado ao juiz indeferir a petição inicial desde logo em face da ausência de juntada de documentos necessários.
 
-**Art. 721.** Serão citados todos os interessados, bem como intimado o Ministério Público, nos casos do [art. 178, para que se manifestem, querendo, no prazo de 15 (quinze) dias.](javascript:void%0x280%0x29;)
+**Art. 721.** Serão citados todos os interessados, bem como intimado o Ministério Público, nos casos do art. 178, para que se manifestem, querendo, no prazo de 15 (quinze) dias.
 
 **1. Legitimidade Passiva.** Todos os interessados na situação substancial narrada pelo requerente devem ser citados para participar do processo. O interesse que outorga legitimidade para participação no processo é aquele denotado em função da imediata afetação da esfera jurídica de alguém pela decisão judicial em jurisdição voluntária. Se o requerente é o único interessado na medida postulada em jurisdição voluntária, então obviamente não é necessária a citação de mais ninguém. O mesmo se diga se todos os demais interessados renunciaram extrajudicialmente ao direito postulado. Nesse sentido, já se decidiu que, “se a recorrida é única beneficiária da importância guerreada, constando dos autos inclusive a renúncia dos demais interessados, não há que se falar em nulidade por ausência de citação” (STJ, 5.ª Turma, REsp 528.425/PE, rel. Min. José Arnaldo da Fonseca, j. 25.05.2004, _DJ_ 28.06.2004, p. 392).
 

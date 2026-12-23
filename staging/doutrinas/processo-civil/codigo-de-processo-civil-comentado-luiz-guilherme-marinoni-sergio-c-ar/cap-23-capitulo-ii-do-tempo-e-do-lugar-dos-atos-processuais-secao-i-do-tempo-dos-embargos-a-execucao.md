@@ -41,7 +41,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **10. Embargos do Executado e Valor da Causa.** Já consignou o Superior Tribunal de Justiça que “O valor atribuído à causa, em sede de embargos à execução, deve ser igual ao valor atribuído ao processo executivo, salvo quando versarem os embargos apenas sobre parte da execução” (STJ, 4.ª Turma, AgInt no AREsp 1.091.392/SP, rel. Min. Maria Isabel Gallotti, _DJe_ 19.11.2017).
 
-**Art. 915.** Os embargos serão oferecidos no prazo de 15 (quinze) dias, contado, conforme o caso, na forma do [art. 231.](javascript:void%0x280%0x29;)
+**Art. 915.** Os embargos serão oferecidos no prazo de 15 (quinze) dias, contado, conforme o caso, na forma do art. 231.
 
 § 1º Quando houver mais de um executado, o prazo para cada um deles embargar conta-se a partir da juntada do respectivo comprovante da citação, salvo no caso de cônjuges ou de companheiros, quando será contado a partir da juntada do último.
 
@@ -51,7 +51,7 @@ I - da juntada, na carta, da certificação da citação, quando versarem unicam
 
 II - da juntada, nos autos de origem, do comunicado de que trata o § 4º deste artigo ou, não havendo este, da juntada da carta devidamente cumprida, quando versarem sobre questões diversas da prevista no inciso I deste parágrafo.
 
-§ 3º Em relação ao prazo para oferecimento dos embargos à execução, não se aplica o disposto no [art. 229.](javascript:void%0x280%0x29;)
+§ 3º Em relação ao prazo para oferecimento dos embargos à execução, não se aplica o disposto no art. 229.
 
 § 4º Nos atos de comunicação por carta precatória, rogatória ou de ordem, a realização da citação será imediatamente informada, por meio eletrônico, pelo juiz deprecado ao juiz deprecante.
 
@@ -151,11 +151,11 @@ I - serão liminarmente rejeitados, sem resolução de mérito, se o excesso de 
 
 II - serão processados, se houver outro fundamento, mas o juiz não examinará a alegação de excesso de execução.
 
-§ 5º Nos embargos de retenção por benfeitorias, o exequente poderá requerer a compensação de seu valor com o dos frutos ou dos danos considerados devidos pelo executado, cumprindo ao juiz, para a apuração dos respectivos valores, nomear perito, observando-se, então, o [art. 464.](javascript:void%0x280%0x29;)
+§ 5º Nos embargos de retenção por benfeitorias, o exequente poderá requerer a compensação de seu valor com o dos frutos ou dos danos considerados devidos pelo executado, cumprindo ao juiz, para a apuração dos respectivos valores, nomear perito, observando-se, então, o art. 464.
 
 § 6º O exequente poderá a qualquer tempo ser imitido na posse da coisa, prestando caução ou depositando o valor devido pelas benfeitorias ou resultante da compensação.
 
-§ 7º A arguição de impedimento e suspeição observará o disposto nos [arts. 146](javascript:void%0x280%0x29;) e [148.](javascript:void%0x280%0x29;)
+§ 7º A arguição de impedimento e suspeição observará o disposto nos arts. 146 e 148.
 
 **1. Cognição nos Embargos.** A cognição nos embargos à execução fundada em título executivo extrajudicial é, em regra, plena. Vale dizer: o debate não está limitado tão somente a determinadas matérias previamente delimitadas pelo legislador. Nos embargos à execução de título extrajudicial poderá o executado alegar “qualquer matéria que lhe seria lícito deduzir como defesa em processo de conhecimento” (art. 917, VI, CPC). Excepcionalmente, contudo, em face do direito material, a cognição é parcial, excluídas determinadas questões do debate judiciário. A cognição nos embargos à execução é parcial quando o exequente visa a executar título de crédito que tenha circulado, porque aí a abstração e a autonomia inerentes aos títulos cambiais impedem a discussão da _causa debendi_  - isto é, da relação jurídica subjacente ao título (art. 22, Lei Uniforme de Genebra; STJ, 4.ª Turma, REsp 2.814/MT, rel. Min.
 Athos Gusmão Carneiro, j. 19.06.1990, _DJ_ 06.08.1990, p. 7.342).

@@ -37,7 +37,7 @@ Na audiência de instrução e julgamento, cumpre-lhe colher direta e pessoalmen
 
 **Art. 361.** As provas orais serão produzidas em audiência, ouvindo-se nesta ordem, preferencialmente:
 
-I - o perito e os assistentes técnicos, que responderão aos quesitos de esclarecimentos requeridos no prazo e na forma do [art. 477, caso não respondidos anteriormente por escrito;](javascript:void%0x280%0x29;)
+I - o perito e os assistentes técnicos, que responderão aos quesitos de esclarecimentos requeridos no prazo e na forma do art. 477, caso não respondidos anteriormente por escrito;
 
 II - o autor e, em seguida, o réu, que prestarão depoimentos pessoais;
 

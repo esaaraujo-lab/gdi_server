@@ -84,3 +84,8 @@ conferido, assets/KV/Drive como fallback.
   rotação; apagar cliente OAuth antigo do gdi se houver acesso.
 - D1 bateu o limite diário gratuito de leitura em 23/12/2026 —
   contagens por query voltam após a virada UTC; vigiar consumo.
+
+
+---
+
+Ligação master: [índice master](../INDICE-MASTER.md) · memória master: `staging/memoria/MEMORIA-MEGGY.md` (este arquivo) · [entrada para IAs](../LEIA-ME-IA.md)

@@ -8,4 +8,4 @@
 - 2ª fase (prático-profissional, 5h, 13h–18h): 28/02/2027 — resultado final: 07/04/2027
 - Reaproveitamento da 1ª fase: uma única vez, no exame subsequente
 - Conteúdo: [conteudo.md](conteudo.md) — grelha das 20 disciplinas da 1ª fase + programa das 10 áreas da 2ª fase (Anexo II do edital)
-- Perfil da banca: [fgv/oab-primeira-fase.md](../../fgv/oab-primeira-fase.md) — chave no worker: `FGV-OAB`
+- Perfil da banca: [fgv/oab-primeira-fase.md](../../../fgv/oab-primeira-fase.md) — chave no worker: `FGV-OAB`

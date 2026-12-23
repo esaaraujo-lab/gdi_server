@@ -63,7 +63,7 @@ II - currículo, com comprovação de especialização;
 
 III - contatos profissionais, em especial o endereço eletrônico, para onde serão dirigidas as intimações pessoais.
 
-§ 3º As partes serão intimadas da proposta de honorários para, querendo, manifestar-se no prazo comum de 5 (cinco) dias, após o que o juiz arbitrará o valor, intimando-se as partes para os fins do [art. 95.](javascript:void%0x280%0x29;) https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=14eaad9f43f185c58d3dc291dff6… 3/11
+§ 3º As partes serão intimadas da proposta de honorários para, querendo, manifestar-se no prazo comum de 5 (cinco) dias, após o que o juiz arbitrará o valor, intimando-se as partes para os fins do art. 95. https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=14eaad9f43f185c58d3dc291dff6… 3/11
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -132,7 +132,7 @@ II - sem motivo legítimo, deixar de cumprir o encargo no prazo que lhe foi assi
 
 § 2º O perito substituído restituirá, no prazo de 15 (quinze) dias, os valores recebidos pelo trabalho não realizado, sob pena de ficar impedido de atuar como perito judicial pelo prazo de 5 (cinco) anos.
 
-§ 3º Não ocorrendo a restituição voluntária de que trata o § 2º, a parte que tiver realizado o adiantamento dos honorários poderá promover execução contra o perito, na forma dos [arts. 513](javascript:void%0x280%0x29;) e seguintes deste Código, com fundamento na decisão que determinar a devolução do numerário.
+§ 3º Não ocorrendo a restituição voluntária de que trata o § 2º, a parte que tiver realizado o adiantamento dos honorários poderá promover execução contra o perito, na forma dos arts. 513 e seguintes deste Código, com fundamento na decisão que determinar a devolução do numerário.
 
 **1. Substituição.** O perito pode ser substituído quando carecer de conhecimento técnico ou científico e quando, sem motivo legítimo, deixar de cumprir o encargo no prazo que lhe foi assinado (art. 468, CPC). São exemplos. O perito pode ser substituído por outros motivos. Pode, por exemplo, ser substituído quando quebrado o elo de confiança que o une com o órgão jurisdicional (STJ, 4.ª Turma, RMS 12.963/SP, rel. Min. Jorge Scartezzini, j. 21.10.2004, _DJ_ 06.12.2004, p. 311) ou quando apresentar proposta de honorários periciais considerados demasiadamente onerosos pelos participantes do processo (STJ, 3.ª Turma, REsp 100.737/SP, rel. Min. Carlos Alberto Menezes Direito, j. 04.12.1997, _DJ_ 25.02.1998, p. 69).
 A substituição do perito prescinde de prévio processo administrativo e ocorre por decisão judicial nos autos do processo sem necessidade de possibilitar-se ao perito afastado direito ao contraditório ou à ampla defesa (STJ, 4.ª Turma, RMS 12.963/SP, rel. Min. Jorge Scartezzini, j. 21.10.2004, _DJ_ 06.12.2004, p. 311).

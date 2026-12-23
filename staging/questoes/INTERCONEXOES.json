@@ -29,6 +29,20 @@
  "bancas": "staging/bancas/INDICE.md",
  "editais": "staging/bancas/editais/INDICE.md",
  "disciplinas": {
+  "administracao-de-recursos-materiais": {
+   "colecao_slug": "administracao-de-recursos-materiais",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-de-recursos-materiais.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "administracao-enade": {
+   "colecao_slug": "administracao-enade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-enade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "administracao-financeira-e-orcamentaria": {
    "colecao_slug": "administracao-financeira-e-orcamentaria",
    "jsonl": "staging/bancas/colecao-500k/questoes/administracao-financeira-e-orcamentaria.jsonl",
@@ -57,12 +71,89 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "agrimensura": {
+   "colecao_slug": "agrimensura",
+   "jsonl": "staging/bancas/colecao-500k/questoes/agrimensura.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "agronomia": {
+   "colecao_slug": "agronomia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/agronomia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "agropecuaria": {
+   "colecao_slug": "agropecuaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/agropecuaria.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "algoritmos-e-estrutura-de-dados-ti": {
+   "colecao_slug": "algoritmos-e-estrutura-de-dados-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/algoritmos-e-estrutura-de-dados-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "analise-das-demonstracoes-contabeis": {
    "colecao_slug": "analise-de-balancos",
    "jsonl": "staging/bancas/colecao-500k/questoes/analise-de-balancos.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/analise-das-demonstracoes-contabeis.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "analise-de-balancos": {
+   "colecao_slug": "analise-de-balancos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/analise-de-balancos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "analise-laboratorial": {
+   "colecao_slug": "analise-laboratorial",
+   "jsonl": "staging/bancas/colecao-500k/questoes/analise-laboratorial.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "analises-clinicas": {
+   "colecao_slug": "analises-clinicas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/analises-clinicas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "arqueologia": {
+   "colecao_slug": "arqueologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/arqueologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "arquitetura": {
+   "colecao_slug": "arquitetura",
+   "jsonl": "staging/bancas/colecao-500k/questoes/arquitetura.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "arquitetura-de-computadores-ti": {
+   "colecao_slug": "arquitetura-de-computadores-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/arquitetura-de-computadores-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "arquitetura-de-software-ti": {
+   "colecao_slug": "arquitetura-de-software-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/arquitetura-de-software-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "arquivologia": {
    "colecao_slug": "arquivologia",
@@ -71,6 +162,34 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "artes": {
+   "colecao_slug": "artes",
+   "jsonl": "staging/bancas/colecao-500k/questoes/artes.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "artes-enem": {
+   "colecao_slug": "artes-enem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/artes-enem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "artes-graficas": {
+   "colecao_slug": "artes-graficas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/artes-graficas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "atendimento-ao-publico": {
+   "colecao_slug": "atendimento-ao-publico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/atendimento-ao-publico.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "atualidades": {
    "colecao_slug": null,
    "jsonl": null,
@@ -78,12 +197,33 @@
    "doutrina": null,
    "via_alias": "sem-equivalente"
   },
+  "atuarial": {
+   "colecao_slug": "atuarial",
+   "jsonl": "staging/bancas/colecao-500k/questoes/atuarial.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "audio-e-video": {
+   "colecao_slug": "audio-e-video",
+   "jsonl": "staging/bancas/colecao-500k/questoes/audio-e-video.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "auditoria": {
    "colecao_slug": "auditoria",
    "jsonl": "staging/bancas/colecao-500k/questoes/auditoria.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/auditoria.md",
    "doutrina": null,
    "via_alias": "exacto"
+  },
+  "auditoria-de-obras-publicas": {
+   "colecao_slug": "auditoria-de-obras-publicas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/auditoria-de-obras-publicas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "auditoria-fiscal": {
    "colecao_slug": "auditoria",
@@ -99,12 +239,26 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "aviacao-civil": {
+   "colecao_slug": "aviacao-civil",
+   "jsonl": "staging/bancas/colecao-500k/questoes/aviacao-civil.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "banco-de-dados": {
    "colecao_slug": "banco-de-dados-ti",
    "jsonl": "staging/bancas/colecao-500k/questoes/banco-de-dados-ti.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/banco-de-dados.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "banco-de-dados-ti": {
+   "colecao_slug": "banco-de-dados-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/banco-de-dados-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "bancos-de-dados-ce-tecnologia-da-informacao": {
    "colecao_slug": "banco-de-dados-ti",
@@ -113,12 +267,110 @@
    "doutrina": null,
    "via_alias": "manual"
   },
+  "biblioteconomia": {
+   "colecao_slug": "biblioteconomia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/biblioteconomia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "biologia": {
+   "colecao_slug": "biologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/biologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "biologia-enem": {
+   "colecao_slug": "biologia-enem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/biologia-enem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "biologia-sae": {
+   "colecao_slug": "biologia-sae",
+   "jsonl": "staging/bancas/colecao-500k/questoes/biologia-sae.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "biomedicina": {
+   "colecao_slug": "biomedicina",
+   "jsonl": "staging/bancas/colecao-500k/questoes/biomedicina.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "bioquimica": {
+   "colecao_slug": "bioquimica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/bioquimica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "caldeiraria": {
+   "colecao_slug": "caldeiraria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/caldeiraria.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "censo": {
+   "colecao_slug": "censo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/censo.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "ciencias-da-natureza-e-suas-tecnologias": {
+   "colecao_slug": "ciencias-da-natureza-e-suas-tecnologias",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ciencias-da-natureza-e-suas-tecnologias.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "ciencias-exatas": {
+   "colecao_slug": "ciencias-exatas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ciencias-exatas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "ciencias-humanas-e-suas-tecnologias": {
+   "colecao_slug": "ciencias-humanas-e-suas-tecnologias",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ciencias-humanas-e-suas-tecnologias.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "circuitos-eletricos": {
+   "colecao_slug": "circuitos-eletricos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/circuitos-eletricos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "comercio-internacional": {
    "colecao_slug": "comercio-internacional-exterior",
    "jsonl": "staging/bancas/colecao-500k/questoes/comercio-internacional-exterior.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/comercio-internacional.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "comercio-internacional-exterior": {
+   "colecao_slug": "comercio-internacional-exterior",
+   "jsonl": "staging/bancas/colecao-500k/questoes/comercio-internacional-exterior.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "comunicacao-social": {
+   "colecao_slug": "comunicacao-social",
+   "jsonl": "staging/bancas/colecao-500k/questoes/comunicacao-social.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "conhecimentos-bancarios": {
    "colecao_slug": "conhecimentos-bancarios",
@@ -218,12 +470,47 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "cpa-10": {
+   "colecao_slug": "cpa-10",
+   "jsonl": "staging/bancas/colecao-500k/questoes/cpa-10.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "cpa-20": {
+   "colecao_slug": "cpa-20",
+   "jsonl": "staging/bancas/colecao-500k/questoes/cpa-20.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "criminalistica": {
+   "colecao_slug": "criminalistica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/criminalistica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "criminologia": {
    "colecao_slug": "criminologia",
    "jsonl": "staging/bancas/colecao-500k/questoes/criminologia.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/criminologia.md",
    "doutrina": null,
    "via_alias": "exacto"
+  },
+  "desenho-tecnico": {
+   "colecao_slug": "desenho-tecnico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/desenho-tecnico.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "designer-grafico": {
+   "colecao_slug": "designer-grafico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/designer-grafico.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "direito-administrativo": {
    "colecao_slug": "direito-administrativo",
@@ -246,6 +533,13 @@
    "doutrina": "staging/doutrinas/administrativo/INDICE.md",
    "via_alias": "composto-unico"
   },
+  "direito-agrario": {
+   "colecao_slug": "direito-agrario",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-agrario.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "direito-ambiental": {
    "colecao_slug": "direito-ambiental",
    "jsonl": "staging/bancas/colecao-500k/questoes/direito-ambiental.jsonl",
@@ -259,6 +553,13 @@
    "cartao_disciplina": "staging/bancas/disciplinas/direito-civil.md",
    "doutrina": "staging/doutrinas/direito-civil/INDICE.md",
    "via_alias": "exacto"
+  },
+  "direito-comercial-empresarial": {
+   "colecao_slug": "direito-comercial-empresarial",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-comercial-empresarial.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "direito-constitucional": {
    "colecao_slug": "direito-constitucional",
@@ -288,6 +589,13 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "direito-economico-financeiro": {
+   "colecao_slug": "direito-economico-financeiro",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-economico-financeiro.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "direito-eleitoral": {
    "colecao_slug": "direito-eleitoral",
    "jsonl": "staging/bancas/colecao-500k/questoes/direito-eleitoral.jsonl",
@@ -301,6 +609,13 @@
    "cartao_disciplina": "staging/bancas/disciplinas/direito-empresarial.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "direito-enade": {
+   "colecao_slug": "direito-enade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-enade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "direito-financeiro": {
    "colecao_slug": "direito-economico-financeiro",
@@ -316,12 +631,40 @@
    "doutrina": null,
    "via_alias": "sem-equivalente"
   },
+  "direito-internacional-privado": {
+   "colecao_slug": "direito-internacional-privado",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-internacional-privado.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "direito-internacional-publico": {
+   "colecao_slug": "direito-internacional-publico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-internacional-publico.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "direito-notarial-e-registral": {
+   "colecao_slug": "direito-notarial-e-registral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-notarial-e-registral.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "direito-penal": {
    "colecao_slug": "direito-penal",
    "jsonl": "staging/bancas/colecao-500k/questoes/direito-penal.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/direito-penal.md",
    "doutrina": "staging/doutrinas/direito-penal/INDICE.md",
    "via_alias": "exacto"
+  },
+  "direito-penal-militar": {
+   "colecao_slug": "direito-penal-militar",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-penal-militar.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "direito-previdenciario": {
    "colecao_slug": "direito-previdenciario",
@@ -351,12 +694,40 @@
    "doutrina": "staging/doutrinas/processo-penal/INDICE.md",
    "via_alias": "exacto"
   },
+  "direito-processual-penal-militar": {
+   "colecao_slug": "direito-processual-penal-militar",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-processual-penal-militar.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "direito-sanitario": {
+   "colecao_slug": "direito-sanitario",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-sanitario.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "direito-tributario": {
    "colecao_slug": "direito-tributario",
    "jsonl": "staging/bancas/colecao-500k/questoes/direito-tributario.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/direito-tributario.md",
    "doutrina": null,
    "via_alias": "exacto"
+  },
+  "direito-urbanistico": {
+   "colecao_slug": "direito-urbanistico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-urbanistico.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "direitos-difusos-e-coletivos": {
+   "colecao_slug": "direitos-difusos-e-coletivos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direitos-difusos-e-coletivos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "direitos-humanos": {
    "colecao_slug": "direitos-humanos",
@@ -365,12 +736,180 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "economia": {
+   "colecao_slug": "economia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/economia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "economia-brasileira": {
+   "colecao_slug": "economia-brasileira",
+   "jsonl": "staging/bancas/colecao-500k/questoes/economia-brasileira.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "economia-do-setor-publico": {
    "colecao_slug": "economia",
    "jsonl": "staging/bancas/colecao-500k/questoes/economia.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/economia-do-setor-publico.md",
    "doutrina": null,
    "via_alias": "composto-unico"
+  },
+  "economia-internacional": {
+   "colecao_slug": "economia-internacional",
+   "jsonl": "staging/bancas/colecao-500k/questoes/economia-internacional.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "educacao-fisica": {
+   "colecao_slug": "educacao-fisica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/educacao-fisica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "educacao-fisica-enem": {
+   "colecao_slug": "educacao-fisica-enem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/educacao-fisica-enem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "eletricidade": {
+   "colecao_slug": "eletricidade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/eletricidade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "eletroeletronica": {
+   "colecao_slug": "eletroeletronica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/eletroeletronica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "eletromecanica": {
+   "colecao_slug": "eletromecanica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/eletromecanica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "eletronica": {
+   "colecao_slug": "eletronica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/eletronica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "enfermagem": {
+   "colecao_slug": "enfermagem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/enfermagem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-aeronautica": {
+   "colecao_slug": "engenharia-aeronautica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-aeronautica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-ambiental": {
+   "colecao_slug": "engenharia-ambiental",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-ambiental.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-cartografica": {
+   "colecao_slug": "engenharia-cartografica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-cartografica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-civil": {
+   "colecao_slug": "engenharia-civil",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-civil.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-clinica": {
+   "colecao_slug": "engenharia-clinica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-clinica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-da-computacao-ti": {
+   "colecao_slug": "engenharia-da-computacao-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-da-computacao-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-alimentos": {
+   "colecao_slug": "engenharia-de-alimentos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-alimentos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-automacao-e-controle": {
+   "colecao_slug": "engenharia-de-automacao-e-controle",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-automacao-e-controle.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-avaliacoes": {
+   "colecao_slug": "engenharia-de-avaliacoes",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-avaliacoes.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-materiais": {
+   "colecao_slug": "engenharia-de-materiais",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-materiais.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-minas": {
+   "colecao_slug": "engenharia-de-minas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-minas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-pesca": {
+   "colecao_slug": "engenharia-de-pesca",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-pesca.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-producao": {
+   "colecao_slug": "engenharia-de-producao",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-producao.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-qualidade": {
+   "colecao_slug": "engenharia-de-qualidade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-qualidade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "engenharia-de-software-ce-tecnologia-da-informacao": {
    "colecao_slug": "engenharia-de-software-ti",
@@ -379,6 +918,125 @@
    "doutrina": null,
    "via_alias": "manual"
   },
+  "engenharia-de-software-ti": {
+   "colecao_slug": "engenharia-de-software-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-software-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-telecomunicacoes": {
+   "colecao_slug": "engenharia-de-telecomunicacoes",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-telecomunicacoes.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-de-transito": {
+   "colecao_slug": "engenharia-de-transito",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-transito.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-eletrica": {
+   "colecao_slug": "engenharia-eletrica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-eletrica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-eletronica": {
+   "colecao_slug": "engenharia-eletronica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-eletronica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-florestal": {
+   "colecao_slug": "engenharia-florestal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-florestal.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-industrial": {
+   "colecao_slug": "engenharia-industrial",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-industrial.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-mecanica": {
+   "colecao_slug": "engenharia-mecanica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-mecanica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-mecatronica": {
+   "colecao_slug": "engenharia-mecatronica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-mecatronica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-metalurgica": {
+   "colecao_slug": "engenharia-metalurgica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-metalurgica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-quimica": {
+   "colecao_slug": "engenharia-quimica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-quimica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "engenharia-sanitaria": {
+   "colecao_slug": "engenharia-sanitaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-sanitaria.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "enologia": {
+   "colecao_slug": "enologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/enologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "ensino-religioso": {
+   "colecao_slug": "ensino-religioso",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ensino-religioso.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "epidemiologia": {
+   "colecao_slug": "epidemiologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/epidemiologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "espanhol": {
+   "colecao_slug": "espanhol",
+   "jsonl": "staging/bancas/colecao-500k/questoes/espanhol.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "espanhol-enem": {
+   "colecao_slug": "espanhol-enem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/espanhol-enem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "estatistica": {
    "colecao_slug": "estatistica",
    "jsonl": "staging/bancas/colecao-500k/questoes/estatistica.jsonl",
@@ -386,9 +1044,16 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "estatuto-da-advocacia-e-da-oab": {
+   "colecao_slug": "estatuto-da-advocacia-e-da-oab",
+   "jsonl": "staging/bancas/colecao-500k/questoes/estatuto-da-advocacia-e-da-oab.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "etica-e-cidadania": {
    "colecao_slug": "etica",
-   "jsonl": "staging/bancas/colecao-500k/questoes/etica.jsonl",
+   "jsonl": null,
    "cartao_disciplina": "staging/bancas/disciplinas/etica-e-cidadania.md",
    "doutrina": null,
    "via_alias": "manual"
@@ -400,19 +1065,33 @@
    "doutrina": "staging/doutrinas/direito-geral/INDICE.md",
    "via_alias": "manual"
   },
+  "etica-na-administracao-publica": {
+   "colecao_slug": "etica-na-administracao-publica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/etica-na-administracao-publica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "etica-no-servico-publico": {
    "colecao_slug": "etica",
-   "jsonl": "staging/bancas/colecao-500k/questoes/etica.jsonl",
+   "jsonl": null,
    "cartao_disciplina": "staging/bancas/disciplinas/etica-no-servico-publico.md",
    "doutrina": null,
    "via_alias": "manual"
   },
   "etica-profissional": {
    "colecao_slug": "etica",
-   "jsonl": "staging/bancas/colecao-500k/questoes/etica.jsonl",
+   "jsonl": null,
    "cartao_disciplina": "staging/bancas/disciplinas/etica-profissional.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "farmacia": {
+   "colecao_slug": "farmacia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/farmacia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "filosofia-do-direito": {
    "colecao_slug": "filosofia-e-sociologia-do-direito",
@@ -421,6 +1100,27 @@
    "doutrina": "staging/doutrinas/direito-geral/INDICE.md",
    "via_alias": "manual"
   },
+  "filosofia-e-etica": {
+   "colecao_slug": "filosofia-e-etica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/filosofia-e-etica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "filosofia-e-sociologia-do-direito": {
+   "colecao_slug": "filosofia-e-sociologia-do-direito",
+   "jsonl": "staging/bancas/colecao-500k/questoes/filosofia-e-sociologia-do-direito.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "financas": {
+   "colecao_slug": "financas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/financas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "financas-ce-economia-e-financas": {
    "colecao_slug": "financas",
    "jsonl": "staging/bancas/colecao-500k/questoes/financas.jsonl",
@@ -428,12 +1128,194 @@
    "doutrina": null,
    "via_alias": "normalizado"
   },
+  "financas-publicas": {
+   "colecao_slug": "financas-publicas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/financas-publicas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "fisica": {
+   "colecao_slug": "fisica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/fisica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "fisica-aplicada": {
    "colecao_slug": "fisica",
    "jsonl": "staging/bancas/colecao-500k/questoes/fisica.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/fisica-aplicada.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "fisioterapia": {
+   "colecao_slug": "fisioterapia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/fisioterapia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "fitossanidade": {
+   "colecao_slug": "fitossanidade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/fitossanidade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "fonoaudiologia": {
+   "colecao_slug": "fonoaudiologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/fonoaudiologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "fotografia": {
+   "colecao_slug": "fotografia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/fotografia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "frances": {
+   "colecao_slug": "frances",
+   "jsonl": "staging/bancas/colecao-500k/questoes/frances.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "gastronomia": {
+   "colecao_slug": "gastronomia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/gastronomia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "geografia": {
+   "colecao_slug": "geografia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/geografia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "geografia-sae": {
+   "colecao_slug": "geografia-sae",
+   "jsonl": "staging/bancas/colecao-500k/questoes/geografia-sae.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "geologia": {
+   "colecao_slug": "geologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/geologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "geoprocessamento": {
+   "colecao_slug": "geoprocessamento",
+   "jsonl": "staging/bancas/colecao-500k/questoes/geoprocessamento.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "geracao-transmissao-e-distribuicao-de-energia-eletrica": {
+   "colecao_slug": "geracao-transmissao-e-distribuicao-de-energia-eletrica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/geracao-transmissao-e-distribuicao-de-energia-eletrica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "gerencia-de-projetos": {
+   "colecao_slug": "gerencia-de-projetos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/gerencia-de-projetos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "gestao-de-investimento": {
+   "colecao_slug": "gestao-de-investimento",
+   "jsonl": "staging/bancas/colecao-500k/questoes/gestao-de-investimento.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "gestao-de-pessoas": {
+   "colecao_slug": "gestao-de-pessoas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/gestao-de-pessoas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "gestao-de-recursos-humanos-enade": {
+   "colecao_slug": "gestao-de-recursos-humanos-enade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/gestao-de-recursos-humanos-enade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "gestao-financeira": {
+   "colecao_slug": "gestao-financeira",
+   "jsonl": "staging/bancas/colecao-500k/questoes/gestao-financeira.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "gestao-financeira-enade": {
+   "colecao_slug": "gestao-financeira-enade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/gestao-financeira-enade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "governanca-de-ti-ti": {
+   "colecao_slug": "governanca-de-ti-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/governanca-de-ti-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "histologia": {
+   "colecao_slug": "histologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/histologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "historia": {
+   "colecao_slug": "historia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/historia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "historia-do-brasil": {
+   "colecao_slug": "historia-do-brasil",
+   "jsonl": "staging/bancas/colecao-500k/questoes/historia-do-brasil.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "historia-e-geografia-de-estados-e-municipios": {
+   "colecao_slug": "historia-e-geografia-de-estados-e-municipios",
+   "jsonl": "staging/bancas/colecao-500k/questoes/historia-e-geografia-de-estados-e-municipios.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "hotelaria-hospitalidade-e-lazer": {
+   "colecao_slug": "hotelaria-hospitalidade-e-lazer",
+   "jsonl": "staging/bancas/colecao-500k/questoes/hotelaria-hospitalidade-e-lazer.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "indigenismo": {
+   "colecao_slug": "indigenismo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/indigenismo.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "informatica": {
    "colecao_slug": "informatica",
@@ -448,6 +1330,55 @@
    "cartao_disciplina": "staging/bancas/disciplinas/informatica-e-dados.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "ingles": {
+   "colecao_slug": "ingles",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ingles.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "ingles-enem": {
+   "colecao_slug": "ingles-enem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ingles-enem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "ingles-sae": {
+   "colecao_slug": "ingles-sae",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ingles-sae.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "instalacoes-eletricas": {
+   "colecao_slug": "instalacoes-eletricas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/instalacoes-eletricas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "instrumentacao-cirurgica": {
+   "colecao_slug": "instrumentacao-cirurgica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/instrumentacao-cirurgica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "italiano": {
+   "colecao_slug": "italiano",
+   "jsonl": "staging/bancas/colecao-500k/questoes/italiano.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "jornalismo": {
+   "colecao_slug": "jornalismo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/jornalismo.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "legislacao": {
    "colecao_slug": null,
@@ -469,6 +1400,27 @@
    "cartao_disciplina": "staging/bancas/disciplinas/legislacao-especial.md",
    "doutrina": null,
    "via_alias": "sem-equivalente"
+  },
+  "legislacao-estadual": {
+   "colecao_slug": "legislacao-estadual",
+   "jsonl": "staging/bancas/colecao-500k/questoes/legislacao-estadual.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "legislacao-federal": {
+   "colecao_slug": "legislacao-federal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/legislacao-federal.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "legislacao-municipal": {
+   "colecao_slug": "legislacao-municipal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/legislacao-municipal.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "legislacao-municipal-especifica": {
    "colecao_slug": "legislacao-municipal",
@@ -540,12 +1492,82 @@
    "doutrina": null,
    "via_alias": "manual"
   },
+  "linguagens-e-codigos-e-suas-tecnologias": {
+   "colecao_slug": "linguagens-e-codigos-e-suas-tecnologias",
+   "jsonl": "staging/bancas/colecao-500k/questoes/linguagens-e-codigos-e-suas-tecnologias.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "literatura": {
+   "colecao_slug": "literatura",
+   "jsonl": "staging/bancas/colecao-500k/questoes/literatura.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "logistica": {
+   "colecao_slug": "logistica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/logistica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "logistica-enade": {
+   "colecao_slug": "logistica-enade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/logistica-enade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "macroeconomia": {
+   "colecao_slug": "macroeconomia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/macroeconomia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "maquinas-eletricas": {
+   "colecao_slug": "maquinas-eletricas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/maquinas-eletricas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "marketing": {
+   "colecao_slug": "marketing",
+   "jsonl": "staging/bancas/colecao-500k/questoes/marketing.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "marketing-enade": {
+   "colecao_slug": "marketing-enade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/marketing-enade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "matematica": {
    "colecao_slug": "matematica",
    "jsonl": "staging/bancas/colecao-500k/questoes/matematica.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/matematica.md",
    "doutrina": null,
    "via_alias": "exacto"
+  },
+  "matematica-atuarial": {
+   "colecao_slug": "matematica-atuarial",
+   "jsonl": "staging/bancas/colecao-500k/questoes/matematica-atuarial.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "matematica-enem": {
+   "colecao_slug": "matematica-enem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/matematica-enem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "matematica-financeira": {
    "colecao_slug": "matematica-financeira",
@@ -554,12 +1576,96 @@
    "doutrina": null,
    "via_alias": "exacto"
   },
+  "mecanica": {
+   "colecao_slug": "mecanica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/mecanica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "mecanica-de-autos": {
+   "colecao_slug": "mecanica-de-autos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/mecanica-de-autos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "medicina": {
+   "colecao_slug": "medicina",
+   "jsonl": "staging/bancas/colecao-500k/questoes/medicina.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "medicina-do-trabalho": {
+   "colecao_slug": "medicina-do-trabalho",
+   "jsonl": "staging/bancas/colecao-500k/questoes/medicina-do-trabalho.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "medicina-legal": {
    "colecao_slug": "medicina-legal",
    "jsonl": "staging/bancas/colecao-500k/questoes/medicina-legal.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/medicina-legal.md",
    "doutrina": null,
    "via_alias": "exacto"
+  },
+  "medicina-veterinaria": {
+   "colecao_slug": "medicina-veterinaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/medicina-veterinaria.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "meio-ambiente": {
+   "colecao_slug": "meio-ambiente",
+   "jsonl": "staging/bancas/colecao-500k/questoes/meio-ambiente.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "metodos-quantitativos": {
+   "colecao_slug": "metodos-quantitativos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/metodos-quantitativos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "microeconomia": {
+   "colecao_slug": "microeconomia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/microeconomia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "modelagem-de-processos-de-negocio-bpm": {
+   "colecao_slug": "modelagem-de-processos-de-negocio-bpm",
+   "jsonl": "staging/bancas/colecao-500k/questoes/modelagem-de-processos-de-negocio-bpm.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "museologia": {
+   "colecao_slug": "museologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/museologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "musica": {
+   "colecao_slug": "musica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/musica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "necropsia": {
+   "colecao_slug": "necropsia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/necropsia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "nocoes-basicas-de-informatica": {
    "colecao_slug": "informatica",
@@ -645,12 +1751,103 @@
    "doutrina": null,
    "via_alias": "manual"
   },
+  "nutricao": {
+   "colecao_slug": "nutricao",
+   "jsonl": "staging/bancas/colecao-500k/questoes/nutricao.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "odontologia": {
+   "colecao_slug": "odontologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/odontologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "operacao-de-guindaste-e-maquinas-agricolas": {
+   "colecao_slug": "operacao-de-guindaste-e-maquinas-agricolas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/operacao-de-guindaste-e-maquinas-agricolas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "operacao-de-processo-de-agua-e-esgoto": {
+   "colecao_slug": "operacao-de-processo-de-agua-e-esgoto",
+   "jsonl": "staging/bancas/colecao-500k/questoes/operacao-de-processo-de-agua-e-esgoto.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "orcamento-publico": {
    "colecao_slug": "administracao-financeira-e-orcamentaria",
    "jsonl": "staging/bancas/colecao-500k/questoes/administracao-financeira-e-orcamentaria.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/orcamento-publico.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "organizacao-judiciaria": {
+   "colecao_slug": "organizacao-judiciaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/organizacao-judiciaria.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "patologia": {
+   "colecao_slug": "patologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/patologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "pedagogia": {
+   "colecao_slug": "pedagogia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/pedagogia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "politica-internacional": {
+   "colecao_slug": "politica-internacional",
+   "jsonl": "staging/bancas/colecao-500k/questoes/politica-internacional.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "politicas-sociais-e-de-infra-estrutura-no-brasil": {
+   "colecao_slug": "politicas-sociais-e-de-infra-estrutura-no-brasil",
+   "jsonl": "staging/bancas/colecao-500k/questoes/politicas-sociais-e-de-infra-estrutura-no-brasil.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "portugues": {
+   "colecao_slug": "portugues",
+   "jsonl": "staging/bancas/colecao-500k/questoes/portugues.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "portugues-sae": {
+   "colecao_slug": "portugues-sae",
+   "jsonl": "staging/bancas/colecao-500k/questoes/portugues-sae.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "primeiros-socorros": {
+   "colecao_slug": "primeiros-socorros",
+   "jsonl": "staging/bancas/colecao-500k/questoes/primeiros-socorros.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "principios-normas-e-atribuicoes-institucionais": {
+   "colecao_slug": "principios-normas-e-atribuicoes-institucionais",
+   "jsonl": "staging/bancas/colecao-500k/questoes/principios-normas-e-atribuicoes-institucionais.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "processo-civil": {
    "colecao_slug": "direito-processual-civil",
@@ -673,12 +1870,54 @@
    "doutrina": "staging/doutrinas/processo-penal/INDICE.md",
    "via_alias": "manual"
   },
+  "processos-gerenciais-enade": {
+   "colecao_slug": "processos-gerenciais-enade",
+   "jsonl": "staging/bancas/colecao-500k/questoes/processos-gerenciais-enade.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "programacao-ti": {
+   "colecao_slug": "programacao-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/programacao-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "programacao-visual": {
+   "colecao_slug": "programacao-visual",
+   "jsonl": "staging/bancas/colecao-500k/questoes/programacao-visual.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "psicologia": {
+   "colecao_slug": "psicologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/psicologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "publicidade-e-propaganda": {
+   "colecao_slug": "publicidade-e-propaganda",
+   "jsonl": "staging/bancas/colecao-500k/questoes/publicidade-e-propaganda.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "qualidade-do-atendimento-e-diversidade": {
    "colecao_slug": "atendimento-ao-publico",
    "jsonl": "staging/bancas/colecao-500k/questoes/atendimento-ao-publico.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/qualidade-do-atendimento-e-diversidade.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "quimica": {
+   "colecao_slug": "quimica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/quimica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "quimica-de-petroleo": {
    "colecao_slug": "quimica",
@@ -708,12 +1947,40 @@
    "doutrina": null,
    "via_alias": "manual"
   },
+  "radiologia": {
+   "colecao_slug": "radiologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/radiologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "redacao-oficial": {
+   "colecao_slug": "redacao-oficial",
+   "jsonl": "staging/bancas/colecao-500k/questoes/redacao-oficial.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "redes-de-computadores-e-seguranca-da-informacao": {
    "colecao_slug": "redes-de-computadores-ti",
    "jsonl": "staging/bancas/colecao-500k/questoes/redes-de-computadores-ti.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/redes-de-computadores-e-seguranca-da-informacao.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "redes-de-computadores-ti": {
+   "colecao_slug": "redes-de-computadores-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/redes-de-computadores-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "regimento-interno": {
+   "colecao_slug": "regimento-interno",
+   "jsonl": "staging/bancas/colecao-500k/questoes/regimento-interno.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "regimento-interno-do-trt15": {
    "colecao_slug": "regimento-interno",
@@ -722,12 +1989,131 @@
    "doutrina": null,
    "via_alias": "composto-unico"
   },
+  "registros-publicos": {
+   "colecao_slug": "registros-publicos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/registros-publicos.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "relacoes-publicas": {
+   "colecao_slug": "relacoes-publicas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/relacoes-publicas.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "restauracao": {
+   "colecao_slug": "restauracao",
+   "jsonl": "staging/bancas/colecao-500k/questoes/restauracao.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "saneamento": {
+   "colecao_slug": "saneamento",
+   "jsonl": "staging/bancas/colecao-500k/questoes/saneamento.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "saude-publica": {
+   "colecao_slug": "saude-publica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/saude-publica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "secretariado": {
+   "colecao_slug": "secretariado",
+   "jsonl": "staging/bancas/colecao-500k/questoes/secretariado.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
   "seguranca-da-informacao-ce-tecnologia-da-informacao": {
    "colecao_slug": "seguranca-da-informacao-ti",
    "jsonl": "staging/bancas/colecao-500k/questoes/seguranca-da-informacao-ti.jsonl",
    "cartao_disciplina": "staging/bancas/disciplinas/seguranca-da-informacao-ce-tecnologia-da-informacao.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "seguranca-da-informacao-ti": {
+   "colecao_slug": "seguranca-da-informacao-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/seguranca-da-informacao-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "seguranca-e-saude-no-trabalho": {
+   "colecao_slug": "seguranca-e-saude-no-trabalho",
+   "jsonl": "staging/bancas/colecao-500k/questoes/seguranca-e-saude-no-trabalho.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "seguranca-publica": {
+   "colecao_slug": "seguranca-publica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/seguranca-publica.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "servico-social": {
+   "colecao_slug": "servico-social",
+   "jsonl": "staging/bancas/colecao-500k/questoes/servico-social.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "servicos-gerais": {
+   "colecao_slug": "servicos-gerais",
+   "jsonl": "staging/bancas/colecao-500k/questoes/servicos-gerais.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "sistema-financeiro-nacional": {
+   "colecao_slug": "sistema-financeiro-nacional",
+   "jsonl": "staging/bancas/colecao-500k/questoes/sistema-financeiro-nacional.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "sistemas-de-informacao-ti": {
+   "colecao_slug": "sistemas-de-informacao-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/sistemas-de-informacao-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "sistemas-operacionais-ti": {
+   "colecao_slug": "sistemas-operacionais-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/sistemas-operacionais-ti.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "sociologia": {
+   "colecao_slug": "sociologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/sociologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "soldagem": {
+   "colecao_slug": "soldagem",
+   "jsonl": "staging/bancas/colecao-500k/questoes/soldagem.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "tecnica-desportiva": {
+   "colecao_slug": "tecnica-desportiva",
+   "jsonl": "staging/bancas/colecao-500k/questoes/tecnica-desportiva.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   },
   "tecnicas-de-auditoria": {
    "colecao_slug": "auditoria",
@@ -742,6 +2128,55 @@
    "cartao_disciplina": "staging/bancas/disciplinas/tecnologia-da-informacao.md",
    "doutrina": null,
    "via_alias": "manual"
+  },
+  "telecomunicacoes": {
+   "colecao_slug": "telecomunicacoes",
+   "jsonl": "staging/bancas/colecao-500k/questoes/telecomunicacoes.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "teoria-e-normas-de-seguranca": {
+   "colecao_slug": "teoria-e-normas-de-seguranca",
+   "jsonl": "staging/bancas/colecao-500k/questoes/teoria-e-normas-de-seguranca.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "teoria-geral-do-processo": {
+   "colecao_slug": "teoria-geral-do-processo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/teoria-geral-do-processo.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "terapia-ocupacional": {
+   "colecao_slug": "terapia-ocupacional",
+   "jsonl": "staging/bancas/colecao-500k/questoes/terapia-ocupacional.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "toxicologia": {
+   "colecao_slug": "toxicologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/toxicologia.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "turismo": {
+   "colecao_slug": "turismo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/turismo.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
+  },
+  "web-designer": {
+   "colecao_slug": "web-designer",
+   "jsonl": "staging/bancas/colecao-500k/questoes/web-designer.jsonl",
+   "cartao_disciplina": null,
+   "doutrina": null,
+   "via_alias": null
   }
  }
 }

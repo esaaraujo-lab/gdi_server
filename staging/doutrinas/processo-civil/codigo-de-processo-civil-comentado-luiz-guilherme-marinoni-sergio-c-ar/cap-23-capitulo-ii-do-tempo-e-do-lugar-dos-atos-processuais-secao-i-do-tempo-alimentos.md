@@ -6,7 +6,7 @@
 
 **Art. 528.** No cumprimento de sentença que condene ao pagamento de prestação alimentícia ou de decisão interlocutória que fixe alimentos, o juiz, a requerimento do exequente, mandará intimar o executado pessoalmente para, em 3 (três) dias, pagar o débito, provar que o fez ou justificar a impossibilidade de efetuá-lo.
 
-§ 1º Caso o executado, no prazo referido no _caput_, não efetue o pagamento, não prove que o efetuou ou não apresente justificativa da impossibilidade de efetuá-lo, o juiz mandará protestar o pronunciamento judicial, aplicando-se, no que couber, o disposto no [art. 517.](javascript:void%0x280%0x29;)
+§ 1º Caso o executado, no prazo referido no _caput_, não efetue o pagamento, não prove que o efetuou ou não apresente justificativa da impossibilidade de efetuá-lo, o juiz mandará protestar o pronunciamento judicial, aplicando-se, no que couber, o disposto no art. 517.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -24,7 +24,7 @@
 
 § 8º O exequente pode optar por promover o cumprimento da sentença ou decisão desde logo, nos termos do disposto neste Livro, Título II, Capítulo III, caso em que não será admissível a prisão do executado, e, recaindo a penhora em dinheiro, a concessão de efeito suspensivo à impugnação não obsta a que o exequente levante mensalmente a importância da prestação.
 
-§ 9º Além das opções previstas no [art. 516, parágrafo único, o exequente pode promover o cumprimento da](javascript:void%0x280%0x29;) sentença ou decisão que condena ao pagamento de prestação alimentícia no juízo de seu domicílio.
+§ 9º Além das opções previstas no art. 516, parágrafo único, o exequente pode promover o cumprimento da sentença ou decisão que condena ao pagamento de prestação alimentícia no juízo de seu domicílio.
 
 **1. Alimentos.** Alimentos são valores que se destinam a fazer frente a toda e qualquer necessidade cotidiana da vida. Os alimentos podem ser legítimos, voluntários ou indenizativos. Os primeiros são aqueles devidos em face de parentesco, https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=e61cec2791f619d3491761ba761… 2/8 casamento ou união estável (art. 1.694, CC). Os segundos, aqueles oriundos de negócio jurídico (por exemplo, art. 1.928, parágrafo único, CC). Os terceiros, aqueles devidos em face da prática de ato ilícito (por exemplo, arts. 948, II, e 950, CC).
 Fala-se ainda em alimentos definitivos, provisórios e provisionais. Os alimentos definitivos são aqueles fixados em sentença judicial transitada em julgado ou em acordo homologado judicialmente. Os alimentos provisórios e provisionais são alimentos antecipados. Costumava-se fazer a diferença entre alimentos provisórios e provisionais na vigência do CPC/1973, diante do regime diverso atribuído a cada um deles. Os alimentos provisórios, concedidos com base no art. 4.º, da Lei 5.478/1968, exigiam prova pré-constituída do parentesco ou da obrigação alimentar; já os alimentos provisionais subordinavam-se ao regime comum das antecipações de tutela, com algumas variações impostas pelos arts. 852-853, CPC/1973. A diferença, todavia, perdeu a sua utilidade, especialmente diante da generalização da antecipação de tutela satisfativa. Porque todos os alimentos provisórios são também provisionais, não há mais razão para se estabelecer diferença entre alimentos provisionais e provisórios. Serão todos alimentos provisórios, na dicção do CPC (ou provisionais, na nomenclatura empregada pelo art. 1.706, CC), porque concedidos antes da decisão final da causa. O que é decisivo para a realização da tutela do direito aos alimentos é a necessidade do alimentando. Presente a necessidade, todas as técnicas processuais executivas podem ser empregadas para a obtenção da efetiva tutela do direito aos alimentos. Não interessa a espécie – interessa o gênero. Havendo necessidade de alimentos, não há razão para distinguir técnicas processuais atinentes somente a essa ou àquela espécie: a necessidade dos alimentos é a mesma. Seu fundamento último também: dignidade da pessoa humana (art. 1.º, III, CF).
@@ -91,7 +91,7 @@ Devidamente analisadas e discutidas as questões de mérito, e suficientemente f
 
   - total não exceda a cinquenta por cento dos ganhos líquidos do executado.
 
-**Art. 530.** Não cumprida a obrigação, observar-se-á o disposto nos arts. [831](javascript:void%0x280%0x29;) e seguintes.
+**Art. 530.** Não cumprida a obrigação, observar-se-á o disposto nos arts. 831 e seguintes.
 
 **1. Execução por expropriação.** Não havendo sucesso na execução por desconto em folha ou em renda, o cumprimento deve prosseguir no regime por expropriação (arts. 824 e ss., CPC). Também nesse caso, ainda que concedido efeito suspensivo à impugnação, isso não impede que, penhorado dinheiro ou bens que produzam renda, o credor levante periodicamente a importância referente à prestação a ele devida (art. 528, § 8.º, CPC).
 

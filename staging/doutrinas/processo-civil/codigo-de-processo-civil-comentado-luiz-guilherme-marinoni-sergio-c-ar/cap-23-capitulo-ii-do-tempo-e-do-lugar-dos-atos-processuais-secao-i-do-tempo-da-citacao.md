@@ -168,7 +168,7 @@ Para tanto essas pessoas têm o dever de manter cadastro nos sistemas de process
 
 **Art. 247.** A citação será feita pelo correio para qualquer comarca do país, exceto:
 
-I - nas ações de estado, observado o disposto no [art. 695, § 3º;](javascript:void%0x280%0x29;)
+I - nas ações de estado, observado o disposto no art. 695, § 3º;
 
 II - quando o citando for incapaz;
 
@@ -189,7 +189,7 @@ Ações de estado são aquelas que concernem à posição da pessoa diante do or
 
 § 2º Sendo o citando pessoa jurídica, será válida a entrega do mandado a pessoa com poderes de gerência geral ou de administração ou, ainda, a funcionário responsável pelo recebimento de correspondências.
 
-§ 3º Da carta de citação no processo de conhecimento constarão os requisitos do [art. 250.](javascript:void%0x280%0x29;)
+§ 3º Da carta de citação no processo de conhecimento constarão os requisitos do art. 250.
 
 § 4º Nos condomínios edilícios ou nos loteamentos com controle de acesso, será válida a entrega do mandado a funcionário da portaria responsável pelo recebimento de correspondência, que, entretanto, poderá recusar o recebimento, se declarar, por escrito, sob as penas da lei, que o destinatário da correspondência está ausente.
 

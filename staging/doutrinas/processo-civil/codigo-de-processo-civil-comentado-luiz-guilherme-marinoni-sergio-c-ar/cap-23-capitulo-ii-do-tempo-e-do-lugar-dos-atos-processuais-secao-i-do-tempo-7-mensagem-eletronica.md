@@ -117,7 +117,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO I. DO
 
 **Art. 430.** A falsidade deve ser suscitada na contestação, na réplica ou no prazo de 15 (quinze) dias, contado a partir da intimação da juntada do documento aos autos.
 
-**Parágrafo único.** Uma vez arguida, a falsidade será resolvida como questão incidental, salvo se a parte requerer que o juiz a decida como questão principal, nos termos do [inciso II do art. 19.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Uma vez arguida, a falsidade será resolvida como questão incidental, salvo se a parte requerer que o juiz a decida como questão principal, nos termos do inciso II do art. 19.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

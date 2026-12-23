@@ -32,7 +32,7 @@ X - concessão, modificação ou revogação do efeito suspensivo aos embargos �
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-XI - redistribuição do ônus da prova nos termos do [art. 373, § 1º;](javascript:void%0x280%0x29;)
+XI - redistribuição do ônus da prova nos termos do art. 373, § 1º;
 
 XII - _[(Vetado.)](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C2015%5C%5C1694&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-2015-1694|&mdfilter=exclude-ficha-ind-comun)_
 
@@ -132,7 +132,7 @@ Basta relacioná-los na petição que requer a juntada da cópia do agravo e do 
 **2. Inadmissibilidade.** O não cumprimento do disposto no art. 1.018, CPC, importa inadmissibilidade do agravo de instrumento, desde que arguido e provado pelo agravado. Vedado ao juiz, portanto, agir de ofício (STJ, 2.ª Turma, REsp 795.957/RS, rel. Min. Francisco Peçanha Martins, j. 06.12.2005, _DJ_ 06.03.2006, p. 367). O agravado deve alegar e provar o não cumprimento do disposto no art. 1.018, CPC, em suas contrarrazões, sob pena de preclusão consumativa (STJ, 5.ª Turma, REsp 805.553/MG, rel. Min.
 Arnaldo Esteves Lima, j. 18.10.2007, _DJ_ 05.11.2007, p. 352).
 
-**Art. 1.019.** Recebido o agravo de instrumento no tribunal e distribuído imediatamente, se não for o caso de aplicação do [art. 932, incisos III e IV, o relator, no prazo de 5 (cinco) dias:](javascript:void%0x280%0x29;)
+**Art. 1.019.** Recebido o agravo de instrumento no tribunal e distribuído imediatamente, se não for o caso de aplicação do art. 932, incisos III e IV, o relator, no prazo de 5 (cinco) dias:
 
 I - poderá atribuir efeito suspensivo ao recurso ou deferir, em antecipação de tutela, total ou parcialmente, a pretensão recursal, comunicando ao juiz sua decisão;
 

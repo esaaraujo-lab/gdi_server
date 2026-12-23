@@ -18,11 +18,11 @@ III - se a sentença objeto de cumprimento provisório for modificada ou anulada
 
 IV - o levantamento de depósito em dinheiro e a prática de atos que importem transferência de posse ou alienação de propriedade ou de outro direito real, ou dos quais possa resultar grave dano ao executado, dependem de caução suficiente e idônea, arbitrada de plano pelo juiz e prestada nos próprios autos.
 
-§ 1º No cumprimento provisório da sentença, o executado poderá apresentar impugnação, se quiser, nos termos do [art. 525.](javascript:void%0x280%0x29;)
+§ 1º No cumprimento provisório da sentença, o executado poderá apresentar impugnação, se quiser, nos termos do art. 525.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-[§ 2º A multa e os honorários a que se refere o § 1º do art. 523](javascript:void%0x280%0x29;) são devidos no cumprimento provisório de sentença condenatória ao pagamento de quantia certa.
+§ 2º A multa e os honorários a que se refere o § 1º do art. 523 são devidos no cumprimento provisório de sentença condenatória ao pagamento de quantia certa.
 
 § 3º Se o executado comparecer tempestivamente e depositar o valor, com a finalidade de isentar-se da multa, o ato não será havido como incompatível com o recurso por ele interposto.
 
@@ -56,13 +56,13 @@ Desejando o expropriado depositar o valor da condenação para afastar a incidê
 
 **9. Cumprimento provisório de sentença e honorários advocatícios.** Entendia o Superior Tribunal de Justiça, na vigência do CPC anterior, que, enquanto provisório o cumprimento de título judicial, descabe a fixação de honorários em favor do patrono do exequente. Apenas quando esse cumprimento for convertido em definitivo é que deverá o juiz fixar esses honorários (STJ, 4.ª Turma, AgInt no AREsp 156.220/PR, rel. Min. Marco Buzzi, _DJe_ 17.11.2017; STJ, CE, REsp 1.291.736/PR, rel. Min. Luis Felipe Salomão, _DJe_ 19.11.2013 – julgado como repetitivo). Esse entendimento deve ser revisto perante o CPC em vigor, haja vista a expressa previsão do cabimento de honorários no cumprimento provisório (art. 520, § 2.º, CPC).
 
-**Art. 521.** A caução prevista no [inciso IV do art. 520](javascript:void%0x280%0x29;) poderá ser dispensada nos casos em que:
+**Art. 521.** A caução prevista no inciso IV do art. 520 poderá ser dispensada nos casos em que:
 
 I - o crédito for de natureza alimentar, independentemente de sua origem;
 
 II - o credor demonstrar situação de necessidade;
 
-III - pender o agravo do [art. 1.042;](javascript:void%0x280%0x29;) _* Inciso III do caput com a redação determinada pela Lei 13.256/2016._
+III - pender o agravo do art. 1.042; _* Inciso III do caput com a redação determinada pela Lei 13.256/2016._
 
 IV - a sentença a ser provisoriamente cumprida estiver em consonância com súmula da jurisprudência do Supremo Tribunal Federal ou do Superior Tribunal de Justiça ou em conformidade com acórdão proferido no julgamento de casos repetitivos.
 

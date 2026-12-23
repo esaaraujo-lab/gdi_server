@@ -254,4 +254,4 @@ Nenhum — todos os livros com conteúdo têm autor registado.
 
 ## Por converter (pastas vazias, 0 ficheiros)
 
-- [vade-mecum-saraiva](direito-geral/vade-mecum-saraiva/) — direito-geral (compilação, sem autor único; entra quando for convertida)
+- vade-mecum-saraiva (ausência declarada: ainda não convertido/publicado) — direito-geral (compilação, sem autor único; entra quando for convertida)

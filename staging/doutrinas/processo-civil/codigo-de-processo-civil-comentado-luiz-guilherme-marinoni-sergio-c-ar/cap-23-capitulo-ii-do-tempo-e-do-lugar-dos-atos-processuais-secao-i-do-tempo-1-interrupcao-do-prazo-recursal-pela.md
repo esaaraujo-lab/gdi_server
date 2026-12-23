@@ -7,7 +7,7 @@
 
 **Art. 1.066.** O [art. 83 da Lei 9.099, de 26 de setembro de 1995, passam a vigorar com a seguinte](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1995%5C%5C70&fromProview=true&fcwh=true&unit=A.83&unit2Scroll=LGL-1995-70|A.83&mdfilter=exclude-ficha-ind-comun) redação:
 
-["Artigo. 83. Cabem embargos de declaração quando, em sentença ou acórdão, houver](javascript:void%0x280%0x29;) obscuridade, contradição ou omissão.
+"Artigo. 83. Cabem embargos de declaração quando, em sentença ou acórdão, houver obscuridade, contradição ou omissão.
 
 "(...) "§ 2º Os embargos de declaração interrompem o prazo para a interposição de recurso.
 
@@ -17,7 +17,7 @@
 
 **Art. 1.067.** O [art. 275 da Lei 4.737, de 15 de julho de 1965](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1965%5C%5C14&fromProview=true&fcwh=true&unit=A.275&unit2Scroll=LGL-1965-14|A.275&mdfilter=exclude-ficha-ind-comun) (Código Eleitoral), passa a vigorar com a seguinte redação:
 
-["Artigo. 275. São admissíveis embargos de declaração nas hipóteses previstas no Código de](javascript:void%0x280%0x29;) Processo Civil.
+"Artigo. 275. São admissíveis embargos de declaração nas hipóteses previstas no Código de Processo Civil.
 
 "§ 1º Os embargos de declaração serão opostos no prazo de 3 (três) dias, contado da data de publicação da decisão embargada, em petição dirigida ao juiz ou relator, com a indicação do ponto que lhes deu causa.
 

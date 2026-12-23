@@ -52,7 +52,7 @@
 
   - recesso. É vedada, porém, a realização de audiências e de sessões de julgamento durante o recesso. Terminado o recesso, os prazos voltam a correr por tempo igual ao que faltava para sua complementação.
 
-**Art. 221.** Suspende-se o curso do prazo por obstáculo criado em detrimento da parte ou ocorrendo qualquer das hipóteses do [art. 313, devendo o prazo ser restituído por tempo igual ao que faltava para sua complementação.](javascript:void%0x280%0x29;)
+**Art. 221.** Suspende-se o curso do prazo por obstáculo criado em detrimento da parte ou ocorrendo qualquer das hipóteses do art. 313, devendo o prazo ser restituído por tempo igual ao que faltava para sua complementação.
 
 **Parágrafo único.** Suspendem-se os prazos durante a execução de programa instituído pelo Poder Judiciário para promover a autocomposição, incumbindo aos tribunais especificar, com antecedência, a duração dos trabalhos.
 
@@ -177,7 +177,7 @@ IV - o dia útil seguinte ao fim da dilação assinada pelo juiz, quando a cita�
 
 V - o dia útil seguinte à consulta ao teor da citação ou da intimação ou ao término do prazo para que a consulta se dê, quando a citação ou a intimação for eletrônica;
 
-[VI - a data de juntada do comunicado de que trata o art. 232](javascript:void%0x280%0x29;) ou, não havendo esse, a data de juntada da carta aos autos de origem devidamente cumprida, quando a citação ou a intimação se realizar em cumprimento de carta;
+VI - a data de juntada do comunicado de que trata o art. 232 ou, não havendo esse, a data de juntada da carta aos autos de origem devidamente cumprida, quando a citação ou a intimação se realizar em cumprimento de carta;
 
 VII - a data de publicação, quando a intimação se der pelo Diário da Justiça impresso ou eletrônico;
 
@@ -223,7 +223,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 **12. Ato pessoal da Parte.** Quando o ato tiver de ser praticado diretamente pela parte ou por quem, de qualquer forma, participe do processo, sem a intermediação de representante judicial (por exemplo, ato que visa ao cumprimento da sentença) o dia do começo do prazo para cumprimento da determinação judicial corresponderá à data em que se der a comunicação (art. 231, § 3.º, CPC). O prazo é contado a partir do primeiro dia útil subsequente.
 
 **13. Portal Eletrônico.** A intimação pelo Diário da Justiça Eletrônico não se confunde com a intimação pelo Portal Eletrônico. O advogado pode se cadastrar para receber comunicações eletrônicas pelo _Portal_. Nesse caso, como regra específica, as comunicações pelo _Portal_ dispensam as comunicações pelo _Diário_. Como se conta o prazo nessa hipótese?
-O dia útil seguinte à data da consulta ao teor da intimação ou do término do prazo para a sua consulta é o dia da sua fluência. A contagem do prazo terá início no primeiro dia útil que seguir ao da sua fluência <sup>**[1](javascript:void%0x280%0x29)**</sup>. Assim: se a consulta foi realizada na segunda, considera-se realizada a intimação na terça e o prazo começa a ser contado na quarta <sup>**[2](javascript:void%0x280%0x29)**</sup>.
+O dia útil seguinte à data da consulta ao teor da intimação ou do término do prazo para a sua consulta é o dia da sua fluência. A contagem do prazo terá início no primeiro dia útil que seguir ao da sua fluência <sup>**1**</sup>. Assim: se a consulta foi realizada na segunda, considera-se realizada a intimação na terça e o prazo começa a ser contado na quarta <sup>**2**</sup>.
 
 **Art. 232.** Nos atos de comunicação por carta precatória, rogatória ou de ordem, a realização da citação ou da intimação será imediatamente informada, por meio eletrônico, pelo juiz deprecado ao juiz deprecante.
 

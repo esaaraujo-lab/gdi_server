@@ -28,7 +28,7 @@ Livro II. DO PROCESSO DE EXECUÇÃO
 
 **Art. 921.** Suspende-se a execução:
 
-I - nas hipóteses dos [arts. 313 e](javascript:void%0x280%0x29;) [315, no que couber;](javascript:void%0x280%0x29;)
+I - nas hipóteses dos arts. 313 e 315, no que couber;
 
 II - no todo ou em parte, quando recebidos com efeito suspensivo os embargos à execução;
 
@@ -38,7 +38,7 @@ IV - se a alienação dos bens penhorados não se realizar por falta de licitant
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-V - quando concedido o parcelamento de que trata o [art. 916.](javascript:void%0x280%0x29;)
+V - quando concedido o parcelamento de que trata o art. 916.
 
 § 1º Na hipótese do inciso III, o juiz suspenderá a execução pelo prazo de 1 (um) ano, durante o qual se suspenderá a prescrição.
 

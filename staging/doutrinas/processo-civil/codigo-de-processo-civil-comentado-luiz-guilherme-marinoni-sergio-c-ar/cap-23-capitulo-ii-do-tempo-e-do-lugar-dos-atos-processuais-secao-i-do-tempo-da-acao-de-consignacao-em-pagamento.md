@@ -65,7 +65,7 @@ contra, entendendo que a possibilidade de depósitos de prestações periódicas
 
 **Art. 542.** Na petição inicial, o autor requererá:
 
-I - o depósito da quantia ou da coisa devida, a ser efetivado no prazo de 5 (cinco) dias contados do deferimento, ressalvada a hipótese do [art. 539, § 3º;](javascript:void%0x280%0x29;)
+I - o depósito da quantia ou da coisa devida, a ser efetivado no prazo de 5 (cinco) dias contados do deferimento, ressalvada a hipótese do art. 539, § 3º;
 
 II - a citação do réu para levantar o depósito ou oferecer contestação.
 
@@ -151,7 +151,7 @@ CPC, e 344, CC). Pagando, todavia, a qualquer dos pretendidos credores, tendo co
 895), tendo o depósito sido arrestado por força de medida cautelar decretada no Juízo Trabalhista.
 Subsistência do depósito na ação de consignação em pagamento, com o registro do arresto no rosto dos https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=305349f4b060ab74a14178dfb7fb… 7/8 respectivos autos, que surtirá efeitos se a titularidade do depósito for atribuída àquele que está sendo executado no foro trabalhista ou ficará prejudicado se a aludida titularidade for reconhecida a outrem” (STJ, 2.ª Seção, CC 33.543/MT, rel. Min. Ari Pargendler, j. 14.12.2005, _DJ_ 01.02.2006 p. 425).
 
-**Art. 548.** No caso do [art. 547:](javascript:void%0x280%0x29;)
+**Art. 548.** No caso do art. 547:
 
 I - não comparecendo pretendente algum, converter-se-á o depósito em arrecadação de coisas vagas;
 

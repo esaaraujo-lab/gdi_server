@@ -82,7 +82,7 @@ c) em outros casos em que se imponha sua atuação;
 
 IV - aquele que não foi ouvido no processo em que lhe era obrigatória a intervenção.
 
-**Parágrafo único.** [Nas hipóteses do art. 178](javascript:void%0x280%0x29;), o Ministério Público será intimado para intervir como fiscal da ordem jurídica quando não for parte.
+**Parágrafo único.** Nas hipóteses do art. 178, o Ministério Público será intimado para intervir como fiscal da ordem jurídica quando não for parte.
 
 **1. Legitimidade Ativa.** Aquele que foi parte no processo ou o seu sucessor a título universal ou singular, o terceiro juridicamente interessado, o Ministério Público e aquele que deveria ter participado do processo e não participou podem propor ação rescisória. Quem participou como assistente no processo em que proferida a decisão rescindenda tem legitimidade para propor ação rescisória, na medida em que o https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=dde6945df29f24579a93708f709… 7/15
 
@@ -91,7 +91,7 @@ Código reconhece legitimidade ao terceiro juridicamente interessado. Terceiro j
 
 **2. Legitimidade Passiva.** Se a ação rescisória é proposta por uma das partes, a outra deve ser citada para participar do processo. Se havia litisconsórcio no processo anterior, o mesmo deve se formar no processo da ação rescisória. Se a ação rescisória é proposta por terceiro juridicamente interessado ou pelo Ministério Público, demandante e demandado no processo originário devem ser citados para ação rescisória. Ainda que a ação rescisória tenha base em alegação de prevaricação, concussão, corrupção ou impedimento do juiz (art. 966, I e II, CPC), o juiz não está legitimado para participar do processo como demandado. Nessas hipóteses, o juiz legitima-se a participar do processo como assistente da parte demandada (art. 119, CPC), porque ostenta evidente interesse jurídico na improcedência do pedido do
 
-**Art. 968.** A petição inicial será elaborada com observância dos requisitos essenciais do [art. 319,](javascript:void%0x280%0x29;) devendo o autor:
+**Art. 968.** A petição inicial será elaborada com observância dos requisitos essenciais do art. 319, devendo o autor:
 
 I - cumular ao pedido de rescisão, se for o caso, o de novo julgamento do processo;
 
@@ -103,13 +103,13 @@ II - depositar a importância de 5% (cinco por cento) sobre o valor da causa, qu
 
    - Sem correspondência no [CPC/1973](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun).
 
-[§ 3º Além dos casos previstos no art. 330](javascript:void%0x280%0x29;), a petição inicial será indeferida quando não efetuado o depósito exigido pelo inciso II do _caput_ deste artigo.
+§ 3º Além dos casos previstos no art. 330, a petição inicial será indeferida quando não efetuado o depósito exigido pelo inciso II do _caput_ deste artigo.
 
-§ 4º Aplica-se à ação rescisória o disposto no [art. 332](javascript:void%0x280%0x29;).
+§ 4º Aplica-se à ação rescisória o disposto no art. 332.
 
 § 5º Reconhecida a incompetência do tribunal para julgar a ação rescisória, o autor será intimado para emendar a petição inicial, a fim de adequar o objeto da ação rescisória, quando a decisão apontada como rescindenda:
 
-I - não tiver apreciado o mérito e não se enquadrar na situação prevista no [§ 2º do art. 966](javascript:void%0x280%0x29;);
+I - não tiver apreciado o mérito e não se enquadrar na situação prevista no § 2º do art. 966;
 
 II - tiver sido substituída por decisão posterior.
 

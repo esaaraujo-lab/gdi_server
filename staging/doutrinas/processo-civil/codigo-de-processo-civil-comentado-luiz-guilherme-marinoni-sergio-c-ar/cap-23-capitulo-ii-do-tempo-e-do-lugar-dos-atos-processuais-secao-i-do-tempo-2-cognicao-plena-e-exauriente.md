@@ -31,7 +31,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO III. 
 
 ### Da legitimidade para requerer o inventário
 
-**Art. 615.** O requerimento de inventário e de partilha incumbe a quem estiver na posse e na administração do espólio, no prazo estabelecido no [art. 611.](javascript:void%0x280%0x29;)
+**Art. 615.** O requerimento de inventário e de partilha incumbe a quem estiver na posse e na administração do espólio, no prazo estabelecido no art. 611.
 
 **Parágrafo único.** O requerimento será instruído com a certidão de óbito do autor da herança.
 
@@ -106,7 +106,7 @@ Possibilidade. (…) I. Estabelecida, assim que iniciado o processo de inventár
 
 **Art. 618.** Incumbe ao inventariante:
 
-I - representar o espólio ativa e passivamente, em juízo ou fora dele, observando-se, quanto ao dativo, o disposto no [art. 75, § 1º;](javascript:void%0x280%0x29;)
+I - representar o espólio ativa e passivamente, em juízo ou fora dele, observando-se, quanto ao dativo, o disposto no art. 75, § 1º;
 
 II - administrar o espólio, velando-lhe os bens com a mesma diligência que teria se seus fossem;
 
@@ -217,7 +217,7 @@ VI - se sonegar, ocultar ou desviar bens do espólio.
 
 **1. Remoção do Inventariante.** “Constatadas irregularidades no exercício da função de inventariante, pode o juízo do inventário, de ofício, ou a pedido dos demais herdeiros, removê-lo, desde que fundamente sua decisão, fazendo indicação precisa das circunstâncias que o levaram a tanto, indicando, inclusive, quais dos incs.do art. 995 do CPC foram aplicados ao caso. Contudo, deve também obedecer ao quanto disposto no art. 996 do mesmo diploma, ordenando a intimação do inventariante removido para, no prazo da lei, oferecer defesa e indicar quais as provas que pretende produzir” (STJ, 3.ª Turma, REsp 163.741/BA, rel. Min. Waldemar Zveiter, j. 29.06.1999, _DJ_ 10.04.2000, p. 83).
 
-**Art. 623.** [Requerida a remoção com fundamento em qualquer dos incisos do art. 622, será intimado o](javascript:void%0x280%0x29;) inventariante para, no prazo de 15 (quinze) dias, defender-se e produzir provas.
+**Art. 623.** Requerida a remoção com fundamento em qualquer dos incisos do art. 622, será intimado o inventariante para, no prazo de 15 (quinze) dias, defender-se e produzir provas.
 
 **Parágrafo único.** O incidente da remoção correrá em apenso aos autos do inventário.
 
@@ -229,7 +229,7 @@ VI - se sonegar, ocultar ou desviar bens do espólio.
 
 **Art. 624.** Decorrido o prazo, com a defesa do inventariante ou sem ela, o juiz decidirá.
 
-**Parágrafo único.** Se remover o inventariante, o juiz nomeará outro, observada a ordem estabelecida no [art. 617.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Se remover o inventariante, o juiz nomeará outro, observada a ordem estabelecida no art. 617.
 
 **1. Nova Nomeação.** A nova nomeação tem de observar, a princípio, a ordem estabelecida no art. 617, CPC (art. 624, CPC). “A ordem de nomeação de inventariante insculpida no art. 990 do CPC deve ser rigorosamente observada, excetuando-se as hipóteses em que o magistrado tenha fundadas razões para desconsiderá-la, com o fim de evitar tumultos processuais desnecessários ou mesmo a sonegação de bens, como no caso, em face da patente litigiosidade existente entre as partes” (STJ, 4.ª Turma, REsp 283.994/SP, rel. Min. César Asfor Rocha, j. 06.03.2001, _DJ_ 07.05.2001, p. 150).
 

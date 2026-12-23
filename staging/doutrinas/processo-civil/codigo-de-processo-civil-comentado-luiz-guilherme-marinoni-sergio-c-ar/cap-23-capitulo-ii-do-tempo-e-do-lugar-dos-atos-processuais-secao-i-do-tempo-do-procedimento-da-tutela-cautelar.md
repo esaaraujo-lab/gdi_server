@@ -6,7 +6,7 @@
 
 **Art. 305.** A petição inicial da ação que visa à prestação de tutela cautelar em caráter antecedente indicará a lide e seu fundamento, a exposição sumária do direito que se objetiva assegurar e o perigo de dano ou o risco ao resultado útil do processo.
 
-**Parágrafo único.** Caso entenda que o pedido a que se refere o _caput_ tem natureza antecipada, o juiz observará o disposto no [art. 303.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Caso entenda que o pedido a que se refere o _caput_ tem natureza antecipada, o juiz observará o disposto no art. 303.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -36,9 +36,9 @@ Portanto, a não apresentação de contestação presume que as alegações de f
 
 § 2º A causa de pedir poderá ser aditada no momento de formulação do pedido principal.
 
-§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na forma do [art. 334, por seus advogados ou pessoalmente, sem necessidade de nova citação do réu.](javascript:void%0x280%0x29;)
+§ 3º Apresentado o pedido principal, as partes serão intimadas para a audiência de conciliação ou de mediação, na forma do art. 334, por seus advogados ou pessoalmente, sem necessidade de nova citação do réu.
 
-§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do [art. 335.](javascript:void%0x280%0x29;)
+§ 4º Não havendo autocomposição, o prazo para contestação será contado na forma do art. 335.
 
 **1. Referibilidade.** Como a tutela cautelar está ligada à tutela satisfativa pelo vínculo da referibilidade, prevê-se que da efetivação da decisão que concede a liminar cautelar flui o prazo de trinta dias para propositura da ação visando à tutela satisfativa (art. 308, CPC). Sendo a tutela cautelar uma tutela referível à tutela satisfativa, violaria o direito fundamental à segurança jurídica do demandado a sua eficácia temporalmente indefinida, sem que tivesse o autor o ônus de propor também ação para a obtenção da tutela satisfativa. Tal como o direito anterior, o novo Código nada dispõe a respeito da fluência do prazo para a propositura da ação visando à tutela satisfativa no caso em que a liminar cautelar é indeferida e, portanto, nada há para ser efetivado. O mesmo vale para o caso em que a liminar não é requerida. Nesse caso, o prazo só começará a fluir se a sentença cautelar acolher o pedido de tutela conservativa – hipótese em que o prazo para propositura da ação visando à tutela satisfativa será de trinta dias da efetivação da tutela cautelar.
 
@@ -116,7 +116,7 @@ Sem Nome Livro VI. DA FORMAÇÃO, DA SUSPENSÃO E DA EXTINÇÃO DO PROCESSO Lei 
 
 ### DA FORMAÇÃO DO PROCESSO
 
-**Art. 312.** Considera-se proposta a ação quando a petição inicial for protocolada, todavia, a propositura da ação só produz quanto ao réu os efeitos mencionados no [art. 240](javascript:void%0x280%0x29;) depois que for validamente citado.
+**Art. 312.** Considera-se proposta a ação quando a petição inicial for protocolada, todavia, a propositura da ação só produz quanto ao réu os efeitos mencionados no art. 240 depois que for validamente citado.
 
 **1. Formação do processo.** O processo civil começa por iniciativa da parte. Vale dizer: por meio da propositura da ação (art. 2.º, CPC). O processo é formado no exato momento em que a demanda é exercida em juízo: a partir daí o processo existe. Em outras palavras, o processo não tem a sua existência condicionada à citação do réu ou ao seu comparecimento.
 Tanto isso é assim no sistema jurídico brasileiro que o processo pode ser extinto – o que obviamente pressupõe a sua existência – antes da citação do réu (arts. 330 e 332, CPC).
@@ -166,7 +166,7 @@ IX - pelo parto ou pela concessão de adoção, quando a advogada responsável p
 
 X - quando o advogado responsável pelo processo constituir o único patrono da causa e tornar-se pai. _* Inciso X_ _acrescentado pela Lei 13.363/2016._
 
-§ 1º Na hipótese do inciso I, o juiz suspenderá o processo, nos termos do [art. 689.](javascript:void%0x280%0x29;)
+§ 1º Na hipótese do inciso I, o juiz suspenderá o processo, nos termos do art. 689.
 
 § 2º Não ajuizada ação de habilitação, ao tomar conhecimento da morte, o juiz determinará a suspensão do processo e observará o seguinte:
 

@@ -90,7 +90,7 @@ VI - não conter manifesta ofensa à ordem pública.
 
 https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=455b31745342c43094bbc6d0935… 4/6
 
-**Parágrafo único.** Para a concessão do exequatur às cartas rogatórias, observar-se-ão os pressupostos previstos no _caput_ deste artigo e no [art. 962, § 2º.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Para a concessão do exequatur às cartas rogatórias, observar-se-ão os pressupostos previstos no _caput_ deste artigo e no art. 962, § 2º.
 
 **1. Homologação.** São requisitos indispensáveis para homologação de sentença estrangeira constam dos arts. 963, CPC, e RISTJ. A sentença estrangeira tem de ter sido proferida por autoridade competente, as partes têm de ter sido regularmente citadas ou haver-se legalmente verificado a revelia, a sentença estrangeira tem de ter transitado em julgado e estar autenticada pelo cônsul brasileiro, acompanhada de tradução por tradutor oficial ou juramentado no Brasil (arts. 963, V, CPC, e RISTJ). Não será homologada sentença estrangeira que ofenda a ordem pública, aí obviamente incluída a ofensa à soberania (arts. 963, VI, CPC, e RISTJ). Ao Superior Tribunal de Justiça é vedado reexaminar o mérito da decisão homologanda
 

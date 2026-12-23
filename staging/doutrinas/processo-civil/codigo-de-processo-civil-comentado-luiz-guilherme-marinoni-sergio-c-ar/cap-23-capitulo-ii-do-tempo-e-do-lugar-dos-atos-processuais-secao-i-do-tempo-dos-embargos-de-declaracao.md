@@ -18,7 +18,7 @@ III - corrigir erro material.
 
 I - deixe de se manifestar sobre tese firmada em julgamento de casos repetitivos ou em incidente de assunção de competência aplicável ao caso sob julgamento;
 
-II - incorra em qualquer das condutas descritas no [art. 489, § 1º.](javascript:void%0x280%0x29;)
+II - incorra em qualquer das condutas descritas no art. 489, § 1º.
 
 **1. Cabimento.** Os embargos de declaração visam a aperfeiçoar as decisões judiciais, propiciando uma tutela jurisdicional clara e completa. Os embargos declaratórios não têm por finalidade revisar ou anular as decisões judiciais (STJ, 2.ª Turma, EDcl no REsp 930.515/SP, rel. Min. Castro Meira, j. 02.10.2007, _DJ_ 18.10.2007, p. 338). Apenas excepcionalmente, em face de aclaramento de obscuridade, desfazimento de contradição ou supressão de omissão, é que se prestam os embargos de declaração a modificar o julgado (como reconhece o art. 1.023, § 2.º, CPC). Cabem embargos declaratórios quando a parte narra obscuridade, contradição ou omissão em qualquer espécie de decisão judicial – decisões interlocutórias, sentenças, acórdãos ou decisões monocráticas de relator (STJ, 1.ª Turma, REsp 762.384/SP, rel. Min.
 Teori Zavascki, j. 06.12.2005, _DJ_ 19.12.2005, p. 262). Os embargos declaratórios constituem poderoso instrumento de colaboração no processo, permitindo um juízo plural, aberto e ponderado a partir de um diálogo que visa a um efetivo aperfeiçoamento da tutela jurisdicional.
@@ -40,7 +40,7 @@ Assusete Magalhães, j. 09.08.2016, _DJe_ 22.08.2016).
 
 **Art. 1.023.** Os embargos serão opostos, no prazo de 5 (cinco) dias, em petição dirigida ao juiz, com indicação do erro, obscuridade, contradição ou omissão, e não se sujeitam a preparo.
 
-§ 1º Aplica-se aos embargos de declaração o [art. 229.](javascript:void%0x280%0x29;)
+§ 1º Aplica-se aos embargos de declaração o art. 229.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

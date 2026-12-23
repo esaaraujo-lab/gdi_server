@@ -148,7 +148,7 @@ Para que não configure, no entanto, aceitação tácita da decisão, e o recurs
 
 § 1º Os sujeitos previstos no _caput_ considerar-se-ão intimados em audiência quando nesta for proferida a decisão.
 
-[§ 2º Aplica-se o disposto no art. 231, incisos I a VI, ao prazo de interposição de recurso pelo réu](javascript:void%0x280%0x29;) contra decisão proferida anteriormente à citação.
+§ 2º Aplica-se o disposto no art. 231, incisos I a VI, ao prazo de interposição de recurso pelo réu contra decisão proferida anteriormente à citação.
 
    - Sem correspondência no [CPC/1973](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun).
 

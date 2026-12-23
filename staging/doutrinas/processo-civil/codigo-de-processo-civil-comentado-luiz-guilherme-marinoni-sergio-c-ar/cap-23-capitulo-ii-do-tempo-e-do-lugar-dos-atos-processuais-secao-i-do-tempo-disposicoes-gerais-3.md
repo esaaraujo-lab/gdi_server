@@ -70,9 +70,9 @@ Livro V. DA TUTELA PROVISÓRIA TÍTULO II. DA TUTELA DE URGÊNCIA Capítulo II. 
 
 I - o autor deverá aditar a petição inicial, com a complementação de sua argumentação, a juntada de novos documentos e a confirmação do pedido de tutela final, em 15 (quinze) dias ou em outro prazo maior que o juiz fixar;
 
-II - o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do [art. 334;](javascript:void%0x280%0x29;)
+II - o réu será citado e intimado para a audiência de conciliação ou de mediação na forma do art. 334;
 
-III - não havendo autocomposição, o prazo para contestação será contado na forma do [art. 335.](javascript:void%0x280%0x29;)
+III - não havendo autocomposição, o prazo para contestação será contado na forma do art. 335.
 
 § 2º Não realizado o aditamento a que se refere o inciso I do § 1º deste artigo, o processo será extinto sem resolução do mérito.
 
@@ -93,7 +93,7 @@ III - não havendo autocomposição, o prazo para contestação será contado na
 **4. Procedimento.** Concedida a tutela antecipada na forma antecedente, tem o autor o ônus de aditar a petição inicial com a complementação da sua argumentação, a juntada de novos documentos e a confirmação do pedido de tutela final, em quinze dias ou em outro prazo que o juiz fixar (art. 303, § 1.º, I, CPC). O aditamento da petição inicial dar-se-á nos mesmos autos, sem incidência de novas custas processuais (art. 303, § 3.º, CPC). Não realizado o aditamento, o processo será extinto sem resolução do mérito (art. 303, § 2.º, CPC). Realizado o aditamento, o réu será citado para a audiência de conciliação ou de mediação (art. 334, CPC). Não havendo autocomposição, começará a fluir o prazo para contestação (art.
 335, CPC). Não concedida a tutela antecipada, o órgão jurisdicional determinará o aditamento da petição inicial em até cinco dias. Não sendo aditada, a petição inicial será indeferida e o processo extinto sem resolução do mérito (art. 303, § 6.º, CPC). O legislador fala em emenda à petição inicial. É certo, porém, que não se trata propriamente da emenda à petição inicial que se refere o art. 321, CPC: trata-se de aditamento da petição inicial a fim de que o processo, em sendo o caso, desenvolva-se regularmente. Em suma: é o aditamento a que se refere o art. 303, § 1.º, I, CPC.
 
-**Art. 304.** [A tutela antecipada, concedida nos termos do art. 303, torna-se estável se da decisão que a conceder não for](javascript:void%0x280%0x29;) interposto o respectivo recurso.
+**Art. 304.** A tutela antecipada, concedida nos termos do art. 303, torna-se estável se da decisão que a conceder não for interposto o respectivo recurso.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

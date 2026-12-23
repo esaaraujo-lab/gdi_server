@@ -107,7 +107,7 @@ III - seja adequado para todos os pedidos o tipo de procedimento.
 
 § 2º Quando, para cada pedido, corresponder tipo diverso de procedimento, será admitida a cumulação se o autor empregar o procedimento comum, sem prejuízo do emprego das técnicas processuais diferenciadas previstas nos procedimentos especiais a que se sujeitam um ou mais pedidos cumulados, que não forem incompatíveis com as disposições sobre o procedimento comum.
 
-§ 3º O inciso I do § 1º não se aplica às cumulações de pedidos de que trata o art. [326.](javascript:void%0x280%0x29;)
+§ 3º O inciso I do § 1º não se aplica às cumulações de pedidos de que trata o art. 326.
 
 **1. Cumulação simples.** O art. 327, CPC, permite a cumulação simples de pedidos. Fundamental para caracterização dessa espécie de cumulação é a autonomia existente entre os pedidos cumulados – a apreciação de um é totalmente independente em relação à apreciação do outro. Em outras palavras, permite-se ao autor, via cumulação simples, formular dois ou mais pedidos contra o réu que poderiam ser objeto de “ações” distintas. O juiz tem o dever de examinar todos os pedidos formulados em regime de cumulação simples. Sucumbindo o autor quanto a qualquer um dos pedidos cumulados, tem interesse recursal. A possibilidade de cumulação simples responde a um imperativo de economia processual.
 

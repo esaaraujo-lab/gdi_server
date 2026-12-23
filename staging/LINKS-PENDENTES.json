@@ -1,0 +1,740 @@
+{
+ "descricao": "Links internos quebrados justificados: alvo não publicado neste repo. Validador conta à parte; publicar o alvo remove a entrada.",
+ "justificados": [
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-2024-cb.md",
+   "link": "img_p3_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-2024-cb.md",
+   "link": "img_p3_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-2024-cb.md",
+   "link": "img_p4_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-2024-cb.md",
+   "link": "img_p4_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-2024-cb.md",
+   "link": "img_p4_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-2024-cb.md",
+   "link": "img_p4_4.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-2024-gabarito-cb.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-economia-2024-ce.md",
+   "link": "img_p2_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-economia-2024-ce.md",
+   "link": "img_p2_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-economia-2024-gabarito-ce.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/bcb-analista-ti-2024-gabarito-ce.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/inss-tecnico-2022-cb.md",
+   "link": "img_p3_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/inss-tecnico-2022-cb.md",
+   "link": "img_p3_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/inss-tecnico-2022-cb.md",
+   "link": "img_p3_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/inss-tecnico-2022-gabarito-cb.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/inss-tecnico-2022-gabarito-ce.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2021-gabarito.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2021.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2021.md",
+   "link": "img_p1_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2021.md",
+   "link": "img_p7_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2021.md",
+   "link": "img_p7_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2021.md",
+   "link": "img_p8_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2025-gabarito-bloco1.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2025-gabarito-bloco2.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-agente-2025-gabarito-ce.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-delegado-2025-gabarito.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/pf-escrivao-2025-gabarito-ce.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/prf-policial-2021-gabarito-ingles.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/prf-policial-2021-gabarito.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/prf-policial-2021.md",
+   "link": "img_p3_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/tcu-auditor-2026-ce.md",
+   "link": "img_p2_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/tcu-auditor-2026-gabarito-ce.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/tcu-tecnico-2025-cb.md",
+   "link": "img_p3_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/tcu-tecnico-2025-cb.md",
+   "link": "img_p3_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/tcu-tecnico-2025-gabarito.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/tse-tecnico-adm-2024-gabarito-cb.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/cebraspe-concursos/tse-tecnico-adm-2024-gabarito-ce.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/fcc-concursos/trepb-tecnico-2015.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/fcc-trt/trt18-tecnico-2023-gabarito.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p19_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p19_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p22_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p23_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p23_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p24_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p24_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p27_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p27_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p27_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2017-dia2.md",
+   "link": "img_p28_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p5_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p9_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p11_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p14_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p21_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p23_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p23_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p24_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p24_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p24_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p24_4.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p24_5.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p25_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2018-dia2.md",
+   "link": "img_p28_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2019-dia2.md",
+   "link": "img_p7_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2019-dia2.md",
+   "link": "img_p10_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2019-dia2.md",
+   "link": "img_p13_4.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2019-dia2.md",
+   "link": "img_p17_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2019-dia2.md",
+   "link": "img_p17_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p2_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p16_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p21_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p27_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p30_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p30_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p30_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p30_4.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p30_5.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p30_6.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p31_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2020-dia2.md",
+   "link": "img_p31_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p2_7.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p2_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p7_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p7_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p7_4.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p7_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p7_5.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_4.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_5.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_6.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_7.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_8.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_9.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_10.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_11.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_12.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_13.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_14.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_15.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_26.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_27.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_28.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_29.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_30.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_31.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_32.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_33.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_34.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p12_35.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2021-dia2.md",
+   "link": "img_p23_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2022-dia2.md",
+   "link": "img_p1_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2022-dia2.md",
+   "link": "img_p13_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2022-dia2.md",
+   "link": "img_p14_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2022-dia2.md",
+   "link": "img_p16_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p2_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p3_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p4_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p4_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p12_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p15_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p15_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p18_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p20_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p24_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p26_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia1.md",
+   "link": "img_p31_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia2.md",
+   "link": "img_p7_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia2.md",
+   "link": "img_p15_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia2.md",
+   "link": "img_p19_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia2.md",
+   "link": "img_p25_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/enem/enem-2023-dia2.md",
+   "link": "img_p31_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/unicamp/unicamp-2018-fase1.md",
+   "link": "unicamp-2018-gabarito.md",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/provas/vestibulares/unicamp/unicamp-2019-fase1.md",
+   "link": "milimol·L-1",
+   "motivo": "notação no texto da prova, não é link; falso positivo declarado"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/direito-administrativo-conhecimentos-basicos.md",
+   "link": "img_p3_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/direito-administrativo-conhecimentos-basicos.md",
+   "link": "img_p3_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas.md",
+   "link": "img_p2_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas.md",
+   "link": "img_p2_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos.md",
+   "link": "img_p4_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos.md",
+   "link": "img_p4_2.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos.md",
+   "link": "img_p4_3.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos.md",
+   "link": "img_p4_4.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  },
+  {
+   "arquivo": "staging/bancas/questoes/cebraspe/tcu-auditor-2026/conhecimentos-especificos-auditoria-de-tecnologia-da-informacao.md",
+   "link": "img_p2_1.png",
+   "motivo": "imagem/gabarito da prova não publicado neste repo; ausência declarada"
+  }
+ ]
+}

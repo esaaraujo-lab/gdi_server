@@ -165,7 +165,7 @@ Sálvio de Figueiredo Teixeira, j. 18.06.1998, _DJ_ 21.09.1998, p. 166). O compa
 **4. Intimação do Exequente.** O Código de Processo Civil não impõe a intimação do exequente, de modo que a sua ausência não gera qualquer efeito a respeito da validade ou da eficácia do leilão público.
 Não há falar em nulidade da alienação por ausência de intimação do exequente.
 
-**Art. 888.** Não se realizando o leilão por qualquer motivo, o juiz mandará publicar a transferência, observando-se o disposto no [art. 887.](javascript:void%0x280%0x29;)
+**Art. 888.** Não se realizando o leilão por qualquer motivo, o juiz mandará publicar a transferência, observando-se o disposto no art. 887.
 
 **Parágrafo único.** O escrivão, o chefe de secretaria ou o leiloeiro que culposamente der causa à transferência responde pelas despesas da nova publicação, podendo o juiz aplicar-lhe a pena de suspensão por 5 (cinco) dias a 3 (três) meses, em procedimento administrativo regular.
 

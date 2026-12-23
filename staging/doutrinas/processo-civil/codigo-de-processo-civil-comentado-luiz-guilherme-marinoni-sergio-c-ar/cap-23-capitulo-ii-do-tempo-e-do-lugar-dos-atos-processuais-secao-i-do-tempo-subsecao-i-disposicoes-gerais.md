@@ -32,7 +32,7 @@ I - ao tribunal superior respectivo, no período compreendido entre a publicaç�
 
 II - ao relator, se já distribuído o recurso;
 
-III - ao presidente ou ao vice-presidente do tribunal recorrido, no período compreendido entre a interposição do recurso e a publicação da decisão de admissão do recurso, assim como no caso de o [recurso ter sido sobrestado, nos termos do art. 1.037](javascript:void%0x280%0x29;). _* Inciso III do § 5.º com redação determinada_ _pela Lei 13.256/2016._
+III - ao presidente ou ao vice-presidente do tribunal recorrido, no período compreendido entre a interposição do recurso e a publicação da decisão de admissão do recurso, assim como no caso de o recurso ter sido sobrestado, nos termos do art. 1.037. _* Inciso III do § 5.º com redação determinada_ _pela Lei 13.256/2016._
 
 **1. Cabimento.** Trata-se de preliminar recursal. O recorrente tem o ônus de demonstrar preliminarmente
 
@@ -106,7 +106,7 @@ b) o recurso tenha sido selecionado como representativo da controvérsia; ou htt
 
    - Sem correspondência no [CPC/1973](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun).
 
-§ 2º Da decisão proferida com fundamento nos incisos I e III caberá agravo interno, nos termos do [art. 1.021](javascript:void%0x280%0x29;). _* Artigo com redação determinada pela Lei 13.256/2016._
+§ 2º Da decisão proferida com fundamento nos incisos I e III caberá agravo interno, nos termos do art. 1.021. _* Artigo com redação determinada pela Lei 13.256/2016._
 
 **1. Contrarrazões.** Recebida a petição do recurso no tribunal de origem, o recorrido será intimado para apresentar contrarrazões no prazo de 15 (quinze) dias, findo o qual os autos serão remetidos ao presidente ou ao vice-presidente do tribunal recorrido. Trata-se de óbvia manifestação do direito ao contraditório.
 

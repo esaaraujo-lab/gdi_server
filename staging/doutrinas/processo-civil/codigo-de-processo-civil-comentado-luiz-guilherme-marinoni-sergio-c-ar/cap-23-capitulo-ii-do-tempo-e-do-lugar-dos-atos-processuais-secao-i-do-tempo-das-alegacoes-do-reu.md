@@ -4,7 +4,7 @@
 <!-- /CARTAO -->
 ### Das alegações do réu
 
-**Art. 351.** [Se o réu alegar qualquer das matérias enumeradas no art. 337, o juiz determinará a oitiva do autor no prazo de](javascript:void%0x280%0x29;) 15 (quinze) dias, permitindo-lhe a produção de prova.
+**Art. 351.** Se o réu alegar qualquer das matérias enumeradas no art. 337, o juiz determinará a oitiva do autor no prazo de 15 (quinze) dias, permitindo-lhe a produção de prova.
 
 **1. Preliminares.** Se o réu levanta na contestação questões preliminares, tem o autor o direito de se manifestar a respeito. A propósito, se o demandado alega questões preliminares processuais e materiais (defesas indiretas de mérito), o prazo não é somado: o prazo para replicar é o mesmo de 15 (quinze) dias. Os prazos dos arts. 350 e 351, CPC, não são cumulativos, tendo o autor que falar a respeito no prazo de 15 (quinze) dias. Evidentemente, faculta-se ao demandante provar as suas alegações por quaisquer meios disponíveis (arts. 351 e 369, CPC).
 
@@ -37,7 +37,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO I. DO
 
 ### Da extinção do processo
 
-**Art. 354.** Ocorrendo qualquer das hipóteses previstas nos arts. [485](javascript:void%0x280%0x29;) e [487, incisos II e III, o juiz proferirá sentença.](javascript:void%0x280%0x29;)
+**Art. 354.** Ocorrendo qualquer das hipóteses previstas nos arts. 485 e 487, incisos II e III, o juiz proferirá sentença.
 
 **Parágrafo único.** A decisão a que se refere o _caput_ pode dizer respeito a apenas parcela do processo, caso em que será impugnável por agravo de instrumento.
 
@@ -63,7 +63,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO I. DO
 
 I - não houver necessidade de produção de outras provas;
 
-II - o réu for revel, ocorrer o efeito previsto no [art. 344](javascript:void%0x280%0x29;) e não houver requerimento de prova, na forma do [art. 349.](javascript:void%0x280%0x29;)
+II - o réu for revel, ocorrer o efeito previsto no art. 344 e não houver requerimento de prova, na forma do art. 349.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -99,7 +99,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO I. DO
 
 I - mostrar-se incontroverso;
 
-II - estiver em condições de imediato julgamento, nos termos do [art. 355.](javascript:void%0x280%0x29;)
+II - estiver em condições de imediato julgamento, nos termos do art. 355.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -148,7 +148,7 @@ I - resolver as questões processuais pendentes, se houver;
 
 II - delimitar as questões de fato sobre as quais recairá a atividade probatória, especificando os meios de prova admitidos;
 
-III - definir a distribuição do ônus da prova, observado o [art. 373;](javascript:void%0x280%0x29;)
+III - definir a distribuição do ônus da prova, observado o art. 373;
 
 IV - delimitar as questões de direito relevantes para a decisão do mérito;
 
@@ -172,7 +172,7 @@ V - designar, se necessário, audiência de instrução e julgamento.
 
 https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=30c0b5a668154df0ddfe48e6b5d4… 2/4
 
-[§ 8º Caso tenha sido determinada a produção de prova pericial, o juiz deve observar o disposto no art. 465 e, se](javascript:void%0x280%0x29;) possível, estabelecer, desde logo, calendário para sua realização.
+§ 8º Caso tenha sido determinada a produção de prova pericial, o juiz deve observar o disposto no art. 465 e, se possível, estabelecer, desde logo, calendário para sua realização.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

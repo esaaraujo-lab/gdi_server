@@ -72,7 +72,7 @@ Hermenêutica e direitos humanos: a norma mais favorável como critério que dev
 
 § 3º O disposto no § 1º não se aplica aos casos de penhora realizada na presença do executado, que se reputa intimado.
 
-§ 4º Considera-se realizada a intimação a que se refere o § 2º quando o executado houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do [art. 274.](javascript:void%0x280%0x29;)
+§ 4º Considera-se realizada a intimação a que se refere o § 2º quando o executado houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do art. 274.
 
 **1. Penhora e intimação do executado.** Realizada a penhora, deve o executado ser prontamente intimado. Essa intimação será feita, em regra, na pessoa do advogado do executado (art. 841, § 1.º, CPC).
 Porém, se ele não tiver advogado, deverá ser pessoal, preferencialmente por via postal (art. 841, § 2.º, https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=b9d55fe405bce22d6e7a9286b6d… 4/6

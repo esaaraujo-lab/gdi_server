@@ -61,11 +61,11 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **2. Outros Meios.** Além da forma física tradicional e da forma eletrônica, as cartas também poderão ser expedidas por telefone e por telegrama. O que determina a forma pela qual a carta é expedida é a necessidade evidenciada pelo caso concreto, notadamente a maior ou menor urgência no seu cumprimento e os meios mais disponíveis mais adequados para atendê-la (arts. 5.º, XXXV, CF, e 3.º, CPC).
 
-**Art. 264.** A carta de ordem e a carta precatória por meio eletrônico, por telefone ou por telegrama conterão, em resumo substancial, os requisitos mencionados no [art. 250, especialmente no que se refere à aferição da autenticidade.](javascript:void%0x280%0x29;)
+**Art. 264.** A carta de ordem e a carta precatória por meio eletrônico, por telefone ou por telegrama conterão, em resumo substancial, os requisitos mencionados no art. 250, especialmente no que se refere à aferição da autenticidade.
 
 **1. Resumo Substancial.** Quando transferidas por meio eletrônico, telefone ou telegrama, as cartas conterão em resumo substancial os requisitos do art. 260, CPC (a alusão ao art. 250, CPC, é provavelmente um erro material de remissão), especialmente aqueles destinados a permitir a aferição da autenticidade (assinatura do juiz).
 
-**Art. 265.** O secretário do tribunal, o escrivão ou o chefe de secretaria do juízo deprecante transmitirá, por telefone, a carta de ordem ou a carta precatória ao juízo em que houver de se cumprir o ato, por intermédio do escrivão do primeiro ofício da primeira vara, se houver na comarca mais de um ofício ou de uma vara, observando-se, quanto aos requisitos, o disposto no [art. 264.](javascript:void%0x280%0x29;)
+**Art. 265.** O secretário do tribunal, o escrivão ou o chefe de secretaria do juízo deprecante transmitirá, por telefone, a carta de ordem ou a carta precatória ao juízo em que houver de se cumprir o ato, por intermédio do escrivão do primeiro ofício da primeira vara, se houver na comarca mais de um ofício ou de uma vara, observando-se, quanto aos requisitos, o disposto no art. 264.
 
 § 1º O escrivão ou o chefe de secretaria, no mesmo dia ou no dia útil imediato, telefonará ou enviará mensagem eletrônica ao secretário do tribunal, ao escrivão ou ao chefe de secretaria do juízo deprecante, lendo-lhe os termos da carta e solicitando-lhe que os confirme.
 

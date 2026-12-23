@@ -126,7 +126,7 @@ II - se verificar, posteriormente à avaliação, que houve majoração ou dimin
 
 III - o juiz tiver fundada dúvida sobre o valor atribuído ao bem na primeira avaliação.
 
-**Parágrafo único.** Aplica-se o [art. 480](javascript:void%0x280%0x29;) à nova avaliação prevista no inciso III do _caput_ deste artigo.
+**Parágrafo único.** Aplica-se o art. 480 à nova avaliação prevista no inciso III do _caput_ deste artigo.
 
 **1. Nova Avaliação.** As hipóteses em que é permitida nova avaliação estão taxativamente arroladas no art. 873, CPC (STJ, 4.ª Turma, Ag 884.882/PR, rel. Min. Massami Uyeda, j. 06.11.2007, _DJ_ 14.11.2007). O juiz pode determinar inclusive de ofício nova avaliação, porque se trata de providência que densifica o direito fundamental ao justo processo executivo (art. 5.º, LIV, CF), na medida em que visa a impedir o enriquecimento sem causa tanto do exequente como do adquirente do bem penhorado em detrimento do executado, evitando a expropriação por valor incompatível com aquele que efetivamente merece o bem constrito (STJ, 3.ª Turma, REsp 299.120/MS, rel. Min. Humberto Gomes de Barros, j. 12.04.2005, _DJ_ 09.05.2005, p. 388).
 
@@ -178,9 +178,9 @@ I - pelo Diário da Justiça, na pessoa de seu advogado constituído nos autos;
 
 II - por carta com aviso de recebimento, quando representado pela Defensoria Pública ou quando não tiver procurador constituído nos autos;
 
-[III - por meio eletrônico, quando, sendo o caso do § 1º do art. 246, não tiver procurador constituído](javascript:void%0x280%0x29;) nos autos.
+III - por meio eletrônico, quando, sendo o caso do § 1º do art. 246, não tiver procurador constituído nos autos.
 
-§ 2º Considera-se realizada a intimação quando o executado houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no [art. 274, parágrafo único.](javascript:void%0x280%0x29;)
+§ 2º Considera-se realizada a intimação quando o executado houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no art. 274, parágrafo único.
 
 § 3º Se o executado, citado por edital, não tiver procurador constituído nos autos, é dispensável a intimação prevista no § 1º.
 
@@ -192,7 +192,7 @@ I - inferior ao dos bens, o requerente da adjudicação depositará de imediato 
 
 II - superior ao dos bens, a execução prosseguirá pelo saldo remanescente.
 
-§ 5º Idêntico direito pode ser exercido por aqueles indicados no [art. 889, incisos II a VIII, pelos](javascript:void%0x280%0x29;) credores concorrentes que hajam penhorado o mesmo bem, pelo cônjuge, pelo companheiro, pelos descendentes ou pelos ascendentes do executado.
+§ 5º Idêntico direito pode ser exercido por aqueles indicados no art. 889, incisos II a VIII, pelos credores concorrentes que hajam penhorado o mesmo bem, pelo cônjuge, pelo companheiro, pelos descendentes ou pelos ascendentes do executado.
 
 § 6º Se houver mais de um pretendente, proceder-se-á a licitação entre eles, tendo preferência, em caso de igualdade de oferta, o cônjuge, o companheiro, o descendente ou o ascendente, nessa ordem.
 

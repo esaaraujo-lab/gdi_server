@@ -10,7 +10,7 @@
 
 § 2º Considera-se terceiro, para ajuizamento dos embargos:
 
-I - o cônjuge ou companheiro, quando defende a posse de bens próprios ou de sua meação, ressalvado o disposto no [art. 843;](javascript:void%0x280%0x29;)
+I - o cônjuge ou companheiro, quando defende a posse de bens próprios ou de sua meação, ressalvado o disposto no art. 843;
 
 II - o adquirente de bens cuja constrição decorreu de decisão que declara a ineficácia da alienação realizada em fraude à execução;
 

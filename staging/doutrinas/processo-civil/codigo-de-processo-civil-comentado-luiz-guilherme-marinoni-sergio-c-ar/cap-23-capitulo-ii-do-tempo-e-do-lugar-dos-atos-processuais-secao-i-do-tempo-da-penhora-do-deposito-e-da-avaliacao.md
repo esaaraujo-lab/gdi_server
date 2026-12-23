@@ -50,7 +50,7 @@ XII - os créditos oriundos de alienação de unidades imobiliárias, sob regime
 
 § 1º A impenhorabilidade não é oponível à execução de dívida relativa ao próprio bem, inclusive àquela contraída para sua aquisição.
 
-§ 2º O disposto nos incisos IV e X do _caput_ não se aplica à hipótese de penhora para pagamento de prestação alimentícia, independentemente de sua origem, bem como às importâncias excedentes a [50 (cinquenta) salários mínimos mensais, devendo a constrição observar o disposto no art. 528, § 8º,](javascript:void%0x280%0x29;) e no [art. 529, § 3º.](javascript:void%0x280%0x29;)
+§ 2º O disposto nos incisos IV e X do _caput_ não se aplica à hipótese de penhora para pagamento de prestação alimentícia, independentemente de sua origem, bem como às importâncias excedentes a 50 (cinquenta) salários mínimos mensais, devendo a constrição observar o disposto no art. 528, § 8º, e no art. 529, § 3º.
 
 § 3º Incluem-se na impenhorabilidade prevista no inciso V do _caput_ os equipamentos, os implementos e as máquinas agrícolas pertencentes a pessoa física ou a empresa individual produtora rural, exceto quando tais bens tenham sido objeto de financiamento e estejam vinculados em garantia a negócio jurídico ou quando respondam por dívida de natureza alimentar, trabalhista ou previdenciária.
 

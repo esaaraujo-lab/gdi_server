@@ -37,7 +37,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **8. Preferência Legal.** A preferência legal é aquela posta no art. 1.984, CC: na falta de testamenteiro nomeado pelo testador, a execução testamentária compete a um dos cônjuges, e, em falta destes, ao herdeiro nomeado pelo juiz. Inexistindo um e outro, a nomeação será livre pelo juiz, ressalvada previsão específica em lei local. O Código de Processo Civil silencia a respeito.
 
-**Art. 736.** Qualquer interessado, exibindo o traslado ou a certidão de testamento público, poderá requerer ao juiz que ordene o seu cumprimento, observando-se, no que couber, o disposto nos parágrafos do [art. 735.](javascript:void%0x280%0x29;)
+**Art. 736.** Qualquer interessado, exibindo o traslado ou a certidão de testamento público, poderá requerer ao juiz que ordene o seu cumprimento, observando-se, no que couber, o disposto nos parágrafos do art. 735.
 
 **1. Testamento Público.** É o testamento escrito pelo tabelião e acessível desde logo a quem interessar possa. Os arts. 1.864 a 1.867, CC, disciplinam o assunto. O testamento público é regido, quanto à sua abertura, registro e cumprimento, pelo art. 735, CPC (art. 736, CPC).
 
@@ -49,7 +49,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 § 3º Aplica-se o disposto neste artigo ao codicilo e aos testamentos marítimo, aeronáutico, militar e nuncupativo.
 
-§ 4º Observar-se-á, no cumprimento do testamento, o disposto nos parágrafos do [art. 735.](javascript:void%0x280%0x29;)
+§ 4º Observar-se-á, no cumprimento do testamento, o disposto nos parágrafos do art. 735.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -111,7 +111,7 @@ IV - apresentar mensalmente ao juiz balancete da receita e da despesa;
 
 V - prestar contas ao final de sua gestão.
 
-§ 2º Aplica-se ao curador o disposto nos arts. [159 a](javascript:void%0x280%0x29;) [161.](javascript:void%0x280%0x29;)
+§ 2º Aplica-se ao curador o disposto nos arts. 159 a 161.
 
 **1. Curador.** É função institucional de a Defensoria Pública atuar como curador especial nos casos previstos em lei (art. 72, parágrafo único, CPC; art. 4.º, XVI, LC 80, de 1994). Inexistindo Defensoria Pública na comarca, o encargo de curador da herança jacente deve ser deferido à pessoa de confiança do juízo. Não é necessário que seja advogado. O curador está sujeito à prestação de contas nos próprios autos em que investido na função (art. 739, § 1.º, V, CPC). O curador é responsável pela representação da massa em juízo ou fora dele, devendo obrigatoriamente intervir nesses feitos o Ministério Público (arts.
 739, § 1.º, I e 178, III, CPC). O curador tem função de guarda, conservação e administração. É um misto de depositário e administrador – tanto é assim que se aplicam os arts. 159 a 161, CPC. Responde por eventuais prejuízos causados por dolo ou culpa e tem direito a remuneração pelo seu trabalho. Antes de nomeado o curador, os bens podem ser depositados em mãos de depositário, por simples termo nos autos, depois de compromissado (art. 740, § 2.º, CPC).

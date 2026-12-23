@@ -14,7 +14,7 @@
 
 § 3º A impugnação das contas apresentadas pelo réu deverá ser fundamentada e específica, com referência expressa ao lançamento questionado.
 
-§ 4º Se o réu não contestar o pedido, observar-se-á o disposto no [art. 355.](javascript:void%0x280%0x29;)
+§ 4º Se o réu não contestar o pedido, observar-se-á o disposto no art. 355.
 
 § 5º A decisão que julgar procedente o pedido condenará o réu a prestar as contas no prazo de 15 (quinze) dias, sob pena de não lhe ser lícito impugnar as que o autor apresentar.
 
@@ -98,7 +98,7 @@ p/acórdão Min. Maria Isabel Gallotti, _DJe_ 07.11.2016, julgado sob o regime d
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-[§ 2º As contas do autor, para os fins do art. 550, § 5º, serão apresentadas na forma adequada, já](javascript:void%0x280%0x29;) instruídas com os documentos justificativos, especificando-se as receitas, a aplicação das despesas e os investimentos, se houver, bem como o respectivo saldo.
+§ 2º As contas do autor, para os fins do art. 550, § 5º, serão apresentadas na forma adequada, já instruídas com os documentos justificativos, especificando-se as receitas, a aplicação das despesas e os investimentos, se houver, bem como o respectivo saldo.
 
 **1. Forma Adequada.** As contas devem ser prestadas sob forma adequada. Essa forma envolve a discriminação específica das receitas, das despesas em que as receitas foram aplicadas e, se for o caso, de eventuais investimentos. A discriminação dessas contas deve ser feita historicamente, com a apresentação em ordem cronológica dos elementos.
 

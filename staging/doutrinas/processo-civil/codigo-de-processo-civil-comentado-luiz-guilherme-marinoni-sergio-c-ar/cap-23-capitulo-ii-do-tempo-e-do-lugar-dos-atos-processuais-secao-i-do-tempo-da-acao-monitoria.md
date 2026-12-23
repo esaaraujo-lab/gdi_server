@@ -14,7 +14,7 @@ III - o adimplemento de obrigação de fazer ou de não fazer.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-§ 1º A prova escrita pode consistir em prova oral documentada, produzida antecipadamente nos termos do [art. 381.](javascript:void%0x280%0x29;)
+§ 1º A prova escrita pode consistir em prova oral documentada, produzida antecipadamente nos termos do art. 381.
 
 § 2º Na petição inicial, incumbe ao autor explicitar, conforme o caso:
 
@@ -26,7 +26,7 @@ III - o conteúdo patrimonial em discussão ou o proveito econômico perseguido.
 
 § 3º O valor da causa deverá corresponder à importância prevista no § 2º, incisos I a III.
 
-§ 4º Além das hipóteses do [art. 330, a petição inicial será indeferida quando não atendido o](javascript:void%0x280%0x29;) disposto no § 2º deste artigo.
+§ 4º Além das hipóteses do art. 330, a petição inicial será indeferida quando não atendido o disposto no § 2º deste artigo.
 
 https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=1b8829213145da27c5b2a9d480… 2/10
 
@@ -94,17 +94,17 @@ Marco Aurélio Bellizze. _DJe_ 05.12.2019).
 
 § 1º O réu será isento do pagamento de custas processuais se cumprir o mandado no prazo.
 
-§ 2º Constituir-se-á de pleno direito o título executivo judicial, independentemente de qualquer formalidade, se não realizado o pagamento e não apresentados os embargos previstos no [art. 702,](javascript:void%0x280%0x29;) observando-se, no que couber, o Título II do Livro I da Parte Especial.
+§ 2º Constituir-se-á de pleno direito o título executivo judicial, independentemente de qualquer formalidade, se não realizado o pagamento e não apresentados os embargos previstos no art. 702, observando-se, no que couber, o Título II do Livro I da Parte Especial.
 
 § 3º É cabível ação rescisória da decisão prevista no _caput_ quando ocorrer a hipótese do § 2º.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun) https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=1b8829213145da27c5b2a9d480… 5/10
 
-[§ 4º Sendo a ré Fazenda Pública, não apresentados os embargos previstos no art. 702, aplicar-se-](javascript:void%0x280%0x29;) á o disposto no [art. 496, observando-se, a seguir, no que couber, o Título II do Livro I da Parte](javascript:void%0x280%0x29;) Especial.
+§ 4º Sendo a ré Fazenda Pública, não apresentados os embargos previstos no art. 702, aplicar-se- á o disposto no art. 496, observando-se, a seguir, no que couber, o Título II do Livro I da Parte Especial.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-§ 5º Aplica-se à ação monitória, no que couber, o [art. 916.](javascript:void%0x280%0x29;)
+§ 5º Aplica-se à ação monitória, no que couber, o art. 916.
 
 **1. Diferença entre Prova Escrita, Prova Suficiente para a Tutela Antecipatória e Prova Suficiente** **para a Improcedência dos Embargos ao Mandado.** A doutrina brasileira, ao tratar do procedimento monitório e da prova escrita do art. 700, CPC, acata o conceito de prova elaborado pelos processualistas italianos. Fala-se, nessa linha, que a prova escrita é qualquer documento merecedor de fé em relação à sua autenticidade e eficácia probatória. Note-se que o documento particular, ainda que não reconhecido pela parte contra a qual foi produzido, é considerado prova suficiente para a expedição do mandado de pagamento ou de entrega de coisa, nos termos do art. 701, CPC. Documento dessa ordem pode ser considerado prova escrita porque, embora não reconhecido – nem mesmo tacitamente –, é merecedor de fé. Porém, no caso de apresentação de embargos ao mandado, contestando o embargante a autenticidade da assinatura, o processo deverá caminhar de acordo com a regra probatória do art. 429, II, CPC, recaindo
 
@@ -132,7 +132,7 @@ _DJe_ 15.04.2015, julgado como repetitivo).
 
 **10. Mandado definitivo e ação rescisória.** A conversão do mandado monitório em mandado definitivo equivale a sentença transitada em julgado e, por isso, admite ação rescisória, se presentes os requisitos do art. 966, CPC.
 
-**Art. 702.** Independentemente de prévia segurança do juízo, o réu poderá opor, nos próprios autos, no prazo previsto no [art. 701, embargos à ação monitória.](javascript:void%0x280%0x29;)
+**Art. 702.** Independentemente de prévia segurança do juízo, o réu poderá opor, nos próprios autos, no prazo previsto no art. 701, embargos à ação monitória.
 
 § 1º Os embargos podem se fundar em matéria passível de alegação como defesa no procedimento comum.
 
@@ -142,7 +142,7 @@ _DJe_ 15.04.2015, julgado como repetitivo).
 
 § 3º Não apontado o valor correto ou não apresentado o demonstrativo, os embargos serão liminarmente rejeitados, se esse for o seu único fundamento, e, se houver outro fundamento, os embargos serão processados, mas o juiz deixará de examinar a alegação de excesso.
 
-§ 4º A oposição dos embargos suspende a eficácia da decisão referida no _caput_ [do art. 701](javascript:void%0x280%0x29;) até o julgamento em primeiro grau.
+§ 4º A oposição dos embargos suspende a eficácia da decisão referida no _caput_ do art. 701 até o julgamento em primeiro grau.
 
 § 5º O autor será intimado para responder aos embargos no prazo de 15 (quinze) dias.
 

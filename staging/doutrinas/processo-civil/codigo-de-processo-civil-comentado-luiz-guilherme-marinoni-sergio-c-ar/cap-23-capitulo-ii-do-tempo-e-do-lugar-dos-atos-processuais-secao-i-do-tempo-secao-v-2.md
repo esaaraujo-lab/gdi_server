@@ -97,7 +97,7 @@ Livro II. DO PROCESSO DE EXECUÇÃO TÍTULO II. DAS DIVERSAS ESPÉCIES DE EXECU�
 
 § 2º Nos embargos, a Fazenda Pública poderá alegar qualquer matéria que lhe seria lícito deduzir como defesa no processo de conhecimento.
 
-§ 3º Aplica-se a este Capítulo, no que couber, o disposto nos [artigos 534](javascript:void%0x280%0x29;) e [535.](javascript:void%0x280%0x29;)
+§ 3º Aplica-se a este Capítulo, no que couber, o disposto nos artigos 534 e 535.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

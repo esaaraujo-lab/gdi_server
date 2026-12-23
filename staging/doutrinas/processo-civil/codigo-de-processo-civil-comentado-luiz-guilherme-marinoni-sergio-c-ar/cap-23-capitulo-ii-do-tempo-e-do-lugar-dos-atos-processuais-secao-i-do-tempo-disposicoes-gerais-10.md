@@ -92,7 +92,7 @@ VI - requerer a intimação do proprietário de terreno com regime de direito de
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-VII - requerer a intimação da sociedade, no caso de penhora de quota social ou de ação de sociedade anônima fechada, para o fim previsto no [art. 876, § 7º;](javascript:void%0x280%0x29;)
+VII - requerer a intimação da sociedade, no caso de penhora de quota social ou de ação de sociedade anônima fechada, para o fim previsto no art. 876, § 7º;
 
 VIII - pleitear, se for o caso, medidas urgentes;
 
@@ -128,7 +128,7 @@ Ambas as espécies atraem a incidência do art. 800, CPC, porque nos dois casos 
 
 **2. Embargos à Execução.** Tendo em conta o direito fundamental à paridade de armas no processo civil (art. 5.º, I, CF), tem o embargante direito à emenda da petição inicial em caso de irregularidades ou incompletudes na petição inicial dos embargos à execução. Viola os arts. 321 e 771, parágrafo único, CPC, a decisão judicial que indefere a petição inicial dos embargos à execução liminarmente, sem oportunizar a sua regularização (STJ, 1.ª Turma, REsp 866.388/RS, rel. Min. Francisco Falcão, j. 07.11.2006, _DJ_ 14.12.2006, p. 317), salvo se o indeferimento liminar estiver expressamente previsto em lei como medida adequada para a espécie (art. 918, CPC).
 
-**Art. 802.** Na execução, o despacho que ordena a citação, desde que realizada em observância ao disposto no [§ 2º do art. 240, interrompe a prescrição, ainda que proferido por juízo incompetente.](javascript:void%0x280%0x29;)
+**Art. 802.** Na execução, o despacho que ordena a citação, desde que realizada em observância ao disposto no § 2º do art. 240, interrompe a prescrição, ainda que proferido por juízo incompetente.
 
 **Parágrafo único.** A interrupção da prescrição retroagirá à data de propositura da ação.
 

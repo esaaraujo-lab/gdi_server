@@ -100,14 +100,31 @@ def main():
             erros.append(f"índice doutrina em falta: {dout_path}")
             dout_path = None
         cartao = f"staging/bancas/disciplinas/{slug}.md"
+        jsonl = (f"staging/bancas/colecao-500k/questoes/"
+                 f"{a['colecao']}.jsonl") if a.get("colecao") else None
+        if jsonl and not existe(jsonl):
+            jsonl = None  # ausência declarada, nunca caminho inventado
         inter["disciplinas"][slug] = {
             "colecao_slug": a.get("colecao"),
-            "jsonl": (f"staging/bancas/colecao-500k/questoes/"
-                      f"{a['colecao']}.jsonl") if a.get("colecao") else None,
+            "jsonl": jsonl,
             "cartao_disciplina": cartao if existe(cartao) else None,
             "doutrina": dout_path,
             "via_alias": a.get("via"),
         }
+    # Todas as disciplinas da coleção entram: sem alias, ausência
+    # declarada (doutrina/cartão null), nunca disciplina fora da árvore.
+    for d in col["disciplinas"]:
+        if d["slug"] not in inter["disciplinas"]:
+            jsonl = f"staging/bancas/colecao-500k/questoes/{d['slug']}.jsonl"
+            cartao = f"staging/bancas/disciplinas/{d['slug']}.md"
+            inter["disciplinas"][d["slug"]] = {
+                "colecao_slug": d["slug"],
+                "jsonl": jsonl if existe(jsonl) else None,
+                "cartao_disciplina": cartao if existe(cartao) else None,
+                "doutrina": None,
+                "via_alias": None,
+            }
+    inter["disciplinas"] = dict(sorted(inter["disciplinas"].items()))
     for p in inter["leis"] + inter["jurisprudencia"] + [
             inter["bancas"], inter["editais"], inter["memoria"]]:
         if not existe(p):
@@ -202,6 +219,107 @@ Apontadores usados neste repo: §2 (MD de memória commita automático),
 novo por commit + master regenerado, sem deploy; memória master em
 `staging/memoria/MEMORIA-MEGGY.md`).
 """)
+
+    write("staging/skills/INDICE.md", """# Skills — ramificação do master (apontador)
+
+As skills da Meggy são ramificação de primeira classe do índice
+master (`staging/INDICE-MASTER.json`), ligadas à memória master
+(`staging/memoria/MEMORIA-MEGGY.md`) e à entrada para IAs
+(`staging/LEIA-ME-IA.md`).
+
+Fonte de trabalho vive fora deste repo (custom-skills locais das
+frentes) e publica para cá — Regras de Ouro §4 e §15, apontadores
+apenas, sem copiar texto das regras nem inventar conteúdo das
+skills. Skill nova/alterada: commit do MD neste ramo + master
+regenerado, sem deploy.
+
+## Skills master por ramo (apontadores, publicação pendente da frente dona)
+
+| Skill (local) | Ramo que ela navega |
+|---|---|
+| meggy-kb-mega | `staging/INDICE-MASTER.json` (todos os ramos) |
+| leis | `staging/leis/` |
+| bancas | `staging/bancas/` |
+| doutrinas | `staging/doutrinas/` |
+| questões | `staging/questoes/` |
+| editais | `staging/bancas/editais/` |
+| plano | `staging/planos/` |
+| resumo | geração × `staging/doutrinas/` + `staging/leis/` |
+| simulado | `staging/questoes/` × cursos do aluno |
+| redação | `staging/bancas/` (provas/perfis) |
+| prova-oral | `staging/jurisprudencia/` + `staging/doutrinas/` |
+""")
+    write("staging/planos/INDICE.md", """# Planos de estudo — ramificação do master (apontador pendente)
+
+Ramificação de primeira classe do índice master
+(`staging/INDICE-MASTER.json`), ligada à memória master
+(`staging/memoria/MEMORIA-MEGGY.md`), a questões
+(`staging/questoes/INTERCONEXOES.md`) e a editais
+(`staging/bancas/editais/INDICE.md`). Regras de Ouro §15 (apontador).
+
+Conteúdo ainda local na frente dona, publicação pendente — ausência
+declarada, nada inventado aqui:
+
+- Planos de estudo e MD de questões por edital: Receita/FGV,
+  PC-TO/Cebraspe, Cofen/Quadrix, ANPD.
+- Editais completos já em pacote aguardando aceitação para subir.
+
+Quando publicar: MD neste ramo (um por edital/plano), ligando
+disciplinas do mapa curso→disciplina→banca
+(`staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.md`), + master
+regenerado, sem deploy.
+""")
+    # Mapa curso->disciplina->banca a partir do que existe; curso é
+    # lacuna declarada (vive nos cursos/planos do aluno, sem ficheiro
+    # único no repo).
+    por_slug = {d["slug"]: d for d in mapa["disciplinas"]}
+    mapa_curso = {
+        "descricao": "Mapa curso→disciplina→banca gerado do repo. "
+                     "Curso não tem ficheiro único no repo (vive nos "
+                     "cursos/planos do aluno e nos ganchos/catálogos): "
+                     "lacuna declarada, disciplina→banca é o elo "
+                     "publicado.",
+        "master": "staging/INDICE-MASTER.json",
+        "memoria": "staging/memoria/MEMORIA-MEGGY.md",
+        "lacunas": ["curso: sem ficheiro único no repo; cruzar com "
+                    "user_courses/planos do aluno em runtime",
+                    "ganchos.json de leis/fitness não publicado "
+                    "(apontadores nos índices declaram a ausência)"],
+        "disciplinas": {},
+    }
+    for slug, v in sorted(inter["disciplinas"].items()):
+        d = por_slug.get(v["colecao_slug"] or "", {})
+        bancas = sorted((d.get("bancas") or {}).items(),
+                        key=lambda kv: -kv[1])[:5]
+        mapa_curso["disciplinas"][slug] = {
+            "curso": None,
+            "colecao_slug": v["colecao_slug"],
+            "total_questoes": d.get("total"),
+            "top_bancas": dict(bancas),
+            "jsonl": v["jsonl"],
+            "cartao_disciplina": v["cartao_disciplina"],
+            "doutrina": v["doutrina"],
+            "leis": inter["leis"],
+            "jurisprudencia": inter["jurisprudencia"],
+            "editais": inter["editais"],
+            "planos": "staging/planos/INDICE.md",
+        }
+    dump("staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.json", mapa_curso)
+    linhas = ["# Mapa curso → disciplina → banca", "",
+              "Gerado por `tools/gerar-ramo-questoes.py`. Curso: lacuna",
+              "declarada (sem ficheiro único no repo; cruza em runtime",
+              "com cursos/planos do aluno). Master:",
+              "`staging/INDICE-MASTER.json` · Memória:",
+              "`staging/memoria/MEMORIA-MEGGY.md` · Planos:",
+              "`staging/planos/INDICE.md`.", "",
+              "| Disciplina | Questões | Top bancas | Doutrina |",
+              "|---|---:|---|---|"]
+    for slug, v in mapa_curso["disciplinas"].items():
+        top = ", ".join(f"{b} {n}" for b, n in v["top_bancas"].items()) or "—"
+        linhas.append(f"| `{slug}` | {v['total_questoes'] or '—'} | {top} | "
+                      f"`{v['doutrina'] or '— (sem equivalente)'}` |")
+    write("staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.md",
+          "\n".join(linhas) + "\n")
     print(f"ramo questoes gerado: {col['total_questoes']} questões, "
           f"{col['total_disciplinas']} disciplinas, "
           f"{len(inter['disciplinas'])} interconexões "

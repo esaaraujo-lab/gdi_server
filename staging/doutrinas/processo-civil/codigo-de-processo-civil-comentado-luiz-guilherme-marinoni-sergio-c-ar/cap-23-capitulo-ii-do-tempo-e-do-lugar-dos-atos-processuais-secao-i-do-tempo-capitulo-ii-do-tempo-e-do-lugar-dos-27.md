@@ -96,7 +96,7 @@ O adquirente do bem não necessita, para imitir-se na sua posse, intentar ação
 
 I - invalidada, quando realizada por preço vil ou com outro vício;
 
-II - considerada ineficaz, se não observado o disposto no [art. 804;](javascript:void%0x280%0x29;)
+II - considerada ineficaz, se não observado o disposto no art. 804;
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

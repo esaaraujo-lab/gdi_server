@@ -6,7 +6,7 @@
 
 **Art. 626.** Feitas as primeiras declarações, o juiz mandará citar, para os termos do inventário e da partilha, o cônjuge, o companheiro, os herdeiros e os legatários e intimar a Fazenda Pública, o Ministério Público, se houver herdeiro incapaz ou ausente, e o testamenteiro, se houver testamento.
 
-§ 1º O cônjuge ou o companheiro, os herdeiros e os legatários serão citados pelo correio, observado o disposto no [art. 247, sendo, ainda, publicado edital, nos termos do](javascript:void%0x280%0x29;) [inciso III do art. 259.](javascript:void%0x280%0x29;)
+§ 1º O cônjuge ou o companheiro, os herdeiros e os legatários serão citados pelo correio, observado o disposto no art. 247, sendo, ainda, publicado edital, nos termos do inciso III do art. 259.
 
 § 2º Das primeiras declarações extrair-se-ão tantas cópias quantas forem as partes.
 
@@ -77,7 +77,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 **2. Não Obsta o Andamento do Inventário.** A existência de demanda visando à declaração da condição de herdeiro não obsta, por si só, o andamento do inventário (STJ, 3.ª Turma, Ag 523.610/SP, rel.
 Min. Castro Filho, j. 28.06.2005, _DJ_ 02.08.2005).
 
-**Art. 629.** A Fazenda Pública, no prazo de 15 (quinze) dias, após a vista de que trata o [art. 627,](javascript:void%0x280%0x29;) informará ao juízo, de acordo com os dados que constam de seu cadastro imobiliário, o valor dos bens de raiz descritos nas primeiras declarações.
+**Art. 629.** A Fazenda Pública, no prazo de 15 (quinze) dias, após a vista de que trata o art. 627, informará ao juízo, de acordo com os dados que constam de seu cadastro imobiliário, o valor dos bens de raiz descritos nas primeiras declarações.
 
 **1. Fazenda Pública.** O prazo de quinze dias é impróprio. Não gera preclusão temporal.
 
@@ -94,9 +94,9 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO III. 
 
 ### Da avaliação e do cálculo do imposto
 
-**Art. 630.** Findo o prazo previsto no [art. 627](javascript:void%0x280%0x29;) sem impugnação ou decidida a impugnação que houver sido oposta, o juiz nomeará, se for o caso, perito para avaliar os bens do espólio, se não houver na comarca avaliador judicial.
+**Art. 630.** Findo o prazo previsto no art. 627 sem impugnação ou decidida a impugnação que houver sido oposta, o juiz nomeará, se for o caso, perito para avaliar os bens do espólio, se não houver na comarca avaliador judicial.
 
-**Parágrafo único.** [Na hipótese prevista no art. 620, § 1º, o juiz nomeará perito para avaliação das](javascript:void%0x280%0x29;) quotas sociais ou apuração dos haveres.
+**Parágrafo único.** Na hipótese prevista no art. 620, § 1º, o juiz nomeará perito para avaliação das quotas sociais ou apuração dos haveres.
 
 **1. Avaliação.** A avaliação dos bens do espólio cabe ao avaliador judicial, ressalvados os casos em que há necessidade de avaliação de quotas sociais ou apuração de haveres (art. 630, parágrafo único, CPC).
 Inexistindo avaliador judicial, cumpre ao juiz nomear perito.
@@ -104,7 +104,7 @@ Inexistindo avaliador judicial, cumpre ao juiz nomear perito.
 **2. Assistentes Técnicos.** Podem as partes nomear assistentes técnicos, tendo em conta o direito fundamental ao contraditório (art. 5.º, LV, CF).
 
 **Art. 631.** Ao avaliar os bens do espólio, o perito observará, no que for aplicável, o disposto nos arts.
-[872](javascript:void%0x280%0x29;) e [873.](javascript:void%0x280%0x29;)
+872 e 873.
 
 **1. Laudo de Avaliação e Nova Avaliação.** Aplicáveis à avaliação do espólio os arts. 872 e 873, CPC, que versam sobre os requisitos do laudo de avaliação em execução e sobre a segunda avaliação. Além dos casos regulares, “é cabível a realização da nova avaliação dos bens inventariados, para o cálculo do pagamento do imposto _causa mortis_, se os valores tributáveis já se encontram defasados” (STJ, 1.ª Turma, REsp 14.880/MG, rel. Min. Demócrito Reinaldo, j. 01.06.1995, _DJ_ 19.06.1995, p. 18.636).
 
@@ -183,7 +183,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO III. 
 
 ### Das colações
 
-**Art. 639.** No prazo estabelecido no [art. 627, o herdeiro obrigado à colação conferirá por termo nos](javascript:void%0x280%0x29;) autos ou por petição à qual o termo se reportará os bens que recebeu ou, se já não os possuir, trar-lhes-á
+**Art. 639.** No prazo estabelecido no art. 627, o herdeiro obrigado à colação conferirá por termo nos autos ou por petição à qual o termo se reportará os bens que recebeu ou, se já não os possuir, trar-lhes-á
 
   - valor.
 

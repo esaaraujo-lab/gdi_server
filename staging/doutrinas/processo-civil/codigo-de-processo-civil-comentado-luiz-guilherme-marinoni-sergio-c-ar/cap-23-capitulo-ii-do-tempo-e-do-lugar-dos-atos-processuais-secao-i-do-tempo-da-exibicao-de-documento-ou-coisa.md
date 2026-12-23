@@ -64,7 +64,7 @@ III - o documento, por seu conteúdo, for comum às partes.
 
 **Art. 400.** Ao decidir o pedido, o juiz admitirá como verdadeiros os fatos que, por meio do documento ou da coisa, a parte pretendia provar se:
 
-I - o requerido não efetuar a exibição nem fizer nenhuma declaração no prazo do [art. 398;](javascript:void%0x280%0x29;)
+I - o requerido não efetuar a exibição nem fizer nenhuma declaração no prazo do art. 398;
 
 II - a recusa for havida por ilegítima.
 

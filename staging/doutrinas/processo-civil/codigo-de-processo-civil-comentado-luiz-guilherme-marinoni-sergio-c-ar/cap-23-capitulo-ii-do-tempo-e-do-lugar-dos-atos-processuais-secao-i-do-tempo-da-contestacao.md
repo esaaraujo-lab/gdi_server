@@ -17,15 +17,15 @@ I - da audiência de conciliação ou de mediação, ou da última sessão de co
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-II - do protocolo do pedido de cancelamento da audiência de conciliação ou de mediação apresentado pelo réu, quando ocorrer a hipótese do [art. 334, § 4º, inciso I;](javascript:void%0x280%0x29;) https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=e5e98e49ba298dfb94235b140c6… 2/9
+II - do protocolo do pedido de cancelamento da audiência de conciliação ou de mediação apresentado pelo réu, quando ocorrer a hipótese do art. 334, § 4º, inciso I; https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=e5e98e49ba298dfb94235b140c6… 2/9
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-III - prevista no [art. 231, de acordo com o modo como foi feita a citação, nos demais casos.](javascript:void%0x280%0x29;)
+III - prevista no art. 231, de acordo com o modo como foi feita a citação, nos demais casos.
 
-§ 1º No caso de litisconsórcio passivo, ocorrendo a hipótese do [art. 334, § 6º, o termo inicial previsto no inciso II](javascript:void%0x280%0x29;) será, para cada um dos réus, a data de apresentação de seu respectivo pedido de cancelamento da audiência.
+§ 1º No caso de litisconsórcio passivo, ocorrendo a hipótese do art. 334, § 6º, o termo inicial previsto no inciso II será, para cada um dos réus, a data de apresentação de seu respectivo pedido de cancelamento da audiência.
 
-[§ 2º Quando ocorrer a hipótese do art. 334, § 4º, inciso II, havendo litisconsórcio passivo e o autor desistir da ação](javascript:void%0x280%0x29;) em relação a réu ainda não citado, o prazo para resposta correrá da data de intimação da decisão que homologar a desistência.
+§ 2º Quando ocorrer a hipótese do art. 334, § 4º, inciso II, havendo litisconsórcio passivo e o autor desistir da ação em relação a réu ainda não citado, o prazo para resposta correrá da data de intimação da decisão que homologar a desistência.
 
 **1. Prazo.** O prazo para contestação é de quinze dias úteis (arts. 335 e 219, CPC). O termo inicial para fluência do prazo é a data: I – da audiência de conciliação ou de mediação, ou da última sessão de conciliação, quando qualquer das partes não comparecer ou, comparecendo, não houver autocomposição; II – do protocolo do pedido de cancelamento da audiência de conciliação ou de mediação apresentado pelo réu, quando ambas as partes expressamente manifestarem o desinteresse na autocomposição; III – em que se considera realizada a citação, na forma do art. 231, CPC.
 
@@ -139,7 +139,7 @@ Min. Napoleão Nunes Maia Filho, 1.ª Seção, j. 27.04.2016, _DJe_ 10.05.2016).
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-**Parágrafo único.** Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao procurador do réu excluído, que serão fixados entre 3% (três por cento) e 5% (cinco por cento) do valor da causa ou, sendo este irrisório, nos termos do [art. 85, § 8º.](javascript:void%0x280%0x29;) https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=e5e98e49ba298dfb94235b140c6… 6/9
+**Parágrafo único.** Realizada a substituição, o autor reembolsará as despesas e pagará os honorários ao procurador do réu excluído, que serão fixados entre 3% (três por cento) e 5% (cinco por cento) do valor da causa ou, sendo este irrisório, nos termos do art. 85, § 8º. https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=e5e98e49ba298dfb94235b140c6… 6/9
 
 **1. Alegação de ilegitimidade.** No que tange à alegação de ilegitimidade passiva para a causa, o Código inova em relação ao direito anterior. No Código Buzaid, a alegação de ilegitimidade passiva não era acompanhada de um dever de indicação da parte legítima, ressalvadas as hipóteses típicas de nomeação à autoria (casos em que o réu, sendo detentor da coisa, tenha tido contra si proposta ação como se proprietário ou possuidor fosse, e em que o réu, tendo agido por ordem ou em cumprimento de instruções de terceiro, viu contra si proposta ação visando à indenização por danos). No direito vigente, tornou-se atípica a necessidade de indicação da parte legítima, sendo um dever do réu fazê-lo em todos os casos em que alega ilegitimidade passiva, ressalvada a impossibilidade de indicação por desconhecimento (arts. 338 e 339, CPC).
 Não indicando quando possível, o réu arcará com as despesas processuais e indenizará o autor pelos prejuízos decorrentes da falta de indicação (arts. 338, parágrafo único, e 339, CPC).
@@ -148,7 +148,7 @@ Não indicando quando possível, o réu arcará com as despesas processuais e in
 
 **Art. 339.** Quando alegar sua ilegitimidade, incumbe ao réu indicar o sujeito passivo da relação jurídica discutida sempre que tiver conhecimento, sob pena de arcar com as despesas processuais e de indenizar o autor pelos prejuízos decorrentes da falta de indicação.
 
-§ 1º O autor, ao aceitar a indicação, procederá, no prazo de 15 (quinze) dias, à alteração da petição inicial para a substituição do réu, observando-se, ainda, o parágrafo único do [art. 338.](javascript:void%0x280%0x29;)
+§ 1º O autor, ao aceitar a indicação, procederá, no prazo de 15 (quinze) dias, à alteração da petição inicial para a substituição do réu, observando-se, ainda, o parágrafo único do art. 338.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

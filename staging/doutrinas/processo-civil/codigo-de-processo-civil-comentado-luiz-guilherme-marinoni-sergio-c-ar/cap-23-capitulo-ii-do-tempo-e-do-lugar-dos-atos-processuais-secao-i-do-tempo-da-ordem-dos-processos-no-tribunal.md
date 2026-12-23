@@ -120,7 +120,7 @@ IV - os demais casos.
 
 **1. Ordem.** O art. 936, CPC, apresenta a ordem em que os processos serão julgados na sessão. A sua não observância, acaso não gere prejuízo, não acarreta nulidade. Trata-se de simples irregularidade.
 
-**Art. 937.** Na sessão de julgamento, depois da exposição da causa pelo relator, o presidente dará a palavra, sucessivamente, ao recorrente, ao recorrido e, nos casos de sua intervenção, ao membro do Ministério Público, pelo prazo improrrogável de 15 (quinze) minutos para cada um, a fim de sustentarem suas razões, nas seguintes hipóteses, nos termos da parte final do [caput do art. 1.021](javascript:void%0x280%0x29;) :
+**Art. 937.** Na sessão de julgamento, depois da exposição da causa pelo relator, o presidente dará a palavra, sucessivamente, ao recorrente, ao recorrido e, nos casos de sua intervenção, ao membro do Ministério Público, pelo prazo improrrogável de 15 (quinze) minutos para cada um, a fim de sustentarem suas razões, nas seguintes hipóteses, nos termos da parte final do caput do art. 1.021 :
 
 I - no recurso de apelação;
 
@@ -144,7 +144,7 @@ VIII - no agravo de instrumento interposto contra decisões interlocutórias que
 
 IX - em outras hipóteses previstas em lei ou no regimento interno do tribunal.
 
-§ 1º A sustentação oral no incidente de resolução de demandas repetitivas observará o disposto no [art. 984, no que couber.](javascript:void%0x280%0x29;)
+§ 1º A sustentação oral no incidente de resolução de demandas repetitivas observará o disposto no art. 984, no que couber.
 
 § 2º O procurador que desejar proferir sustentação oral poderá requerer, até o início da sessão, que o processo seja julgado em primeiro lugar, sem prejuízo das preferências legais.
 

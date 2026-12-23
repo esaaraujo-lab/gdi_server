@@ -58,9 +58,9 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **3. Julgamento.** O julgamento dar-se-á, conforme o caso, na forma do regimento interno do Supremo Tribunal Federal (arts. 259/262, RISTF), do Superior Tribunal de Justiça (arts. 233/238, RISTJ), dos Tribunais Regionais Federais e dos Tribunais dos Estados. No julgamento da ação rescisória, não estão impedidos juízes que participaram do julgamento rescindendo (Súmula 252, STF: “na ação rescisória, não estão impedidos juízes que participaram do julgamento rescindendo”).
 
-**Art. 974.** Julgando procedente o pedido, o tribunal rescindirá a decisão, proferirá, se for o caso, novo julgamento e determinará a restituição do depósito a que se refere o [inciso II do art. 968](javascript:void%0x280%0x29;).
+**Art. 974.** Julgando procedente o pedido, o tribunal rescindirá a decisão, proferirá, se for o caso, novo julgamento e determinará a restituição do depósito a que se refere o inciso II do art. 968.
 
-**Parágrafo único.** Considerando, por unanimidade, inadmissível ou improcedente o pedido, o tribunal determinará a reversão, em favor do réu, da importância do depósito, sem prejuízo do disposto no [§ 2º do art. 82.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Considerando, por unanimidade, inadmissível ou improcedente o pedido, o tribunal determinará a reversão, em favor do réu, da importância do depósito, sem prejuízo do disposto no § 2º do art. 82.
 
    - Sem correspondência no [CPC/1973](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun).
 
@@ -79,7 +79,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 § 1º Prorroga-se até o primeiro dia útil imediatamente subsequente o prazo a que se refere o _caput_, quando expirar durante férias forenses, recesso, feriados ou em dia em que não houver expediente forense.
 
-§ 2º Se fundada a ação no inciso VII do [art. 966](javascript:void%0x280%0x29;), o termo inicial do prazo será a data de descoberta da prova nova, observado o prazo máximo de 5 (cinco) anos, contado do trânsito em julgado da última decisão proferida no processo.
+§ 2º Se fundada a ação no inciso VII do art. 966, o termo inicial do prazo será a data de descoberta da prova nova, observado o prazo máximo de 5 (cinco) anos, contado do trânsito em julgado da última decisão proferida no processo.
 
 § 3º Nas hipóteses de simulação ou de colusão das partes, o prazo começa a contar, para o terceiro prejudicado e para o Ministério Público, que não interveio no processo, a partir do momento em que têm ciência da simulação ou da colusão.
 

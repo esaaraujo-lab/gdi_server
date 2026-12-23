@@ -117,3 +117,14 @@ federal (PF/PRF/DEPEN) e nichos entre esferas (Legislação de
 Trânsito: PRF ↔ agentes estaduais/municipais e DETRANs). Mapa
 vivo: `disciplinas/INDICE.md`. O slug liga; os eixos da
 catalogação (banca × cargo × nível × dificuldade) filtram.
+
+
+---
+
+Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md) · [questões/interconexões](../questoes/INDICE.md)
+
+
+## Sub-ramificações
+
+- [`cesgranrio/`](cesgranrio/)
+- [`colecao-500k/`](colecao-500k/)

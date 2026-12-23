@@ -20,7 +20,7 @@
 
 **Art. 237.** Será expedida carta:
 
-I - de ordem, pelo tribunal, na hipótese do [§ 2º do art. 236;](javascript:void%0x280%0x29;)
+I - de ordem, pelo tribunal, na hipótese do § 2º do art. 236;
 
 II - rogatória, para que órgão jurisdicional estrangeiro pratique ato de cooperação jurídica internacional, relativo a processo em curso perante órgão jurisdicional brasileiro;
 

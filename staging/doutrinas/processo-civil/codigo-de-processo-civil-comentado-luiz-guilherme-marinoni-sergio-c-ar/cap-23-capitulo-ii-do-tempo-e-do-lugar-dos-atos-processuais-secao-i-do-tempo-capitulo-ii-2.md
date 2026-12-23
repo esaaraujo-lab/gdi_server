@@ -51,7 +51,7 @@ Concerne, portanto, à regularidade formal do recurso. Seu não atendimento leva
 
 **Art. 1.011.** Recebido o recurso de apelação no tribunal e distribuído imediatamente, o relator:
 
-I - decidi-lo-á monocraticamente apenas nas hipóteses do [art. 932, incisos III a V;](javascript:void%0x280%0x29;) https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=64a4da58e44ebfaa814ed238533… 3/7
+I - decidi-lo-á monocraticamente apenas nas hipóteses do art. 932, incisos III a V; https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=64a4da58e44ebfaa814ed238533… 3/7
 
 II - se não for o caso de decisão monocrática, elaborará seu voto para julgamento do recurso pelo órgão colegiado.
 
@@ -116,7 +116,7 @@ Quanto ao art. 58, V, Lei 8.245, de 1991 – que não se aplica aos casos ressal
 
 § 3º Se o processo estiver em condições de imediato julgamento, o tribunal deve decidir desde logo o mérito quando:
 
-I - reformar sentença fundada no [art. 485;](javascript:void%0x280%0x29;)
+I - reformar sentença fundada no art. 485;
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

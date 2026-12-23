@@ -96,7 +96,7 @@ Livro III. DOS PROCESSOS NOS TRIBUNAIS E DOS MEIOS DE IMPUGNAÇÃO DAS DECISÕES
 
 **Art. 951.** O conflito de competência pode ser suscitado por qualquer das partes, pelo Ministério Público ou pelo juiz.
 
-**Parágrafo único.** O Ministério Público somente será ouvido nos conflitos de competência relativos aos processos previstos no [art. 178, mas terá qualidade de parte nos conflitos que suscitar.](javascript:void%0x280%0x29;)
+**Parágrafo único.** O Ministério Público somente será ouvido nos conflitos de competência relativos aos processos previstos no art. 178, mas terá qualidade de parte nos conflitos que suscitar.
 
 **1. Legitimidade.** As partes, o Ministério Público e o juiz podem suscitar o conflito de competência.
 Admite-se que o assistente também o faça (contra, STJ, 1.ª Seção, CC 29.967/PE, rel. Min. Milton Luiz Pereira, j. 24.05.2001, _DJ_ 11.03.2002, p. 155). Enquanto _custos legis_, o Ministério Público só pode suscitar

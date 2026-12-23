@@ -97,11 +97,11 @@ III - pelo Ministério Público ou pela Defensoria Pública, por petição.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-**Parágrafo único.** Superado o prazo previsto no _caput_, cessa a suspensão dos processos prevista no [art. 982, salvo decisão fundamentada do relator em sentido contrário.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Superado o prazo previsto no _caput_, cessa a suspensão dos processos prevista no art. 982, salvo decisão fundamentada do relator em sentido contrário.
 
 **1. Prazo de Julgamento e Preferência.** O IRDR deve ser julgado no prazo de um ano, a contar de sua instauração. Sua análise, pelo órgão competente, tem preferência sobre qualquer outro feito, à exceção de pedidos de _habeas corpus_ e de processos de réu preso. Findo o prazo de um ano, salvo diante de decisão em sentido contrário do relator, os processos em que a questão de direito é discutida terão tramitação regular, ainda que possam vir a ser futuramente afetados pelo julgamento do incidente.
 
-**Art. 981.** Após a distribuição, o órgão colegiado competente para julgar o incidente procederá ao seu juízo de admissibilidade, considerando a presença dos pressupostos do [art. 976.](javascript:void%0x280%0x29;)
+**Art. 981.** Após a distribuição, o órgão colegiado competente para julgar o incidente procederá ao seu juízo de admissibilidade, considerando a presença dos pressupostos do art. 976.
 
 **1. Juízo de Admissibilidade.** Compete ao órgão que julgará o incidente a análise de sua admissibilidade. O juízo de admissibilidade é feito pelo órgão colegiado e não do relator (art. 932, CPC). Ao relator se atribuem as funções descritas no art. 982, CPC. Para a análise de admissibilidade, deve-se verificar a presença ou não dos requisitos do art. 976, CPC, ou seja, a multiplicação de causas com a mesma questão de direito, o risco à isonomia e à segurança jurídica e a inexistência de recurso repetitivo afetado por Tribunal Superior.
 
@@ -184,7 +184,7 @@ b) os demais interessados, no prazo de 30 (trinta) minutos, divididos entre todo
 
 I - a todos os processos individuais ou coletivos que versem sobre idêntica questão de direito e que tramitem na área de jurisdição do respectivo tribunal, inclusive àqueles que tramitem nos juizados especiais do respectivo Estado ou região;
 
-II - aos casos futuros que versem idêntica questão de direito e que venham a tramitar no território de competência do tribunal, salvo revisão na forma do [art. 986.](javascript:void%0x280%0x29;)
+II - aos casos futuros que versem idêntica questão de direito e que venham a tramitar no território de competência do tribunal, salvo revisão na forma do art. 986.
 
 § 1º Não observada a tese adotada no incidente, caberá reclamação.
 
@@ -201,7 +201,7 @@ _saltum_, deve-se concluir que em todos os casos de precedentes obrigatórios a 
 
 **4. Comunicação à Agência Reguladora.** Sempre que a tese firmada em IRDR tratar de prestação de serviço concedido, permitido ou autorizado, deve o tribunal comunicar sua conclusão à agência reguladora do setor, para que imponha a observância da tese e fiscalize sua observação.
 
-**Art. 986.** A revisão da tese jurídica firmada no incidente far-se-á pelo mesmo tribunal, de ofício ou mediante requerimento dos legitimados mencionados no [art. 977, inciso III.](javascript:void%0x280%0x29;)
+**Art. 986.** A revisão da tese jurídica firmada no incidente far-se-á pelo mesmo tribunal, de ofício ou mediante requerimento dos legitimados mencionados no art. 977, inciso III.
 
 **1. Revisão da Tese.** A revisão de tese firmada em IRDR pode dar-se de ofício ou a requerimento do Ministério Público ou da Defensoria Pública, nos mesmos termos em que se pode revisar precedente obrigatório (art. 927, §§ 2.º a 4.º, CPC). Ou seja, deve-se observar fundamentação específica, que considere, entre outros valores, a revogação ou modificação da norma em que se baseava, a alteração econômica, política ou social do ambiente em que se deu o entendimento anterior e ainda a preservação da segurança jurídica, da proteção da confiança e da isonomia.
 

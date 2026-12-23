@@ -29,7 +29,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **1. Aferição.** O procedimento para a aferição da existência de múltiplos recursos fundados em idêntica controvérsia de direito inicia com a seleção de recursos e pode ocorrer por iniciativa do presidente ou vicepresidente dos tribunais locais (art. 1.036, § 1.º, CPC) ou por iniciativa do relator de determinado recurso extraordinário ou recurso especial (art. 1.036, § 5.º, CPC). Em quaisquer dos casos, o órgão jurisdicional selecionará recursos representativos da controvérsia admissíveis que contenham abrangente argumentação e discussão a respeito da questão (art. 1.036, § 6.º, CPC). A seleção realizada pelo tribunal local pode ser complementada pelo relator do recurso no Supremo Tribunal Federal ou no Superior Tribunal de Justiça (art. 1.036, § 4.º, CPC). Se iniciado pelo presidente ou vice-presidente de tribunal local, esse determinará a suspensão de todos os processos pendentes, individuais ou coletivos, que tramitem no estado ou na região. Se, porém, sobrestado recurso extraordinário ou recurso especial inutilmente, haja vista a sua intempestividade, poderá o interessado requerer desde logo a declaração de sua inadmissibilidade (art. 1.036, § 2.º, CPC). Não reconhecida, cabe agravo interno (art. 1.036, § 3.º, CPC).
 
-**Art. 1.037.** Selecionados os recursos, o relator, no tribunal superior, constatando a presença do pressuposto do _caput_ do [art. 1.036](javascript:void%0x280%0x29;), proferirá decisão de afetação, na qual:
+**Art. 1.037.** Selecionados os recursos, o relator, no tribunal superior, constatando a presença do pressuposto do _caput_ do art. 1.036, proferirá decisão de afetação, na qual:
 
 I - identificará com precisão a questão a ser submetida a julgamento;
 
@@ -37,7 +37,7 @@ II - determinará a suspensão do processamento de todos os processos pendentes,
 
 III - poderá requisitar aos presidentes ou aos vice-presidentes dos tribunais de justiça ou dos tribunais regionais federais a remessa de um recurso representativo da controvérsia.
 
-§ 1º Se, após receber os recursos selecionados pelo presidente ou pelo vice-presidente de tribunal de justiça ou de tribunal regional federal, não se proceder à afetação, o relator, no tribunal superior, comunicará o fato ao presidente ou ao vice-presidente que os houver enviado, para que seja revogada a decisão de suspensão referida no [art. 1.036, § 1º](javascript:void%0x280%0x29;).
+§ 1º Se, após receber os recursos selecionados pelo presidente ou pelo vice-presidente de tribunal de justiça ou de tribunal regional federal, não se proceder à afetação, o relator, no tribunal superior, comunicará o fato ao presidente ou ao vice-presidente que os houver enviado, para que seja revogada a decisão de suspensão referida no art. 1.036, § 1º.
 
 § 2º É vedado ao órgão colegiado decidir, para os fins do art. 1.040, questão não delimitada na decisão a que se refere o inciso I do caput. _* § 2º revogado pela Lei 13.256/2016._ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=204cdeba1f9720cf2b64ebc4437b… 3/8
 
@@ -53,7 +53,7 @@ III - poderá requisitar aos presidentes ou aos vice-presidentes dos tribunais d
 
 (Revogado.)
 
-§ 6º Ocorrendo a hipótese do § 5º, é permitido a outro relator do respectivo tribunal superior afetar dois ou mais recursos representativos da controvérsia na forma do [art. 1.036.](javascript:void%0x280%0x29;)
+§ 6º Ocorrendo a hipótese do § 5º, é permitido a outro relator do respectivo tribunal superior afetar dois ou mais recursos representativos da controvérsia na forma do art. 1.036.
 
 § 7º Quando os recursos requisitados na forma do inciso III do _caput_ contiverem outras questões além daquela que é objeto da afetação, caberá ao tribunal decidir esta em primeiro lugar e depois as demais, em acórdão específico para cada processo.
 
@@ -77,7 +77,7 @@ IV - ao relator, no tribunal superior, de recurso especial ou de recurso extraor
 
 I - dos incisos I, II e IV do § 10, o próprio juiz ou relator dará prosseguimento ao processo;
 
-II - do inciso III do § 10, o relator comunicará a decisão ao presidente ou ao vice-presidente que houver determinado o sobrestamento, para que o recurso especial ou o recurso extraordinário seja https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=204cdeba1f9720cf2b64ebc4437b… 4/8 encaminhado ao respectivo tribunal superior, na forma do [art. 1.030, parágrafo único](javascript:void%0x280%0x29;).
+II - do inciso III do § 10, o relator comunicará a decisão ao presidente ou ao vice-presidente que houver determinado o sobrestamento, para que o recurso especial ou o recurso extraordinário seja https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=204cdeba1f9720cf2b64ebc4437b… 4/8 encaminhado ao respectivo tribunal superior, na forma do art. 1.030, parágrafo único.
 
 § 13. Da decisão que resolver o requerimento a que se refere o § 9º caberá:
 
@@ -159,11 +159,11 @@ IV - se os recursos versarem sobre questão relativa a prestação de serviço p
 **2. Desistência.** A parte pode desistir da ação em curso no primeiro grau de jurisdição, antes de proferida a sentença, se a questão nela discutida for idêntica à resolvida pelo recurso representativo da controvérsia (art. 1.040, § 1.º, CPC). Se a desistência ocorrer antes de oferecida a contestação, a parte ficará isenta do pagamento de custas e de honorários de sucumbência (art. 1.040, § 2.º, CPC). A desistência nesse caso independe de consentimento do réu, ainda que já apresentada a contestação (art.
 1.040, § 3.º, CPC).
 
-**Art. 1.041.** Mantido o acórdão divergente pelo tribunal de origem, o recurso especial ou extraordinário será remetido ao respectivo tribunal superior, na forma do [art. 1.036, § 1º](javascript:void%0x280%0x29;).
+**Art. 1.041.** Mantido o acórdão divergente pelo tribunal de origem, o recurso especial ou extraordinário será remetido ao respectivo tribunal superior, na forma do art. 1.036, § 1º.
 
 § 1º Realizado o juízo de retratação, com alteração do acórdão divergente, o tribunal de origem, se for o caso, decidirá as demais questões ainda não decididas cujo enfrentamento se tornou necessário em decorrência da alteração.
 
-[§ 2º Quando ocorrer a hipótese do inciso II do caput do art. 1.040](javascript:void%0x280%0x29;) e o recurso versar sobre outras questões, caberá ao presidente ou ao vice-presidente do tribunal recorrido, depois do reexame pelo órgão de origem e independentemente de ratificação do recurso, sendo positivo o juízo de admissibilidade, determinar a remessa do recurso ao tribunal superior para julgamento das demais questões. _* § 2º com redação determinada pela Lei 13.256/2016._
+§ 2º Quando ocorrer a hipótese do inciso II do caput do art. 1.040 e o recurso versar sobre outras questões, caberá ao presidente ou ao vice-presidente do tribunal recorrido, depois do reexame pelo órgão de origem e independentemente de ratificação do recurso, sendo positivo o juízo de admissibilidade, determinar a remessa do recurso ao tribunal superior para julgamento das demais questões. _* § 2º com redação determinada pela Lei 13.256/2016._
 
 **1. Fidelidade.** Rigorosamente, tendo em conta a função de outorga de unidade ao direito reconhecida ao Supremo Tribunal Federal e ao Superior Tribunal de Justiça, a necessidade de racionalização da atividade judiciária e o direito fundamental à duração razoável do processo, o tribunal de origem não pode recusar a aplicação do precedente ao caso concreto, porque aí estará simplesmente negando o seu dever de fidelidade ao direito (STJ, 6.ª Turma, HC 274.806/SP, Rel. Min. Rogério Schietti Cruz, j. 14.02.2014, _DJe_ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=204cdeba1f9720cf2b64ebc4437b… 7/8
 

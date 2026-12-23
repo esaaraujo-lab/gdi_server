@@ -24,15 +24,15 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 II - por carta com aviso de recebimento, quando representado pela Defensoria Pública ou quando não tiver procurador constituído nos autos, ressalvada a hipótese do inciso IV;
 
-III - por meio eletrônico, quando, no caso do [§ 1º do art. 246, não tiver procurador constituído nos autos;](javascript:void%0x280%0x29;)
+III - por meio eletrônico, quando, no caso do § 1º do art. 246, não tiver procurador constituído nos autos;
 
-IV - por edital, quando, citado na forma do [art. 256, tiver sido revel na fase de conhecimento.](javascript:void%0x280%0x29;)
+IV - por edital, quando, citado na forma do art. 256, tiver sido revel na fase de conhecimento.
 
-§ 3º Na hipótese do § 2º, incisos II e III, considera-se realizada a intimação quando o devedor houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do [art. 274.](javascript:void%0x280%0x29;)
+§ 3º Na hipótese do § 2º, incisos II e III, considera-se realizada a intimação quando o devedor houver mudado de endereço sem prévia comunicação ao juízo, observado o disposto no parágrafo único do art. 274.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-§ 4º Se o requerimento a que alude o § 1º for formulado após 1 (um) ano do trânsito em julgado da sentença, a intimação será feita na pessoa do devedor, por meio de carta com aviso de recebimento encaminhada ao endereço constante dos autos, observado o disposto no [parágrafo único do art. 274 e no § 3º](javascript:void%0x280%0x29;) deste artigo.
+§ 4º Se o requerimento a que alude o § 1º for formulado após 1 (um) ano do trânsito em julgado da sentença, a intimação será feita na pessoa do devedor, por meio de carta com aviso de recebimento encaminhada ao endereço constante dos autos, observado o disposto no parágrafo único do art. 274 e no § 3º deste artigo.
 
 § 5º O cumprimento da sentença não poderá ser promovido em face do fiador, do coobrigado ou do corresponsável que não tiver participado da fase de conhecimento.
 
@@ -151,7 +151,7 @@ Podendo o demandante optar, contudo, pelo foro do domicílio do executado ou pel
 
 **Art. 517.** A decisão judicial transitada em julgado poderá ser levada a protesto, nos termos da lei, depois de transcorrido
 
-  - prazo para pagamento voluntário previsto no [art. 523.](javascript:void%0x280%0x29;)
+  - prazo para pagamento voluntário previsto no art. 523.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 

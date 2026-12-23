@@ -4,7 +4,7 @@
 <!-- /CARTAO -->
 ## Subseção VI Da penhora de créditos
 
-**Art. 855.** [Quando recair em crédito do executado, enquanto não ocorrer a hipótese prevista no art. 856,](javascript:void%0x280%0x29;) considerar-se-á feita a penhora pela intimação:
+**Art. 855.** Quando recair em crédito do executado, enquanto não ocorrer a hipótese prevista no art. 856, considerar-se-á feita a penhora pela intimação:
 
 I - ao terceiro devedor para que não pague ao executado, seu credor;
 

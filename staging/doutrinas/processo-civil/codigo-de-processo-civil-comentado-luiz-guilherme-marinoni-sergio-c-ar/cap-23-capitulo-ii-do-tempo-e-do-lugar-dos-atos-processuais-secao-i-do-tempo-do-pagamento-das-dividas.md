@@ -58,7 +58,7 @@ II - quando o reconhecimento das dívidas importar redução dos legados.
 
 https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=0e5057acaafd667e9678d24fc60b… 3/4
 
-**Art. 646.** Sem prejuízo do disposto no [art. 860, é lícito aos herdeiros, ao separarem bens para o](javascript:void%0x280%0x29;) pagamento de dívidas, autorizar que o inventariante os indique à penhora no processo em que o espólio for executado.
+**Art. 646.** Sem prejuízo do disposto no art. 860, é lícito aos herdeiros, ao separarem bens para o pagamento de dívidas, autorizar que o inventariante os indique à penhora no processo em que o espólio for executado.
 
 **1. Penhora.** A penhora é realizada _ex officio_ pelo oficial de justiça (art. 827, § 1.º, CPC), ou sobre os bens inicialmente indicados pelo exequente (arts. 798, II, _c_, e 829, § 2.º, CPC), não cabendo ao executado a indicação de bens que se sujeitarão à constrição judicial. Porém, nos casos excepcionais em que é admissível que o executado indique bens à penhora (arts. 829, § 2.º, 847 e 848, CPC), podem os herdeiros separar bens que poderão ser indicados pelo inventariante em execuções movidas contra o espólio. Essa indicação, porém, sujeita-se ao regime geral da execução, de modo que deve observar a gradação legal (art. 835, CPC) e se deve demonstrar a presença dos requisitos dos arts. 839, § 2.º, 845 ou 846, CPC. Em sendo assim, não é mais possível sustentar que a penhora só pode recair sobre os bens separados pelos herdeiros para o pagamento de dívidas em execução. O art. 646, CPC, pressupõe direito do executado de nomear bens à penhora. Inexiste atualmente semelhante direito. A penhora tem de recair sobre os bens preferenciais (art. 835, CPC). Pouco importa que tenham ou não sido separados pelos herdeiros.
 
@@ -73,7 +73,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO III. 
 
 ### Da partilha
 
-**Art. 647.** [Cumprido o disposto no art. 642, § 3º, o juiz facultará às partes que, no prazo comum de 15](javascript:void%0x280%0x29;) (quinze) dias, formulem o pedido de quinhão e, em seguida, proferirá a decisão de deliberação da partilha, resolvendo os pedidos das partes e designando os bens que devam constituir quinhão de cada herdeiro e legatário.
+**Art. 647.** Cumprido o disposto no art. 642, § 3º, o juiz facultará às partes que, no prazo comum de 15 (quinze) dias, formulem o pedido de quinhão e, em seguida, proferirá a decisão de deliberação da partilha, resolvendo os pedidos das partes e designando os bens que devam constituir quinhão de cada herdeiro e legatário.
 
 **Parágrafo único.** O juiz poderá, em decisão fundamentada, deferir antecipadamente a qualquer dos herdeiros o exercício dos direitos de usar e de fruir de determinado bem, com a condição de que, ao término do inventário, tal bem integre a cota desse herdeiro, cabendo a este, desde o deferimento, todos os ônus e bônus decorrentes do exercício daqueles direitos.
 
@@ -163,7 +163,7 @@ II - de folha de pagamento para cada parte, declarando a quota a pagar-lhe, a ra
 
 **5. Petição de Herança.** É possível igualmente alterar a partilha, nos casos legais, por ação de petição de herança (arts. 1.824 a 1.828, CC). Depois de prolatada sentença homologatória de partilha, não pode o herdeiro preterido buscar o reconhecimento de seu direito no próprio inventário. Tem de propor, para tanto, ação de petição de herança.
 
-**Art. 655.** [Transitada em julgado a sentença mencionada no art. 654, receberá o herdeiro os bens que](javascript:void%0x280%0x29;) lhe tocarem e um formal de partilha, do qual constarão as seguintes peças:
+**Art. 655.** Transitada em julgado a sentença mencionada no art. 654, receberá o herdeiro os bens que lhe tocarem e um formal de partilha, do qual constarão as seguintes peças:
 
 I - termo de inventariante e título de herdeiros;
 
@@ -189,7 +189,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **1. Emenda da Partilha.** Mesmo depois do trânsito em julgado é possível emendar a partilha nos mesmos autos do inventário. É possível sua emenda convindo todas as partes em face de erro de fato na descrição dos bens ou de inexatidões materiais (arts. 494, I, e 656, CPC). Viola o art. 656, CPC, a decisão judicial que possibilita a emenda da partilha sem a concordância de todas as partes (STJ, 4.ª Turma, REsp 109.188/SP, rel. Min. Barros Monteiro, j. 21.03.2002, _DJ_ 26.08.2002, p. 221). A emenda da partilha não serve para alteração da partilha – modificação dos quinhões. A emenda da partilha nada modifica substancialmente: serve apenas para retificações formais. Assim, já se decidiu que “pode ser processado nos próprios autos do inventário o pedido de retificação da partilha, para nela constar o nome do atual confrontante, sucessor daquele que figurava na matrícula do imóvel partilhado, conforme prova fornecida pelo registro de imóveis” (STJ, 4.ª Turma, REsp 35.873/SP, rel. Min. Ruy Rosado de Aguiar, j. 28.03.1995, _DJ_ 29.05.1995, p. 15.518). Viola o art. 656, CPC, a decisão judicial que altera o conteúdo da partilha. A modificação do conteúdo da partilha só pode ocorrer por conta de ação anulatória, ação rescisória ou ação de petição de herança.
 
-**Art. 657.** A partilha amigável, lavrada em instrumento público, reduzida a termo nos autos do inventário ou constante de escrito particular homologado pelo juiz, pode ser anulada por dolo, coação, erro essencial ou intervenção de incapaz, observado o disposto no [§ 4º do art. 966.](javascript:void%0x280%0x29;)
+**Art. 657.** A partilha amigável, lavrada em instrumento público, reduzida a termo nos autos do inventário ou constante de escrito particular homologado pelo juiz, pode ser anulada por dolo, coação, erro essencial ou intervenção de incapaz, observado o disposto no § 4º do art. 966.
 
 **Parágrafo único.** O direito à anulação de partilha amigável extingue-se em 1 (um) ano, contado esse prazo:
 
@@ -211,7 +211,7 @@ A competência para ação anulatória obedece às normas gerais para fixação 
 
 **Art. 658.** É rescindível a partilha julgada por sentença:
 
-I - nos casos mencionados no [art. 657;](javascript:void%0x280%0x29;) https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=556ff6e84cf474d9d2ea89e80b6b… 5/6
+I - nos casos mencionados no art. 657; https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=556ff6e84cf474d9d2ea89e80b6b… 5/6
 
 II - se feita com preterição de formalidades legais;
 

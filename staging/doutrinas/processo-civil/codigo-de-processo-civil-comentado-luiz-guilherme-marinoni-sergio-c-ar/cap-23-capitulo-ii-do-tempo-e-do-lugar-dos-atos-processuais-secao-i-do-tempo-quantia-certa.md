@@ -57,13 +57,13 @@ Sublinhe-se, contudo, que art. 854, _caput_, CPC, diz que tais atos constritivos
 **14. Avaliação.** De regra, o próprio oficial de justiça, ao penhorar o bem, deve avaliá-lo (arts. 154, V, e 523, § 3.º, CPC).
 Dependendo a avaliação de conhecimentos técnicos especializados, deverá o juiz nomear avaliador, assinando-lhe prazo para a entrega do laudo, com observância das regras sobre prova pericial (arts. 464 a 480, CPC). As partes, porque têm direito a participar da formação do convencimento judicial, haja vista o direito fundamental ao contraditório (art. 5.º, LV, CF), podem participar da avaliação, acompanhando a respectiva diligência e, julgando necessário, nomeando assistentes
 
-**Art. 524.** O requerimento previsto no [art. 523 será instruído com demonstrativo discriminado e atualizado do crédito,](javascript:void%0x280%0x29;) devendo a petição conter:
+**Art. 524.** O requerimento previsto no art. 523 será instruído com demonstrativo discriminado e atualizado do crédito, devendo a petição conter:
 
 https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigos%2F100864097%2Fv7.3&titleStage=F&titleAcct=a4a2bbc1967c4ca7b24eafca5cf999c7#sl=e&eid=665847f48ded45ede6840eecfca… 4/13
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-I - o nome completo, o número de inscrição no Cadastro de Pessoas Físicas ou no Cadastro Nacional da Pessoa Jurídica do exequente e do executado, observado o disposto no [art. 319, §§ 1º a 3º;](javascript:void%0x280%0x29;)
+I - o nome completo, o número de inscrição no Cadastro de Pessoas Físicas ou no Cadastro Nacional da Pessoa Jurídica do exequente e do executado, observado o disposto no art. 319, §§ 1º a 3º;
 
 II - o índice de correção monetária adotado;
 
@@ -105,7 +105,7 @@ Sendo o caso, poderá o juiz, ouvindo o demandante, autorizar prova das alegaç�
 
 **8. Presunção de Correção dos Cálculos.** A presunção de correção dos cálculos apresentados pelo credor é relativa e pode ser afastada por prova em contrário realizada enquanto pendente a fase de liquidação. A decisão que aplica a presunção de correção dos cálculos é interlocutória e desafia o recurso de agravo de instrumento. Preclusa a questão, a decisão torna-se indiscutível, não podendo a parte controverter a questão posteriormente em sede de impugnação (art. 525,
 
-**Art. 525.** Transcorrido o prazo previsto no [art. 523 sem o pagamento voluntário, inicia-se o prazo de 15 (quinze) dias](javascript:void%0x280%0x29;) para que o executado, independentemente de penhora ou nova intimação, apresente, nos próprios autos, sua impugnação.
+**Art. 525.** Transcorrido o prazo previsto no art. 523 sem o pagamento voluntário, inicia-se o prazo de 15 (quinze) dias para que o executado, independentemente de penhora ou nova intimação, apresente, nos próprios autos, sua impugnação.
 
 § 1º Na impugnação, o executado poderá alegar:
 
@@ -127,7 +127,7 @@ VII - qualquer causa modificativa ou extintiva da obrigação, como pagamento, n
 
 § 2º A alegação de impedimento ou suspeição observará o disposto nos arts. 146 e 148.
 
-§ 3º Aplica-se à impugnação o disposto no [art. 229.](javascript:void%0x280%0x29;)
+§ 3º Aplica-se à impugnação o disposto no art. 229.
 
 § 4º Quando o executado alegar que o exequente, em excesso de execução, pleiteia quantia superior à resultante da sentença, cumprir-lhe-á declarar de imediato o valor que entende correto, apresentando demonstrativo discriminado e atualizado de seu cálculo.
 

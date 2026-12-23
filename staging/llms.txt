@@ -1,0 +1,16 @@
+# Meggy — base de conhecimento (entrada para IAs)
+> Repositório único de memória/biblioteca da Meggy. Comece pelo master.
+
+- Master (árvore + sha256): staging/INDICE-MASTER.json
+- Master legível: staging/INDICE-MASTER.md
+- Memória master: staging/memoria/MEMORIA-MEGGY.md
+- Guia completo para IAs: staging/LEIA-ME-IA.md
+- Leis/vigência: staging/leis/INDICE.md
+- Jurisprudência: staging/jurisprudencia/INDICE.md
+- Doutrinas: staging/doutrinas/INDICE.md
+- Questões/interconexões: staging/questoes/INDICE.md
+- Bancas/editais: staging/bancas/INDICE.md
+- Planos (apontador pendente): staging/planos/INDICE.md
+- Fitness: staging/fitness-biblioteca/INDICE.md
+- Skills (apontadores): staging/skills/INDICE.md
+- Regras de Ouro (apontadores §): staging/regras/INDICE.md

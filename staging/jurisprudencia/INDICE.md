@@ -142,3 +142,14 @@ Total: 95 julgados.
 - [ProRQF no REsp 2.216.293-SP](julgados/stj/prorqf-no-resp-2-216-293-sp.md) — STJ, 2026-11-11, Info 912 — Direito do Trabalho, Direito Processual Civil
 - [IncJulgRREmbRep-0011624-72.2023.5.18.0015 (Tema 112)](julgados/tst/incjulgrrembrep-0011624-72-2023-5-18-0015-tema-112.md) — TST, 2026-11-25, Info ? — Benefício assistencial, Norma coletiva, Liberdade sindical, Recurso repetitivo
 - [Ag-RRAg-1017-13.2018.5.10.0010](julgados/tst/ag-rraag-1017-13-2018-5-10-0010.md) — TST, 2026-12-16, Info ? — Sobreaviso, Súmula 428 do TST, Escala de plantão
+
+
+---
+
+Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md) · [questões/interconexões](../questoes/INDICE.md)
+
+
+## Sub-ramificações
+
+- [`sumulas/`](sumulas/)
+- [`temas/`](temas/)

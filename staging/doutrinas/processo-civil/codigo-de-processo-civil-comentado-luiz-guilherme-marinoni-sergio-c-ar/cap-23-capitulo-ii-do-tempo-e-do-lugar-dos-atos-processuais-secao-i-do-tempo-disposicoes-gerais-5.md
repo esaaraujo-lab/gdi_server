@@ -96,7 +96,7 @@ _DJ_ 09.04.2001, p. 365). O demandado que não alegar essas matérias na primeir
 
 **Art. 486.** O pronunciamento judicial que não resolve o mérito não obsta a que a parte proponha de novo a ação.
 
-[§ 1º No caso de extinção em razão de litispendência e nos casos dos incisos I, IV, VI e VII do art. 485, a propositura](javascript:void%0x280%0x29;) da nova ação depende da correção do vício que levou à sentença sem resolução do mérito.
+§ 1º No caso de extinção em razão de litispendência e nos casos dos incisos I, IV, VI e VII do art. 485, a propositura da nova ação depende da correção do vício que levou à sentença sem resolução do mérito.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -131,7 +131,7 @@ b) a transação;
 
 c) a renúncia à pretensão formulada na ação ou na reconvenção.
 
-**Parágrafo único.** [Ressalvada a hipótese do § 1º do art. 332, a prescrição e a decadência não serão reconhecidas](javascript:void%0x280%0x29;) sem que antes seja dada às partes oportunidade de manifestar-se.
+**Parágrafo único.** Ressalvada a hipótese do § 1º do art. 332, a prescrição e a decadência não serão reconhecidas sem que antes seja dada às partes oportunidade de manifestar-se.
 
 **1. Sentença definitiva.** Sentença definitiva é aquela que aprecia o fundo do litígio, extinguindo o processo com resolução de mérito. A sentença definitiva transita formal e materialmente em julgado, sobre ela se formando a coisa julgada (art. 502, CPC). A sentença definitiva tem autoridade endoprocessual e extraprocessual: impossibilita a rediscussão das questões decididas tanto dentro do processo em que foi proferida como fora dele.
 
@@ -157,7 +157,7 @@ Min. Sálvio de Figueiredo Teixeira, j. 03.05.1994, _DJ_ 30.05.1994, p. 12.485).
 
 **9. Dever de diálogo.** A decisão sobre a decadência do direito ou sobre a prescrição da pretensão deve ser precedida da devida oportunidade para que as partes influenciem-na, tendo em conta a compreensão do direito ao contraditório como direito de influência e a fundamentação como dever de diálogo encampada pelo novo Código (arts. 9.º, 10 e 489, § 1.º, IV, CPC). Trata-se de desdobramento do caráter cooperativo do novo processo civil brasileiro (art. 6.º, CPC). Excepciona-se tão somente o caso de improcedência liminar fundada na decadência ou na prescrição, porque aí há oportunidade de retratação pelo próprio juízo (art. 332, § 3.º, CPC).
 
-**Art. 488.** Desde que possível, o juiz resolverá o mérito sempre que a decisão for favorável à parte a quem aproveitaria eventual pronunciamento nos termos do [art. 485.](javascript:void%0x280%0x29;)
+**Art. 488.** Desde que possível, o juiz resolverá o mérito sempre que a decisão for favorável à parte a quem aproveitaria eventual pronunciamento nos termos do art. 485.
 
 **1. Prevalência do julgamento de mérito.** O processo civil visa à tutela dos direitos. Especificamente em sua dimensão particular, visa à prolação de uma decisão justa (“decisão de mérito justa e efetiva”, art. 6.º, CPC). Daí que o juiz tem o dever de colaborar a fim de que o processo seja resolvido, sempre que possível, com decisões de mérito, deixando-se de lado soluções meramente formais ou processuais para o litígio. Isso quer dizer que o art. 488, CPC, autoriza a quebra da ordem tradicional de exame das questões no processo civil: sempre que possível, vislumbrando o juiz a possibilidade de resolver o mérito, ainda que na ausência de determinado requisito para concessão da tutela jurisdicional, deverá fazê-lo, desde que a sentença definitiva proteja igualmente aquela parte a que aproveitaria a sentença terminativa.
 

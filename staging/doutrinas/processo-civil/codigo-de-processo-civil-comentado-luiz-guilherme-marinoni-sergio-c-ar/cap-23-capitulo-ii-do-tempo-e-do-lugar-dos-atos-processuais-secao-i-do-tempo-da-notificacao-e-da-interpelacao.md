@@ -79,7 +79,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO III. 
 
 ### Da alienação judicial
 
-**Art. 730.** Nos casos expressos em lei, não havendo acordo entre os interessados sobre o modo como se deve realizar a alienação do bem, o juiz, de ofício ou a requerimento dos interessados ou do depositário, mandará aliená-lo em leilão, observando-se o disposto na Seção I deste Capítulo e, no que couber, o disposto nos [arts. 879 a](javascript:void%0x280%0x29;) [903.](javascript:void%0x280%0x29;)
+**Art. 730.** Nos casos expressos em lei, não havendo acordo entre os interessados sobre o modo como se deve realizar a alienação do bem, o juiz, de ofício ou a requerimento dos interessados ou do depositário, mandará aliená-lo em leilão, observando-se o disposto na Seção I deste Capítulo e, no que couber, o disposto nos arts. 879 a 903.
 
 **1. Alienações Judiciais.** As alienações judiciais podem ocorrer por processo autônomo ou mediante processo incidental. O art. 725, III a V, CPC, prevê casos que entram na primeira hipótese. Sempre que for necessária alienação judicial em processo pendente, como providência incidental e fora da cadeia normal do procedimento, rege a espécie o art. 730, CPC, independentemente, porém, de instauração de processo apartado. As alienações judiciais promovidas na fase de cumprimento da sentença por execução forçada e no processo de execução autônomo, porque pertencentes à normalidade do procedimento, não são disciplinadas pelo art. 730, CPC, mas regradas pelos arts. 879 a 903, CPC.
 
@@ -118,7 +118,7 @@ III - o acordo relativo à guarda dos filhos incapazes e ao regime de visitas; e
 
 IV - o valor da contribuição para criar e educar os filhos.
 
-**Parágrafo único.** Se os cônjuges não acordarem sobre a partilha dos bens, far-se-á esta depois de homologado o divórcio, na forma estabelecida nos arts. [647 a](javascript:void%0x280%0x29;) [658.](javascript:void%0x280%0x29;)
+**Parágrafo único.** Se os cônjuges não acordarem sobre a partilha dos bens, far-se-á esta depois de homologado o divórcio, na forma estabelecida nos arts. 647 a 658.
 
 **1. Separação e Divórcio Consensuais.** A sociedade conjugal termina com a separação do casal (art.
 1.571, III, CC). O vínculo conjugal, no entanto, só termina com o divórcio (art. 1.571, § 1.º, CC). A separação pode ser judicial ou extrajudicial. A separação litigiosa só pode ser judicial (arts. 1.572 e 1.573, CC). A separação consensual pode ser judicial (arts. 731 e 732, CPC) ou extrajudicial (art. 733, CPC). A separação consensual segue o procedimento especial de jurisdição voluntária dos arts. 731 e 733, CPC. A separação litigiosa obedece ao procedimento comum ordinário de jurisdição contenciosa (art. 34, Lei 6.515, de 1977). O divórcio pode ser postulado depois de um ano do trânsito em julgado da sentença que decretar a separação judicial ou depois da decisão concessiva de medida de separação de corpos (art.
@@ -169,7 +169,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-**Art. 733.** O divórcio consensual, a separação consensual e a extinção consensual de união estável, não havendo nascituro ou filhos incapazes e observados os requisitos legais, poderão ser realizados por escritura pública, da qual constarão as disposições de que trata o [art. 731.](javascript:void%0x280%0x29;)
+**Art. 733.** O divórcio consensual, a separação consensual e a extinção consensual de união estável, não havendo nascituro ou filhos incapazes e observados os requisitos legais, poderão ser realizados por escritura pública, da qual constarão as disposições de que trata o art. 731.
 
 § 1º A escritura não depende de homologação judicial e constitui título hábil para qualquer ato de registro, bem como para levantamento de importância depositada em instituições financeiras.
 

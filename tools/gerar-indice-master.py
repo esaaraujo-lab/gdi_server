@@ -33,8 +33,11 @@ def ramo(rel_dir):
     abs_dir = os.path.join(ROOT, rel_dir)
     filhos, arquivos = {}, []
     for nome in sorted(os.listdir(abs_dir)):
-        if nome.startswith(".") and nome != ".gitkeep":
-            continue
+        if nome.startswith("."):
+            if nome == ".gitkeep" and os.path.isfile(os.path.join(abs_dir, nome)):
+                pass
+            else:
+                continue
         rel = f"{rel_dir}/{nome}"
         if os.path.isdir(os.path.join(abs_dir, nome)):
             filhos[nome] = ramo(rel)

@@ -164,7 +164,7 @@ Porém, nos litígios de família, a conciliação ou a mediação devem ser rea
 
 **2. Requerimentos de tutelas provisórias.** A preservação da fase de autocomposição – por tantas sessões quantas sejam necessárias – não impede, condiciona ou inviabiliza o requerimento de tutela provisória, eventualmente necessário para a adequada tutela dos direitos envolvidos.
 
-**Art. 697.** Não realizado o acordo, passarão a incidir, a partir de então, as normas do procedimento comum, observado o [art. 335.](javascript:void%0x280%0x29;)
+**Art. 697.** Não realizado o acordo, passarão a incidir, a partir de então, as normas do procedimento comum, observado o art. 335.
 
 **1. Resposta do réu.** Frustrada a tentativa de solução consensual, inicia-se, a partir do dia seguinte à última audiência realizada para a mediação ou conciliação, o prazo para a resposta do réu. O prazo é de quinze dias (art. 335, CPC), aplicando-se eventualmente a causa de modificação de prazo prevista no art.
 229, CPC. A resposta, a depender do conteúdo da demanda, poderá consistir em contestação (art. 332, CPC) ou reconvenção (art. 343, CPC).

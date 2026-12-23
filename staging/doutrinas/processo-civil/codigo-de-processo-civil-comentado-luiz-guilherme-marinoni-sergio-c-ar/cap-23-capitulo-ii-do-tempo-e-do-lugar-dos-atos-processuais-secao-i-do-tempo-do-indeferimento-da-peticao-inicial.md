@@ -12,7 +12,7 @@ II - a parte for manifestamente ilegítima;
 
 III - o autor carecer de interesse processual;
 
-IV - não atendidas as prescrições dos arts. [106](javascript:void%0x280%0x29;) e [321.](javascript:void%0x280%0x29;)
+IV - não atendidas as prescrições dos arts. 106 e 321.
 
 § 1º Considera-se inepta a petição inicial quando:
 
@@ -51,7 +51,7 @@ Caso essa omissão não seja suprida, o juiz deve indeferir a petição inicial.
 
 § 1º Se não houver retratação, o juiz mandará citar o réu para responder ao recurso.
 
-§ 2º Sendo a sentença reformada pelo tribunal, o prazo para a contestação começará a correr da intimação do retorno dos autos, observado o disposto no [art. 334.](javascript:void%0x280%0x29;)
+§ 2º Sendo a sentença reformada pelo tribunal, o prazo para a contestação começará a correr da intimação do retorno dos autos, observado o disposto no art. 334.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -90,7 +90,7 @@ IV - enunciado de súmula de tribunal de justiça sobre direito local.
 
 § 1º O juiz também poderá julgar liminarmente improcedente o pedido se verificar, desde logo, a ocorrência de decadência ou de prescrição.
 
-§ 2º Não interposta a apelação, o réu será intimado do trânsito em julgado da sentença, nos termos do [art. 241.](javascript:void%0x280%0x29;)
+§ 2º Não interposta a apelação, o réu será intimado do trânsito em julgado da sentença, nos termos do art. 241.
 
 § 3º Interposta a apelação, o juiz poderá retratar-se em 5 (cinco) dias.
 

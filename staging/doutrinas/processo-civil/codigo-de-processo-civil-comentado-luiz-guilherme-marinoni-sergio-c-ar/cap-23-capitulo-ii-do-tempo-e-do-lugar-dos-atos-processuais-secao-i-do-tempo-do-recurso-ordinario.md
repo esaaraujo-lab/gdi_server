@@ -14,9 +14,9 @@ a) os mandados de segurança decididos em única instância pelos tribunais regi
 
 b) os processos em que forem partes, de um lado, Estado estrangeiro ou organismo internacional e, de outro, Município ou pessoa residente ou domiciliada no País.
 
-§ 1º Nos processos referidos no inciso II, alínea b, contra as decisões interlocutórias caberá agravo de instrumento dirigido ao Superior Tribunal de Justiça, nas hipóteses do [art. 1.015.](javascript:void%0x280%0x29;)
+§ 1º Nos processos referidos no inciso II, alínea b, contra as decisões interlocutórias caberá agravo de instrumento dirigido ao Superior Tribunal de Justiça, nas hipóteses do art. 1.015.
 
-§ 2º Aplica-se ao recurso ordinário o disposto nos arts. [1.013, § 3º, e](javascript:void%0x280%0x29;) [1.029, § 5º.](javascript:void%0x280%0x29;)
+§ 2º Aplica-se ao recurso ordinário o disposto nos arts. 1.013, § 3º, e 1.029, § 5º.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
@@ -37,13 +37,13 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **6. Tutela provisória.** É cabível pedido de tutela provisória em recurso ordinário. O pedido deve ser postulado na forma do art. 1.029, § 5.º, CPC (art. 1.027, § 2.º, CPC).
 
-**Art. 1.028.** [Ao recurso mencionado no art. 1.027, inciso II, alínea b, aplicam-se, quanto aos requisitos](javascript:void%0x280%0x29;) de admissibilidade e ao procedimento, as disposições relativas à apelação e o Regimento Interno do Superior Tribunal de Justiça.
+**Art. 1.028.** Ao recurso mencionado no art. 1.027, inciso II, alínea b, aplicam-se, quanto aos requisitos de admissibilidade e ao procedimento, as disposições relativas à apelação e o Regimento Interno do Superior Tribunal de Justiça.
 
-[§ 1º Na hipótese do art. 1.027, § 1º, aplicam-se as disposições relativas ao agravo de instrumento](javascript:void%0x280%0x29;) e o Regimento Interno do Superior Tribunal de Justiça.
+§ 1º Na hipótese do art. 1.027, § 1º, aplicam-se as disposições relativas ao agravo de instrumento e o Regimento Interno do Superior Tribunal de Justiça.
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-[§ 2º O recurso previsto no art. 1.027, incisos I e II, alínea a, deve ser interposto perante o tribunal](javascript:void%0x280%0x29;) de origem, cabendo ao seu presidente ou vice-presidente determinar a intimação do recorrido para, em 15 (quinze) dias, apresentar as contrarrazões.
+§ 2º O recurso previsto no art. 1.027, incisos I e II, alínea a, deve ser interposto perante o tribunal de origem, cabendo ao seu presidente ou vice-presidente determinar a intimação do recorrido para, em 15 (quinze) dias, apresentar as contrarrazões.
 
 § 3º Findo o prazo referido no § 2º, os autos serão remetidos ao respectivo tribunal superior, independentemente de juízo de admissibilidade.
 

@@ -22,7 +22,7 @@ Min. Sálvio de Figueiredo Teixeira, j. 27.06.1996, _DJ_ 26.08.1996, p. 29.693).
 
 **6. Dispensa.** Quando são arroladas mais de 3 (três) testemunhas para a prova de uma mesma alegação de fato, o juiz poderá dispensar as restantes que visam provar a mesma alegação.
 
-**Art. 451.** Depois de apresentado o rol de que tratam os [§§ 4º e 5º do art. 357, a parte só pode substituir a testemunha:](javascript:void%0x280%0x29;)
+**Art. 451.** Depois de apresentado o rol de que tratam os §§ 4º e 5º do art. 357, a parte só pode substituir a testemunha:
 
 I - que falecer;
 
@@ -125,7 +125,7 @@ III - figurar no rol de testemunhas servidor público ou militar, hipótese em q
 
 IV - a testemunha houver sido arrolada pelo Ministério Público ou pela Defensoria Pública;
 
-V - a testemunha for uma daquelas previstas no [art. 454.](javascript:void%0x280%0x29;)
+V - a testemunha for uma daquelas previstas no art. 454.
 
 § 5º A testemunha que, intimada na forma do § 1º ou do § 4º, deixar de comparecer sem motivo justificado será conduzida e responderá pelas despesas do adiamento.
 

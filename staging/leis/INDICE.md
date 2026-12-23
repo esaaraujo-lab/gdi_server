@@ -218,5 +218,10 @@ ficheiro ou fora do acervo.
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `lei:*`: [58 em ganchos.json](ganchos.json) · [MAPA-146.md](MAPA-146.md) (antigo→novo, contagens).
+- Nós `lei:*`: 58 em ganchos.json (ausência declarada: não publicado neste repo) · [MAPA-146.md](../fitness-biblioteca/MAPA-146.md) (antigo→novo, contagens).
 <!-- /GANCHO-146 -->
+
+
+---
+
+Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md) · [questões/interconexões](../questoes/INDICE.md)

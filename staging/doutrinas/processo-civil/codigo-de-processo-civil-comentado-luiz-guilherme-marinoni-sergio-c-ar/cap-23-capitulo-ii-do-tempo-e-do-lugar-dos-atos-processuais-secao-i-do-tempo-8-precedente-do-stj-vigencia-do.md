@@ -19,7 +19,7 @@ IV - os enunciados das súmulas do Supremo Tribunal Federal em matéria constitu
 
 V - a orientação do plenário ou do órgão especial aos quais estiverem vinculados.
 
-[§ 1º Os juízes e os tribunais observarão o disposto no art. 10 e no art. 489, § 1º, quando decidirem](javascript:void%0x280%0x29;) com fundamento neste artigo.
+§ 1º Os juízes e os tribunais observarão o disposto no art. 10 e no art. 489, § 1º, quando decidirem com fundamento neste artigo.
 
 § 2º A alteração de tese jurídica adotada em enunciado de súmula ou em julgamento de casos repetitivos poderá ser precedida de audiências públicas e da participação de pessoas, órgãos ou entidades que possam contribuir para a rediscussão da tese.
 

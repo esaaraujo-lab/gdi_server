@@ -40,19 +40,20 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-23T04:00:43Z · 5668 arquivos
+Gerado em 2026-12-23T04:03:58Z · 5716 arquivos
 
 | Ramo | Arquivos | Índices do ramo |
 |---|---|---|
-| `staging/bancas/` | 1204 | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
-| `staging/core/` | 1 | — |
+| `staging/bancas/` | 1220 | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
+| `staging/core/` | 2 | `staging/core/INDICE.md` |
 | `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
 | `staging/fitness-biblioteca/` | 540 | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
-| `staging/jurisprudencia/` | 181 | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
-| `staging/leis/` | 7 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
+| `staging/jurisprudencia/` | 193 | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
+| `staging/leis/` | 8 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
 | `staging/memoria/` | 1 | — |
-| `staging/modular/` | 133 | — |
-| `staging/modular-memorial/` | 36 | — |
-| `staging/questoes/` | 4 | `staging/questoes/INDICE.md`, `staging/questoes/MAPA-DISCIPLINA-BANCA-ANO.json` |
+| `staging/modular/` | 140 | `staging/modular/INDICE.md` |
+| `staging/modular-memorial/` | 41 | `staging/modular-memorial/INDICE.md` |
+| `staging/planos/` | 1 | `staging/planos/INDICE.md` |
+| `staging/questoes/` | 6 | `staging/questoes/INDICE.md`, `staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.json`, `staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.md`, `staging/questoes/MAPA-DISCIPLINA-BANCA-ANO.json` |
 | `staging/regras/` | 1 | `staging/regras/INDICE.md` |
 | `staging/skills/` | 1 | `staging/skills/INDICE.md` |

@@ -57,7 +57,7 @@ Livro I. DO PROCESSO DE CONHECIMENTO E DO CUMPRIMENTO DE SENTENÇA TÍTULO III. 
 
    - Sem correspondência no [CPC/1973.](https://signon.thomsonreuters.com/?productid=WLBR&returnto=http://www.revistadostribunais.com.br/maf/app/authentication/signon&bhcp=1&redirect=/maf/app/document?stid=st-rql&marg=LGL%5C%5C1973%5C%5C5&fromProview=true&fcwh=true&unit=&unit2Scroll=LGL-1973-5|&mdfilter=exclude-ficha-ind-comun)
 
-§ 3º Recebido o requerimento, o notário promoverá a notificação extrajudicial do devedor para, no prazo de 5 (cinco) dias, pagar o débito ou impugnar sua cobrança, alegando por escrito uma das [causas previstas no art. 704, hipótese em que o procedimento será encaminhado ao juízo competente](javascript:void%0x280%0x29;) para decisão.
+§ 3º Recebido o requerimento, o notário promoverá a notificação extrajudicial do devedor para, no prazo de 5 (cinco) dias, pagar o débito ou impugnar sua cobrança, alegando por escrito uma das causas previstas no art. 704, hipótese em que o procedimento será encaminhado ao juízo competente para decisão.
 
 § 4º Transcorrido o prazo sem manifestação do devedor, o notário formalizará a homologação do penhor legal por escritura pública.
 
@@ -140,7 +140,7 @@ e isto por todo o tempo que o navio e carga forem impedidos; 18 – O prêmio do
 
 § 2º Se o consignatário não apresentar garantia idônea a critério do regulador, este fixará o valor da contribuição provisória com base nos fatos narrados e nos documentos que instruírem a petição inicial, que deverá ser caucionado sob a forma de depósito judicial ou de garantia bancária.
 
-§ 3º Recusando-se o consignatário a prestar caução, o regulador requererá ao juiz a alienação judicial de sua carga na forma dos arts. [879](javascript:void%0x280%0x29;) a [903.](javascript:void%0x280%0x29;)
+§ 3º Recusando-se o consignatário a prestar caução, o regulador requererá ao juiz a alienação judicial de sua carga na forma dos arts. 879 a 903.
 
 § 4º É permitido o levantamento, por alvará, das quantias necessárias ao pagamento das despesas da alienação a serem arcadas pelo consignatário, mantendo-se o saldo remanescente em depósito judicial até o encerramento da regulação.
 
@@ -171,7 +171,7 @@ https://proview.thomsonreuters.com/title.html?redirect=true&titleKey=rt%2Fcodigo
 
 **3. Decisão judicial.** A decisão que examina o regulamento oferecido pelo regulador constitui sentença (art. 203, § 1.º, CPC), sendo impugnável por apelação (art. 1.009, CPC). Constitui também título executivo, para eventual exigência dos valores devidos (arts. 515, I, CPC e 793, CCom).
 
-**Art. 711.** Aplicam-se ao regulador de avarias os arts. [156](javascript:void%0x280%0x29;) a [158, no que couber.](javascript:void%0x280%0x29;)
+**Art. 711.** Aplicam-se ao regulador de avarias os arts. 156 a 158, no que couber.
 
 **1. Regulador.** O regulador equipara-se ao perito judicial e, por isso, está sujeito às regras gerais que organizam a função de perito (art. 156 a 158, CPC).
 

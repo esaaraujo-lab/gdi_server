@@ -10,7 +10,7 @@
 
 § 2º Transitada em julgado a sentença de homologação de partilha ou de adjudicação, será lavrado
 
-    - formal de partilha ou elaborada a carta de adjudicação e, em seguida, serão expedidos os alvarás referentes aos bens e às rendas por ele abrangidos, intimando-se o fisco para lançamento administrativo do imposto de transmissão e de outros tributos porventura incidentes, conforme dispuser a legislação tributária, nos termos do [§ 2º do art. 662.](javascript:void%0x280%0x29;)
+    - formal de partilha ou elaborada a carta de adjudicação e, em seguida, serão expedidos os alvarás referentes aos bens e às rendas por ele abrangidos, intimando-se o fisco para lançamento administrativo do imposto de transmissão e de outros tributos porventura incidentes, conforme dispuser a legislação tributária, nos termos do § 2º do art. 662.
 
 **1. Arrolamento Sumário.** O arrolamento sumário é uma forma de inventário em que o procedimento é mais concentrado e em que determinadas questões não são passíveis de discussão. Vale dizer: o procedimento é sumário do ponto de vista da forma (arts. 660 e 661, CPC) e parcial na perspectiva da cognição (art. 662, CPC). Trata-se de procedimento mais simples e mais célere que o procedimento comum para o inventário e partilha. Se todos os herdeiros estiverem concordes e forem capazes é possível proceder ao inventário e à partilha pelo procedimento do arrolamento sumário (arts. 659, CPC, e 2.015, CC), hipótese em que apresentarão na petição inicial partilha amigável para fins de homologação judicial (arts. 660, CPC, e 2.015, CC).
 
@@ -32,13 +32,13 @@ Pública será intimada para providenciar o lançamento administrativo do impost
 
 I - requererão ao juiz a nomeação do inventariante que designarem;
 
-II - declararão os títulos dos herdeiros e os bens do espólio, observado o disposto no [art. 630;](javascript:void%0x280%0x29;)
+II - declararão os títulos dos herdeiros e os bens do espólio, observado o disposto no art. 630;
 
 III - atribuirão valor aos bens do espólio, para fins de partilha.
 
 **1. Petição Inicial.** O prazo para apresentação do arrolamento sumário é o mesmo para a abertura do inventário pelo procedimento ordinário – dois meses (art. 611, CPC). A petição inicial tem de conter a indicação do inventariante, que não precisa obedecer à ordem do art. 617, CPC (art. 660, I, CPC), as primeiras declarações (arts. 620 e 660, II, CPC) e a atribuição de valor aos bens do espólio e a respectiva partilha (arts. 660, III, CPC, e 2.015, CC). Sendo o caso, a petição inicial tem de indicar quais os bens do espólio que responderão pelas dívidas do autor da herança (art. 663, CPC).
 
-**Art. 661.** [Ressalvada a hipótese prevista no parágrafo único do art. 663, não se procederá à avaliação](javascript:void%0x280%0x29;) dos bens do espólio para nenhuma finalidade.
+**Art. 661.** Ressalvada a hipótese prevista no parágrafo único do art. 663, não se procederá à avaliação dos bens do espólio para nenhuma finalidade.
 
 **1. Dispensa de Avaliação.** Há dispensa de avaliação dos bens do espólio em arrolamento sumário.
 Apenas em havendo impugnação de um dos eventuais credores do espólio é que se procederá à avaliação, restrita essa aos bens passíveis de expropriação (arts. 661 e 663, parágrafo único, CPC). Os demais não serão avaliados. Não se admite avaliação para fins tributários no processo de arrolamento sumário (art. 662, CPC).
@@ -86,7 +86,7 @@ Nenhuma influência tem o valor da herança. O que interessa é o valor dos bens
 **_Secundum Eventum Probationis._** Aplicam-se ao arrolamento sumaríssimo os arts. 612, 659, § 2.º (com a ressalva de que, como visto no comentário ao dispositivo, a quitação dos tributos é pressuposto para a homologação da partilha), e 662, CPC (art. 664, §§ 4.º e 5.º, CPC). O juiz do arrolamento sumaríssimo não pode nele decidir nenhuma questão que exija prova não documental, tendo de remeter as partes para o procedimento comum (art. 612, CPC). A cognição é _secundum eventum probationis_. Não se pode discutir no âmbito do arrolamento sumaríssimo a correção de tributos devidos pelo espólio. A cognição é parcial, limitada às questões próprias do arrolamento. A homologação da partilha está condicionada, contudo, à prova da quitação tributária. Vale dizer: eventual inexatidão relativa a pagamentos fiscais realizados pelo inventariante deve ser resolvida em processo administrativo ou processo judicial tributário. Enquanto pendente discussão, o arrolamento sumaríssimo deve ficar suspenso (arts. 659, § 2.º, 662 e 664, §§ 4.º e 5.º, CPC; STJ, 1.ª Turma, REsp 650.325/PR, rel.
 Min. Francisco Falcão, j. 05.10.2004, _DJ_ 16.11.2004, p. 207).
 
-**Art. 665.** O inventário processar-se-á também na forma do [art. 664, ainda que haja interessado](javascript:void%0x280%0x29;) incapaz, desde que concordem todas as partes e o Ministério Público.
+**Art. 665.** O inventário processar-se-á também na forma do art. 664, ainda que haja interessado incapaz, desde que concordem todas as partes e o Ministério Público.
 
 **1. Arrolamento sumaríssimo e interesse de incapazes.** Mesmo quando presente interesse de incapaz, se houver a concordância de todos os herdeiros e do Ministério Público – ainda que possam discordar sobre a partilha ou sobre eventuais dívidas do espólio (art. 664, § 2.º, CPC) – o inventário deve seguir o rito sumaríssimo, se o valor dos bens do espólio for igual ou inferior a mil salários mínimos.
 
@@ -184,7 +184,7 @@ III - dependência de uma das partilhas em relação à outra.
 
 **2. Morte de Herdeiro que não Possui Outros Bens além de seu Quinhão na Herança.** O que interessa é que o herdeiro não possua outros bens além de seu quinhão na herança para cumulação de inventários. Existindo qualquer outro bem suscetível de inventário, a cumulação é inviável, salvo, no caso do inc. III, do art. 672, quando for conveniente para as partes e útil para a celeridade processual (art. 672, parágrafo único, CPC).
 
-**Art. 673.** [No caso previsto no art. 672, inciso II, prevalecerão as primeiras declarações, assim como o](javascript:void%0x280%0x29;) laudo de avaliação, salvo se alterado o valor dos bens.
+**Art. 673.** No caso previsto no art. 672, inciso II, prevalecerão as primeiras declarações, assim como o laudo de avaliação, salvo se alterado o valor dos bens.
 
 **1. Desnecessidade de Sobrepartilha.** No caso do art. 672, inc. II, CPC, não é necessária a apresentação de novas “primeiras declarações” nem de novo laudo de avaliação, já que os bens se comunicam e, portanto, são os mesmos. Razões ligadas à economia processual determinam esse aproveitamento.
 

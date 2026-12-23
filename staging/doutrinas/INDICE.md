@@ -43,3 +43,8 @@ Verificado 2026-12-10 a partir das pastas locais: **12 disciplinas, 40 livros co
 
 - Inventário e conversão: ver `REGISTO.md` nesta pasta.
 - Índice de autores por disciplina/assunto: ver `INDICE-DOUTRINADORES.md` nesta pasta.
+
+
+---
+
+Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md) · [questões/interconexões](../questoes/INDICE.md)

@@ -6,13 +6,13 @@
 <!-- /CARTAO -->
 FREITAS, 2018).
 
-Na mesma toada, Rafael Véras de Freitas alerta para os perigos dos órgão de controle imporem suas “certezas” aos órgãos e agentes controlados, gerando um cenário de grande incerteza com a consequente paralisia da Administração Pública <sup>23</sup> <sup>**[23](javascript:void%0x280%0x29)**</sup> ~~,~~ afetando inclusive os particulares que precificam os riscos em contratar com o poder público (FREITAS, 2018)
+Na mesma toada, Rafael Véras de Freitas alerta para os perigos dos órgão de controle imporem suas “certezas” aos órgãos e agentes controlados, gerando um cenário de grande incerteza com a consequente paralisia da Administração Pública <sup>23</sup> <sup>**23**</sup> ~~,~~ afetando inclusive os particulares que precificam os riscos em contratar com o poder público (FREITAS, 2018)
 
-Igualmente, Gustavo Binenbojm e André Cyrino alertam para os riscos da gestão pública associada ao medo do gestor, não permitindo qualquer incentivo à criatividade e guiado pela premissa de não assumir o risco do erro, lembrando a figura de Marcos Juruena, que costumava sentenciar: “dorme tranquilo quem indefere” <sup>24</sup> <sup>**[24](javascript:void%0x280%0x29)**</sup> (BINENBOJM; CYRINO, 2018).
+Igualmente, Gustavo Binenbojm e André Cyrino alertam para os riscos da gestão pública associada ao medo do gestor, não permitindo qualquer incentivo à criatividade e guiado pela premissa de não assumir o risco do erro, lembrando a figura de Marcos Juruena, que costumava sentenciar: “dorme tranquilo quem indefere” <sup>24</sup> <sup>**24**</sup> (BINENBOJM; CYRINO, 2018).
 
 Marçal Justen Filho bem evidencia a contradição entre exigir que o Estado atue de modo urgente e inafastável e sujeitar os agentes públicos à responsabilização pessoal por defeito ou falha mínima (JUSTEN FILHO, 2020).
 
-Não obstante essa dimensão do problema realizada por quem “olha de fora” dos órgãos de controle, há quem o detecte ao “olhar de dentro”, a exemplo do Min. Bruno Dantas do Tribunal de Contas da União – TCU, para quem deve existir equilíbrio entre gestão e seu controle, sob pena de criar um “apagão decisório” <sup>25</sup> <sup>**[25](javascript:void%0x280%0x29)**</sup> e despertar no gestor o “temor semelhante ao de crianças inseguras educadas por pais opressores.” (DANTAS, 2018).
+Não obstante essa dimensão do problema realizada por quem “olha de fora” dos órgãos de controle, há quem o detecte ao “olhar de dentro”, a exemplo do Min. Bruno Dantas do Tribunal de Contas da União – TCU, para quem deve existir equilíbrio entre gestão e seu controle, sob pena de criar um “apagão decisório” <sup>25</sup> <sup>**25**</sup> e despertar no gestor o “temor semelhante ao de crianças inseguras educadas por pais opressores.” (DANTAS, 2018).
 
 Se de um lado a paralisia ou inação administrativa é um dos graves problemas do controle externo disfuncional, talvez não seja o pior. É ainda mais grave o problema do sancionamento desproporcional e prolífico dos agentes públicos no Brasil. Estes dois aspectos se retroalimentam: paralisia e pesadas sanções. Como veremos mais à frente, apresentando dados estatísticos, a probabilidade de agentes políticos que ordenem despesa pública sofrerem ação de improbidade administrativa é altíssima. Isso para não falar nas condenações no âmbito dos Tribunais de Contas, que, além da classe política, afetam fortemente aos servidores públicos de carreira.
 
@@ -31,7 +31,7 @@ Introdução às Normas do Direito Brasileiro (LINDB) surge nesse cenário. Era 
 
 compulsivo, ou estamos diante de um controle externo disfuncional, que em tudo vê improbidade ou ilicitudes. Este trabalho sustenta estarmos diante da última hipótese.
 
-O exercício medroso da função administrativa tem sérias consequências na tomada de decisão administrativa. Entre elas, o agente público não se preocupa em decidir conforme o interesse público <sup>26</sup> <sup>**[26](javascript:void%0x280%0x29)**</sup> ~~,~~ de modo eficiente ou na busca da boa gestão pública. Antes de qualquer outro valor constitucional a ser perseguido, o agente público procura a blindagem decisória e a autoproteção, a perguntar-se:
+O exercício medroso da função administrativa tem sérias consequências na tomada de decisão administrativa. Entre elas, o agente público não se preocupa em decidir conforme o interesse público <sup>26</sup> <sup>**26**</sup> ~~,~~ de modo eficiente ou na busca da boa gestão pública. Antes de qualquer outro valor constitucional a ser perseguido, o agente público procura a blindagem decisória e a autoproteção, a perguntar-se:
 
 i) o que irá acontecer comigo se tomar tal decisão?
 
@@ -47,7 +47,7 @@ vi) estou sujeito a algum processo disciplinar se decidir de tal maneira?
 
 vii) posso perder meu cargo em consequência de minha decisão?
 
-viii) que dirá a mídia e a opinião pública acerca de minha decisão? <sup>27</sup> <sup>**[27](javascript:void%0x280%0x29)**</sup>
+viii) que dirá a mídia e a opinião pública acerca de minha decisão? <sup>27</sup> <sup>**27**</sup>
 
 Para evitar tais riscos e consequências jurídicas deletérias, referido controle disfuncional indutor do medo leva os agentes públicos à leniência, à inação administrativa, ao comodismo decisório, à busca da autoblindagem e de estratégias de fuga da responsabilização, em detrimento da boa administração pública.
 
@@ -61,7 +61,7 @@ Duas outras disfunções decorrentes do medo produzido por um controle externo i
 
 **27** É certo que toda decisão administrativa deve pautar-se não apenas na otimização de resultados, mas observar outros parâmetros quanto à juridicidade da decisão para prevenir-se de eventuais questionamentos inerentes ao nosso sistema de controles. Nesse sentido, é correto dizer que decidir é sempre assumir riscos. Todavia, o fenômeno a que nos referimos extrapola as expectativas racionalmente previsíveis, ou seja, ao decidir, o agente, por mais convencido que esteja quanto à legalidade e à probidade do seu agir administrativo, estará sujeito a controles que, nos moldes e premissas hoje exercidos, inevitavelmente redundarão em sua responsabilização. É certo que tal responsabilização não incidirá sobre todos os atos praticados, todavia, dada a miríade e expressiva quantidade de decisões tomadas pelo administrador, é certo que bastarão poucos problemas para lhe trazerem grandes preocupações.
 
-Finalmente, o excesso <sup>28</sup> <sup>**[28](javascript:void%0x280%0x29)**</sup> e a insegurança na atividade controladora leva à antítese de suas finalidades <sup>29</sup> <sup>**[29](javascript:void%0x280%0x29)**</sup> ~~.~~ Afinal, se o agente público está sujeito a inúmeras multas, indisponibilidade de bens, ressarcimento ao erário, ações de improbidade, processos penais etc., a condução de sua atividade não visará mais a boa gestão pública, mas sua autoproteção e, por paradoxal que seja, à própria corrupção, posto que para fazer frente aos “custos” <sup>30</sup> <sup>**[30](javascript:void%0x280%0x29)**</sup> da atividade decisória, o gestor poderá envolver-se em situações nada republicanas para custear eventuais condenações futuras.
+Finalmente, o excesso <sup>28</sup> <sup>**28**</sup> e a insegurança na atividade controladora leva à antítese de suas finalidades <sup>29</sup> <sup>**29**</sup> ~~.~~ Afinal, se o agente público está sujeito a inúmeras multas, indisponibilidade de bens, ressarcimento ao erário, ações de improbidade, processos penais etc., a condução de sua atividade não visará mais a boa gestão pública, mas sua autoproteção e, por paradoxal que seja, à própria corrupção, posto que para fazer frente aos “custos” <sup>30</sup> <sup>**30**</sup> da atividade decisória, o gestor poderá envolver-se em situações nada republicanas para custear eventuais condenações futuras.
 
 Feitas estas considerações iniciais, nosso problema de pesquisa pretende responder as seguintes questões centrais:
 
@@ -79,7 +79,7 @@ vi) A gestão de riscos pode minimizar os riscos decisórios?
 
 vii) Quais as estratégias utilizadas pelos gestores públicos visando à fuga da responsabilização e suas consequências na gestão pública?
 
-Partimos da hipótese que ordenar despesa pública ou exercer atividade decisória em um sistema hiperlegalista <sup>31</sup> <sup>**[31](javascript:void%0x280%0x29)**</sup> como o brasileiro tem elevada carga de risco. Os órgãos de
+Partimos da hipótese que ordenar despesa pública ou exercer atividade decisória em um sistema hiperlegalista <sup>31</sup> <sup>**31**</sup> como o brasileiro tem elevada carga de risco. Os órgãos de
 
 **28** Aqui cabe fazer alusão à advertência de Agustín Gordillo: “Cabe aclarar, desde luego, que esto no es una condena total del orden jurídico formal; no se trata en absoluto de suprimir todas las normas administrativas existentes, sino sólo de verificar cuáles y cuántas de ellas son irreales o excesivas para en su caso derogarlas o readecuarlas; la misma observación es aplicable para el tema de las normas regulatorias o prohibitivas de las diversas manifestaciones de lo sexual. Tales normas no habrán de cambiar por decisión unilateral de nadie, sino sólo por la evolución futura del pensamiento colectivo, a través de la discusión y la participación crítica: Pero no debe admitirse la introducción en el sistema formal de normas que se sabe no habrán de ser cumplidas por la mayoría de la sociedad, pues ello no constituye una mera ilusión ingenua, es la creación misma del parasistema. Dice Freud: ‘El desarrollo humano hasta el presente... puede comprenderse sin dificultad como consecuencia de la represión de los instintos, proceso al que se debe lo más valioso de la civilización humana’ pero sobre esa base cabe preguntarse si no ‘hay más represión de la necesaria para sostener la civilización y el desarrollo’; o dicho en otras palabras, tampoco hay civilización con un máximo de represión, y el máximo de represión lleva a la no aplicación del sistema excesivo.” (GORDILLO, 2012).
 
@@ -142,13 +142,13 @@ O quinto e último capítulo tratou de minudenciar o risco na Administração P�
 Como se pode antever nosso discurso navega em águas muito revoltas. Parece invocar a impunidade dos agentes públicos; contraria a ideia que é bom que o agente administre com medo; e afronta o senso comum que devemos moralizar a todo custo o espaço da política nacional. Todavia, tal qual o papel das distopias no Direito (CUNHA, 1996), pretendemos alertar para os perigos do controle externo disfuncional da Administração Pública e da necessidade de repensarmos nossa mentalidade em relação à responsabilização dos agentes públicos, cuja racionalidade urge ser recobrada.
 
 Não se ignora que vivemos num País de dimensões continentais. Existem muitos Brasis.
-Há rincões onde o controle administrativo mais rudimentar sequer chegou, possibilitando e dando azo à corrupção endêmica <sup>32</sup> <sup>**[32](javascript:void%0x280%0x29)**</sup> ~~.~~ Doutro lado, há lugares onde, além do controle externo já ter chegado em sua plenitude, se verificam graves excessos – razão maior das críticas aqui formuladas – sendo esse o locus a partir do qual formulamos nosso discurso.
+Há rincões onde o controle administrativo mais rudimentar sequer chegou, possibilitando e dando azo à corrupção endêmica <sup>32</sup> <sup>**32**</sup> ~~.~~ Doutro lado, há lugares onde, além do controle externo já ter chegado em sua plenitude, se verificam graves excessos – razão maior das críticas aqui formuladas – sendo esse o locus a partir do qual formulamos nosso discurso.
 
-Convém esclarecer que não se está a defender a flexibilização ou o arrefecimento dos controles administrativos, ou ainda propor retrocesso no avanço contra as imunidades do Poder <sup>33</sup> <sup>**[33](javascript:void%0x280%0x29)**</sup> obtido em nosso País especialmente com o advento da Constituição da República
+Convém esclarecer que não se está a defender a flexibilização ou o arrefecimento dos controles administrativos, ou ainda propor retrocesso no avanço contra as imunidades do Poder <sup>33</sup> <sup>**33**</sup> obtido em nosso País especialmente com o advento da Constituição da República
 
-Como bem assentou Geraldo Ataliba, a forma republicana de governo está lastreada na eletividade, na periodicidade e na responsabilidade (ATALIBA, 1998, p. 13). A última ilumina todo exercício do Poder. Todo aquele que exerce função pública deve arcar com a consequente responsabilização por seus atos <sup>34</sup> <sup>**[34](javascript:void%0x280%0x29)**</sup> ~~.~~
+Como bem assentou Geraldo Ataliba, a forma republicana de governo está lastreada na eletividade, na periodicidade e na responsabilidade (ATALIBA, 1998, p. 13). A última ilumina todo exercício do Poder. Todo aquele que exerce função pública deve arcar com a consequente responsabilização por seus atos <sup>34</sup> <sup>**34**</sup> ~~.~~
 
-Sequer chegamos perto das possibilidades e potencialidades de se implementar plenamente os controles administrativos sobre os agentes públicos <sup>35</sup> <sup>**[35](javascript:void%0x280%0x29)**</sup> ~~,~~ afinal, o controle de resultados; o uso de ferramentas de gestão pública; o controle dos planos de governo; o cumprimento da Agenda 2030 da ONU para o desenvolvimento sustentável; a necessidade de se implementar um sistema de custos na administração pública; a utilização da
+Sequer chegamos perto das possibilidades e potencialidades de se implementar plenamente os controles administrativos sobre os agentes públicos <sup>35</sup> <sup>**35**</sup> ~~,~~ afinal, o controle de resultados; o uso de ferramentas de gestão pública; o controle dos planos de governo; o cumprimento da Agenda 2030 da ONU para o desenvolvimento sustentável; a necessidade de se implementar um sistema de custos na administração pública; a utilização da
 
 **32** A “corrupção endêmica” foi tratada por Salomão Ribas Júnior (RIBAS JÚNIOR, 2000).
 
@@ -160,7 +160,7 @@ Administración ha opuesto a la exigencia de un control judicial plenario de sus
 
 **35** O tema da responsabilidade dos agentes públicos decorrentes dos atos legislativos é tratado por Maurício Zockun (ZOCKUN, 2010, p. 162-188).
 
-inteligência artificial e do machine learning nos controles da Administração Pública e o conceito de management <sup>36</sup> <sup>**[36](javascript:void%0x280%0x29)**</sup> possibilitam o controle administrativo sob novos e renovados parâmetros, demonstrando o quanto ainda se está por fazer na ampliação e implementação dos mecanismos de controle.
+inteligência artificial e do machine learning nos controles da Administração Pública e o conceito de management <sup>36</sup> <sup>**36**</sup> possibilitam o controle administrativo sob novos e renovados parâmetros, demonstrando o quanto ainda se está por fazer na ampliação e implementação dos mecanismos de controle.
 
 Mas não podemos cerrar os olhos ao complexo fenômeno do risco e do medo decorrentes do controle externo disfuncional. A significativa repercussão na atividade administrativa, nos direitos políticos e consequências patrimoniais sobre os agentes públicos e, em última análise, no próprio sistema democrático, demandam urgente reflexão.
 
