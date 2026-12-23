@@ -14,7 +14,10 @@ conferido, assets/KV/Drive como fallback.
 ## Ambientes
 
 - Produção / `educa.eu.org`: worker `educa-candidato`, rota
-  `*educa.eu.org/*`. `educa-eu-org` é Pages separado, sem rota no domínio.
+  `*educa.eu.org/*`. Worker `educa-eu-org`
+  (`educa-eu-org.aprovado.workers.dev`) é outro monolito Meggy nesta
+  conta, também ligado ao master/cruzamento em 23/12/2026 (sem binding
+  `QUESTOES_DB`).
 - Staging (fase 3, revisão 29/12/2026): `meggy-staging` +
   `meggy-tts/questoes/planos/generation/ai-staging`. KV próprio, mesmo
   D1 da produção por escolha do Elton.
