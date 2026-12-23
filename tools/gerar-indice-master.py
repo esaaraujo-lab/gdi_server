@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
-"""Gera staging/INDICE-MASTER.json (+ .md) a partir da árvore real de staging/.
+"""Gera o índice master fatiado v3 da Meggy a partir da árvore de staging/.
 
 Uso: python3 tools/gerar-indice-master.py [--check]
-  sem flag: regenera o master.
-  --check : só valida (não escreve); falha alto se caminho referenciado
-            não existe ou contagens não batem.
 
-Material novo: commite o arquivo em staging/<ramo>/..., rode este script,
-commite o master junto. A Meggy lê o master e navega a árvore — sem deploy.
+v3 (23/12/2026): a raiz staging/INDICE-MASTER.json é pequena — só ramos
+com total, hash e ponteiro para o sub-master de cada ramo
+(staging/<ramo>/INDICE-MASTER.json). Sub-master grande (>150 KB) fatia
+de novo: filho grande vira ponteiro para o INDICE-MASTER.json da própria
+pasta (ex.: leis-brasil/federal/leis-ordinarias/). Quem lê (Meggy
+kbGet112, outra IA) carrega a raiz + só os sub-masters do caminho —
+nunca a árvore inteira (2,16 MB/45 mil arquivos na v2 estourava o
+orçamento de CPU do Worker a cada isolate novo).
+
+Material novo: commite em staging/<ramo>/..., rode este script, commite
+raiz + sub-masters gerados junto. Sem deploy (§15).
 """
 import hashlib
 import json
@@ -17,10 +23,11 @@ from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STAGING = os.path.join(ROOT, "staging")
-MASTER_JSON = os.path.join(STAGING, "INDICE-MASTER.json")
 MASTER_MD = os.path.join(STAGING, "INDICE-MASTER.md")
 SELF = {"INDICE-MASTER.json", "INDICE-MASTER.md"}
 INDEX_NAMES = ("INDICE", "VIGENCIA", "REGISTO", "CATALOGO", "COBERTURA", "MAPA", "README")
+INLINE_MAX = 60_000   # filho até isto vai inline no sub-master do pai
+SHARD_MAX = 150_000    # teto de cada sub-master serializado
 
 
 def tipo(nome):
@@ -38,10 +45,12 @@ def ramo(rel_dir):
                 pass
             else:
                 continue
+        if nome in SELF:
+            continue  # master/sub-master não entra na própria árvore
         rel = f"{rel_dir}/{nome}"
         if os.path.isdir(os.path.join(abs_dir, nome)):
             filhos[nome] = ramo(rel)
-        elif not (rel_dir == "staging" and nome in SELF):
+        else:
             with open(os.path.join(abs_dir, nome), "rb") as fh:
                 h = hashlib.sha256(fh.read()).hexdigest()[:12]
             arquivos.append([nome, h])
@@ -51,62 +60,142 @@ def ramo(rel_dir):
             "arquivos": arquivos, "ramificacoes": filhos}
 
 
-def coletar(no, acc, prefixo="staging"):
+def dump(obj):
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n"
+
+
+def tamanho(obj):
+    return len(dump(obj).encode("utf-8"))
+
+
+# sub-masters gerados nesta rodada: caminho -> texto
+SHARDS = {}
+
+
+def montar_limitado(no, rel_dir):
+    """montar() garantindo o teto: se passar, força ponteiros nos filhos."""
+    global SHARDS
+    antes = dict(SHARDS)
+    montado = montar(no, rel_dir)
+    if tamanho(montado) <= SHARD_MAX or not no["ramificacoes"]:
+        return montado
+    SHARDS = antes  # refaz forçando ponteiro em todo filho
+    return montar(no, rel_dir, forcar_ponteiros=True)
+
+
+def montar(no, rel_dir, forcar_ponteiros=False):
+    filhos = {}
+    for nome, filho in no["ramificacoes"].items():
+        rel_filho = f"{rel_dir}/{nome}"
+        if forcar_ponteiros or tamanho(filho) > INLINE_MAX:
+            sub = montar_limitado(filho, rel_filho)
+            texto = dump({"versao": 3, "ramo": rel_filho, **sub})
+            caminho = f"{rel_filho}/INDICE-MASTER.json"
+            SHARDS[caminho] = texto
+            filhos[nome] = {
+                "total_arquivos": filho["total_arquivos"],
+                "indices": filho["indices"],
+                "sub_master": caminho,
+                "hash": hashlib.sha256(texto.encode("utf-8")).hexdigest()[:12],
+            }
+        else:
+            filhos[nome] = montar(filho, rel_filho)
+    return {"total_arquivos": no["total_arquivos"], "indices": no["indices"],
+            "arquivos": no["arquivos"], "ramificacoes": filhos}
+
+
+def coletar(no, prefixo, acc):
     for a in no["arquivos"]:
         acc.append(f"{prefixo}/{a[0]}")
     for nome, f in no["ramificacoes"].items():
-        coletar(f, acc, f"{prefixo}/{nome}")
+        coletar(f, f"{prefixo}/{nome}", acc)
     return acc
 
 
-def validar(master):
+def validar(arvore):
     erros = []
-    caminhos = coletar(master["arvore"], [])
-    if len(caminhos) != master["total_arquivos"]:
-        erros.append(f"total {master['total_arquivos']} != coletados {len(caminhos)}")
+    caminhos = coletar(arvore, "staging", [])
+    if len(caminhos) != arvore["total_arquivos"]:
+        erros.append(f"total {arvore['total_arquivos']} != coletados {len(caminhos)}")
     if len(set(caminhos)) != len(caminhos):
         erros.append("caminhos duplicados no master")
     for c in caminhos:
         if not os.path.isfile(os.path.join(ROOT, c)):
             erros.append(f"caminho referenciado não existe: {c}")
-    for nome, r in master["arvore"]["ramificacoes"].items():
-        if r["total_arquivos"] != len(coletar(r, [])):
-            erros.append(f"ramo {nome}: total não bate com a árvore")
+    for caminho, texto in SHARDS.items():
+        if len(texto.encode("utf-8")) > SHARD_MAX + 200:
+            erros.append(f"sub-master acima do teto: {caminho} "
+                         f"({len(texto.encode('utf-8'))} bytes)")
     return erros
 
 
 def main():
     arvore = ramo("staging")
+    # raiz: só arquivos diretos + ponteiro por ramo
+    ramos = {}
+    for nome, filho in arvore["ramificacoes"].items():
+        rel = f"staging/{nome}"
+        sub = montar_limitado(filho, rel)
+        texto = dump({"versao": 3, "ramo": rel, **sub})
+        caminho = f"{rel}/INDICE-MASTER.json"
+        SHARDS[caminho] = texto
+        ramos[nome] = {
+            "total_arquivos": filho["total_arquivos"],
+            "indices": filho["indices"],
+            "sub_master": caminho,
+            "hash": hashlib.sha256(texto.encode("utf-8")).hexdigest()[:12],
+        }
     master = {
-        "versao": 2,
+        "versao": 3,
         "gerado_em": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "raiz": "staging",
         "total_arquivos": arvore["total_arquivos"],
-        "ramos": {n: r["total_arquivos"] for n, r in arvore["ramificacoes"].items()},
-        "arvore": arvore,
+        "arquivos": arvore["arquivos"],
+        "indices": arvore["indices"],
+        "ramos": ramos,
+        "leitura": "Carregue esta raiz e siga ramos.<ramo>.sub_master; "
+                   "sub-master grande aponta de novo (ramificacoes.<nome>."
+                   "sub_master). Confira o hash sha256[:12] de cada "
+                   "sub-master e de cada arquivo [nome, hash].",
     }
-    erros = validar(master)
+    erros = validar(arvore)
     if erros:
         print("MASTER INVÁLIDO:", *erros, sep="\n  ")
         return 1
     if "--check" in sys.argv:
-        print(f"ok: master válido, {master['total_arquivos']} arquivos, "
-              f"ramos={master['ramos']}")
+        print(f"ok: master v3 válido, {master['total_arquivos']} arquivos, "
+              f"{len(SHARDS)} sub-masters, raiz {tamanho(master)} bytes")
         return 0
-    with open(MASTER_JSON, "w", encoding="utf-8") as f:
-        json.dump(master, f, ensure_ascii=False, separators=(",", ":"))
-        f.write("\n")
+    # escreve sub-masters e remove os que sobraram de rodadas anteriores
+    for caminho, texto in SHARDS.items():
+        with open(os.path.join(ROOT, caminho), "w", encoding="utf-8") as f:
+            f.write(texto)
+    for dp, dn, fn in os.walk(STAGING):
+        dn[:] = [d for d in dn if not d.startswith(".")]
+        if "INDICE-MASTER.json" in fn:
+            rel = os.path.relpath(os.path.join(dp, "INDICE-MASTER.json"), ROOT)
+            if rel not in SHARDS and rel != "staging/INDICE-MASTER.json":
+                os.remove(os.path.join(dp, "INDICE-MASTER.json"))
+                print(f"sub-master obsoleto removido: {rel}")
+    with open(os.path.join(STAGING, "INDICE-MASTER.json"), "w",
+              encoding="utf-8") as f:
+        f.write(dump(master))
     linhas = [
         "# Índice Master — base de conhecimento da Meggy",
         "",
-        "Um link master leva às ramificações e sub-ramificações. A Meggy lê",
-        "`staging/INDICE-MASTER.json`, valida o caminho na árvore e busca o",
-        "arquivo no GitHub (raw → jsDelivr), com KV/assets/Drive como fallback.",
+        "Um link master leva às ramificações e sub-ramificações. A raiz",
+        "`staging/INDICE-MASTER.json` (v3, pequena) aponta para o",
+        "sub-master de cada ramo (`staging/<ramo>/INDICE-MASTER.json`);",
+        "sub-master grande aponta de novo para o da sub-pasta. Quem lê",
+        "carrega a raiz + só os sub-masters do caminho, confere o hash",
+        "sha256 curto de cada sub-master/arquivo e busca o arquivo no",
+        "GitHub (raw → jsDelivr), com KV/assets/Drive como fallback.",
         "",
         "## Como adicionar material novo (sem deploy)",
         "",
         "1. Commite o arquivo em `staging/<ramo>/...` na `main`.",
-        "2. Rode `python3 tools/gerar-indice-master.py` e commite o master gerado.",
+        "2. Rode `python3 tools/gerar-indice-master.py` e commite a raiz",
+        "   e os sub-masters gerados junto.",
         "3. Pronto: em minutos (cache de 10 min) a Meggy enxerga o material.",
         "   Nenhum deploy, nenhum refresh de assets.",
         "",
@@ -139,18 +228,23 @@ def main():
         "`staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,",
         "staging, produção e educa.eu.org (atualização pela §2).",
         "",
-        f"Gerado em {master['gerado_em']} · {master['total_arquivos']} arquivos",
+        f"Gerado em {master['gerado_em']} · {master['total_arquivos']} arquivos"
+        f" · {len(SHARDS)} sub-masters · raiz {tamanho(master)} bytes",
         "",
-        "| Ramo | Arquivos | Índices do ramo |",
-        "|---|---|---|",
+        "| Ramo | Arquivos | Sub-master | Índices do ramo |",
+        "|---|---|---|---|",
     ]
-    for nome, r in arvore["ramificacoes"].items():
+    for nome, r in ramos.items():
         idx = ", ".join(f"`staging/{nome}/{i}`" for i in r["indices"]) or "—"
-        linhas.append(f"| `staging/{nome}/` | {r['total_arquivos']} | {idx} |")
+        linhas.append(f"| `staging/{nome}/` | {r['total_arquivos']} | "
+                      f"`{r['sub_master']}` | {idx} |")
     linhas.append("")
     with open(MASTER_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(linhas))
-    print(f"master gerado: {master['total_arquivos']} arquivos, ramos={master['ramos']}")
+    maior = max(SHARDS.items(), key=lambda kv: len(kv[1].encode("utf-8")))
+    print(f"master v3 gerado: {master['total_arquivos']} arquivos, "
+          f"raiz {tamanho(master)} bytes, {len(SHARDS)} sub-masters, "
+          f"maior {maior[0]} {len(maior[1].encode('utf-8'))} bytes")
     return 0
 
 

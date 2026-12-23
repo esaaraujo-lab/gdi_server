@@ -1,13 +1,18 @@
 # Índice Master — base de conhecimento da Meggy
 
-Um link master leva às ramificações e sub-ramificações. A Meggy lê
-`staging/INDICE-MASTER.json`, valida o caminho na árvore e busca o
-arquivo no GitHub (raw → jsDelivr), com KV/assets/Drive como fallback.
+Um link master leva às ramificações e sub-ramificações. A raiz
+`staging/INDICE-MASTER.json` (v3, pequena) aponta para o
+sub-master de cada ramo (`staging/<ramo>/INDICE-MASTER.json`);
+sub-master grande aponta de novo para o da sub-pasta. Quem lê
+carrega a raiz + só os sub-masters do caminho, confere o hash
+sha256 curto de cada sub-master/arquivo e busca o arquivo no
+GitHub (raw → jsDelivr), com KV/assets/Drive como fallback.
 
 ## Como adicionar material novo (sem deploy)
 
 1. Commite o arquivo em `staging/<ramo>/...` na `main`.
-2. Rode `python3 tools/gerar-indice-master.py` e commite o master gerado.
+2. Rode `python3 tools/gerar-indice-master.py` e commite a raiz
+   e os sub-masters gerados junto.
 3. Pronto: em minutos (cache de 10 min) a Meggy enxerga o material.
    Nenhum deploy, nenhum refresh de assets.
 
@@ -40,21 +45,21 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-23T12:31:11Z · 45248 arquivos
+Gerado em 2026-12-23T12:44:21Z · 45248 arquivos · 280 sub-masters · raiz 2536 bytes
 
-| Ramo | Arquivos | Índices do ramo |
-|---|---|---|
-| `staging/bancas/` | 1220 | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
-| `staging/core/` | 2 | `staging/core/INDICE.md` |
-| `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
-| `staging/fitness-biblioteca/` | 540 | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
-| `staging/jurisprudencia/` | 193 | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
-| `staging/leis/` | 8 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
-| `staging/leis-brasil/` | 39532 | `staging/leis-brasil/INDICE.md` |
-| `staging/memoria/` | 1 | — |
-| `staging/modular/` | 140 | `staging/modular/INDICE.md` |
-| `staging/modular-memorial/` | 41 | `staging/modular-memorial/INDICE.md` |
-| `staging/planos/` | 1 | `staging/planos/INDICE.md` |
-| `staging/questoes/` | 6 | `staging/questoes/INDICE.md`, `staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.json`, `staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.md`, `staging/questoes/MAPA-DISCIPLINA-BANCA-ANO.json` |
-| `staging/regras/` | 1 | `staging/regras/INDICE.md` |
-| `staging/skills/` | 1 | `staging/skills/INDICE.md` |
+| Ramo | Arquivos | Sub-master | Índices do ramo |
+|---|---|---|---|
+| `staging/bancas/` | 1220 | `staging/bancas/INDICE-MASTER.json` | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
+| `staging/core/` | 2 | `staging/core/INDICE-MASTER.json` | `staging/core/INDICE.md` |
+| `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-MASTER.json` | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
+| `staging/fitness-biblioteca/` | 540 | `staging/fitness-biblioteca/INDICE-MASTER.json` | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
+| `staging/jurisprudencia/` | 193 | `staging/jurisprudencia/INDICE-MASTER.json` | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
+| `staging/leis/` | 8 | `staging/leis/INDICE-MASTER.json` | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
+| `staging/leis-brasil/` | 39532 | `staging/leis-brasil/INDICE-MASTER.json` | `staging/leis-brasil/INDICE.md` |
+| `staging/memoria/` | 1 | `staging/memoria/INDICE-MASTER.json` | — |
+| `staging/modular/` | 140 | `staging/modular/INDICE-MASTER.json` | `staging/modular/INDICE.md` |
+| `staging/modular-memorial/` | 41 | `staging/modular-memorial/INDICE-MASTER.json` | `staging/modular-memorial/INDICE.md` |
+| `staging/planos/` | 1 | `staging/planos/INDICE-MASTER.json` | `staging/planos/INDICE.md` |
+| `staging/questoes/` | 6 | `staging/questoes/INDICE-MASTER.json` | `staging/questoes/INDICE.md`, `staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.json`, `staging/questoes/MAPA-CURSO-DISCIPLINA-BANCA.md`, `staging/questoes/MAPA-DISCIPLINA-BANCA-ANO.json` |
+| `staging/regras/` | 1 | `staging/regras/INDICE-MASTER.json` | `staging/regras/INDICE.md` |
+| `staging/skills/` | 1 | `staging/skills/INDICE-MASTER.json` | `staging/skills/INDICE.md` |

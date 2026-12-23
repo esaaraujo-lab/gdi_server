@@ -5,9 +5,13 @@ Você é uma IA lendo este repositório. Comece aqui; não varra a
 
 ## Entrada única
 
-- **Master:** `staging/INDICE-MASTER.json` — árvore completa
-  (ramificações → sub-ramificações → arquivos, sha256 curto por
-  arquivo). Versão legível: `staging/INDICE-MASTER.md`.
+- **Master:** `staging/INDICE-MASTER.json` — raiz pequena (v3 fatiado):
+  só ramos com total, hash e ponteiro `sub_master` para
+  `staging/<ramo>/INDICE-MASTER.json`; sub-master grande aponta de
+  novo (`ramificacoes.<nome>.sub_master`) para o da sub-pasta.
+  Carregue a raiz + só os sub-masters do caminho, nunca a árvore
+  inteira; confira o sha256 curto de cada sub-master e arquivo.
+  Versão legível: `staging/INDICE-MASTER.md`.
 - **Memória:** `staging/memoria/MEMORIA-MEGGY.md` — fonte única de
   memória da Meggy (meucurso, staging, produção, educa.eu.org).
 - **Regras:** `staging/regras/INDICE.md` — só apontadores por número

@@ -1,7 +1,7 @@
 # Meggy — base de conhecimento (entrada para IAs)
 > Repositório único de memória/biblioteca da Meggy. Comece pelo master.
 
-- Master (árvore + sha256): staging/INDICE-MASTER.json
+- Master v3 fatiado (raiz pequena, siga sub_master por ramo): staging/INDICE-MASTER.json
 - Master legível: staging/INDICE-MASTER.md
 - Memória master: staging/memoria/MEMORIA-MEGGY.md
 - Guia completo para IAs: staging/LEIA-ME-IA.md

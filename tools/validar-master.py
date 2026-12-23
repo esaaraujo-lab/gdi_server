@@ -30,10 +30,33 @@ def arquivos_e_pastas():
 
 
 def coletar(no, prefixo, acc):
-    for nome, h in no["arquivos"]:
+    """v3: segue ponteiros sub_master conferindo hash e teto de tamanho."""
+    for nome, h in no.get("arquivos", []):
         acc[f"{prefixo}/{nome}"] = h
-    for nome, filho in no["ramificacoes"].items():
-        coletar(filho, f"{prefixo}/{nome}", acc)
+    filhos = no.get("ramificacoes") or {}
+    if prefixo == "staging" and no.get("versao") == 3:
+        filhos = no.get("ramos") or {}
+    for nome, filho in filhos.items():
+        if isinstance(filho, dict) and filho.get("sub_master"):
+            caminho = filho["sub_master"]
+            p = os.path.join(ROOT, caminho)
+            if not os.path.isfile(p):
+                erros.append(f"sub-master inexistente: {caminho}")
+                continue
+            bruto = open(p, "rb").read()
+            if len(bruto) > 500_000:
+                erros.append(f"sub-master acima de 500 KB: {caminho} ({len(bruto)})")
+            if hashlib.sha256(bruto).hexdigest()[:12] != filho.get("hash"):
+                erros.append(f"hash de sub-master divergente: {caminho}")
+            sub = json.loads(bruto.decode("utf-8"))
+            antes = len(acc)
+            coletar(sub, f"{prefixo}/{nome}", acc)
+            if len(acc) - antes != filho.get("total_arquivos"):
+                erros.append(f"ramo {prefixo}/{nome}: total do ponteiro "
+                             f"{filho.get('total_arquivos')} != coletados "
+                             f"{len(acc) - antes}")
+        elif isinstance(filho, dict):
+            coletar(filho, f"{prefixo}/{nome}", acc)
     return acc
 
 
@@ -41,8 +64,16 @@ def main():
     arquivos, pastas = arquivos_e_pastas()
     master = json.load(open(os.path.join(STAGING, "INDICE-MASTER.json"),
                             encoding="utf-8"))
-    no_master = coletar(master["arvore"], "staging", {})
-    self_files = {"staging/INDICE-MASTER.json", "staging/INDICE-MASTER.md"}
+    if master.get("versao") == 3:
+        raiz_bytes = os.path.getsize(os.path.join(STAGING, "INDICE-MASTER.json"))
+        if raiz_bytes > 50_000:
+            erros.append(f"raiz do master acima de 50 KB: {raiz_bytes}")
+        no_master = coletar(master, "staging", {})
+    else:
+        no_master = coletar(master["arvore"], "staging", {})
+    self_files = {a for a in arquivos
+                  if os.path.basename(a) in ("INDICE-MASTER.json",
+                                              "INDICE-MASTER.md")}
     orfaos = sorted(set(arquivos) - set(no_master) - self_files)
     if orfaos:
         erros.append(f"órfãos fora do master ({len(orfaos)}): {orfaos[:10]}")
