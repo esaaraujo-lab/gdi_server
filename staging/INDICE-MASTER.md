@@ -20,6 +20,18 @@ quando o conteúdo bate com o hash — divergindo (GH atrás dos
 assets, cache velho), cai para assets/fallback. GH atrás de assets
 é exceção detectável pelo hash, não estado normal.
 
+## Repositório único (concentração)
+
+Este repo (`esaaraujo-lab/gdi_server@main`) é o repositório
+único de memória/cérebro/biblioteca da Meggy: master, memória
+master (`staging/memoria/MEMORIA-MEGGY.md`), questões
+(`staging/questoes/`, ponteiros D1/assets sem duplicar as
+105.501 no git), doutrinas, leis, julgados, bancas/editais,
+fitness, skills e regras (apontadores) — tudo ramificado pelo
+master e interconectado (`staging/questoes/INTERCONEXOES.md`).
+Bases de trabalho, skills e GOLDEN_RULES.md vivem fora e
+publicam para cá; `student_gdi` privado é só fallback /modular/.
+
 ## Regra de Ouro §15 (apontador)
 
 O desenho master é a Regra de Ouro §15. O texto vive na fonte
@@ -28,7 +40,7 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-23T03:55:43Z · 5662 arquivos
+Gerado em 2026-12-23T04:00:43Z · 5668 arquivos
 
 | Ramo | Arquivos | Índices do ramo |
 |---|---|---|
@@ -41,3 +53,6 @@ Gerado em 2026-12-23T03:55:43Z · 5662 arquivos
 | `staging/memoria/` | 1 | — |
 | `staging/modular/` | 133 | — |
 | `staging/modular-memorial/` | 36 | — |
+| `staging/questoes/` | 4 | `staging/questoes/INDICE.md`, `staging/questoes/MAPA-DISCIPLINA-BANCA-ANO.json` |
+| `staging/regras/` | 1 | `staging/regras/INDICE.md` |
+| `staging/skills/` | 1 | `staging/skills/INDICE.md` |

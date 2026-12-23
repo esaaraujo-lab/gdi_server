@@ -45,7 +45,13 @@ conferido, assets/KV/Drive como fallback.
 - Repo `esaaraujo-lab/gdi_server@main`, cópia sob `staging/`:
   leis (vigência 37), jurisprudência (95 julgados), doutrinas
   (37 autores, 40 livros, 12 disciplinas, 3.503 capítulos), bancas,
-  fitness-biblioteca, modular, modular-memorial, memoria.
+  fitness-biblioteca, modular, modular-memorial, memoria, questoes
+  (ramo de 1ª classe: mapa disciplina→banca→ano das 105.501,
+  interconexões com doutrina/leis/julgados/bancas; vivas no D1
+  meggy-questoes, fatias em assets, JSONL fonte em bancas/colecao-500k
+  sem duplicar), skills e regras (apontadores). Repositório único:
+  bases de trabalho/skills/GOLDEN_RULES fora publicam para cá;
+  student_gdi privado é só fallback /modular/.
 - `leis-db/` e `jurisprudencia-db/` são espelhos locais da outra
   frente, não caminhos do repo.
 - Cruzamento biblioteca × aluno: geração (resumo/pílulas/flashcards/

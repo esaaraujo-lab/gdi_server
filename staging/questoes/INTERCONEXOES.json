@@ -1,0 +1,747 @@
+{
+ "descricao": "Ligações cruzadas por disciplina: questões (coleção e banco curado), doutrina, leis/vigência, jurisprudência e bancas/editais. Caminhos validados na geração; ausência é declarada, nunca inventada.",
+ "master": "staging/INDICE-MASTER.json",
+ "memoria": "staging/memoria/MEMORIA-MEGGY.md",
+ "leis": [
+  "staging/leis/INDICE.md",
+  "staging/leis/VIGENCIA.md"
+ ],
+ "jurisprudencia": [
+  "staging/jurisprudencia/INDICE.md",
+  "staging/jurisprudencia/CATALOGO.md"
+ ],
+ "secoes_jurisprudencia": [
+  "Direito Administrativo",
+  "Direito Ambiental",
+  "Direito Civil",
+  "Direito Constitucional",
+  "Direito Eleitoral",
+  "Direito Empresarial",
+  "Direito Penal",
+  "Direito Previdenciário",
+  "Direito Processual Civil",
+  "Direito Processual Penal",
+  "Direito Tributário",
+  "Direito da Criança e do Adolescente",
+  "Direito do Consumidor",
+  "Direito do Trabalho"
+ ],
+ "bancas": "staging/bancas/INDICE.md",
+ "editais": "staging/bancas/editais/INDICE.md",
+ "disciplinas": {
+  "administracao-financeira-e-orcamentaria": {
+   "colecao_slug": "administracao-financeira-e-orcamentaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-financeira-e-orcamentaria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/administracao-financeira-e-orcamentaria.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "administracao-geral": {
+   "colecao_slug": "administracao-geral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-geral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/administracao-geral.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "administracao-geral-e-publica": {
+   "colecao_slug": "administracao-geral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-geral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/administracao-geral-e-publica.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "administracao-publica": {
+   "colecao_slug": "administracao-publica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-publica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/administracao-publica.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "analise-das-demonstracoes-contabeis": {
+   "colecao_slug": "analise-de-balancos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/analise-de-balancos.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/analise-das-demonstracoes-contabeis.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "arquivologia": {
+   "colecao_slug": "arquivologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/arquivologia.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/arquivologia.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "atualidades": {
+   "colecao_slug": null,
+   "jsonl": null,
+   "cartao_disciplina": "staging/bancas/disciplinas/atualidades.md",
+   "doutrina": null,
+   "via_alias": "sem-equivalente"
+  },
+  "auditoria": {
+   "colecao_slug": "auditoria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/auditoria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/auditoria.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "auditoria-fiscal": {
+   "colecao_slug": "auditoria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/auditoria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/auditoria-fiscal.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "auditoria-governamental": {
+   "colecao_slug": "auditoria-governamental",
+   "jsonl": "staging/bancas/colecao-500k/questoes/auditoria-governamental.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/auditoria-governamental.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "banco-de-dados": {
+   "colecao_slug": "banco-de-dados-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/banco-de-dados-ti.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/banco-de-dados.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "bancos-de-dados-ce-tecnologia-da-informacao": {
+   "colecao_slug": "banco-de-dados-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/banco-de-dados-ti.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/bancos-de-dados-ce-tecnologia-da-informacao.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "comercio-internacional": {
+   "colecao_slug": "comercio-internacional-exterior",
+   "jsonl": "staging/bancas/colecao-500k/questoes/comercio-internacional-exterior.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/comercio-internacional.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "conhecimentos-bancarios": {
+   "colecao_slug": "conhecimentos-bancarios",
+   "jsonl": "staging/bancas/colecao-500k/questoes/conhecimentos-bancarios.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/conhecimentos-bancarios.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "conhecimentos-de-informatica": {
+   "colecao_slug": "informatica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/informatica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/conhecimentos-de-informatica.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "conhecimentos-de-tecnologia-da-informacao-e-comunicacao": {
+   "colecao_slug": "informatica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/informatica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/conhecimentos-de-tecnologia-da-informacao-e-comunicacao.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "conhecimentos-especificos-administracao-e-afo": {
+   "colecao_slug": "administracao-financeira-e-orcamentaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-financeira-e-orcamentaria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/conhecimentos-especificos-administracao-e-afo.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "conhecimentos-especificos-auditoria-de-tecnologia-da-informacao": {
+   "colecao_slug": "auditoria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/auditoria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/conhecimentos-especificos-auditoria-de-tecnologia-da-informacao.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "conhecimentos-gerais": {
+   "colecao_slug": "conhecimentos-gerais",
+   "jsonl": "staging/bancas/colecao-500k/questoes/conhecimentos-gerais.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/conhecimentos-gerais.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "contabilidade": {
+   "colecao_slug": "contabilidade-geral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/contabilidade-geral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/contabilidade.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "contabilidade-de-custos": {
+   "colecao_slug": "contabilidade-de-custos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/contabilidade-de-custos.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/contabilidade-de-custos.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "contabilidade-do-setor-publico": {
+   "colecao_slug": "contabilidade-publica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/contabilidade-publica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/contabilidade-do-setor-publico.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "contabilidade-geral": {
+   "colecao_slug": "contabilidade-geral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/contabilidade-geral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/contabilidade-geral.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "contabilidade-geral-e-de-custos": {
+   "colecao_slug": "contabilidade-geral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/contabilidade-geral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/contabilidade-geral-e-de-custos.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "contabilidade-geral-e-publica": {
+   "colecao_slug": "contabilidade-geral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/contabilidade-geral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/contabilidade-geral-e-publica.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "contabilidade-publica": {
+   "colecao_slug": "contabilidade-publica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/contabilidade-publica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/contabilidade-publica.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "controle-externo": {
+   "colecao_slug": "controle-externo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/controle-externo.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/controle-externo.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "criminologia": {
+   "colecao_slug": "criminologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/criminologia.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/criminologia.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "direito-administrativo": {
+   "colecao_slug": "direito-administrativo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-administrativo.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-administrativo.md",
+   "doutrina": "staging/doutrinas/administrativo/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-administrativo-conhecimentos-basicos": {
+   "colecao_slug": "direito-administrativo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-administrativo.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-administrativo-conhecimentos-basicos.md",
+   "doutrina": "staging/doutrinas/administrativo/INDICE.md",
+   "via_alias": "normalizado"
+  },
+  "direito-administrativo-e-etica-no-servico-publico": {
+   "colecao_slug": "direito-administrativo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-administrativo.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-administrativo-e-etica-no-servico-publico.md",
+   "doutrina": "staging/doutrinas/administrativo/INDICE.md",
+   "via_alias": "composto-unico"
+  },
+  "direito-ambiental": {
+   "colecao_slug": "direito-ambiental",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-ambiental.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-ambiental.md",
+   "doutrina": "staging/doutrinas/direito-ambiental/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-civil": {
+   "colecao_slug": "direito-civil",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-civil.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-civil.md",
+   "doutrina": "staging/doutrinas/direito-civil/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-constitucional": {
+   "colecao_slug": "direito-constitucional",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-constitucional.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-constitucional.md",
+   "doutrina": "staging/doutrinas/constitucional/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-da-crianca-e-do-adolescente": {
+   "colecao_slug": "direito-da-crianca-e-do-adolescente",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-da-crianca-e-do-adolescente.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-da-crianca-e-do-adolescente.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "direito-do-consumidor": {
+   "colecao_slug": "direito-do-consumidor",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-do-consumidor.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-do-consumidor.md",
+   "doutrina": "staging/doutrinas/direito-do-consumidor/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-do-trabalho": {
+   "colecao_slug": "direito-do-trabalho",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-do-trabalho.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-do-trabalho.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "direito-eleitoral": {
+   "colecao_slug": "direito-eleitoral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-eleitoral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-eleitoral.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "direito-empresarial": {
+   "colecao_slug": "direito-comercial-empresarial",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-comercial-empresarial.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-empresarial.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "direito-financeiro": {
+   "colecao_slug": "direito-economico-financeiro",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-economico-financeiro.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-financeiro.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "direito-internacional": {
+   "colecao_slug": null,
+   "jsonl": null,
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-internacional.md",
+   "doutrina": null,
+   "via_alias": "sem-equivalente"
+  },
+  "direito-penal": {
+   "colecao_slug": "direito-penal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-penal.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-penal.md",
+   "doutrina": "staging/doutrinas/direito-penal/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-previdenciario": {
+   "colecao_slug": "direito-previdenciario",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-previdenciario.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-previdenciario.md",
+   "doutrina": "staging/doutrinas/direito-previdenciario/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-processual-civil": {
+   "colecao_slug": "direito-processual-civil",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-processual-civil.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-processual-civil.md",
+   "doutrina": "staging/doutrinas/processo-civil/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-processual-do-trabalho": {
+   "colecao_slug": "direito-processual-do-trabalho",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-processual-do-trabalho.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-processual-do-trabalho.md",
+   "doutrina": "staging/doutrinas/direito-processual-do-trabalho/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-processual-penal": {
+   "colecao_slug": "direito-processual-penal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-processual-penal.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-processual-penal.md",
+   "doutrina": "staging/doutrinas/processo-penal/INDICE.md",
+   "via_alias": "exacto"
+  },
+  "direito-tributario": {
+   "colecao_slug": "direito-tributario",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-tributario.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direito-tributario.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "direitos-humanos": {
+   "colecao_slug": "direitos-humanos",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direitos-humanos.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/direitos-humanos.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "economia-do-setor-publico": {
+   "colecao_slug": "economia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/economia.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/economia-do-setor-publico.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "engenharia-de-software-ce-tecnologia-da-informacao": {
+   "colecao_slug": "engenharia-de-software-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/engenharia-de-software-ti.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/engenharia-de-software-ce-tecnologia-da-informacao.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "estatistica": {
+   "colecao_slug": "estatistica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/estatistica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/estatistica.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "etica-e-cidadania": {
+   "colecao_slug": "etica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/etica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/etica-e-cidadania.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "etica-e-filosofia": {
+   "colecao_slug": "filosofia-e-etica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/filosofia-e-etica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/etica-e-filosofia.md",
+   "doutrina": "staging/doutrinas/direito-geral/INDICE.md",
+   "via_alias": "manual"
+  },
+  "etica-no-servico-publico": {
+   "colecao_slug": "etica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/etica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/etica-no-servico-publico.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "etica-profissional": {
+   "colecao_slug": "etica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/etica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/etica-profissional.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "filosofia-do-direito": {
+   "colecao_slug": "filosofia-e-sociologia-do-direito",
+   "jsonl": "staging/bancas/colecao-500k/questoes/filosofia-e-sociologia-do-direito.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/filosofia-do-direito.md",
+   "doutrina": "staging/doutrinas/direito-geral/INDICE.md",
+   "via_alias": "manual"
+  },
+  "financas-ce-economia-e-financas": {
+   "colecao_slug": "financas",
+   "jsonl": "staging/bancas/colecao-500k/questoes/financas.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/financas-ce-economia-e-financas.md",
+   "doutrina": null,
+   "via_alias": "normalizado"
+  },
+  "fisica-aplicada": {
+   "colecao_slug": "fisica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/fisica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/fisica-aplicada.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "informatica": {
+   "colecao_slug": "informatica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/informatica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/informatica.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "informatica-e-dados": {
+   "colecao_slug": "informatica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/informatica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/informatica-e-dados.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "legislacao": {
+   "colecao_slug": null,
+   "jsonl": null,
+   "cartao_disciplina": "staging/bancas/disciplinas/legislacao.md",
+   "doutrina": null,
+   "via_alias": "sem-equivalente"
+  },
+  "legislacao-de-transito": {
+   "colecao_slug": "legislacao-de-transito",
+   "jsonl": "staging/bancas/colecao-500k/questoes/legislacao-de-transito.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/legislacao-de-transito.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "legislacao-especial": {
+   "colecao_slug": null,
+   "jsonl": null,
+   "cartao_disciplina": "staging/bancas/disciplinas/legislacao-especial.md",
+   "doutrina": null,
+   "via_alias": "sem-equivalente"
+  },
+  "legislacao-municipal-especifica": {
+   "colecao_slug": "legislacao-municipal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/legislacao-municipal.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/legislacao-municipal-especifica.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "legislacao-tributaria": {
+   "colecao_slug": "legislacao-tributaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/legislacao-tributaria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/legislacao-tributaria.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "legislacao-tributaria-estadual": {
+   "colecao_slug": "legislacao-tributaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/legislacao-tributaria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/legislacao-tributaria-estadual.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "lingua-estrangeira-ingles": {
+   "colecao_slug": "ingles",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ingles.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/lingua-estrangeira-ingles.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "lingua-inglesa": {
+   "colecao_slug": "ingles",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ingles.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/lingua-inglesa.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "lingua-inglesa-i": {
+   "colecao_slug": "ingles",
+   "jsonl": "staging/bancas/colecao-500k/questoes/ingles.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/lingua-inglesa-i.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "lingua-portuguesa": {
+   "colecao_slug": "portugues",
+   "jsonl": "staging/bancas/colecao-500k/questoes/portugues.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/lingua-portuguesa.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "lingua-portuguesa-conhecimentos-basicos": {
+   "colecao_slug": "portugues",
+   "jsonl": "staging/bancas/colecao-500k/questoes/portugues.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/lingua-portuguesa-conhecimentos-basicos.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "lingua-portuguesa-e-interpretacao-de-texto": {
+   "colecao_slug": "portugues",
+   "jsonl": "staging/bancas/colecao-500k/questoes/portugues.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/lingua-portuguesa-e-interpretacao-de-texto.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "lingua-portuguesa-i": {
+   "colecao_slug": "portugues",
+   "jsonl": "staging/bancas/colecao-500k/questoes/portugues.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/lingua-portuguesa-i.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "matematica": {
+   "colecao_slug": "matematica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/matematica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/matematica.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "matematica-financeira": {
+   "colecao_slug": "matematica-financeira",
+   "jsonl": "staging/bancas/colecao-500k/questoes/matematica-financeira.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/matematica-financeira.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "medicina-legal": {
+   "colecao_slug": "medicina-legal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/medicina-legal.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/medicina-legal.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "nocoes-basicas-de-informatica": {
+   "colecao_slug": "informatica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/informatica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-basicas-de-informatica.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "nocoes-de-administracao": {
+   "colecao_slug": "administracao-geral",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-geral.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-administracao.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "nocoes-de-administracao-publica": {
+   "colecao_slug": "administracao-publica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-publica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-administracao-publica.md",
+   "doutrina": null,
+   "via_alias": "normalizado"
+  },
+  "nocoes-de-criminologia": {
+   "colecao_slug": "criminologia",
+   "jsonl": "staging/bancas/colecao-500k/questoes/criminologia.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-criminologia.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "nocoes-de-direito-administrativo": {
+   "colecao_slug": "direito-administrativo",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-administrativo.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-direito-administrativo.md",
+   "doutrina": "staging/doutrinas/administrativo/INDICE.md",
+   "via_alias": "normalizado"
+  },
+  "nocoes-de-direito-constitucional": {
+   "colecao_slug": "direito-constitucional",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-constitucional.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-direito-constitucional.md",
+   "doutrina": "staging/doutrinas/constitucional/INDICE.md",
+   "via_alias": "normalizado"
+  },
+  "nocoes-de-direito-do-trabalho": {
+   "colecao_slug": "direito-do-trabalho",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-do-trabalho.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-direito-do-trabalho.md",
+   "doutrina": null,
+   "via_alias": "normalizado"
+  },
+  "nocoes-de-direito-financeiro": {
+   "colecao_slug": "direito-economico-financeiro",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-economico-financeiro.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-direito-financeiro.md",
+   "doutrina": null,
+   "via_alias": "normalizado+manual"
+  },
+  "nocoes-de-informatica": {
+   "colecao_slug": "informatica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/informatica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-informatica.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "nocoes-de-logica": {
+   "colecao_slug": "raciocinio-logico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/raciocinio-logico.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-logica.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "nocoes-de-logica-e-estatistica-conhecimentos-basicos": {
+   "colecao_slug": "estatistica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/estatistica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-logica-e-estatistica-conhecimentos-basicos.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "nocoes-de-probabilidade-e-estatistica": {
+   "colecao_slug": "estatistica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/estatistica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/nocoes-de-probabilidade-e-estatistica.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "orcamento-publico": {
+   "colecao_slug": "administracao-financeira-e-orcamentaria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/administracao-financeira-e-orcamentaria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/orcamento-publico.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "processo-civil": {
+   "colecao_slug": "direito-processual-civil",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-processual-civil.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/processo-civil.md",
+   "doutrina": "staging/doutrinas/processo-civil/INDICE.md",
+   "via_alias": "manual"
+  },
+  "processo-do-trabalho": {
+   "colecao_slug": "direito-processual-do-trabalho",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-processual-do-trabalho.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/processo-do-trabalho.md",
+   "doutrina": "staging/doutrinas/direito-processual-do-trabalho/INDICE.md",
+   "via_alias": "manual"
+  },
+  "processo-penal": {
+   "colecao_slug": "direito-processual-penal",
+   "jsonl": "staging/bancas/colecao-500k/questoes/direito-processual-penal.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/processo-penal.md",
+   "doutrina": "staging/doutrinas/processo-penal/INDICE.md",
+   "via_alias": "manual"
+  },
+  "qualidade-do-atendimento-e-diversidade": {
+   "colecao_slug": "atendimento-ao-publico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/atendimento-ao-publico.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/qualidade-do-atendimento-e-diversidade.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "quimica-de-petroleo": {
+   "colecao_slug": "quimica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/quimica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/quimica-de-petroleo.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "raciocinio-logico": {
+   "colecao_slug": "raciocinio-logico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/raciocinio-logico.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/raciocinio-logico.md",
+   "doutrina": null,
+   "via_alias": "exacto"
+  },
+  "raciocinio-logico-matematico": {
+   "colecao_slug": "raciocinio-logico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/raciocinio-logico.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/raciocinio-logico-matematico.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "raciocinio-logico-quantitativo": {
+   "colecao_slug": "raciocinio-logico",
+   "jsonl": "staging/bancas/colecao-500k/questoes/raciocinio-logico.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/raciocinio-logico-quantitativo.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "redes-de-computadores-e-seguranca-da-informacao": {
+   "colecao_slug": "redes-de-computadores-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/redes-de-computadores-ti.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/redes-de-computadores-e-seguranca-da-informacao.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "regimento-interno-do-trt15": {
+   "colecao_slug": "regimento-interno",
+   "jsonl": "staging/bancas/colecao-500k/questoes/regimento-interno.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/regimento-interno-do-trt15.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "seguranca-da-informacao-ce-tecnologia-da-informacao": {
+   "colecao_slug": "seguranca-da-informacao-ti",
+   "jsonl": "staging/bancas/colecao-500k/questoes/seguranca-da-informacao-ti.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/seguranca-da-informacao-ce-tecnologia-da-informacao.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  },
+  "tecnicas-de-auditoria": {
+   "colecao_slug": "auditoria",
+   "jsonl": "staging/bancas/colecao-500k/questoes/auditoria.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/tecnicas-de-auditoria.md",
+   "doutrina": null,
+   "via_alias": "composto-unico"
+  },
+  "tecnologia-da-informacao": {
+   "colecao_slug": "informatica",
+   "jsonl": "staging/bancas/colecao-500k/questoes/informatica.jsonl",
+   "cartao_disciplina": "staging/bancas/disciplinas/tecnologia-da-informacao.md",
+   "doutrina": null,
+   "via_alias": "manual"
+  }
+ }
+}
