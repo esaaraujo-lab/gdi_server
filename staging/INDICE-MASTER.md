@@ -40,7 +40,7 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-23T11:39:41Z · 18286 arquivos
+Gerado em 2026-12-23T11:41:18Z · 19288 arquivos
 
 | Ramo | Arquivos | Índices do ramo |
 |---|---|---|
@@ -50,7 +50,7 @@ Gerado em 2026-12-23T11:39:41Z · 18286 arquivos
 | `staging/fitness-biblioteca/` | 540 | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
 | `staging/jurisprudencia/` | 193 | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
 | `staging/leis/` | 8 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
-| `staging/leis-brasil/` | 12570 | `staging/leis-brasil/INDICE.md` |
+| `staging/leis-brasil/` | 13572 | `staging/leis-brasil/INDICE.md` |
 | `staging/memoria/` | 1 | — |
 | `staging/modular/` | 140 | `staging/modular/INDICE.md` |
 | `staging/modular-memorial/` | 41 | `staging/modular-memorial/INDICE.md` |
