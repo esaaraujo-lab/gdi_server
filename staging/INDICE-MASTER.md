@@ -11,7 +11,16 @@ arquivo no GitHub (raw → jsDelivr), com KV/assets/Drive como fallback.
 3. Pronto: em minutos (cache de 10 min) a Meggy enxerga o material.
    Nenhum deploy, nenhum refresh de assets.
 
-Gerado em 2026-12-23T03:45:42Z · 5662 arquivos
+## Regra de fluxo (fonte de verdade)
+
+O GitHub é a fonte de verdade: publica-se primeiro no GH + master,
+e os Static Assets geram-se depois a partir disso. Cada arquivo no
+master leva o sha256 curto do conteúdo; a Meggy só prefere o GH
+quando o conteúdo bate com o hash — divergindo (GH atrás dos
+assets, cache velho), cai para assets/fallback. GH atrás de assets
+é exceção detectável pelo hash, não estado normal.
+
+Gerado em 2026-12-23T03:46:09Z · 5662 arquivos
 
 | Ramo | Arquivos | Índices do ramo |
 |---|---|---|

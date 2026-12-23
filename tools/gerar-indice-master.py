@@ -9,6 +9,7 @@ Uso: python3 tools/gerar-indice-master.py [--check]
 Material novo: commite o arquivo em staging/<ramo>/..., rode este script,
 commite o master junto. A Meggy lê o master e navega a árvore — sem deploy.
 """
+import hashlib
 import json
 import os
 import sys
@@ -38,16 +39,18 @@ def ramo(rel_dir):
         if os.path.isdir(os.path.join(abs_dir, nome)):
             filhos[nome] = ramo(rel)
         elif not (rel_dir == "staging" and nome in SELF):
-            arquivos.append(nome)
+            with open(os.path.join(abs_dir, nome), "rb") as fh:
+                h = hashlib.sha256(fh.read()).hexdigest()[:12]
+            arquivos.append([nome, h])
     total = len(arquivos) + sum(f["total_arquivos"] for f in filhos.values())
     return {"total_arquivos": total,
-            "indices": [a for a in arquivos if tipo(a) == "indice"],
+            "indices": [a[0] for a in arquivos if tipo(a[0]) == "indice"],
             "arquivos": arquivos, "ramificacoes": filhos}
 
 
 def coletar(no, acc, prefixo="staging"):
     for a in no["arquivos"]:
-        acc.append(f"{prefixo}/{a}")
+        acc.append(f"{prefixo}/{a[0]}")
     for nome, f in no["ramificacoes"].items():
         coletar(f, acc, f"{prefixo}/{nome}")
     return acc
@@ -72,7 +75,7 @@ def validar(master):
 def main():
     arvore = ramo("staging")
     master = {
-        "versao": 1,
+        "versao": 2,
         "gerado_em": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "raiz": "staging",
         "total_arquivos": arvore["total_arquivos"],
@@ -103,6 +106,15 @@ def main():
         "2. Rode `python3 tools/gerar-indice-master.py` e commite o master gerado.",
         "3. Pronto: em minutos (cache de 10 min) a Meggy enxerga o material.",
         "   Nenhum deploy, nenhum refresh de assets.",
+        "",
+        "## Regra de fluxo (fonte de verdade)",
+        "",
+        "O GitHub é a fonte de verdade: publica-se primeiro no GH + master,",
+        "e os Static Assets geram-se depois a partir disso. Cada arquivo no",
+        "master leva o sha256 curto do conteúdo; a Meggy só prefere o GH",
+        "quando o conteúdo bate com o hash — divergindo (GH atrás dos",
+        "assets, cache velho), cai para assets/fallback. GH atrás de assets",
+        "é exceção detectável pelo hash, não estado normal.",
         "",
         f"Gerado em {master['gerado_em']} · {master['total_arquivos']} arquivos",
         "",
