@@ -20,7 +20,15 @@ quando o conteúdo bate com o hash — divergindo (GH atrás dos
 assets, cache velho), cai para assets/fallback. GH atrás de assets
 é exceção detectável pelo hash, não estado normal.
 
-Gerado em 2026-12-23T03:46:09Z · 5662 arquivos
+## Regra de Ouro §15 (apontador)
+
+O desenho master é a Regra de Ouro §15. O texto vive na fonte
+única das Regras de Ouro (fora deste repo); aqui só o apontador,
+sem copiar texto. Memória master da Meggy:
+`staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
+staging, produção e educa.eu.org (atualização pela §2).
+
+Gerado em 2026-12-23T03:53:51Z · 5662 arquivos
 
 | Ramo | Arquivos | Índices do ramo |
 |---|---|---|
@@ -29,6 +37,7 @@ Gerado em 2026-12-23T03:46:09Z · 5662 arquivos
 | `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
 | `staging/fitness-biblioteca/` | 540 | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
 | `staging/jurisprudencia/` | 181 | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
-| `staging/leis/` | 8 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
+| `staging/leis/` | 7 | `staging/leis/INDICE.md`, `staging/leis/VIGENCIA.md` |
+| `staging/memoria/` | 1 | — |
 | `staging/modular/` | 133 | — |
 | `staging/modular-memorial/` | 36 | — |
