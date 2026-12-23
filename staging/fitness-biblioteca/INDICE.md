@@ -625,6 +625,21 @@ fichas: 263
 | treino-pickleball-idosos.md | treino | bibi, vovo | pickleball, idosos, cardio, lesões, quedas |
 | treino-respiracao-lenta-pressao-arterial.md | treino | bibi, vovo | respiração lenta, pressão arterial, pranayama, hipertensão |
 | vovo-tele-reabilitacao-exercicio.md | 60+ | bibi, vovo | telereabilitação, idosos, exercício em casa, fisioterapia remota |
+| corpo-exercicio-hipertensao-pulmonar.md | corpo/movimento | bibi, vovo | hipertensão pulmonar, reabilitação, exercício |
+| corpo-exercicio-insuficiencia-venosa.md | corpo/movimento | bibi, vovo | insuficiência venosa, varizes, bomba da panturrilha |
+| corpo-exercicio-lupus.md | corpo/movimento | bibi, vovo | lúpus, LES, fadiga, exercício |
+| nutri-licopeno-tomate-pressao.md | nutrição | bibi, vovo | licopeno, tomate, pressão arterial |
+| nutri-mirtilo-memoria-vasos.md | nutrição | bibi, vovo | mirtilo, memória, vasos, pressão arterial |
+| sup-apigenina-sono.md | suplementos | bibi, vovo | apigenina, sono, camomila, ansiedade |
+| sup-benfotiamina-neuropatia.md | suplementos | bibi, vovo | benfotiamina, vitamina B1, neuropatia diabética |
+| sup-lions-mane-cognicao.md | suplementos | bibi, vovo | lion's mane, hericium, cognição, memória |
+| treino-exercicio-cancro-mama-fadiga.md | treino | bibi, vovo | cancro da mama, fadiga, exercício |
+| treino-exercicio-vih.md | treino | bibi, vovo | VIH, HIV, exercício, força |
+| treino-manha-vs-noite.md | treino | bibi, vovo | manhã, noite, horário, força, hipertrofia |
+| treino-musica-desempenho.md | treino | bibi, vovo | música, desempenho, força, esforço percebido |
+| treino-ordem-exercicios.md | treino | bibi, vovo | ordem dos exercícios, compostos, isolados, hipertrofia |
+| treino-unilateral-vs-bilateral.md | treino | bibi, vovo | unilateral, bilateral, hipertrofia, força |
+| vovo-reabilitacao-cardiaca-coronaria.md | 60+ | bibi, vovo | reabilitação cardíaca, coronária, enfarte, idosos |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -640,10 +655,5 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: 522 em ganchos.json e ramificada/INDICE.md por categoria (ausências declaradas: não publicados neste repo) · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [537 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
-
-
----
-
-Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md) · [questões/interconexões](../questoes/INDICE.md)
