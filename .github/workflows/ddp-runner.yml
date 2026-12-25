@@ -1,0 +1,24 @@
+name: ddp-runner
+
+on:
+  push:
+    branches: [ ddp-probe ]
+    paths:
+      - 'ddp/**'
+      - '.github/workflows/ddp-runner.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ddp-runner
+  cancel-in-progress: true
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash ddp/runner.sh
