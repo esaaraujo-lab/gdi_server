@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
-"""Sonda do drivedepobre.com — roda no GitHub Actions, branch ddp-probe.
+"""Sonda + pipeline do drivedepobre.com — roda no GitHub Actions, branch ddp-probe.
 
-Etapas desta versao (etapa "probe"):
-  1. Acesso direto (sem cookie) a HTML e API
-  2. Pagina do desafio (modo, form, proof, sitekey)
-  3. POST do fluxo js-mode (/desafio/verificar)
-  4. Chrome real (xvfb) para resolver o Turnstile, se preciso
-  5. Mapear a arvore /livros/<raiz> via API (paginacao offset/limit)
-  6. Amostra: baixar o primeiro PDF candidato e validar extracao de texto
+Etapas (ddp/ETAPA.txt):
+  probe — diagnostico: acesso, desafio, mapa da arvore e amostra de download
+  tudo  — mapa + download de TODOS os PDF/EPUB + conversao para MD no padrao
+          doutrinas (cartao + cap-NN-slug.md + INDICE.md por livro), com commit
+          progressivo e retomada (livros ja convertidos sao saltados).
 
-Resultados sao gravados em ddp/resultados/ e commitados pelo runner.sh.
+Resultados: ddp/resultados/ (diagnostico) e ddp/livros-md/ (MDs convertidos).
 """
 import json
 import os
@@ -30,7 +28,8 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, "resultados")
 os.makedirs(SAIDA, exist_ok=True)
 REL = open(os.path.join(SAIDA, "report.txt"), "w", encoding="utf-8")
-COOKIE_JAR = {}  # nome -> valor (nunca eh logado em claro)
+COOKIE_JAR = {}          # nome -> valor (nunca logado em claro)
+PAGINAS_SALVAS = {"n": 0}
 
 
 def log(msg):
@@ -191,7 +190,6 @@ def fase_chrome():
             log("chrome_sonda rc=%d stderr: %s" % (r.returncode, (r.stderr or "")[-1500:]))
     except Exception as e:
         log("chrome falhou: " + repr(e))
-    # carrega cookies completos do /tmp (nao commitados)
     p = "/tmp/ddp-chrome-full.json"
     if not os.path.exists(p):
         p = os.path.join(SAIDA, "chrome-estado.json")  # versao mascarada
@@ -293,7 +291,6 @@ def fase_mapa():
     salvar("tree.json", json.dumps(tree, ensure_ascii=False, indent=1))
     log("RESUMO: pastas=%d arquivos=%d" % (len(tree["folders"]), len(tree["files"])))
 
-    # campos de item que parecem conter URL/token de download
     for b in tree["brutos"]:
         item = b.get("item") if isinstance(b, dict) else None
         if isinstance(item, dict):
@@ -303,7 +300,7 @@ def fase_mapa():
     return tree
 
 
-# ---------------------------------------------------------------- fase 6
+# ---------------------------------------------------------------- fase 6 (probe)
 def fase_amostra(tree):
     log("== FASE 6: amostra de download")
     arquivos = tree.get("files") or []
@@ -320,40 +317,236 @@ def fase_amostra(tree):
     log("alvo da amostra: " + json.dumps(alvo, ensure_ascii=False)[:500])
     fid = str(alvo.get("id") or "")
 
-    # pagina do arquivo
     st, corpo, _ = tentar(BASE + "/livros/" + fid, referer=BASE + "/livros/" + RAIZ)
     log("pagina do arquivo -> HTTP %s | %d bytes" % (st, len(corpo or b"")))
     html = corpo.decode("utf-8", "replace") if corpo else ""
     if html:
         salvar("amostra-pagina-arquivo.html", html)
-        links = re.findall(r'href="(https?://[^"]+)"', html)
-        links += re.findall(r'"(https?://drivedepobre\.download[^"]+)"', html)
-        cand = []
-        for l in links:
-            if any(x in l.lower() for x in (".pdf", ".epub", ".zip", ".rar", "download", ".mobi")):
-                cand.append(l)
-                log("  link candidato: " + l[:160])
-        # tenta baixar o primeiro candidato .pdf
+        cand = descobrir_links(html)
+        for l in cand[:10]:
+            log("  link candidato: " + l[:160])
         baixaveis = [l for l in cand if ".pdf" in l.lower()] or cand[:1]
         if baixaveis:
-            st2, corpo2, _ = tentar(baixaveis[0])
-            log("download -> HTTP %s | %d bytes | %s" % (st2, len(corpo2 or b""), baixaveis[0][:120]))
-            if st2 == 200 and corpo2 and corpo2[:4] == b"%PDF":
-                salvar("amostra.pdf", corpo2)
-                log("PDF valido salvo (%d bytes) — validando extracao" % len(corpo2))
-                try:
-                    import fitz  # pymupdf
-                    doc = fitz.open(stream=corpo2, filetype="pdf")
-                    txt = "\n".join(doc[i].get_text() for i in range(min(5, doc.page_count)))
-                    log("paginas=%d | primeiras 5 pgs: %d chars" % (doc.page_count, len(txt)))
-                    salvar("amostra-texto.txt", txt[:5000])
-                except ImportError:
-                    log("pymupdf indisponivel")
-                except Exception as e:
-                    log("extracao falhou: " + repr(e))
-            else:
-                log("nao parece PDF (primeiros bytes: %r)" % (corpo2 or b"")[:20])
+            try:
+                dados = baixar_arquivo(baixaveis[0], referer=BASE + "/livros/" + fid)
+                log("download OK: %d bytes — %s" % (len(dados), baixaveis[0][:120]))
+                salvar("amostra.bin", dados[:2000000])
+                validar_amostra(dados)
+            except Exception as e:
+                log("download falhou: " + repr(e))
     log("== FIM da amostra")
+
+
+def validar_amostra(dados):
+    if dados[:4] == b"%PDF":
+        try:
+            import fitz
+            doc = fitz.open(stream=dados, filetype="pdf")
+            txt = "\n".join(doc[i].get_text() for i in range(min(5, doc.page_count)))
+            log("PDF: paginas=%d | primeiras 5 pgs: %d chars" % (doc.page_count, len(txt)))
+            salvar("amostra-texto.txt", txt[:5000])
+        except Exception as e:
+            log("extracao falhou: " + repr(e))
+    elif dados[:2] == b"PK":
+        log("EPUB/ZIP valido (assinatura PK)")
+    else:
+        log("formato desconhecido: %r" % dados[:12])
+
+
+# ---------------------------------------------------------------- commit
+def commit_progresso(msg):
+    repo = os.path.abspath(os.path.join(AQUI, ".."))
+    try:
+        subprocess.run(["git", "add", "-A", "ddp"], cwd=repo,
+                       capture_output=True, text=True, timeout=60)
+        r = subprocess.run(["git", "commit", "-m", msg + " [skip ci]"], cwd=repo,
+                           capture_output=True, text=True, timeout=60)
+        if r.returncode != 0:
+            return  # nada para commitar
+        p = subprocess.run(["git", "push", "origin", "HEAD:ddp-probe"], cwd=repo,
+                           capture_output=True, text=True, timeout=120)
+        if p.returncode == 0:
+            log("  [git] " + msg)
+        else:
+            log("  [git] push falhou: " + (p.stderr or "").strip()[:150])
+    except Exception as e:
+        log("  [git] erro: " + repr(e))
+
+
+# ---------------------------------------------------------------- fase 7 (tudo)
+def descobrir_links(html):
+    brutos = (re.findall(r'href="([^"]+)"', html)
+              + re.findall(r'"(https?://[^"]+)"', html)
+              + re.findall(r'data-[a-z-]+="([^"]+)"', html))
+    cand = []
+    for l in brutos:
+        l = l.strip().replace("&amp;", "&")
+        if l.startswith("//"):
+            l = "https:" + l
+        elif l.startswith("/"):
+            l = BASE + l
+        if not l.startswith("http"):
+            continue
+        low = l.lower()
+        if any(x in low for x in (".pdf", ".epub", "download", ".download", "cdn", "/file")):
+            if l not in cand:
+                cand.append(l)
+    prio = [l for l in cand if ".pdf" in l.lower() or ".epub" in l.lower()]
+    for l in prio:
+        cand.remove(l)
+    return prio + cand
+
+
+def baixar_arquivo(url, referer=None, tentativas=4):
+    for i in range(tentativas):
+        st, corpo, _ = tentar(url, referer=referer, timeout=300)
+        if st == 200 and corpo and len(corpo) > 1000:
+            return corpo
+        if st == 429:
+            espera = 20 * (i + 1)
+            log("  429 — esperando %ds" % espera)
+            time.sleep(espera)
+            continue
+        if st in (502, 503, 504):
+            time.sleep(8)
+            continue
+        raise RuntimeError("download HTTP %s (%d bytes)" % (st, len(corpo or b"")))
+    raise RuntimeError("download: tentativas esgotadas (429)")
+
+
+def baixar_e_converter(arq, itens_brutos):
+    """Baixa um ficheiro da arvore e converte para MD. Devolve 'ok'/'ocr'/'falha'."""
+    import converter
+    fid = str(arq.get("id") or "")
+    nome = os.path.basename(str(arq.get("path") or "")) or ("livro-" + fid)
+    livro = os.path.splitext(nome)[0].strip() or ("livro-" + fid)
+    slug = converter.slugify(livro)
+    url_page = BASE + "/livros/" + fid
+
+    st, corpo, _ = tentar(url_page, referer=BASE + "/livros/" + RAIZ, timeout=60)
+    html = corpo.decode("utf-8", "replace") if (st == 200 and corpo) else ""
+    if PAGINAS_SALVAS["n"] < 2 and html:
+        salvar("pagina-arquivo-%d.html" % PAGINAS_SALVAS["n"], html)
+        PAGINAS_SALVAS["n"] += 1
+
+    cand = descobrir_links(html)
+    it = itens_brutos.get(fid) or {}
+    for k in ("url", "downloadUrl", "download_url", "link", "file", "src", "cdnUrl"):
+        v = it.get(k)
+        if v and str(v).startswith("http"):
+            cand.insert(0, str(v))
+    if not cand:
+        raise RuntimeError("nenhum link de download na pagina (HTTP %s, %d bytes)" % (st, len(html)))
+
+    dados = None
+    erros = []
+    for l in cand[:4]:
+        try:
+            log("  baixando: " + l[:120])
+            dados = baixar_arquivo(l, referer=url_page)
+            break
+        except Exception as e:
+            erros.append("%s -> %r" % (l[:60], e))
+    if dados is None:
+        raise RuntimeError("falhou todos os candidatos: " + " | ".join(erros)[:300])
+
+    meta = {"livro": livro, "fonte": url_page}
+    ext = ".epub" if (nome.lower().endswith(".epub") or ".epub" in cand[0].lower()) else ".pdf"
+    if ext == ".pdf" and not dados[:5].startswith(b"%PDF"):
+        if dados[:5].startswith(b"PK\x03\x04"):
+            ext = ".epub"
+        else:
+            raise RuntimeError("conteudo baixado nao e PDF nem EPUB (%r...)" % dados[:12])
+    if ext == ".epub":
+        caps = converter.converter_epub(dados, meta)
+    else:
+        caps = converter.converter_pdf(dados, meta)
+        if caps is None:
+            converter.registar("PENDENTES-OCR.md",
+                               "- **%s** (%s) — %s paginas, sem camada de texto" % (livro, fid, meta.get("paginas", "?")))
+            log("  sem texto (digitalizado) — registrado como pendente de OCR")
+            return "ocr"
+    n, kb, _ = converter.escrever_livro(slug, livro, caps, meta)
+    converter.registar("RESUMO.md",
+                       "- **%s** — %s pag → %d caps, %d KB MD (fonte %s)"
+                       % (livro, meta.get("paginas", "-"), n, kb, fid))
+    log("  convertido: %d caps, %d KB" % (n, kb))
+    commit_progresso("ddp: %s → %d caps MD" % (livro[:60], n))
+    return "ok"
+
+
+def gerar_indice_geral(conv):
+    raiz = conv.LIVROS_DIR
+    if not os.path.isdir(raiz):
+        return
+    linhas = ["# Livros (drivedepobre) — Índice", "",
+              "Fonte: https://drivedepobre.com/livros/%s — conversao automatica para MD" % RAIZ, ""]
+    n = 0
+    for pasta in sorted(os.listdir(raiz)):
+        ind = os.path.join(raiz, pasta, "INDICE.md")
+        if os.path.isfile(ind):
+            titulo = pasta
+            try:
+                primeira = open(ind, encoding="utf-8").readline().lstrip("#").strip()
+                if primeira:
+                    titulo = primeira
+            except Exception:
+                pass
+            n += 1
+            linhas.append("- [%s](%s/INDICE.md)" % (titulo, pasta))
+    linhas += ["", "Total: %d livro(s) convertidos." % n]
+    with open(os.path.join(raiz, "INDICE.md"), "w", encoding="utf-8") as f:
+        f.write("\n".join(linhas) + "\n")
+
+
+def fase_tudo(tree):
+    import converter
+    arquivos = tree.get("files") or []
+    log("== FASE 7: baixar + converter tudo (%d ficheiros mapeados)" % len(arquivos))
+    itens_brutos = {}
+    for b in tree.get("brutos") or []:
+        it = b.get("item") if isinstance(b, dict) else None
+        if isinstance(it, dict):
+            iid = str(it.get("id") or it.get("fileId") or "")
+            if iid:
+                itens_brutos[iid] = it
+
+    feitos = 0
+    falhas_seguidas = 0
+    MAX_FALHAS = 5
+    LIMITE = 40
+    for i, arq in enumerate(arquivos):
+        if feitos >= LIMITE:
+            log("limite de %d livros nesta ronda — proxima run continua" % LIMITE)
+            break
+        nome = os.path.basename(str(arq.get("path") or ""))
+        if not re.search(r"\.(pdf|epub)$", nome, re.I):
+            log("[%d/%d] ignora (nao PDF/EPUB): %s" % (i + 1, len(arquivos), nome))
+            continue
+        livro = os.path.splitext(nome)[0].strip() or ("livro-" + str(arq.get("id")))
+        slug = converter.slugify(livro)
+        if converter.ja_convertido(slug):
+            log("[%d/%d] ja convertido: %s" % (i + 1, len(arquivos), livro))
+            continue
+        if falhas_seguidas >= MAX_FALHAS:
+            log("circuit breaker: %d falhas seguidas — parando" % MAX_FALHAS)
+            break
+        log("[%d/%d] %s (id=%s)" % (i + 1, len(arquivos), livro, arq.get("id")))
+        try:
+            res = baixar_e_converter(arq, itens_brutos)
+            if res in ("ok", "ocr"):
+                feitos += 1
+                falhas_seguidas = 0
+            else:
+                falhas_seguidas += 1
+        except Exception as e:
+            log("  ERRO: " + repr(e))
+            converter.registar("FALHAS.md", "- **%s** (%s): %r" % (livro, arq.get("id"), e))
+            falhas_seguidas += 1
+        time.sleep(2.0)
+    gerar_indice_geral(converter)
+    commit_progresso("ddp: fim da ronda — %d livro(s) processado(s)" % feitos)
+    log("== FIM da ronda (%d livro(s))" % feitos)
 
 
 # ---------------------------------------------------------------- main
@@ -370,10 +563,6 @@ def main():
     except Exception as e:
         log("ip: " + repr(e))
 
-    if etapa != "probe":
-        log("etapa ainda nao implementada: " + etapa)
-        return
-
     fase_acesso_direto()
     d = fase_desafio()
     if d:
@@ -383,8 +572,11 @@ def main():
         log("mapeamento vazio — tentando Chrome...")
         fase_chrome()
         tree = fase_mapa()
-    fase_amostra(tree)
-    log("== FIM da sonda")
+    if etapa == "tudo":
+        fase_tudo(tree)
+    else:
+        fase_amostra(tree)
+    log("== FIM")
 
 
 main()

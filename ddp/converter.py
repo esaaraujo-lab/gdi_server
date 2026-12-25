@@ -88,7 +88,7 @@ def conceitos_chave(conteudo, n=3):
 
 # ------------------------------------------------------------------ PDF
 def converter_pdf(dados, meta):
-    """PDF -> [(titulo_capitulo, conteudo_md)] via TOC; fallback por blocos."""
+    """PDF -> [(titulo_capitulo, conteudo)] via TOC; fallback por marcadores."""
     import fitz  # pymupdf
     doc = fitz.open(stream=dados, filetype="pdf")
     paginas = [doc[i].get_text() for i in range(doc.page_count)]
@@ -97,6 +97,7 @@ def converter_pdf(dados, meta):
     meta["paginas"] = doc.page_count
     meta["autor"] = (doc.metadata or {}).get("author") or ""
     if chars < max(200, doc.page_count * 30):
+        doc.close()
         return None  # digitalizado sem texto -> pendente de OCR
 
     caps = []
@@ -146,7 +147,6 @@ def converter_epub(dados, meta):
     """EPUB -> [(titulo, conteudo)] usando a ordem do spine."""
     z = zipfile.ZipFile(io.BytesIO(dados))
     nomes = z.namelist()
-    # achar OPF via container.xml
     opf = None
     try:
         cont = z.read("META-INF/container.xml").decode("utf-8", "replace")
@@ -189,7 +189,7 @@ def converter_epub(dados, meta):
 # ------------------------------------------------------------------ escrita
 def cartao(titulo, livro, conceitos):
     return ("<!-- CARTAO -->\n"
-            "**Trata de:** %s — capitulo de %s.\n"
+            "**Trata de:** %s — capítulo de %s.\n"
             "**Conceitos-chave:** %s.\n"
             "<!-- /CARTAO -->\n" % (titulo, livro, conceitos))
 

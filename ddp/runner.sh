@@ -18,7 +18,7 @@ echo "main.py rc=$RC"
 # Commita os resultados de volta na branch ddp-probe
 git config user.name  "meggy-bot"
 git config user.email "meggy-bot@users.noreply.github.com"
-git add -A ddp/resultados 2>/dev/null || true
+git add -A ddp 2>/dev/null || true
 if git diff --cached --quiet; then
   echo "nada para commitar"
 else
