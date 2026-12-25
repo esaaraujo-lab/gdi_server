@@ -1,0 +1,35 @@
+# COPIE ESTE CONTEUDO para o arquivo .github/workflows/ddp-runner.yml
+# (o plugin nao tem permissao para gravar em .github/workflows — por isso
+#  este arquivo precisa ser criado uma unica vez pela interface web)
+#
+# Como usar:
+#   1. Abra https://github.com/esaaraujo-lab/gdi_server/new/ddp-probe
+#   2. No nome do arquivo digite: .github/workflows/ddp-runner.yml
+#   3. Cole o conteudo abaixo (sem as linhas com #
+#      COPIE/Como usar/este arquivo) e faca "Commit changes"
+#
+# --- COPIE DAQUI PARA BAIXO ---
+name: ddp-runner
+
+on:
+  push:
+    branches: [ ddp-probe ]
+    paths:
+      - 'ddp/**'
+      - '.github/workflows/ddp-runner.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ddp-runner
+  cancel-in-progress: true
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash ddp/runner.sh
