@@ -1,0 +1,51 @@
+== ddp main | etapa=tudo | 2026-12-25 04:35:16 UTC
+IP do runner: 172.206.119.50
+== FASE 1: acesso direto (sem cookie)
+robots -> HTTP 200 | 218 bytes
+html_livros -> HTTP 403 | 2425 bytes
+api_livros -> HTTP 403 | 109 bytes
+== FASE 2: pagina do desafio
+GET /desafio -> HTTP 200 | 2416 bytes | cookies: ['anon_id']
+modo=turnstile | sitekey=0x4AAAAAADOmPCGIMiYA... | action=/desafio/verificar | inputs=3 | proof=nenhum
+  input: <input type="hidden" name="kind" value="pass">
+  input: <input type="hidden" name="next" value="/livros/0wIaJ0jgXOay">
+  input: <input type="hidden" name="proof" value="">
+== FASE 3: POST js-mode (/desafio/verificar)
+sem proof no meta (modo turnstile) — pulando POST
+== FASE 5: mapear arvore /livros/0wIaJ0jgXOay
+HTTP 403 em 0wIaJ0jgXOay off=0
+RESUMO: pastas=0 arquivos=0
+mapeamento vazio — tentando Chrome...
+== FASE 4: Chrome real (xvfb) para o Turnstile
+chrome_sonda: BrowserType.launch: Target page, context or browser has been closed
+Browser logs:
+
+╔════════════════════════════════════════════════════════════════════════════════════════════════╗
+║ Looks like you launched a headed browser without having a XServer running.                     ║
+║ Set either 'headless: true' or use 'xvfb-run <your-playwright-app>' before running Playwright. ║
+║                                                                                                ║
+║ <3 Playwright Team                                                                             ║
+╚════════════════════════════════════════════════════════════════════════════════════════════════╝
+Call log:
+  - <launching> /home/runner/.cache/ms-playwright/chromium-1260/chrome-linux64/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --no-sandbox --disable-blink-features=AutomationControlled --user-data-dir=/tmp/playwright_chromiumdev_profile-U2SB1m --remote-debugging-pipe --no-startup-window
+  - <launched> pid=2836
+  - [pid=2836][err] [2836:2836:1225/043524.509378:ERROR:ui/ozone/platform/x11/ozone_platform_x11.cc:259] Missing X server or $DISPLAY
+  - [pid=2836][err] [2836:2836:1225/043524.509431:ERROR:ui/aura/env.cc:262] The platform failed to initialize.  Exiting.
+  - [pid=2836][err] [2836:2852:1225/043524.511463:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+  - [pid=2836] <gracefully close start>
+  - [pid=2836] <kill>
+  - [pid=2836] <will force kill>
+  - [pid=2836] <process did exit: exitCode=1, signal=null>
+  - [pid=2836] starting temporary directories cleanup
+  - [pid=2836] finished temporary directories cleanup
+  - [pid=2836] <gracefully close end>
+
+estado salvo; cookies: []
+
+cookies do chrome carregados: ['anon_id']
+== FASE 5: mapear arvore /livros/0wIaJ0jgXOay
+HTTP 403 em 0wIaJ0jgXOay off=0
+RESUMO: pastas=0 arquivos=0
+== FASE 7: baixar + converter tudo (0 ficheiros mapeados)
+== FIM da ronda (0 livro(s))
+== FIM
