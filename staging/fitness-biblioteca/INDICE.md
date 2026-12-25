@@ -640,6 +640,36 @@ fichas: 263
 | treino-ordem-exercicios.md | treino | bibi, vovo | ordem dos exercícios, compostos, isolados, hipertrofia |
 | treino-unilateral-vs-bilateral.md | treino | bibi, vovo | unilateral, bilateral, hipertrofia, força |
 | vovo-reabilitacao-cardiaca-coronaria.md | 60+ | bibi, vovo | reabilitação cardíaca, coronária, enfarte, idosos |
+| corpo-exercicio-mecfs-pacing.md | corpo/movimento | bibi, vovo | ME/CFS, fadiga crónica, pacing, PEM, GET |
+| nutri-amendoa-colesterol.md | nutrição | bibi, vovo | amêndoa, colesterol, LDL, frutos secos |
+| nutri-sulforafano-brocolos-glicemia.md | nutrição | bibi, vovo | sulforafano, brócolos, glicemia, pré-diabetes |
+| sup-fosfatidilserina-memoria.md | suplementos | bibi, vovo | fosfatidilserina, memória, cognição, idosos |
+| sup-reishi-imunidade-metabolismo.md | suplementos | bibi, vovo | reishi, ganoderma, imunidade, cogumelo |
+| sup-turkesterona-musculo.md | suplementos | bibi, vovo | turkesterona, ecdisterona, músculo, anabólico natural |
+| treino-compressao-recuperacao.md | treino | bibi, vovo | compressão, meias, recuperação, DOMS |
+| treino-exercicio-cancro-prostata.md | treino | bibi, vovo | cancro da próstata, ADT, fadiga, exercício |
+| treino-exercicio-esquizofrenia.md | treino | bibi, vovo | esquizofrenia, exercício, cognição, sintomas |
+| treino-exercicio-insonia.md | treino | bibi, vovo | insónia, sono, exercício, PSQI |
+| treino-exercicio-lesao-medular.md | treino | bibi, vovo | lesão medular, exercício, directriz, fitness |
+| treino-exercicio-sindrome-down-adultos.md | treino | bibi, vovo | síndrome de Down, exercício, força, equilíbrio |
+| treino-massagem-recuperacao-doms.md | treino | bibi, vovo | massagem, DOMS, recuperação, dor muscular |
+| vovo-eletroestimulacao-nmes-idosos.md | 60+ | bibi, vovo | NMES, eletroestimulação, idosos, hospital, sarcopenia |
+| vovo-vibracao-corpo-inteiro-idosos.md | 60+ | bibi, vovo | vibração, plataforma, idosos, equilíbrio, quedas |
+| nutri-castanha-para-selenio.md | nutrição | bibi, vovo | castanha-do-pará, selénio, selenose |
+| nutri-pistache-colesterol.md | nutrição | bibi, vovo | pistache, colesterol, LDL, pressão |
+| sup-camomila-ansiedade-sono.md | suplementos | bibi, vovo | camomila, ansiedade, sono, apigenina |
+| sup-kava-ansiedade-figado.md | suplementos | bibi, vovo | kava, ansiedade, fígado, hepatotoxicidade |
+| sup-mucuna-parkinson-testosterona.md | suplementos | bibi, vovo | mucuna, l-dopa, parkinson, testosterona |
+| sup-pqq-cognicao-fadiga.md | suplementos | bibi, vovo | pqq, pirroloquinolina, cognição, mitocôndria |
+| treino-exercicio-autismo-adultos.md | treino | bibi, vovo | autismo, exercício, adultos, estereotipias |
+| treino-exercicio-hemofilia.md | treino | bibi, vovo | hemofilia, força, articulações, sangramento |
+| treino-exercicio-huntington.md | treino | bibi, vovo | huntington, exercício, motor, qualidade de vida |
+| treino-exercicio-intradialitico.md | treino | bibi, vovo | hemodiálise, intradialítico, exercício, função |
+| treino-exercicio-ptsd.md | treino | bibi, vovo | ptsd, stress pós-traumático, exercício, ioga |
+| treino-exercicio-transtorno-bipolar.md | treino | bibi, vovo | bipolar, exercício, depressão, mania |
+| treino-forca-criancas-adolescentes.md | treino | bibi, vovo | crianças, adolescentes, força, crescimento, segurança |
+| vovo-animais-estimacao-idosos.md | 60+ | bibi, vovo | animais de estimação, idosos, solidão, depressão |
+| vovo-exergames-quedas-cognicao.md | 60+ | bibi, vovo | exergames, idosos, quedas, equilíbrio |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -655,5 +685,9 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [537 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: 582 em ganchos.json e ramificada/INDICE.md por categoria (ausências declaradas: não publicados neste repo) · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
+
+---
+
+Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md) · [questões/interconexões](../questoes/INDICE.md)

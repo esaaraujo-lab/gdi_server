@@ -11,7 +11,7 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > desta base é apresentada como "em vigor" sem verificação na fonte
 > oficial — ver [VIGENCIA.md](VIGENCIA.md).
 >
-> **Verificado até agora (2026-12-22 — 37 registos):** Lei nº 8.666/1993 **revogada**
+> **Verificado até agora (2026-12-25 — 43 registos):** Lei nº 8.666/1993 **revogada**
 > (30/12/2023, art. 193, II, Lei 14.133/2021); Lei nº 10.520/2002
 > **revogada** (30/12/2023, mesmo fundamento); Lei nº 14.133/2021
 > **em vigor**; Lei nº 5.869/1973 (CPC/1973) **revogada** (18/03/2016,
@@ -60,7 +60,19 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > alterada** (desde a publicação, art. 155); Lei nº 8.742/1993 (LOAS)
 > **em vigor, parcialmente alterada** (desde a publicação, art. 41);
 > Lei nº 9.394/1996 (LDB) **em vigor, parcialmente alterada** (desde a
-> publicação, art. 91).
+> publicação, art. 91); Lei nº 10.741/2003 (Estatuto da Pessoa Idosa)
+> **em vigor, parcialmente alterada** (desde 01/01/2004, art. 118);
+> Lei nº 7.347/1985 (Ação Civil Pública) **em vigor, parcialmente
+> alterada** (desde a publicação, art. 22); Lei nº 13.146/2015 (LBI)
+> **em vigor, parcialmente alterada** (desde 03/01/2016, art. 127);
+> Lei nº 12.850/2013 (Organizações Criminosas) **em vigor, parcialmente
+> alterada** (desde 19/09/2013, art. 27); Lei nº 8.987/1995
+> (Concessões) **em vigor, parcialmente alterada** (desde a publicação,
+> art. 46); Lei nº 13.303/2016 (Estatuto das Estatais) **em vigor,
+> parcialmente alterada** (desde a publicação, art. 97); Lei nº
+> 11.079/2004 (PPP) **em vigor, parcialmente alterada** (desde a
+> publicação, art. 30); Lei nº 13.964/2019 (Pacote Anticrime) **em
+> vigor** (desde 23/01/2020, art. 20).
 > Detalhe e fontes em [VIGENCIA.md](VIGENCIA.md).
 
 ## Inventário do acervo de origem (medido em 2026-12-05, via API do GitHub)
@@ -212,15 +224,14 @@ ficheiro ou fora do acervo.
 - Catálogo federal principal: **montado** (58 caminhos verificados).
 - Textos integrais: **não** descarregados em massa — só os 3 exemplos
   de formato em `exemplos/`. Cada texto entra por raw, sob pedido.
-- Vigência lei a lei: **em curso** — 37 leis verificadas (ver VIGENCIA.md; última ronda 2026-12-22: Estatuto da Pessoa Idosa e Ação Civil Pública, ambas `parcialmente-alterada`); próximos da fila: Lei nº 13.146/2015 (LBI) e Lei nº 12.850/2013 (Organizações Criminosas). A Lei nº 8.072/1990 tem vigência verificada mas ainda não tem caminho de catálogo confirmado neste índice. Desenho e registos em VIGENCIA.md.
+- Vigência lei a lei: **em curso** — 41 leis verificadas (ver VIGENCIA.md; última ronda 2026-12-24: Concessões 8.987/1995 e Estatuto das Estatais 13.303/2016, ambas `parcialmente-alterada`); próximos da fila: Lei nº 11.079/2004 (PPP) e Lei nº 13.964/2019 (Pacote Anticrime). A Lei nº 8.072/1990 tem vigência verificada mas ainda não tem caminho de catálogo confirmado neste índice. Desenho e registos em VIGENCIA.md.
 - Estaduais/municipais: inventário contado; catálogo por UF/município
   monta-se quando houver procura (mesma convenção de nomes).
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `lei:*`: 58 em ganchos.json (ausência declarada: não publicado neste repo) · [MAPA-146.md](../fitness-biblioteca/MAPA-146.md) (antigo→novo, contagens).
+- Nós `lei:*`: [58 em ganchos.json](ganchos.json) · [MAPA-146.md](MAPA-146.md) (antigo→novo, contagens).
 <!-- /GANCHO-146 -->
-
 
 ---
 

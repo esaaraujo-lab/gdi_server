@@ -1,0 +1,784 @@
+{
+ "gerado_por": "bancas-db/gerar-indices-restantes-146.py (.146, idempotente)",
+ "data": "2026-12-15",
+ "ramo": "leis",
+ "totais": {
+  "catalogo": 58,
+  "registos_vigencia": 43,
+  "com_vigencia_no_catalogo": 42,
+  "vigencia_fora_do_catalogo": [
+   "Lei nº 8.072/1990 (parcialmente-alterada)"
+  ],
+  "registos_reclamados_resumo_indice": 43,
+  "com_relacionados_derivaveis": 1,
+  "relacionados_vazio_declarado": 57
+ },
+ "nos": {
+  "lei:constituicao-1988": {
+   "tipo": "constituicao",
+   "lei": "Constituição Federal de 1988",
+   "tema": "Constituição da República",
+   "caminho_catalogo": "federal/br-federal-constituicao-1988-10-05.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:10406-2002": {
+   "tipo": "lei",
+   "lei": "Lei nº 10.406/2002",
+   "tema": "Código Civil",
+   "caminho_catalogo": "federal/br-federal-lei-2002-01-10-10406.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13105-2015": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.105/2015",
+   "tema": "Código de Processo Civil",
+   "caminho_catalogo": "federal/br-federal-lei-2015-03-16-13105.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "em-vigor",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:3689-1941": {
+   "tipo": "decreto-lei",
+   "lei": "Decreto-Lei nº 3.689/1941",
+   "tema": "Código de Processo Penal",
+   "caminho_catalogo": "federal/br-federal-decreto-lei-1941-10-03-3689.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:2848-1940": {
+   "tipo": "decreto-lei",
+   "lei": "Decreto-Lei nº 2.848/1940",
+   "tema": "Código Penal",
+   "caminho_catalogo": "federal/br-federal-decreto-lei-1940-12-07-2848.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:5452-1943": {
+   "tipo": "decreto-lei",
+   "lei": "Decreto-Lei nº 5.452/1943",
+   "tema": "CLT — Consolidação das Leis do Trabalho",
+   "caminho_catalogo": "federal/br-federal-decreto-lei-1943-05-01-5452.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:5172-1966": {
+   "tipo": "lei",
+   "lei": "Lei nº 5.172/1966",
+   "tema": "CTN — Código Tributário Nacional",
+   "caminho_catalogo": "federal/br-federal-lei-1966-10-25-5172.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8078-1990": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.078/1990",
+   "tema": "CDC — Código de Defesa do Consumidor",
+   "caminho_catalogo": "federal/br-federal-lei-1990-09-11-8078.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8069-1990": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.069/1990",
+   "tema": "ECA — Estatuto da Criança e do Adolescente",
+   "caminho_catalogo": "federal/br-federal-lei-1990-07-13-8069.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8112-1990": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.112/1990",
+   "tema": "Regime jurídico dos servidores federais",
+   "caminho_catalogo": "federal/br-federal-lei-1990-12-11-8112.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8666-1993": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.666/1993",
+   "tema": "Licitações e contratos (lei antiga)",
+   "caminho_catalogo": "federal/br-federal-lei-1993-06-21-8666.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "revogada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:14133-2021": {
+   "tipo": "lei",
+   "lei": "Lei nº 14.133/2021",
+   "tema": "Nova Lei de Licitações e Contratos",
+   "caminho_catalogo": "federal/br-federal-lei-2021-04-01-14133.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "em-vigor",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9784-1999": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.784/1999",
+   "tema": "Processo administrativo federal",
+   "caminho_catalogo": "federal/br-federal-lei-1999-01-29-9784.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "em-vigor",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8429-1992": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.429/1992",
+   "tema": "Improbidade administrativa",
+   "caminho_catalogo": "federal/br-federal-lei-1992-06-02-8429.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:14230-2021": {
+   "tipo": "lei",
+   "lei": "Lei nº 14.230/2021",
+   "tema": "Reforma da Lei de Improbidade",
+   "caminho_catalogo": "federal/br-federal-lei-2021-10-25-14230.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "em-vigor",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:12016-2009": {
+   "tipo": "lei",
+   "lei": "Lei nº 12.016/2009",
+   "tema": "Mandado de segurança",
+   "caminho_catalogo": "federal/br-federal-lei-2009-08-07-12016.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13869-2019": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.869/2019",
+   "tema": "Abuso de autoridade",
+   "caminho_catalogo": "federal/br-federal-lei-2019-09-05-13869.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:lc-101-2000": {
+   "tipo": "lei-complementar",
+   "lei": "Lei Complementar nº 101/2000",
+   "tema": "LRF — Responsabilidade Fiscal",
+   "caminho_catalogo": "federal/br-federal-lei-complementar-2000-05-04-101.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:lc-123-2006": {
+   "tipo": "lei-complementar",
+   "lei": "Lei Complementar nº 123/2006",
+   "tema": "Simples Nacional (ME/EPP)",
+   "caminho_catalogo": "federal/br-federal-lei-complementar-2006-12-14-123.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9503-1997": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.503/1997",
+   "tema": "CTB — Código de Trânsito Brasileiro",
+   "caminho_catalogo": "federal/br-federal-lei-1997-09-23-9503.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [
+    "disciplina:legislacao-de-transito"
+   ],
+   "relacionados_nota": null
+  },
+  "lei:8213-1991": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.213/1991",
+   "tema": "Benefícios da Previdência Social",
+   "caminho_catalogo": "federal/br-federal-lei-1991-07-24-8213.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8742-1993": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.742/1993",
+   "tema": "LOAS — Assistência Social",
+   "caminho_catalogo": "federal/br-federal-lei-1993-12-07-8742.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9394-1996": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.394/1996",
+   "tema": "LDB — Diretrizes e Bases da Educação",
+   "caminho_catalogo": "federal/br-federal-lei-1996-12-20-9394.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:10741-2003": {
+   "tipo": "lei",
+   "lei": "Lei nº 10.741/2003",
+   "tema": "Estatuto da Pessoa Idosa",
+   "caminho_catalogo": "federal/br-federal-lei-2003-10-01-10741.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:11340-2006": {
+   "tipo": "lei",
+   "lei": "Lei nº 11.340/2006",
+   "tema": "Lei Maria da Penha",
+   "caminho_catalogo": "federal/br-federal-lei-2006-08-07-11340.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:11343-2006": {
+   "tipo": "lei",
+   "lei": "Lei nº 11.343/2006",
+   "tema": "Lei de Drogas (SISNAD)",
+   "caminho_catalogo": "federal/br-federal-lei-2006-08-23-11343.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:10826-2003": {
+   "tipo": "lei",
+   "lei": "Lei nº 10.826/2003",
+   "tema": "Estatuto do Desarmamento",
+   "caminho_catalogo": "federal/br-federal-lei-2003-12-22-10826.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9605-1998": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.605/1998",
+   "tema": "Crimes e sanções ambientais",
+   "caminho_catalogo": "federal/br-federal-lei-1998-02-12-9605.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:12965-2014": {
+   "tipo": "lei",
+   "lei": "Lei nº 12.965/2014",
+   "tema": "Marco Civil da Internet",
+   "caminho_catalogo": "federal/br-federal-lei-2014-04-23-12965.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13709-2018": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.709/2018",
+   "tema": "LGPD — Proteção de Dados Pessoais",
+   "caminho_catalogo": "federal/br-federal-lei-2018-08-14-13709.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:7347-1985": {
+   "tipo": "lei",
+   "lei": "Lei nº 7.347/1985",
+   "tema": "Ação Civil Pública",
+   "caminho_catalogo": "federal/br-federal-lei-1985-07-24-7347.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8987-1995": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.987/1995",
+   "tema": "Concessões e permissões de serviços públicos",
+   "caminho_catalogo": "federal/br-federal-lei-1995-02-13-8987.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:11079-2004": {
+   "tipo": "lei",
+   "lei": "Lei nº 11.079/2004",
+   "tema": "PPP — Parcerias Público-Privadas",
+   "caminho_catalogo": "federal/br-federal-lei-2004-12-30-11079.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13303-2016": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.303/2016",
+   "tema": "Estatuto das Estatais",
+   "caminho_catalogo": "federal/br-federal-lei-2016-06-30-13303.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:12527-2011": {
+   "tipo": "lei",
+   "lei": "Lei nº 12.527/2011",
+   "tema": "LAI — Lei de Acesso à Informação",
+   "caminho_catalogo": "federal/br-federal-lei-2011-11-18-12527.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:12846-2013": {
+   "tipo": "lei",
+   "lei": "Lei nº 12.846/2013",
+   "tema": "Lei Anticorrupção (pessoa jurídica)",
+   "caminho_catalogo": "federal/br-federal-lei-2013-08-01-12846.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "em-vigor",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:6830-1980": {
+   "tipo": "lei",
+   "lei": "Lei nº 6.830/1980",
+   "tema": "Execução Fiscal",
+   "caminho_catalogo": "federal/br-federal-lei-1980-09-22-6830.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9099-1995": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.099/1995",
+   "tema": "Juizados Especiais Cíveis e Criminais",
+   "caminho_catalogo": "federal/br-federal-lei-1995-09-26-9099.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:10259-2001": {
+   "tipo": "lei",
+   "lei": "Lei nº 10.259/2001",
+   "tema": "Juizados Especiais Federais",
+   "caminho_catalogo": "federal/br-federal-lei-2001-07-12-10259.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:7210-1984": {
+   "tipo": "lei",
+   "lei": "Lei nº 7.210/1984",
+   "tema": "LEP — Lei de Execução Penal",
+   "caminho_catalogo": "federal/br-federal-lei-1984-07-11-7210.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13964-2019": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.964/2019",
+   "tema": "Pacote Anticrime",
+   "caminho_catalogo": "federal/br-federal-lei-2019-12-24-13964.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "em-vigor",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9455-1997": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.455/1997",
+   "tema": "Lei de Tortura",
+   "caminho_catalogo": "federal/br-federal-lei-1997-04-07-9455.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:12850-2013": {
+   "tipo": "lei",
+   "lei": "Lei nº 12.850/2013",
+   "tema": "Organização criminosa e investigação",
+   "caminho_catalogo": "federal/br-federal-lei-2013-08-02-12850.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:4320-1964": {
+   "tipo": "lei",
+   "lei": "Lei nº 4.320/1964",
+   "tema": "Normas de Direito Financeiro (orçamento)",
+   "caminho_catalogo": "federal/br-federal-lei-1964-03-17-4320.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:5869-1973": {
+   "tipo": "lei",
+   "lei": "Lei nº 5.869/1973",
+   "tema": "Código de Processo Civil de 1973",
+   "caminho_catalogo": "federal/br-federal-lei-1973-01-11-5869.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "revogada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:6404-1976": {
+   "tipo": "lei",
+   "lei": "Lei nº 6.404/1976",
+   "tema": "Lei das Sociedades por Ações",
+   "caminho_catalogo": "federal/br-federal-lei-1976-12-15-6404.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9279-1996": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.279/1996",
+   "tema": "Propriedade Industrial",
+   "caminho_catalogo": "federal/br-federal-lei-1996-05-14-9279.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9610-1998": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.610/1998",
+   "tema": "Direitos Autorais",
+   "caminho_catalogo": "federal/br-federal-lei-1998-02-19-9610.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:8245-1991": {
+   "tipo": "lei",
+   "lei": "Lei nº 8.245/1991",
+   "tema": "Lei do Inquilinato (locações)",
+   "caminho_catalogo": "federal/br-federal-lei-1991-10-18-8245.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:10520-2002": {
+   "tipo": "lei",
+   "lei": "Lei nº 10.520/2002",
+   "tema": "Lei do Pregão",
+   "caminho_catalogo": "federal/br-federal-lei-2002-07-17-10520.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "revogada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13146-2015": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.146/2015",
+   "tema": "Estatuto da Pessoa com Deficiência",
+   "caminho_catalogo": "federal/br-federal-lei-2015-07-06-13146.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9307-1996": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.307/1996",
+   "tema": "Lei de Arbitragem",
+   "caminho_catalogo": "federal/br-federal-lei-1996-09-23-9307.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13140-2015": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.140/2015",
+   "tema": "Lei de Mediação",
+   "caminho_catalogo": "federal/br-federal-lei-2015-06-26-13140.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:11101-2005": {
+   "tipo": "lei",
+   "lei": "Lei nº 11.101/2005",
+   "tema": "Falências e recuperação de empresas",
+   "caminho_catalogo": "federal/br-federal-lei-2005-02-09-11101.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:6015-1973": {
+   "tipo": "lei",
+   "lei": "Lei nº 6.015/1973",
+   "tema": "Lei de Registros Públicos",
+   "caminho_catalogo": "federal/br-federal-lei-1973-12-31-6015.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:201-1967": {
+   "tipo": "decreto-lei",
+   "lei": "Decreto-Lei nº 201/1967",
+   "tema": "Responsabilidade de prefeitos e vereadores",
+   "caminho_catalogo": "federal/br-federal-decreto-lei-1967-02-27-201.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:9296-1996": {
+   "tipo": "lei",
+   "lei": "Lei nº 9.296/1996",
+   "tema": "Interceptação telefônica",
+   "caminho_catalogo": "federal/br-federal-lei-1996-07-24-9296.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  },
+  "lei:13675-2018": {
+   "tipo": "lei",
+   "lei": "Lei nº 13.675/2018",
+   "tema": "SUSP — Sistema Único de Segurança Pública",
+   "caminho_catalogo": "federal/br-federal-lei-2018-06-11-13675.md",
+   "indice": "leis-db/INDICE.md",
+   "vigencia": null,
+   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "relacionados": [],
+   "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
+  }
+ }
+}

@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-23
-total: **552 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-25
+total: **582 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,30 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-25 15:01 (rotação: PQQ, mucuna, kava, camomila, pistache, castanha-do-pará/selénio, exercício no PTSD, na perturbação bipolar, no autismo adulto, em Huntington, na hemofilia e intradialítico, exergames em idosos, animais de estimação em idosos, força em crianças/adolescentes)
+
+**+15 fichas** (biblioteca de 567 → 582 fichas; 28.801 bytes nas fichas novas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — sem novidade desde 24 dez:** Glemway (CagriSema) aprovado FDA 17 dez, lançamento EUA início jan 2027; Foundayo autorizado na UE (decisão 14 dez, anúncio 16 dez), lançamentos país a país por confirmar; TRIUMPH-3/5 e TRANSCEND-T2D-2 continuam sem artigo [fontes secundárias frescas de 22–25 dez].
+
+**Suplementos (4):** `sup-pqq-cognicao-fadiga` (🟡 memória pequeno/financiado; ❌ energia sem ensaio controlado), `sup-mucuna-parkinson-testosterona` (🟡 levodopa/Parkinson ensaios pequenos; ❌ testosterona em saudáveis sem ensaio), `sup-kava-ansiedade-figado` (🟡 Cochrane −5,0 Hamilton vs. maior ensaio moderno negativo; ⚠ hepatotoxicidade rara grave), `sup-camomila-ansiedade-sono` (🟡 Hamilton −1,79, sono subjectivo SMD −0,73; ❌ insónia).
+
+**Nutrição (2):** `nutri-pistache-colesterol` (✅ LDL −3,82 mg/dL, TG −11,19, efeito pequeno), `nutri-castanha-para-selenio` (✅ 2 castanhas = suplemento no selénio sanguíneo; ⚠ teor imprevisível, tecto EFSA 255 µg/dia).
+
+**Treino/Idosos (9):** `treino-exercicio-ptsd` (✅ SMD −0,35 a −0,49 adjuvante), `treino-exercicio-transtorno-bipolar` (🟡 depressão −0,63 certeza baixa; mania NS), `treino-exercicio-autismo-adultos` (✅ estereotipias −0,37; adultos evidência escassa), `treino-exercicio-huntington` (🟡 motor SMD 0,48), `treino-exercicio-hemofilia` (✅ força SMD 0,54–0,88; sangramentos mal medidos), `treino-exercicio-intradialitico` (✅ VO2pico +4,11), `vovo-exergames-quedas-cognicao` (🟡 IRR 0,58 vs. controlos activos; complemento), `vovo-animais-estimacao-idosos` (❌ posse OR 1,03 depressão; 🟡 terapia assistida SMD 0,73), `treino-forca-criancas-adolescentes` (✅ supervisionado seguro, não trava crescimento).
+
+**Ficam para a ronda seguinte:** medicamentos (disponibilidade Glemway fim dez/início jan; lançamentos UE do Foundayo país a país; TRIUMPH-3/5 e TRANSCEND-T2D-2 artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (PQQ, mucuna, exergames).
+
+## Ronda diária — 2026-12-24 15:01 (rotação: reishi, turkesterona, fosfatidilserina, amêndoa, sulforafano/brócolos, massagem/DOMS, compressão, NMES em idosos, vibração de corpo inteiro, exercício no cancro da próstata, na insónia, na esquizofrenia, na lesão medular e na síndrome de Down, ME/CFS e pacing)
+
+**+15 fichas** (biblioteca de 552 → 567 fichas; 26.279 bytes nas fichas novas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — sem novidade desde 23 dez:** Glemway (CagriSema) aprovado FDA 17 dez, lançamento EUA início jan 2027 (telehealth fim de dez segundo a empresa); Foundayo autorizado na UE (decisão 14 dez, anúncio 16 dez), lançamentos país a país por confirmar; TRIUMPH-3/5 e TRANSCEND-T2D-2 continuam sem artigo [fontes secundárias frescas de 22–24 dez].
+
+**Suplementos (3):** `sup-reishi-imunidade-metabolismo` (❌ açúcar/colesterol/pressão; 🟡 marcadores imunes), `sup-turkesterona-musculo` (❌ sem evidência em humanos; ecdisterona contraditória), `sup-fosfatidilserina-memoria` (🟡 SMD 0,22 em declínio; ❌ saudáveis).
+
+**Nutrição (2):** `nutri-amendoa-colesterol` (✅ LDL −5,1 mg/dL, efeito pequeno), `nutri-sulforafano-brocolos-glicemia` (🟡 −0,2 mmol/L pré-diabetes, objectivo primário falhado).
+
+**Treino/Corpo/Idosos (10):** `treino-massagem-recuperacao-doms` (✅ maior efeito em DOMS, sem cegamento), `treino-compressao-recuperacao` (✅ recuperação g 0,40–0,49; ❌ durante), `vovo-eletroestimulacao-nmes-idosos` (✅ força SMD 0,33 hospitalizados), `vovo-vibracao-corpo-inteiro-idosos` (✅ força/equilíbrio vs. nada; ❌ vs. exercício comum), `treino-exercicio-cancro-prostata` (✅ fadiga SMD −0,18 em ADT; ❌ sobrevivência), `treino-exercicio-insonia` (✅ PSQI −2,19), `treino-exercicio-esquizofrenia` (✅ sintomas SMD −0,72, cognição g 0,33), `treino-exercicio-lesao-medular` (✅ directriz 20 min 2×/sem + força), `treino-exercicio-sindrome-down-adultos` (✅ força 0,66), `corpo-exercicio-mecfs-pacing` (❌ GET não recomendado NICE 2021; pacing primeiro).
+
+**Ficam para a ronda seguinte:** medicamentos (disponibilidade Glemway fim dez/início jan; lançamentos UE do Foundayo país a país; TRIUMPH-3/5 e TRANSCEND-T2D-2 artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (reishi, turkesterona, vibração/quedas).
 
 ## Ronda diária — 2026-12-23 15:01 (rotação: lion's mane, apigenina, benfotiamina, mirtilo, licopeno/tomate, exercício no lúpus, no VIH, no cancro da mama e na hipertensão pulmonar, música no treino, manhã vs. noite, unilateral vs. bilateral, insuficiência venosa, reabilitação cardíaca coronária, ordem dos exercícios)
 
