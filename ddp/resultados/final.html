@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <title>Só um instante — Drive de Pobre</title>
+  <style nonce="">
+    :root { color-scheme: light dark; --bg: #f1f3f7; --fg: #1f2328; --muted: #57606a; --card: #fff; --accent: #e8590c; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9da7b3; --card: #161b22; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+           background: var(--bg); color: var(--fg); padding: 16px;
+           font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    .box { background: var(--card); border-radius: 12px; padding: 28px 24px; max-width: 420px; width: 100%; text-align: center;
+           box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+    h1 { font-size: 1.25rem; margin: 0 0 8px; }
+    p { color: var(--muted); margin: 0 0 16px; line-height: 1.5; }
+    .err { color: var(--accent); font-weight: 600; }
+    .cf-turnstile { display: flex; justify-content: center; margin: 8px 0 16px; }
+    button { font: inherit; padding: 8px 18px; border-radius: 8px; border: 0; background: var(--accent); color: #000; cursor: pointer; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="box">
+    
+      <h1>Só um instante…</h1>
+      <p>Estamos confirmando que você é uma pessoa. Isso leva só alguns segundos.</p>
+      
+      <form id="ddp-desafio-form" method="post" action="/desafio/verificar" data-mode="turnstile">
+        <input type="hidden" name="kind" value="pass">
+        <input type="hidden" name="next" value="/livros/0wIaJ0jgXOay">
+        <input type="hidden" name="proof" value="">
+        
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAADOmPCGIMiYAjufM" data-theme="auto" data-callback="ddpDesafioOk"><div><div></div><input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-0632q_response"></div></div>
+        
+        <noscript><p>Ative o JavaScript para continuar.</p></noscript>
+        
+      </form>
+      <script src="/script/antibot/desafio.js?v=162a137" nonce=""></script>
+      
+      <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" nonce="" async="" defer=""></script>
+      
+    
+  </main>
+
+
+</body></html>
