@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Sonda + pipeline do drivedepobre.com — roda no GitHub Actions, branch ddp-probe.
+"""Pipeline do drivedepobre.com — roda no GitHub Actions, branch ddp-probe.
 
 Etapas (ddp/ETAPA.txt):
-  probe — diagnostico: acesso, desafio, mapa da arvore e amostra de download
-  tudo  — mapa + download de TODOS os PDF/EPUB + conversao para MD no padrao
-          doutrinas (cartao + cap-NN-slug.md + INDICE.md por livro), com commit
-          progressivo e retomada (livros ja convertidos sao saltados).
+  tudo  — desafio (Chrome real sob xvfb; fallback js-mode) + mapa da arvore
+          + download de TODOS os PDF/EPUB + conversao para MD no padrao
+          doutrinas (cartao + cap-NN-slug.md + INDICE.md por livro), com
+          commit progressivo, orçamento de tempo e encadeamento de rodadas
+          (o commit final sem [skip ci] dispara a proxima run).
+  done  — nada a fazer (tudo convertido).
 
 Resultados: ddp/resultados/ (diagnostico) e ddp/livros-md/ (MDs convertidos).
 """
@@ -19,7 +21,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-BASE = "https://drivedepobre.com"
+BASE = os.environ.get("DDP_BASE", "https://drivedepobre.com")
 RAIZ = "0wIaJ0jgXOay"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0")
@@ -30,6 +32,9 @@ os.makedirs(SAIDA, exist_ok=True)
 REL = open(os.path.join(SAIDA, "report.txt"), "w", encoding="utf-8")
 COOKIE_JAR = {}          # nome -> valor (nunca logado em claro)
 PAGINAS_SALVAS = {"n": 0}
+INICIO = time.time()
+ORCAMENTO_SEG = int(os.environ.get("DDP_ORCAMENTO", 18 * 60))  # p/ fase de downloads
+LIMITE_LIVROS = int(os.environ.get("DDP_LIMITE", 60))
 
 
 def log(msg):
@@ -170,46 +175,244 @@ def fase_post_js(d):
                              referer=BASE + "/desafio?next=" + urllib.parse.quote("/livros/" + RAIZ, safe=""))
     guardar_setcookie(hdrs)
     log("POST %s -> HTTP %s | cookies agora: %s" % (alvo, st, sorted(COOKIE_JAR)))
-    st2, corpo2, _ = tentar(BASE + "/api/livros/" + RAIZ + "?offset=0&limit=10",
-                            referer=BASE + "/livros/" + RAIZ, json_accept=True)
-    log("API com cookies -> HTTP %s | %d bytes" % (st2, len(corpo2 or b"")))
-    if st2 == 200 and corpo2:
-        salvar("api-pos-verificar.json", corpo2)
-        log("  corpo: " + corpo2[:600].decode("utf-8", "replace"))
 
 
 # ---------------------------------------------------------------- fase 4
-def fase_chrome():
-    log("== FASE 4: Chrome real (xvfb) para o Turnstile")
-    try:
-        r = subprocess.run([sys.executable, os.path.join(AQUI, "chrome_sonda.py")],
-                           capture_output=True, text=True, timeout=420)
-        if r.stdout:
-            log(r.stdout[-4000:])
-        if r.returncode != 0:
-            log("chrome_sonda rc=%d stderr: %s" % (r.returncode, (r.stderr or "")[-1500:]))
-    except Exception as e:
-        log("chrome falhou: " + repr(e))
-    p = "/tmp/ddp-chrome-full.json"
-    if not os.path.exists(p):
-        p = os.path.join(SAIDA, "chrome-estado.json")  # versao mascarada
-    if os.path.exists(p):
+class Chrome:
+    """Chrome real (Playwright). headed sob xvfb; fallback headless."""
+
+    def __init__(self):
+        self.pw = None
+        self.browser = None
+        self.ctx = None
+        self.page = None
+
+    def iniciar(self):
+        from playwright.sync_api import sync_playwright
+        self.pw = sync_playwright().start()
+        args = ["--disable-blink-features=AutomationControlled", "--no-sandbox"]
+        for headless in (False, True):
+            try:
+                self.browser = self.pw.chromium.launch(headless=headless, args=args)
+                log("chrome lancado (headless=%s)" % headless)
+                break
+            except Exception as e:
+                log("launch headless=%s falhou: %s" % (headless, str(e).splitlines()[0][:120]))
+        if not self.browser:
+            raise RuntimeError("chrome nao abriu")
+        self.ctx = self.browser.new_context(user_agent=UA,
+                                            viewport={"width": 1280, "height": 800},
+                                            locale="pt-BR")
+        self.page = self.ctx.new_page()
+
+    def resolver_desafio(self, url_alvo, max_seg=130):
+        """Navega, aguarda o Turnstile resolver (auto ou clique) e a saida de /desafio."""
         try:
-            est = json.load(open(p, encoding="utf-8"))
-            for c in est.get("cookies", []):
-                if c.get("name") and "***" not in str(c.get("value", "")):
-                    COOKIE_JAR[c["name"]] = c.get("value", "")
-            log("cookies do chrome carregados: %s" % sorted(COOKIE_JAR))
-            api = est.get("api")
-            if api:
-                salvar("api-browser.json", api)
+            self.page.goto(url_alvo, wait_until="domcontentloaded", timeout=60000)
         except Exception as e:
-            log("ler estado do chrome: " + repr(e))
+            log("goto: " + str(e).splitlines()[0][:120])
+        inicio = time.time()
+        passou = False
+        while time.time() - inicio < max_seg:
+            time.sleep(5)
+            try:
+                t, u = self.page.title(), self.page.url
+            except Exception:
+                break
+            log("  t+%ds: %s | %s" % (int(time.time() - inicio), u, t))
+            if "/desafio" not in u and "instante" not in (t or "").lower():
+                passou = True
+                break
+            # tenta clicar no checkbox do Turnstile (iframe cross-origin)
+            try:
+                fl = self.page.frame_locator("iframe[src*='challenges.cloudflare.com']")
+                box = fl.locator("input[type='checkbox']")
+                if box.count() > 0:
+                    box.first.click(timeout=4000)
+                    log("  cliquei no turnstile")
+                    time.sleep(10)
+            except Exception:
+                pass
+            # apos 60s sem passar, recarrega (novo token)
+            if time.time() - inicio > 60 and not passou:
+                try:
+                    self.page.reload(wait_until="domcontentloaded", timeout=45000)
+                    log("  recarreguei a pagina")
+                except Exception:
+                    pass
+        return passou
+
+    def eval(self, js, arg=None):
+        return self.page.evaluate(js, arg)
+
+    def cookies(self):
+        return self.ctx.cookies() if self.ctx else []
+
+    def fechar(self):
+        for f in (lambda: self.browser.close(), lambda: self.pw.stop()):
+            try:
+                f()
+            except Exception:
+                pass
+
+
+# JS: varre UMA pasta via fetch dentro do navegador (cookies automaticos).
+JS_SCAN = """
+async (fid) => {
+  const out = [];
+  let raw0 = null, erro = null;
+  let offset = 0;
+  while (true) {
+    let r;
+    try {
+      r = await fetch('/api/livros/' + fid + '?offset=' + offset + '&limit=10',
+                      {headers: {'X-Requested-With': 'XMLHttpRequest'}});
+    } catch (e) { return {error: 'fetch: ' + e, items: out, raw0}; }
+    if (!r.ok) return {error: 'HTTP ' + r.status, items: out, raw0};
+    const d = await r.json();
+    if (offset === 0) raw0 = d;
+    let items = null;
+    if (Array.isArray(d)) items = d;
+    else if (d && typeof d === 'object') {
+      for (const k of ['items','data','files','children','results','folders']) {
+        if (Array.isArray(d[k])) { items = d[k]; break; }
+      }
+    }
+    if (items === null) return {error: 'formato', keys: d ? Object.keys(d) : null,
+                                items: out, raw0};
+    out.push(...items);
+    if (items.length < 10 || offset >= 300) break;
+    offset += 10;
+    await new Promise(res => setTimeout(res, 700));
+  }
+  return {items: out, raw0};
+}
+"""
+
+
+def fase_chrome(tree_vazia):
+    """Abre Chrome, resolve o desafio, e (se preciso) mapeia a arvore no navegador.
+    Devolve (chrome|None, tree_no_browser|None)."""
+    log("== FASE 4: Chrome real para o Turnstile")
+    chrome = None
+    try:
+        chrome = Chrome()
+        chrome.iniciar()
+    except Exception as e:
+        log("chrome indisponivel: " + repr(e))
+        return None, None
+    try:
+        passou = chrome.resolver_desafio(BASE + "/livros/" + RAIZ)
+        log("desafio: %s" % ("PASSOU" if passou else "nao confirmado"))
+        try:
+            estado = {"final_url": chrome.page.url, "title": chrome.page.title()}
+            html = chrome.page.content()
+            estado["html_len"] = len(html)
+            salvar("final.html", html)
+            salvar("chrome-estado.json", json.dumps(
+                {**estado,
+                 "cookies": [{"name": c["name"],
+                              "value": (c["value"][:4] + "***") if len(c.get("value", "")) > 4 else "***"}
+                             for c in chrome.cookies()]},
+                ensure_ascii=False, indent=1))
+            log("estado: " + json.dumps(estado, ensure_ascii=False)[:300])
+        except Exception as e:
+            log("estado: " + repr(e))
+        for c in chrome.cookies():
+            if c.get("name") and c.get("value"):
+                COOKIE_JAR[c["name"]] = c["value"]
+        log("cookies do chrome carregados: %s" % sorted(COOKIE_JAR))
+        # amostra da API no navegador (revela o formato real dos itens)
+        try:
+            api = chrome.eval(
+                "async () => { const r = await fetch('/api/livros/%s?offset=0&limit=10',"
+                "{headers:{'X-Requested-With':'XMLHttpRequest'}});"
+                "return {status: r.status, body: await r.text()}; }" % RAIZ)
+            log("API no navegador: HTTP %s | %s chars" % (api.get("status"), len(api.get("body") or "")))
+            if api.get("body"):
+                salvar("api-browser.json", api["body"])
+                log("  corpo: " + api["body"][:600])
+        except Exception as e:
+            log("api browser: " + repr(e))
+    except Exception as e:
+        log("fase chrome: " + repr(e))
+
+    tree_browser = None
+    if tree_vazia:
+        log("== FASE 4b: mapear arvore DENTRO do navegador")
+        tree_browser = mapear_no_browser(chrome)
+    return chrome, tree_browser
+
+
+def mapear_no_browser(chrome):
+    """BFS das pastas usando fetch do proprio navegador. Devolve tree."""
+    tree = {"folders": [], "files": [], "brutos": []}
+    if not chrome or not chrome.page:
+        return tree
+    vistos = set()
+
+    def norm_id(iid):
+        s = str(iid or "")
+        if s.startswith("/livros/"):
+            s = s[len("/livros/"):]
+        return s
+
+    def varrer(fid, caminho, prof):
+        if prof > 3 or fid in vistos or not fid:
+            return []
+        vistos.add(fid)
+        try:
+            r = chrome.eval(JS_SCAN, fid)
+        except Exception as e:
+            log("  " * prof + "eval falhou em %s: %r" % (fid, e))
+            return []
+        if not isinstance(r, dict):
+            log("  " * prof + "resposta inesperada: %r" % (r,))
+            return []
+        if r.get("error"):
+            log("  " * prof + "erro em %s: %s" % (fid, r["error"]))
+            return []
+        if r.get("raw0") is not None and len(tree["brutos"]) < 6:
+            tree["brutos"].append({"url": "/api/livros/" + fid, "json": r["raw0"]})
+            log("RAW0: " + json.dumps(r["raw0"], ensure_ascii=False)[:1000])
+        subpastas = []
+        items = r.get("items") or []
+        for it in items:
+            if not isinstance(it, dict):
+                continue
+            if len(tree["brutos"]) < 8:
+                tree["brutos"].append({"item": it})
+            nome = it.get("name") or it.get("title") or it.get("fileName") or "?"
+            iid = it.get("id") or it.get("folderId") or it.get("fileId") or ""
+            is_dir = bool(it.get("isFolder") or it.get("is_folder")
+                          or str(it.get("type", "")).lower() in ("folder", "dir", "directory"))
+            ent = {"path": (caminho + "/" + str(nome)).strip("/"),
+                   "id": norm_id(iid),
+                   "size": it.get("sizeBytes") or it.get("size") or it.get("size_bytes")}
+            if is_dir:
+                tree["folders"].append(ent)
+                subpastas.append((ent["id"], ent["path"]))
+                log("  " * prof + "DIR  %s  id=%s" % (ent["path"], ent["id"]))
+            else:
+                tree["files"].append(ent)
+                log("  " * prof + "FILE %s  id=%s size=%s" % (ent["path"], ent["id"], ent["size"]))
+        log("  " * prof + "[%s] %d itens" % (fid, len(items)))
+        return subpastas
+
+    fila = [(RAIZ, "", 0)]
+    while fila:
+        fid, cam, prof = fila.pop(0)
+        for sid, spath in varrer(fid, cam, prof):
+            fila.append((sid, spath, prof + 1))
+        time.sleep(0.8)
+    salvar("tree-browser.json", json.dumps(tree, ensure_ascii=False, indent=1))
+    log("RESUMO browser: pastas=%d arquivos=%d" % (len(tree["folders"]), len(tree["files"])))
+    return tree
 
 
 # ---------------------------------------------------------------- fase 5
-def fase_mapa():
-    log("== FASE 5: mapear arvore /livros/" + RAIZ)
+def fase_mapa_urllib():
+    log("== FASE 5: mapear arvore /livros/" + RAIZ + " (urllib)")
     tree = {"folders": [], "files": [], "brutos": []}
     vistos = set()
 
@@ -258,7 +461,7 @@ def fase_mapa():
             for it in items:
                 if not isinstance(it, dict):
                     continue
-                if len(tree["brutos"]) < 6:
+                if len(tree["brutos"]) < 8:
                     tree["brutos"].append({"item": it})
                 nome = it.get("name") or it.get("title") or it.get("fileName") or "?"
                 iid = it.get("id") or it.get("folderId") or it.get("fileId") or ""
@@ -290,87 +493,44 @@ def fase_mapa():
 
     salvar("tree.json", json.dumps(tree, ensure_ascii=False, indent=1))
     log("RESUMO: pastas=%d arquivos=%d" % (len(tree["folders"]), len(tree["files"])))
-
-    for b in tree["brutos"]:
-        item = b.get("item") if isinstance(b, dict) else None
-        if isinstance(item, dict):
-            for k, v in item.items():
-                if any(s in k.lower() for s in ("url", "link", "download", "cdn", "token", "s3")) and v:
-                    log("  campo %s = %s" % (k, str(v)[:160]))
     return tree
 
 
-# ---------------------------------------------------------------- fase 6 (probe)
-def fase_amostra(tree):
-    log("== FASE 6: amostra de download")
-    arquivos = tree.get("files") or []
-    if not arquivos:
-        log("nenhum arquivo mapeado — nada a testar")
-        return
-    alvo = None
-    for f in arquivos:
-        if re.search(r"\.(pdf|epub|zip|rar)", str(f.get("path", "")), re.I):
-            alvo = f
-            break
-    if alvo is None:
-        alvo = arquivos[0]
-    log("alvo da amostra: " + json.dumps(alvo, ensure_ascii=False)[:500])
-    fid = str(alvo.get("id") or "")
-
-    st, corpo, _ = tentar(BASE + "/livros/" + fid, referer=BASE + "/livros/" + RAIZ)
-    log("pagina do arquivo -> HTTP %s | %d bytes" % (st, len(corpo or b"")))
-    html = corpo.decode("utf-8", "replace") if corpo else ""
-    if html:
-        salvar("amostra-pagina-arquivo.html", html)
-        cand = descobrir_links(html)
-        for l in cand[:10]:
-            log("  link candidato: " + l[:160])
-        baixaveis = [l for l in cand if ".pdf" in l.lower()] or cand[:1]
-        if baixaveis:
-            try:
-                dados = baixar_arquivo(baixaveis[0], referer=BASE + "/livros/" + fid)
-                log("download OK: %d bytes — %s" % (len(dados), baixaveis[0][:120]))
-                salvar("amostra.bin", dados[:2000000])
-                validar_amostra(dados)
-            except Exception as e:
-                log("download falhou: " + repr(e))
-    log("== FIM da amostra")
-
-
-def validar_amostra(dados):
-    if dados[:4] == b"%PDF":
-        try:
-            import fitz
-            doc = fitz.open(stream=dados, filetype="pdf")
-            txt = "\n".join(doc[i].get_text() for i in range(min(5, doc.page_count)))
-            log("PDF: paginas=%d | primeiras 5 pgs: %d chars" % (doc.page_count, len(txt)))
-            salvar("amostra-texto.txt", txt[:5000])
-        except Exception as e:
-            log("extracao falhou: " + repr(e))
-    elif dados[:2] == b"PK":
-        log("EPUB/ZIP valido (assinatura PK)")
-    else:
-        log("formato desconhecido: %r" % dados[:12])
+def tree_do_repo():
+    """Reaproveita tree.json de run anterior (commitada na branch)."""
+    p = os.path.join(SAIDA, "tree.json")
+    if not os.path.exists(p):
+        return None
+    try:
+        t = json.load(open(p, encoding="utf-8"))
+        if t.get("files") or t.get("folders"):
+            log("tree.json do repo reaproveitado: pastas=%d arquivos=%d"
+                % (len(t.get("folders", [])), len(t.get("files", []))))
+            return t
+    except Exception as e:
+        log("tree.json invalido: " + repr(e))
+    return None
 
 
 # ---------------------------------------------------------------- commit
-def commit_progresso(msg):
+def commit_progresso(msg, skip_ci=True):
     repo = os.path.abspath(os.path.join(AQUI, ".."))
     try:
         subprocess.run(["git", "add", "-A", "ddp"], cwd=repo,
                        capture_output=True, text=True, timeout=60)
-        r = subprocess.run(["git", "commit", "-m", msg + " [skip ci]"], cwd=repo,
-                           capture_output=True, text=True, timeout=60)
+        r = subprocess.run(["git", "commit", "-m", msg + (" [skip ci]" if skip_ci else "")],
+                           cwd=repo, capture_output=True, text=True, timeout=60)
         if r.returncode != 0:
-            return  # nada para commitar
+            return False
         p = subprocess.run(["git", "push", "origin", "HEAD:ddp-probe"], cwd=repo,
                            capture_output=True, text=True, timeout=120)
         if p.returncode == 0:
             log("  [git] " + msg)
-        else:
-            log("  [git] push falhou: " + (p.stderr or "").strip()[:150])
+            return True
+        log("  [git] push falhou: " + (p.stderr or "").strip()[:150])
     except Exception as e:
         log("  [git] erro: " + repr(e))
+    return False
 
 
 # ---------------------------------------------------------------- fase 7 (tudo)
@@ -414,29 +574,56 @@ def baixar_arquivo(url, referer=None, tentativas=4):
     raise RuntimeError("download: tentativas esgotadas (429)")
 
 
+def slug_livro(conv, nome, fid):
+    """Slug do livro; adiciona sufixo do id so' em colisao de livros distintos."""
+    base = conv.slugify(nome)
+    pasta = os.path.join(conv.LIVROS_DIR, base)
+    if not os.path.isdir(pasta):
+        return base
+    try:
+        fonte = open(os.path.join(pasta, "INDICE.md"), encoding="utf-8").read()
+    except Exception:
+        fonte = ""
+    if ("/livros/" + str(fid)) in fonte:
+        return base  # mesmo livro ja convertido
+    return (base + "-" + str(fid)[:6])[:64]
+
+
 def baixar_e_converter(arq, itens_brutos):
     """Baixa um ficheiro da arvore e converte para MD. Devolve 'ok'/'ocr'/'falha'."""
     import converter
     fid = str(arq.get("id") or "")
     nome = os.path.basename(str(arq.get("path") or "")) or ("livro-" + fid)
     livro = os.path.splitext(nome)[0].strip() or ("livro-" + fid)
-    slug = converter.slugify(livro)
+    slug = slug_livro(converter, livro, fid)
     url_page = BASE + "/livros/" + fid
 
+    # 1) pagina do ficheiro (link de download fresco)
     st, corpo, _ = tentar(url_page, referer=BASE + "/livros/" + RAIZ, timeout=60)
     html = corpo.decode("utf-8", "replace") if (st == 200 and corpo) else ""
     if PAGINAS_SALVAS["n"] < 2 and html:
         salvar("pagina-arquivo-%d.html" % PAGINAS_SALVAS["n"], html)
         PAGINAS_SALVAS["n"] += 1
+    cand = descobrir_links(html) if html else []
+    if not cand:
+        # fallback: pagina de download dedicada (/download/<id>) — e' onde o
+        # link real do CDN aparece (drivedepobre.download)
+        st2, corpo2, _ = tentar(BASE + "/download/" + fid, referer=BASE + "/livros/" + RAIZ, timeout=60)
+        html2 = corpo2.decode("utf-8", "replace") if (st2 == 200 and corpo2) else ""
+        if html2:
+            if PAGINAS_SALVAS["n"] < 4:
+                salvar("pagina-download-%d.html" % PAGINAS_SALVAS["n"], html2)
+                PAGINAS_SALVAS["n"] += 1
+            cand = descobrir_links(html2)
 
-    cand = descobrir_links(html)
+    # 2) downloadUrl do proprio item da API (fallback)
     it = itens_brutos.get(fid) or {}
-    for k in ("url", "downloadUrl", "download_url", "link", "file", "src", "cdnUrl"):
+    for k in ("downloadUrl", "download_url", "url", "link", "file", "src", "cdnUrl"):
         v = it.get(k)
         if v and str(v).startswith("http"):
             cand.insert(0, str(v))
     if not cand:
-        raise RuntimeError("nenhum link de download na pagina (HTTP %s, %d bytes)" % (st, len(html)))
+        raise RuntimeError("nenhum link de download (HTTP %s, %d bytes de pagina)" % (st, len(html)))
 
     dados = None
     erros = []
@@ -511,27 +698,62 @@ def fase_tudo(tree):
             if iid:
                 itens_brutos[iid] = it
 
+    # fids processados em runs anteriores (PENDENTES-OCR / FALHAS) — evita
+    # retratar para sempre livros digitalizados ou com falha deterministica
+    reg_txt = ""
+    for nome_reg in ("PENDENTES-OCR.md", "FALHAS.md"):
+        try:
+            reg_txt += open(os.path.join(converter.LIVROS_DIR, nome_reg),
+                            encoding="utf-8").read()
+        except Exception:
+            pass
+
+    def fid_registado(fid):
+        return bool(fid) and ("(%s)" % fid) in reg_txt
+
+    def contabilizar():
+        """Livros validos ainda nao convertidos nem registados."""
+        restam = 0
+        for arq in arquivos:
+            nome = os.path.basename(str(arq.get("path") or ""))
+            if not re.search(r"\.(pdf|epub)$", nome, re.I):
+                continue
+            fid = str(arq.get("id") or "")
+            livro = os.path.splitext(nome)[0].strip() or ("livro-" + fid)
+            if converter.ja_convertido(slug_livro(converter, livro, fid)):
+                continue
+            if fid_registado(fid):
+                continue
+            restam += 1
+        return restam
+
     feitos = 0
     falhas_seguidas = 0
     MAX_FALHAS = 5
-    LIMITE = 40
     for i, arq in enumerate(arquivos):
-        if feitos >= LIMITE:
-            log("limite de %d livros nesta ronda — proxima run continua" % LIMITE)
+        if feitos >= LIMITE_LIVROS:
+            log("limite de %d livros nesta ronda — a proxima run continua" % LIMITE_LIVROS)
+            break
+        if time.time() - INICIO > ORCAMENTO_SEG:
+            log("orçamento de %ds atingido — encerro e a proxima run continua" % ORCAMENTO_SEG)
             break
         nome = os.path.basename(str(arq.get("path") or ""))
         if not re.search(r"\.(pdf|epub)$", nome, re.I):
             log("[%d/%d] ignora (nao PDF/EPUB): %s" % (i + 1, len(arquivos), nome))
             continue
-        livro = os.path.splitext(nome)[0].strip() or ("livro-" + str(arq.get("id")))
-        slug = converter.slugify(livro)
+        fid = str(arq.get("id") or "")
+        livro = os.path.splitext(nome)[0].strip() or ("livro-" + fid)
+        slug = slug_livro(converter, livro, fid)
         if converter.ja_convertido(slug):
             log("[%d/%d] ja convertido: %s" % (i + 1, len(arquivos), livro))
+            continue
+        if fid_registado(fid):
+            log("[%d/%d] ja processado (registo OCR/falha): %s" % (i + 1, len(arquivos), livro))
             continue
         if falhas_seguidas >= MAX_FALHAS:
             log("circuit breaker: %d falhas seguidas — parando" % MAX_FALHAS)
             break
-        log("[%d/%d] %s (id=%s)" % (i + 1, len(arquivos), livro, arq.get("id")))
+        log("[%d/%d] %s (id=%s)" % (i + 1, len(arquivos), livro, fid))
         try:
             res = baixar_e_converter(arq, itens_brutos)
             if res in ("ok", "ocr"):
@@ -541,19 +763,46 @@ def fase_tudo(tree):
                 falhas_seguidas += 1
         except Exception as e:
             log("  ERRO: " + repr(e))
-            converter.registar("FALHAS.md", "- **%s** (%s): %r" % (livro, arq.get("id"), e))
+            converter.registar("FALHAS.md", "- **%s** (%s): %r" % (livro, fid, e))
             falhas_seguidas += 1
         time.sleep(2.0)
     gerar_indice_geral(converter)
-    commit_progresso("ddp: fim da ronda — %d livro(s) processado(s)" % feitos)
-    log("== FIM da ronda (%d livro(s))" % feitos)
+
+    restam = contabilizar()
+    estado = {"feitos": feitos, "restam": restam,
+              "gerado": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime())}
+    salvar("estado.json", json.dumps(estado, ensure_ascii=False, indent=1))
+    if restam > 0:
+        commit_progresso("ddp: ronda concluida (%d livros; %d restantes)" % (feitos, restam))
+    else:
+        with open(os.path.join(AQUI, "ETAPA.txt"), "w", encoding="utf-8") as f:
+            f.write("done\n")
+        commit_progresso("ddp: CONCLUIDO — %d livro(s) nesta ronda, 0 restantes" % feitos)
+    log("== FIM da ronda (%d livro(s), %d restantes)" % (feitos, restam))
+
+
+# ---------------------------------------------------------------- xvfb
+def reexec_sob_xvfb():
+    """Se nao ha DISPLAY e o xvfb-run existe, re-executa este script sob xvfb."""
+    if os.environ.get("DDP_XVFB") == "1" or os.environ.get("DISPLAY"):
+        return
+    try:
+        subprocess.run(["which", "xvfb-run"], capture_output=True, check=True)
+    except Exception:
+        return
+    env = dict(os.environ, DDP_XVFB="1")
+    log("re-executando sob xvfb-run (Chrome headed)...")
+    REL.close()
+    os.execvpe("xvfb-run", ["xvfb-run", "-a", sys.executable,
+                            os.path.abspath(__file__)], env)
 
 
 # ---------------------------------------------------------------- main
 def main():
-    etapa = "probe"
+    reexec_sob_xvfb()
+    etapa = "tudo"
     try:
-        etapa = open(os.path.join(AQUI, "ETAPA.txt"), encoding="utf-8-sig").read().strip() or "probe"
+        etapa = open(os.path.join(AQUI, "ETAPA.txt"), encoding="utf-8-sig").read().strip() or "tudo"
     except Exception:
         pass
     log("== ddp main | etapa=%s | %s UTC" % (etapa, time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime())))
@@ -563,19 +812,46 @@ def main():
     except Exception as e:
         log("ip: " + repr(e))
 
+    if etapa == "done":
+        log("etapa=done — nada a fazer")
+        log("== FIM")
+        return
+
     fase_acesso_direto()
     d = fase_desafio()
     if d:
         fase_post_js(d)
-    tree = fase_mapa()
-    if not tree["files"] and not tree["folders"]:
-        log("mapeamento vazio — tentando Chrome...")
-        fase_chrome()
-        tree = fase_mapa()
+
+    tree = tree_do_repo() or fase_mapa_urllib()
+    chrome = None
+    if not tree.get("files") and not tree.get("folders"):
+        log("mapeamento vazio — abrindo Chrome...")
+        chrome, tree_browser = fase_chrome(tree_vazia=True)
+        if tree_browser and (tree_browser.get("files") or tree_browser.get("folders")):
+            tree = tree_browser
+            salvar("tree.json", json.dumps(tree, ensure_ascii=False, indent=1))
+            commit_progresso("ddp: tree mapeada no browser (pastas=%d arquivos=%d)"
+                             % (len(tree.get("folders", [])), len(tree.get("files", []))))
+        else:
+            # mesmo sem mapa, o chrome pode ter deixado cookies uteis
+            tree = fase_mapa_urllib()
+            if tree.get("files") or tree.get("folders"):
+                commit_progresso("ddp: tree mapeada via urllib (pastas=%d arquivos=%d)"
+                                 % (len(tree.get("folders", [])), len(tree.get("files", []))))
+    elif etapa == "tudo":
+        # cookies frescos ajudam nos downloads: abre o chrome so' p/ desafio
+        log("tree reaproveitada; abrindo Chrome apenas para cookies frescos...")
+        try:
+            chrome, _ = fase_chrome(tree_vazia=False)
+        except Exception as e:
+            log("chrome opcional falhou: " + repr(e))
+
     if etapa == "tudo":
         fase_tudo(tree)
     else:
-        fase_amostra(tree)
+        log("(etapa %s — so diagnostico)" % etapa)
+    if chrome:
+        chrome.fechar()
     log("== FIM")
 
 

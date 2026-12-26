@@ -59,19 +59,36 @@ def titulo_de_html(html):
 
 
 def partir_grande(conteudo, limite=LIMITE_KB):
-    """Devolve lista de blocos <= limite cortados em fronteiras de paragrafo."""
+    """Devolve lista de blocos <= limite cortados em fronteiras de paragrafo.
+
+    Fallbacks: linha simples ('\\n') e, em ultimo caso, corte seco no limite
+    (textos de PDF unidos por '\\n' raramente tem '\\n\\n')."""
     if len(conteudo) <= limite:
         return [conteudo]
-    partes, atual, tam = [], [], 0
-    for par in conteudo.split("\n\n"):
-        if tam + len(par) > limite and atual:
-            partes.append("\n\n".join(atual).strip())
-            atual, tam = [], 0
-        atual.append(par)
-        tam += len(par) + 2
-    if atual:
-        partes.append("\n\n".join(atual).strip())
-    return [p for p in partes if p]
+
+    def por_sep(blocos, sep):
+        partes, atual, tam = [], [], 0
+        for b in blocos:
+            if tam + len(b) > limite and atual:
+                partes.append(sep.join(atual).strip())
+                atual, tam = [], 0
+            atual.append(b)
+            tam += len(b) + len(sep)
+        if atual:
+            partes.append(sep.join(atual).strip())
+        return [p for p in partes if p]
+
+    partes = por_sep([conteudo], "\n\n")            # 1o: paragrafos duplos
+    if len(partes) == 1:                             # 2o: linhas
+        partes = por_sep(conteudo.split("\n"), "\n")
+    saida = []
+    for p in partes:                                 # 3o: corte seco no resto
+        while len(p) > limite:
+            saida.append(p[:limite].rstrip())
+            p = p[limite:].lstrip()
+        if p:
+            saida.append(p)
+    return [p for p in saida if p]
 
 
 def conceitos_chave(conteudo, n=3):
