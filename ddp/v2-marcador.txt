@@ -1,0 +1,1 @@
+marcador v2 — testando permissao de escrita de arquivos comuns (nao-workflow)
