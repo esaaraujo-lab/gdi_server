@@ -1,5 +1,5 @@
-== ddp main | etapa=tudo | 2026-12-25 04:35:16 UTC
-IP do runner: 172.206.119.50
+== ddp main | etapa=tudo | 2026-12-26 02:11:11 UTC
+IP do runner: 172.183.38.197
 == FASE 1: acesso direto (sem cookie)
 robots -> HTTP 200 | 218 bytes
 html_livros -> HTTP 403 | 2425 bytes
@@ -27,18 +27,18 @@ Browser logs:
 ║ <3 Playwright Team                                                                             ║
 ╚════════════════════════════════════════════════════════════════════════════════════════════════╝
 Call log:
-  - <launching> /home/runner/.cache/ms-playwright/chromium-1260/chrome-linux64/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --no-sandbox --disable-blink-features=AutomationControlled --user-data-dir=/tmp/playwright_chromiumdev_profile-U2SB1m --remote-debugging-pipe --no-startup-window
-  - <launched> pid=2836
-  - [pid=2836][err] [2836:2836:1225/043524.509378:ERROR:ui/ozone/platform/x11/ozone_platform_x11.cc:259] Missing X server or $DISPLAY
-  - [pid=2836][err] [2836:2836:1225/043524.509431:ERROR:ui/aura/env.cc:262] The platform failed to initialize.  Exiting.
-  - [pid=2836][err] [2836:2852:1225/043524.511463:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
-  - [pid=2836] <gracefully close start>
-  - [pid=2836] <kill>
-  - [pid=2836] <will force kill>
-  - [pid=2836] <process did exit: exitCode=1, signal=null>
-  - [pid=2836] starting temporary directories cleanup
-  - [pid=2836] finished temporary directories cleanup
-  - [pid=2836] <gracefully close end>
+  - <launching> /home/runner/.cache/ms-playwright/chromium-1260/chrome-linux64/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,SuppressFullscreenFromUnfocusedView,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --optimization-guide-performance-class=8 --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --no-sandbox --disable-blink-features=AutomationControlled --user-data-dir=/tmp/playwright_chromiumdev_profile-iywYZa --remote-debugging-pipe --no-startup-window
+  - <launched> pid=2618
+  - [pid=2618][err] [2618:2618:1226/021120.015002:ERROR:ui/ozone/platform/x11/ozone_platform_x11.cc:259] Missing X server or $DISPLAY
+  - [pid=2618][err] [2618:2618:1226/021120.015676:ERROR:ui/aura/env.cc:262] The platform failed to initialize.  Exiting.
+  - [pid=2618][err] [2618:2634:1226/021120.018319:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+  - [pid=2618] <gracefully close start>
+  - [pid=2618] <kill>
+  - [pid=2618] <will force kill>
+  - [pid=2618] <process did exit: exitCode=1, signal=null>
+  - [pid=2618] starting temporary directories cleanup
+  - [pid=2618] finished temporary directories cleanup
+  - [pid=2618] <gracefully close end>
 
 estado salvo; cookies: []
 
