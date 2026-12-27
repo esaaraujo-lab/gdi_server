@@ -2,14 +2,14 @@
 
 Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json` (`lei:<numero>-<ano>`, CF: `lei:constituicao-1988`).
 
-- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **43**.
+- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **45**.
 - Depois: **58 nós** `lei:*` em `ganchos.json`; 42 com vigência registada, 16 sem registo (declarado, nunca presumido).
 - Relacionados deriváveis dos cartões/ALIASES: **1 lei(s)**; 57 com vazio declarado.
 
 ## Divergências (números medidos, nada corrigido à mão)
 
-- Resumo do INDICE reclama 43 registos de vigência; a tabela de VIGENCIA.md tem 43 linhas de dados.
-- Registos de vigência sem entrada no catálogo do INDICE: Lei nº 8.072/1990 (parcialmente-alterada).
+- Resumo do INDICE reclama 45 registos de vigência; a tabela de VIGENCIA.md tem 45 linhas de dados.
+- Registos de vigência sem entrada no catálogo do INDICE: Lei nº 10.257/2001 (parcialmente-alterada); Lei nº 8.072/1990 (parcialmente-alterada); Lei nº 9.613/1998 (parcialmente-alterada).
 - Leis do catálogo sem registo de vigência: 16.
 
 ## Mapa antigo → novo

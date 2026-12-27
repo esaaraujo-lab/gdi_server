@@ -4,12 +4,14 @@
  "ramo": "leis",
  "totais": {
   "catalogo": 58,
-  "registos_vigencia": 43,
+  "registos_vigencia": 45,
   "com_vigencia_no_catalogo": 42,
   "vigencia_fora_do_catalogo": [
-   "Lei nº 8.072/1990 (parcialmente-alterada)"
+   "Lei nº 10.257/2001 (parcialmente-alterada)",
+   "Lei nº 8.072/1990 (parcialmente-alterada)",
+   "Lei nº 9.613/1998 (parcialmente-alterada)"
   ],
-  "registos_reclamados_resumo_indice": 43,
+  "registos_reclamados_resumo_indice": 45,
   "com_relacionados_derivaveis": 1,
   "relacionados_vazio_declarado": 57
  },

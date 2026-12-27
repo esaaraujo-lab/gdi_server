@@ -670,6 +670,21 @@ fichas: 263
 | treino-forca-criancas-adolescentes.md | treino | bibi, vovo | crianças, adolescentes, força, crescimento, segurança |
 | vovo-animais-estimacao-idosos.md | 60+ | bibi, vovo | animais de estimação, idosos, solidão, depressão |
 | vovo-exergames-quedas-cognicao.md | 60+ | bibi, vovo | exergames, idosos, quedas, equilíbrio |
+| corpo-dedo-gatilho-tala.md | corpo/movimento | bibi, vovo | dedo em gatilho, tala, mão |
+| nutri-amendoim-colesterol.md | nutrição | bibi, vovo | amendoim, colesterol, triglicéridos |
+| nutri-cogumelos-cognicao-humor.md | nutrição | bibi, vovo | cogumelos, vitamina D2, cognição, humor |
+| nutri-erva-mate-metabolismo.md | nutrição | bibi, vovo | erva-mate, chimarrão, glicemia, peso |
+| nutri-tamaras-glicemia.md | nutrição | bibi, vovo | tâmaras, glicemia, colesterol, diabetes |
+| sup-acafrao-humor-depressao.md | suplementos | bibi, vovo | açafrão, saffron, depressão, humor |
+| sup-astragalo-imunidade.md | suplementos | bibi, vovo | astrágalo, imunidade, citocinas |
+| sup-black-cohosh-menopausa.md | suplementos | bibi, vovo | black cohosh, cimicifuga, menopausa, afrontamentos |
+| sup-gotu-kola-cognicao.md | suplementos | bibi, vovo | gotu kola, centella, cognição, memória |
+| treino-exercicio-cancro-pulmao.md | treino | bibi, vovo | exercício, cancro do pulmão, fadiga |
+| treino-exercicio-dependencia-alcool.md | treino | bibi, vovo | exercício, álcool, dependência, craving |
+| treino-exercicio-toc.md | treino | bibi, vovo | exercício, TOC, obsessivo-compulsivo |
+| vovo-bicicleta-eletrica-idosos.md | 60+ | bibi, vovo | bicicleta eléctrica, e-bike, idosos, actividade |
+| vovo-tcc-i-insonia-idosos.md | 60+ | bibi, vovo | TCC-I, insónia, idosos, sono |
+| vovo-voluntariado-saude-idosos.md | 60+ | bibi, vovo | voluntariado, idosos, mortalidade, solidão |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -685,7 +700,7 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: 582 em ganchos.json e ramificada/INDICE.md por categoria (ausências declaradas: não publicados neste repo) · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: 597 em ganchos.json e ramificada/INDICE.md por categoria (ausências declaradas: não publicados neste repo) · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
 
 ---
