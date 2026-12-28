@@ -2,15 +2,15 @@
 
 Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json` (`lei:<numero>-<ano>`, CF: `lei:constituicao-1988`).
 
-- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **47**.
-- Depois: **58 nós** `lei:*` em `ganchos.json`; 44 com vigência registada, 14 sem registo (declarado, nunca presumido).
+- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **49**.
+- Depois: **58 nós** `lei:*` em `ganchos.json`; 46 com vigência registada, 12 sem registo (declarado, nunca presumido).
 - Relacionados deriváveis dos cartões/ALIASES: **1 lei(s)**; 57 com vazio declarado.
 
 ## Divergências (números medidos, nada corrigido à mão)
 
-- Resumo do INDICE reclama 47 registos de vigência; a tabela de VIGENCIA.md tem 47 linhas de dados.
+- Resumo do INDICE reclama 49 registos de vigência; a tabela de VIGENCIA.md tem 49 linhas de dados.
 - Registos de vigência sem entrada no catálogo do INDICE: Lei nº 10.257/2001 (parcialmente-alterada); Lei nº 8.072/1990 (parcialmente-alterada); Lei nº 9.613/1998 (parcialmente-alterada).
-- Leis do catálogo sem registo de vigência: 14.
+- Leis do catálogo sem registo de vigência: 12.
 
 ## Mapa antigo → novo
 
@@ -57,9 +57,9 @@ Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json`
 | Lei nº 10.259/2001 — `federal/br-federal-lei-2001-07-12-10259.md` | `lei:10259-2001` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 7.210/1984 — `federal/br-federal-lei-1984-07-11-7210.md` | `lei:7210-1984` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 13.964/2019 — `federal/br-federal-lei-2019-12-24-13964.md` | `lei:13964-2019` | em-vigor | — (vazio declarado) |
-| Lei nº 9.455/1997 — `federal/br-federal-lei-1997-04-07-9455.md` | `lei:9455-1997` | sem registo | — (vazio declarado) |
+| Lei nº 9.455/1997 — `federal/br-federal-lei-1997-04-07-9455.md` | `lei:9455-1997` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 12.850/2013 — `federal/br-federal-lei-2013-08-02-12850.md` | `lei:12850-2013` | parcialmente-alterada | — (vazio declarado) |
-| Lei nº 4.320/1964 — `federal/br-federal-lei-1964-03-17-4320.md` | `lei:4320-1964` | sem registo | — (vazio declarado) |
+| Lei nº 4.320/1964 — `federal/br-federal-lei-1964-03-17-4320.md` | `lei:4320-1964` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 5.869/1973 — `federal/br-federal-lei-1973-01-11-5869.md` | `lei:5869-1973` | revogada | — (vazio declarado) |
 | Lei nº 6.404/1976 — `federal/br-federal-lei-1976-12-15-6404.md` | `lei:6404-1976` | sem registo | — (vazio declarado) |
 | Lei nº 9.279/1996 — `federal/br-federal-lei-1996-05-14-9279.md` | `lei:9279-1996` | sem registo | — (vazio declarado) |

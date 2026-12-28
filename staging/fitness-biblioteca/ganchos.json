@@ -3,14 +3,14 @@
  "data": "2026-12-15",
  "ramo": "fitness",
  "totais": {
-  "fichas": 612,
+  "fichas": 627,
   "categorias": {
-   "corpo": 96,
+   "corpo": 97,
    "med": 30,
-   "nutri": 99,
-   "sup": 162,
-   "treino": 133,
-   "vovo": 92
+   "nutri": 101,
+   "sup": 168,
+   "treino": 136,
+   "vovo": 95
   }
  },
  "nos": {
@@ -2144,6 +2144,28 @@
     "fitness-categoria:corpo"
    ]
   },
+  "fitness:corpo-vertigem-posicional-epley": {
+   "slug": "corpo-vertigem-posicional-epley",
+   "categoria": "corpo",
+   "titulo": "Vertigem posicional (VPPB) e manobra de Epley — ✅ resolução 56% vs. 21% (Cochrane); recorrência ~36%",
+   "caminho": "fitness-biblioteca/corpo-vertigem-posicional-epley.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/corpo/INDICE.md",
+   "temas": [
+    "vertigem posicional",
+    "vppb",
+    "epley",
+    "tontura",
+    "idosos",
+    "equilibrio"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:corpo"
+   ]
+  },
   "fitness:corpo-vestibular-equilibrio": {
    "slug": "corpo-vestibular-equilibrio",
    "categoria": "corpo",
@@ -3763,6 +3785,27 @@
     "fitness-categoria:nutri"
    ]
   },
+  "fitness:nutri-espinafre-nitrato-pressao": {
+   "slug": "nutri-espinafre-nitrato-pressao",
+   "categoria": "nutri",
+   "titulo": "Espinafre (nitrato) — 🟡 sistólica −3,5 mmHg agudo em ensaio pequeno; ❌ força sem prova directa",
+   "caminho": "fitness-biblioteca/nutri-espinafre-nitrato-pressao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "espinafre",
+    "nitrato",
+    "pressao arterial",
+    "oxido nitrico",
+    "forca"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
   "fitness:nutri-ferro-anemia-idosos": {
    "slug": "nutri-ferro-anemia-idosos",
    "categoria": "nutri",
@@ -4434,6 +4477,27 @@
     "memória",
     "vasos",
     "pressão arterial"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-morango-cognicao-pressao": {
+   "slug": "nutri-morango-cognicao-pressao",
+   "categoria": "nutri",
+   "titulo": "Morango em idosos — 🟡 velocidade de processamento e sistólica em ensaio pequeno (efeito pequeno)",
+   "caminho": "fitness-biblioteca/nutri-morango-cognicao-pressao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "morango",
+    "cognicao",
+    "pressao arterial",
+    "idosos",
+    "antocianinas"
    ],
    "personas": [
     "fitness-bibi",
@@ -5533,6 +5597,27 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-biotina-cabelo-unhas": {
+   "slug": "sup-biotina-cabelo-unhas",
+   "categoria": "sup",
+   "titulo": "Biotina (B7) para cabelo/unhas — ❌ sem evidência em pessoas sem deficiência; 🟡 unhas frágeis só estudos pequenos sem placebo",
+   "caminho": "fitness-biblioteca/sup-biotina-cabelo-unhas.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "biotina",
+    "vitamina b7",
+    "cabelo",
+    "unhas",
+    "alopecia"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-black-cohosh-menopausa": {
    "slug": "sup-black-cohosh-menopausa",
    "categoria": "sup",
@@ -5612,6 +5697,28 @@
     "booster",
     "botânicos",
     "libido"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-bromelina-dor-muscular": {
+   "slug": "sup-bromelina-dor-muscular",
+   "categoria": "sup",
+   "titulo": "Bromelina — ❌ dor muscular pós-treino (DOMS) sem benefício; 🟡 dor pós-cirurgia dentária, efeito pequeno",
+   "caminho": "fitness-biblioteca/sup-bromelina-dor-muscular.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "bromelina",
+    "ananas",
+    "dor muscular",
+    "doms",
+    "recuperacao",
+    "enzimas"
    ],
    "personas": [
     "fitness-bibi",
@@ -6113,6 +6220,27 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-cranberry-infeccao-urinaria": {
+   "slug": "sup-cranberry-infeccao-urinaria",
+   "categoria": "sup",
+   "titulo": "Cranberry (arando) — ✅/🟡 prevenção de ITU sintomática, RR 0,70 (certeza moderada); ❌ sem benefício em idosos institucionalizados",
+   "caminho": "fitness-biblioteca/sup-cranberry-infeccao-urinaria.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "cranberry",
+    "arando",
+    "infeccao urinaria",
+    "cistite",
+    "prevencao"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-creatina-adolescentes": {
    "slug": "sup-creatina-adolescentes",
    "categoria": "sup",
@@ -6301,6 +6429,26 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-d-manose-infeccao-urinaria": {
+   "slug": "sup-d-manose-infeccao-urinaria",
+   "categoria": "sup",
+   "titulo": "D-manose — ❌ sem evidência de eficácia no maior ECR (51,0% vs. 55,7%, NS); registo por ser muito procurada",
+   "caminho": "fitness-biblioteca/sup-d-manose-infeccao-urinaria.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "d-manose",
+    "manose",
+    "infeccao urinaria",
+    "cistite"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-daa-dhea-colina": {
    "slug": "sup-daa-dhea-colina",
    "categoria": "sup",
@@ -6347,6 +6495,27 @@
     "funciona",
     "vale a pena",
     "pré-treino"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-diosmina-hesperidina-varizes": {
+   "slug": "sup-diosmina-hesperidina-varizes",
+   "categoria": "sup",
+   "titulo": "Diosmina/hesperidina — 🟡 sintomas venosos e edema, efeito pequeno; ❌ não cura varizes nem cicatriza úlceras",
+   "caminho": "fitness-biblioteca/sup-diosmina-hesperidina-varizes.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "diosmina",
+    "hesperidina",
+    "varizes",
+    "insuficiência venosa",
+    "hemorroidas"
    ],
    "personas": [
     "fitness-bibi",
@@ -6408,6 +6577,27 @@
     "caibras",
     "calor",
     "endurance"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-eleuterococo-fadiga-desempenho": {
+   "slug": "sup-eleuterococo-fadiga-desempenho",
+   "categoria": "sup",
+   "titulo": "Eleuterococo (ginseng siberiano) — ❌ sem benefício claro em fadiga/desempenho nos ensaios maiores",
+   "caminho": "fitness-biblioteca/sup-eleuterococo-fadiga-desempenho.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "eleuterococo",
+    "ginseng siberiano",
+    "fadiga",
+    "desempenho",
+    "adaptogenio"
    ],
    "personas": [
     "fitness-bibi",
@@ -8954,6 +9144,27 @@
     "fitness-categoria:treino"
    ]
   },
+  "fitness:treino-boxe-parkinson": {
+   "slug": "treino-boxe-parkinson",
+   "categoria": "treino",
+   "titulo": "Boxe sem contacto no Parkinson — 🟡 viável e aderente; ❌ superioridade motora não provada nas meta-análises",
+   "caminho": "fitness-biblioteca/treino-boxe-parkinson.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "boxe",
+    "parkinson",
+    "exercicio",
+    "mobilidade",
+    "equilibrio"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
   "fitness:treino-cadeia-cinetica-fechada": {
    "slug": "treino-cadeia-cinetica-fechada",
    "categoria": "treino",
@@ -9597,6 +9808,27 @@
     "fitness-categoria:treino"
    ]
   },
+  "fitness:treino-escalada-depressao": {
+   "slug": "treino-escalada-depressao",
+   "categoria": "treino",
+   "titulo": "Escalada/bouldering na depressão moderada — ✅ sintomas de moderado para ligeiro vs. nada (com mindfulness); 🟡 vs. tratamentos activos",
+   "caminho": "fitness-biblioteca/treino-escalada-depressao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "escalada",
+    "bouldering",
+    "depressao",
+    "exercicio",
+    "saude mental"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
   "fitness:treino-exercicio-ansiedade": {
    "slug": "treino-exercicio-ansiedade",
    "categoria": "treino",
@@ -9929,6 +10161,27 @@
     "recorrência",
     "arritmia",
     "VO2"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
+  "fitness:treino-exercicio-fibrose-cistica": {
+   "slug": "treino-exercicio-fibrose-cistica",
+   "categoria": "treino",
+   "titulo": "Exercício na fibrose cística — 🟡 capacidade +1,60 (efeito pequeno, >6 meses); ❌ função pulmonar/QV sem efeito claro",
+   "caminho": "fitness-biblioteca/treino-exercicio-fibrose-cistica.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "exercicio",
+    "fibrose cistica",
+    "capacidade",
+    "pulmao",
+    "fev1"
    ],
    "personas": [
     "fitness-bibi",
@@ -12415,6 +12668,26 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-golfe-idosos-saude": {
+   "slug": "vovo-golfe-idosos-saude",
+   "categoria": "vovo",
+   "titulo": "Golfe em idosos — 🟡 actividade moderada longa a pé (>10.000 passos/18 buracos); ❌ força/mortalidade sem prova causal",
+   "caminho": "fitness-biblioteca/vovo-golfe-idosos-saude.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "idosos",
+    "golfe",
+    "passos",
+    "actividade fisica",
+    "cognicao"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-hipertensao-exercicio": {
    "slug": "vovo-hipertensao-exercicio",
    "categoria": "vovo",
@@ -12542,6 +12815,26 @@
     "xadrez",
     "cognição",
     "demência"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-leitura-cognicao-demencia": {
+   "slug": "vovo-leitura-cognicao-demencia",
+   "categoria": "vovo",
+   "titulo": "Leitura em idosos — 🟡 associação com menos demência (−35% numa coorte); ❌ prevenção causal não provada",
+   "caminho": "fitness-biblioteca/vovo-leitura-cognicao-demencia.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "idosos",
+    "leitura",
+    "cognicao",
+    "demencia",
+    "reserva cognitiva"
    ],
    "personas": [
     "fitness-vovo"
@@ -12796,6 +13089,26 @@
     "bifosfonato exercício osso",
     "denosumab exercício",
     "medicação osso treino idosos"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-parar-conduzir-depressao": {
+   "slug": "vovo-parar-conduzir-depressao",
+   "categoria": "vovo",
+   "titulo": "Parar de conduzir em idosos — 🟡 sintomas depressivos quase duplicam (OR 1,91); planear mobilidade alternativa importa",
+   "caminho": "fitness-biblioteca/vovo-parar-conduzir-depressao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "idosos",
+    "conducao",
+    "parar de conduzir",
+    "depressao",
+    "mobilidade"
    ],
    "personas": [
     "fitness-vovo"

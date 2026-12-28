@@ -700,6 +700,21 @@ fichas: 263
 | vovo-jogos-tabuleiro-cognicao.md | 60+ | vovo | idosos, jogos de tabuleiro, xadrez, cognição, demência |
 | vovo-musica-demencia-depressao.md | 60+ | vovo | idosos, música, demência, depressão |
 | vovo-oculos-multifocais-quedas.md | 60+ | vovo | idosos, óculos multifocais, quedas, visão |
+| corpo-vertigem-posicional-epley.md | corpo/movimento | bibi, vovo | vertigem posicional, vppb, epley, tontura, idosos, equilibrio |
+| nutri-espinafre-nitrato-pressao.md | nutrição | bibi, vovo | espinafre, nitrato, pressao arterial, oxido nitrico, forca |
+| nutri-morango-cognicao-pressao.md | nutrição | bibi, vovo | morango, cognicao, pressao arterial, idosos, antocianinas |
+| sup-biotina-cabelo-unhas.md | suplementos | bibi, vovo | biotina, vitamina b7, cabelo, unhas, alopecia |
+| sup-bromelina-dor-muscular.md | suplementos | bibi, vovo | bromelina, ananas, dor muscular, doms, recuperacao, enzimas |
+| sup-cranberry-infeccao-urinaria.md | suplementos | bibi, vovo | cranberry, arando, infeccao urinaria, cistite, prevencao |
+| sup-d-manose-infeccao-urinaria.md | suplementos | bibi, vovo | d-manose, manose, infeccao urinaria, cistite |
+| sup-diosmina-hesperidina-varizes.md | suplementos | bibi, vovo | diosmina, hesperidina, varizes, insuficiência venosa, hemorroidas |
+| sup-eleuterococo-fadiga-desempenho.md | suplementos | bibi, vovo | eleuterococo, ginseng siberiano, fadiga, desempenho, adaptogenio |
+| treino-boxe-parkinson.md | treino | bibi, vovo | boxe, parkinson, exercicio, mobilidade, equilibrio |
+| treino-escalada-depressao.md | treino | bibi, vovo | escalada, bouldering, depressao, exercicio, saude mental |
+| treino-exercicio-fibrose-cistica.md | treino | bibi, vovo | exercicio, fibrose cistica, capacidade, pulmao, fev1 |
+| vovo-golfe-idosos-saude.md | 60+ | vovo | idosos, golfe, passos, actividade fisica, cognicao |
+| vovo-leitura-cognicao-demencia.md | 60+ | vovo | idosos, leitura, cognicao, demencia, reserva cognitiva |
+| vovo-parar-conduzir-depressao.md | 60+ | vovo | idosos, conducao, parar de conduzir, depressao, mobilidade |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -715,7 +730,7 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [612 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [627 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
 
 ---
