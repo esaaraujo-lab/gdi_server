@@ -4,14 +4,14 @@
  "ramo": "leis",
  "totais": {
   "catalogo": 58,
-  "registos_vigencia": 45,
-  "com_vigencia_no_catalogo": 42,
+  "registos_vigencia": 47,
+  "com_vigencia_no_catalogo": 44,
   "vigencia_fora_do_catalogo": [
    "Lei nº 10.257/2001 (parcialmente-alterada)",
    "Lei nº 8.072/1990 (parcialmente-alterada)",
    "Lei nº 9.613/1998 (parcialmente-alterada)"
   ],
-  "registos_reclamados_resumo_indice": 45,
+  "registos_reclamados_resumo_indice": 47,
   "com_relacionados_derivaveis": 1,
   "relacionados_vazio_declarado": 57
  },
@@ -525,8 +525,11 @@
    "tema": "Execução Fiscal",
    "caminho_catalogo": "federal/br-federal-lei-1980-09-22-6830.md",
    "indice": "leis-db/INDICE.md",
-   "vigencia": null,
-   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
    "relacionados": [],
    "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
   },
@@ -550,8 +553,11 @@
    "tema": "Juizados Especiais Federais",
    "caminho_catalogo": "federal/br-federal-lei-2001-07-12-10259.md",
    "indice": "leis-db/INDICE.md",
-   "vigencia": null,
-   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
    "relacionados": [],
    "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
   },

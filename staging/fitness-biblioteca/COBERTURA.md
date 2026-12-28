@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-26
-total: **597 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-27
+total: **612 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01 + 15 da ronda diária de 2026-12-26 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01 + 15 da ronda diária de 2026-12-26 15:01 + 15 da ronda diária de 2026-12-27 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,18 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-27 15:01 (rotação: vitex, silimarina, schisandra, unha-de-gato, gynostemma/jiaogulan, semente de abóbora, melancia, quinoa, exercício na dismenorreia e nas pernas inquietas, acufenos, jogos de tabuleiro, música na demência, óculos multifocais, bengala/ajudas de marcha)
+
+**+15 fichas** (biblioteca de 597 → 612 fichas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — sem novidade desde 26 dez:** Glemway (CagriSema) aprovado FDA 17 dez, encomenda telehealth fim dez/envio a partir de 30 dez segundo fontes secundárias, farmácias EUA início jan 2027; Foundayo autorizado na UE (decisão 14 dez), lançamentos país a país ainda sem datas/preços públicos confirmados a 27 dez [fontes secundárias frescas].
+
+**Suplementos (6):** `sup-vitex-tpm` (🟡 RR 2,57, sobrestimado), `sup-silimarina-figado` (🟡 enzimas −5 a −9 U/L; ❌ desfechos duros), `sup-schisandra-forca-fadiga` (🟡 força +10,2 Nm; ❌ fadiga/cognição), `sup-unha-de-gato-articulacoes` (🟡 2 ECR de 40–45), `sup-gynostemma-glicemia` (🟡 HbA1c −1,01%, certeza baixa), `sup-semente-abobora-prostata` (🟡 IPSS −0,62 subclínico).
+
+**Nutrição (2):** `nutri-melancia-pressao` (🟡 sistólica/LDL; ❌ desempenho), `nutri-quinoa-metabolismo` (🟡 efeitos pequenos/inconsistentes).
+
+**Treino/Corpo/Idosos (7):** `treino-exercicio-dismenorreia` (🟡 Cochrane SMD −1,86, certeza baixa), `treino-exercicio-pernas-inquietas` (🟡 certeza baixa), `corpo-acufenos-actividade` (❌ exercício isolado sem ECR), `vovo-jogos-tabuleiro-cognicao` (🟡 testes; ❌ prevenção demência), `vovo-musica-demencia-depressao` (✅ depressivos SMD −0,23 Cochrane), `vovo-oculos-multifocais-quedas` (🟡 VISIBLE IRR 0,60 em activos), `vovo-bengala-ajudas-marcha` (❌ quedas sem prova).
+
+**Ficam para a ronda seguinte:** medicamentos (disponibilidade real Glemway 30 dez/jan; lançamentos UE do Foundayo país a país; TRIUMPH/TRANSCEND artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (schisandra, silimarina, pernas inquietas, música).
 
 ## Ronda diária — 2026-12-26 15:01 (rotação: gotu kola, açafrão, black cohosh, astrágalo, erva-mate, amendoim, cogumelos, tâmaras, exercício na dependência de álcool, no cancro do pulmão e no TOC, dedo em gatilho, TCC-I em idosos, bicicleta eléctrica, voluntariado em idosos)
 

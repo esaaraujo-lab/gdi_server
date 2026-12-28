@@ -685,6 +685,21 @@ fichas: 263
 | vovo-bicicleta-eletrica-idosos.md | 60+ | bibi, vovo | bicicleta eléctrica, e-bike, idosos, actividade |
 | vovo-tcc-i-insonia-idosos.md | 60+ | bibi, vovo | TCC-I, insónia, idosos, sono |
 | vovo-voluntariado-saude-idosos.md | 60+ | bibi, vovo | voluntariado, idosos, mortalidade, solidão |
+| corpo-acufenos-actividade.md | corpo/movimento | bibi, vovo | acufenos, tinnitus, actividade física, fisioterapia |
+| nutri-melancia-pressao.md | nutrição | bibi, vovo | melancia, citrulina, pressão arterial, colesterol |
+| nutri-quinoa-metabolismo.md | nutrição | bibi, vovo | quinoa, colesterol, glicemia, peso |
+| sup-gynostemma-glicemia.md | suplementos | bibi, vovo | gynostemma, jiaogulan, glicemia, chá |
+| sup-schisandra-forca-fadiga.md | suplementos | bibi, vovo | schisandra, adaptógeno, fadiga, força |
+| sup-semente-abobora-prostata.md | suplementos | bibi, vovo | semente de abóbora, próstata, hiperplasia prostática, sintomas urinários |
+| sup-silimarina-figado.md | suplementos | bibi, vovo | silimarina, cardo-mariano, fígado, enzimas hepáticas |
+| sup-unha-de-gato-articulacoes.md | suplementos | bibi, vovo | unha-de-gato, uncaria, artrose, articulações |
+| sup-vitex-tpm.md | suplementos | bibi, vovo | vitex, agnocasto, tpm, síndrome pré-menstrual |
+| treino-exercicio-dismenorreia.md | treino | bibi, vovo | exercício, dismenorreia, dor menstrual, cólica |
+| treino-exercicio-pernas-inquietas.md | treino | bibi, vovo | exercício, pernas inquietas, sono |
+| vovo-bengala-ajudas-marcha.md | 60+ | vovo | idosos, bengala, andador, ajudas de marcha, quedas |
+| vovo-jogos-tabuleiro-cognicao.md | 60+ | vovo | idosos, jogos de tabuleiro, xadrez, cognição, demência |
+| vovo-musica-demencia-depressao.md | 60+ | vovo | idosos, música, demência, depressão |
+| vovo-oculos-multifocais-quedas.md | 60+ | vovo | idosos, óculos multifocais, quedas, visão |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -700,7 +715,7 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: 597 em ganchos.json e ramificada/INDICE.md por categoria (ausências declaradas: não publicados neste repo) · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [612 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
 
 ---

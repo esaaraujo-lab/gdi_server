@@ -2,15 +2,15 @@
 
 Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json` (`lei:<numero>-<ano>`, CF: `lei:constituicao-1988`).
 
-- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **45**.
-- Depois: **58 nós** `lei:*` em `ganchos.json`; 42 com vigência registada, 16 sem registo (declarado, nunca presumido).
+- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **47**.
+- Depois: **58 nós** `lei:*` em `ganchos.json`; 44 com vigência registada, 14 sem registo (declarado, nunca presumido).
 - Relacionados deriváveis dos cartões/ALIASES: **1 lei(s)**; 57 com vazio declarado.
 
 ## Divergências (números medidos, nada corrigido à mão)
 
-- Resumo do INDICE reclama 45 registos de vigência; a tabela de VIGENCIA.md tem 45 linhas de dados.
+- Resumo do INDICE reclama 47 registos de vigência; a tabela de VIGENCIA.md tem 47 linhas de dados.
 - Registos de vigência sem entrada no catálogo do INDICE: Lei nº 10.257/2001 (parcialmente-alterada); Lei nº 8.072/1990 (parcialmente-alterada); Lei nº 9.613/1998 (parcialmente-alterada).
-- Leis do catálogo sem registo de vigência: 16.
+- Leis do catálogo sem registo de vigência: 14.
 
 ## Mapa antigo → novo
 
@@ -52,9 +52,9 @@ Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json`
 | Lei nº 13.303/2016 — `federal/br-federal-lei-2016-06-30-13303.md` | `lei:13303-2016` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 12.527/2011 — `federal/br-federal-lei-2011-11-18-12527.md` | `lei:12527-2011` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 12.846/2013 — `federal/br-federal-lei-2013-08-01-12846.md` | `lei:12846-2013` | em-vigor | — (vazio declarado) |
-| Lei nº 6.830/1980 — `federal/br-federal-lei-1980-09-22-6830.md` | `lei:6830-1980` | sem registo | — (vazio declarado) |
+| Lei nº 6.830/1980 — `federal/br-federal-lei-1980-09-22-6830.md` | `lei:6830-1980` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 9.099/1995 — `federal/br-federal-lei-1995-09-26-9099.md` | `lei:9099-1995` | parcialmente-alterada | — (vazio declarado) |
-| Lei nº 10.259/2001 — `federal/br-federal-lei-2001-07-12-10259.md` | `lei:10259-2001` | sem registo | — (vazio declarado) |
+| Lei nº 10.259/2001 — `federal/br-federal-lei-2001-07-12-10259.md` | `lei:10259-2001` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 7.210/1984 — `federal/br-federal-lei-1984-07-11-7210.md` | `lei:7210-1984` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 13.964/2019 — `federal/br-federal-lei-2019-12-24-13964.md` | `lei:13964-2019` | em-vigor | — (vazio declarado) |
 | Lei nº 9.455/1997 — `federal/br-federal-lei-1997-04-07-9455.md` | `lei:9455-1997` | sem registo | — (vazio declarado) |

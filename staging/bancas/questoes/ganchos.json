@@ -1,0 +1,4225 @@
+{
+ "gerado_por": "bancas-db/gerar-indices-restantes-146.py (.146, idempotente)",
+ "data": "2026-12-15",
+ "ramo": "questoes-curadas",
+ "totais": {
+  "questoes": 3665,
+  "total_catalogo": 3665,
+  "ficheiros_reais_sem_indice": 388,
+  "fora_do_catalogo": [
+   "fgv/oab-1fase/NOTA.md",
+   "fgv/oab-1fase/VALIDADE-REGRAS.md",
+   "fgv/oab-expansao-18-27/EXCLUIDAS-18-27.md",
+   "fgv/oab-expansao-18-27/NOTA.md",
+   "fgv/oab-expansao-18-27/direito-administrativo.md",
+   "fgv/oab-expansao-18-27/direito-ambiental.md",
+   "fgv/oab-expansao-18-27/direito-civil.md",
+   "fgv/oab-expansao-18-27/direito-constitucional.md",
+   "fgv/oab-expansao-18-27/direito-da-crianca-e-do-adolescente.md",
+   "fgv/oab-expansao-18-27/direito-do-consumidor.md",
+   "fgv/oab-expansao-18-27/direito-do-trabalho.md",
+   "fgv/oab-expansao-18-27/direito-empresarial.md",
+   "fgv/oab-expansao-18-27/direito-internacional.md",
+   "fgv/oab-expansao-18-27/direito-penal.md",
+   "fgv/oab-expansao-18-27/direito-tributario.md",
+   "fgv/oab-expansao-18-27/direitos-humanos.md",
+   "fgv/oab-expansao-18-27/etica-profissional.md",
+   "fgv/oab-expansao-18-27/filosofia-do-direito.md",
+   "fgv/oab-expansao-18-27/processo-civil.md",
+   "fgv/oab-expansao-18-27/processo-do-trabalho.md",
+   "fgv/oab-expansao-18-27/processo-penal.md",
+   "fgv/oab-expansao-28-37/EXCLUIDAS-28-37.md",
+   "fgv/oab-expansao-28-37/NOTA.md",
+   "fgv/oab-expansao-28-37/direito-administrativo.md",
+   "fgv/oab-expansao-28-37/direito-ambiental.md",
+   "fgv/oab-expansao-28-37/direito-civil.md",
+   "fgv/oab-expansao-28-37/direito-constitucional.md",
+   "fgv/oab-expansao-28-37/direito-da-crianca-e-do-adolescente.md",
+   "fgv/oab-expansao-28-37/direito-do-consumidor.md",
+   "fgv/oab-expansao-28-37/direito-do-trabalho.md",
+   "fgv/oab-expansao-28-37/direito-empresarial.md",
+   "fgv/oab-expansao-28-37/direito-internacional.md",
+   "fgv/oab-expansao-28-37/direito-penal.md",
+   "fgv/oab-expansao-28-37/direito-tributario.md",
+   "fgv/oab-expansao-28-37/direitos-humanos.md",
+   "fgv/oab-expansao-28-37/etica-profissional.md",
+   "fgv/oab-expansao-28-37/filosofia-do-direito.md",
+   "fgv/oab-expansao-28-37/processo-civil.md",
+   "fgv/oab-expansao-28-37/processo-do-trabalho.md",
+   "fgv/oab-expansao-28-37/processo-penal.md"
+  ],
+  "disciplinas": 139,
+  "bancas": {
+   "fgv": 1525,
+   "cebraspe": 868,
+   "vunesp": 605,
+   "fcc": 426,
+   "cesgranrio": 241
+  },
+  "fatias_md": 348
+ },
+ "nos": {
+  "questoes-curadas:administracao-financeira-e-orcamentaria": {
+   "slug": "administracao-financeira-e-orcamentaria",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/administracao-financeira-e-orcamentaria.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:administracao-financeira-e-orcamentaria",
+    "cartao:administracao-financeira-e-orcamentaria",
+    "colecao:administracao-financeira-e-orcamentaria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:administracao-geral": {
+   "slug": "administracao-geral",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "sem-ano": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/administracao-geral.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:administracao-geral",
+    "cartao:administracao-geral",
+    "colecao:administracao-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:administracao-geral-e-publica": {
+   "slug": "administracao-geral-e-publica",
+   "total": 42,
+   "bancas": {
+    "cebraspe": 42
+   },
+   "anos": {
+    "2024": 42
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/tse-unificado-2024/administracao-geral-e-publica.md",
+     "questoes": 42
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:administracao-geral-e-publica",
+    "cartao:administracao-geral-e-publica",
+    "colecao:administracao-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:administracao-publica": {
+   "slug": "administracao-publica",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2022": 2,
+    "sem-ano": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/administracao-publica.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/administracao-publica.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:administracao-publica",
+    "cartao:administracao-publica",
+    "colecao:administracao-publica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:analise-das-demonstracoes-contabeis": {
+   "slug": "analise-das-demonstracoes-contabeis",
+   "total": 2,
+   "bancas": {
+    "fgv": 2
+   },
+   "anos": {
+    "2022": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/analise-das-demonstracoes-contabeis.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:analise-das-demonstracoes-contabeis",
+    "cartao:analise-das-demonstracoes-contabeis",
+    "colecao:analise-de-balancos"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:analise-de-dados": {
+   "slug": "analise-de-dados",
+   "total": 18,
+   "bancas": {
+    "fgv": 18
+   },
+   "anos": {
+    "2022": 18
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/analise-de-dados.md",
+     "questoes": 18
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:analise-de-dados",
+    "cartao:analise-de-dados"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:arquivologia": {
+   "slug": "arquivologia",
+   "total": 7,
+   "bancas": {
+    "cebraspe": 7
+   },
+   "anos": {
+    "2025": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/arquivologia.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:arquivologia",
+    "cartao:arquivologia",
+    "colecao:arquivologia"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:atendimento-bancario": {
+   "slug": "atendimento-bancario",
+   "total": 10,
+   "bancas": {
+    "cesgranrio": 10
+   },
+   "anos": {
+    "2024": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/atendimento-bancario.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:atendimento-bancario",
+    "cartao:atendimento-bancario"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:atualidades": {
+   "slug": "atualidades",
+   "total": 20,
+   "bancas": {
+    "vunesp": 14,
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 6,
+    "2024": 10,
+    "2025": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/atualidades.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/atualidades.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/atualidades.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/atualidades.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:atualidades",
+    "cartao:atualidades"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:atualidades-do-mercado-financeiro": {
+   "slug": "atualidades-do-mercado-financeiro",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2023": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/atualidades-do-mercado-financeiro.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:atualidades-do-mercado-financeiro",
+    "cartao:atualidades-do-mercado-financeiro"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:auditoria": {
+   "slug": "auditoria",
+   "total": 16,
+   "bancas": {
+    "fgv": 16
+   },
+   "anos": {
+    "2021": 8,
+    "sem-ano": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/auditoria.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/auditoria.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:auditoria",
+    "cartao:auditoria",
+    "colecao:auditoria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:auditoria-fiscal": {
+   "slug": "auditoria-fiscal",
+   "total": 15,
+   "bancas": {
+    "fcc": 15
+   },
+   "anos": {
+    "2022": 15
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/auditoria-fiscal.md",
+     "questoes": 15
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:auditoria-fiscal",
+    "cartao:auditoria-fiscal",
+    "colecao:auditoria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:auditoria-governamental": {
+   "slug": "auditoria-governamental",
+   "total": 7,
+   "bancas": {
+    "fgv": 7
+   },
+   "anos": {
+    "2022": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/auditoria-governamental.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:auditoria-governamental",
+    "cartao:auditoria-governamental",
+    "colecao:auditoria-governamental"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:banco-de-dados": {
+   "slug": "banco-de-dados",
+   "total": 8,
+   "bancas": {
+    "fgv": 8
+   },
+   "anos": {
+    "2022": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/banco-de-dados.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:banco-de-dados",
+    "cartao:banco-de-dados",
+    "colecao:banco-de-dados-ti"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:bancos-de-dados-ce-tecnologia-da-informacao": {
+   "slug": "bancos-de-dados-ce-tecnologia-da-informacao",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2024": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/bancos-de-dados-ce-tecnologia-da-informacao.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:bancos-de-dados-ce-tecnologia-da-informacao",
+    "cartao:bancos-de-dados-ce-tecnologia-da-informacao",
+    "colecao:banco-de-dados-ti"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:caracteristicas-do-municipio-de-sao-paulo": {
+   "slug": "caracteristicas-do-municipio-de-sao-paulo",
+   "total": 7,
+   "bancas": {
+    "vunesp": 7
+   },
+   "anos": {
+    "2023": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/prefsp-fiscal-posturas-2023/caracteristicas-do-municipio-de-sao-paulo.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:caracteristicas-do-municipio-de-sao-paulo",
+    "cartao:caracteristicas-do-municipio-de-sao-paulo"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:ciencia-de-dados-ce-tecnologia-da-informacao": {
+   "slug": "ciencia-de-dados-ce-tecnologia-da-informacao",
+   "total": 12,
+   "bancas": {
+    "cebraspe": 12
+   },
+   "anos": {
+    "2024": 12
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/ciencia-de-dados-ce-tecnologia-da-informacao.md",
+     "questoes": 12
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:ciencia-de-dados-ce-tecnologia-da-informacao",
+    "cartao:ciencia-de-dados-ce-tecnologia-da-informacao"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:codigo-de-etica-dos-servidores-do-trt15": {
+   "slug": "codigo-de-etica-dos-servidores-do-trt15",
+   "total": 1,
+   "bancas": {
+    "fcc": 1
+   },
+   "anos": {
+    "2025": 1
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/codigo-de-etica-dos-servidores-do-trt15.md",
+     "questoes": 1
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:codigo-de-etica-dos-servidores-do-trt15",
+    "cartao:codigo-de-etica-dos-servidores-do-trt15"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:comercio-internacional": {
+   "slug": "comercio-internacional",
+   "total": 8,
+   "bancas": {
+    "fgv": 8
+   },
+   "anos": {
+    "sem-ano": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/comercio-internacional.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:comercio-internacional",
+    "cartao:comercio-internacional",
+    "colecao:comercio-internacional-exterior"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:comportamentos-eticos-e-compliance": {
+   "slug": "comportamentos-eticos-e-compliance",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/comportamentos-eticos-e-compliance.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:comportamentos-eticos-e-compliance",
+    "cartao:comportamentos-eticos-e-compliance"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:conhecimento-socioambiental-compliance-e-etica-i": {
+   "slug": "conhecimento-socioambiental-compliance-e-etica-i",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/conhecimento-socioambiental-compliance-e-etica-i.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimento-socioambiental-compliance-e-etica-i",
+    "cartao:conhecimento-socioambiental-compliance-e-etica-i"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:conhecimentos-bancarios": {
+   "slug": "conhecimentos-bancarios",
+   "total": 36,
+   "bancas": {
+    "cesgranrio": 36
+   },
+   "anos": {
+    "2023": 10,
+    "2024": 26
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/conhecimentos-bancarios.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/conhecimentos-bancarios.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/conhecimentos-bancarios.md",
+     "questoes": 13
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-bancarios",
+    "cartao:conhecimentos-bancarios",
+    "colecao:conhecimentos-bancarios"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:conhecimentos-de-informatica": {
+   "slug": "conhecimentos-de-informatica",
+   "total": 15,
+   "bancas": {
+    "cesgranrio": 15
+   },
+   "anos": {
+    "2023": 15
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/conhecimentos-de-informatica.md",
+     "questoes": 15
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-de-informatica",
+    "cartao:conhecimentos-de-informatica",
+    "colecao:informatica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:conhecimentos-de-tecnologia-da-informacao-e-comunicacao": {
+   "slug": "conhecimentos-de-tecnologia-da-informacao-e-comunicacao",
+   "total": 4,
+   "bancas": {
+    "cesgranrio": 4
+   },
+   "anos": {
+    "2024": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/conhecimentos-de-tecnologia-da-informacao-e-comunicacao.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-de-tecnologia-da-informacao-e-comunicacao",
+    "cartao:conhecimentos-de-tecnologia-da-informacao-e-comunicacao",
+    "colecao:informatica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:conhecimentos-e-comportamentos-digitais": {
+   "slug": "conhecimentos-e-comportamentos-digitais",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/conhecimentos-e-comportamentos-digitais.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-e-comportamentos-digitais",
+    "cartao:conhecimentos-e-comportamentos-digitais"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:conhecimentos-especificos-administracao-e-afo": {
+   "slug": "conhecimentos-especificos-administracao-e-afo",
+   "total": 30,
+   "bancas": {
+    "fgv": 30
+   },
+   "anos": {
+    "2022": 30
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-administracao-2022/conhecimentos-especificos-administracao-e-afo.md",
+     "questoes": 30
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-especificos-administracao-e-afo",
+    "cartao:conhecimentos-especificos-administracao-e-afo",
+    "colecao:administracao-financeira-e-orcamentaria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:conhecimentos-especificos-auditoria-de-tecnologia-da-informacao": {
+   "slug": "conhecimentos-especificos-auditoria-de-tecnologia-da-informacao",
+   "total": 82,
+   "bancas": {
+    "cebraspe": 82
+   },
+   "anos": {
+    "2026": 82
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/tcu-auditor-2026/conhecimentos-especificos-auditoria-de-tecnologia-da-informacao.md",
+     "questoes": 82
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-especificos-auditoria-de-tecnologia-da-informacao",
+    "cartao:conhecimentos-especificos-auditoria-de-tecnologia-da-informacao",
+    "colecao:auditoria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:conhecimentos-especificos-processo-legislativo": {
+   "slug": "conhecimentos-especificos-processo-legislativo",
+   "total": 30,
+   "bancas": {
+    "fgv": 30
+   },
+   "anos": {
+    "2022": 30
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-processo-legislativo-2022/conhecimentos-especificos-processo-legislativo.md",
+     "questoes": 30
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-especificos-processo-legislativo",
+    "cartao:conhecimentos-especificos-processo-legislativo"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:conhecimentos-gerais": {
+   "slug": "conhecimentos-gerais",
+   "total": 15,
+   "bancas": {
+    "vunesp": 15
+   },
+   "anos": {
+    "2026": 15
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/pmsp-soldado-2026/conhecimentos-gerais.md",
+     "questoes": 15
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:conhecimentos-gerais",
+    "cartao:conhecimentos-gerais",
+    "colecao:conhecimentos-gerais"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:contabilidade": {
+   "slug": "contabilidade",
+   "total": 49,
+   "bancas": {
+    "cebraspe": 49
+   },
+   "anos": {
+    "2021": 15,
+    "2025": 34
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2021/contabilidade.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/contabilidade.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/contabilidade.md",
+     "questoes": 14
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade",
+    "cartao:contabilidade",
+    "colecao:contabilidade-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:contabilidade-de-custos": {
+   "slug": "contabilidade-de-custos",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2022": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/contabilidade-de-custos.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-de-custos",
+    "cartao:contabilidade-de-custos",
+    "colecao:contabilidade-de-custos"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas": {
+   "slug": "contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas",
+   "total": 12,
+   "bancas": {
+    "cebraspe": 12
+   },
+   "anos": {
+    "2024": 12
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas.md",
+     "questoes": 12
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas",
+    "cartao:contabilidade-de-instituicoes-financeiras-cosif-ce-economia-e-financas"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:contabilidade-do-setor-publico": {
+   "slug": "contabilidade-do-setor-publico",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/contabilidade-do-setor-publico.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-do-setor-publico",
+    "cartao:contabilidade-do-setor-publico",
+    "colecao:contabilidade-publica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:contabilidade-geral": {
+   "slug": "contabilidade-geral",
+   "total": 17,
+   "bancas": {
+    "fgv": 9,
+    "fcc": 8
+   },
+   "anos": {
+    "2021": 9,
+    "2022": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/contabilidade-geral.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/contabilidade-geral.md",
+     "questoes": 9
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-geral",
+    "cartao:contabilidade-geral",
+    "colecao:contabilidade-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:contabilidade-geral-e-contabilidade-de-custos": {
+   "slug": "contabilidade-geral-e-contabilidade-de-custos",
+   "total": 14,
+   "bancas": {
+    "fgv": 14
+   },
+   "anos": {
+    "2023": 14
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/contabilidade-geral-e-contabilidade-de-custos.md",
+     "questoes": 14
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-geral-e-contabilidade-de-custos",
+    "cartao:contabilidade-geral-e-contabilidade-de-custos"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:contabilidade-geral-e-de-custos": {
+   "slug": "contabilidade-geral-e-de-custos",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2021": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/contabilidade-geral-e-de-custos.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-geral-e-de-custos",
+    "cartao:contabilidade-geral-e-de-custos",
+    "colecao:contabilidade-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:contabilidade-geral-e-publica": {
+   "slug": "contabilidade-geral-e-publica",
+   "total": 8,
+   "bancas": {
+    "fgv": 8
+   },
+   "anos": {
+    "sem-ano": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/contabilidade-geral-e-publica.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-geral-e-publica",
+    "cartao:contabilidade-geral-e-publica",
+    "colecao:contabilidade-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:contabilidade-publica": {
+   "slug": "contabilidade-publica",
+   "total": 11,
+   "bancas": {
+    "fcc": 9,
+    "fgv": 2
+   },
+   "anos": {
+    "2021": 2,
+    "2022": 9
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/contabilidade-publica.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/contabilidade-publica.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:contabilidade-publica",
+    "cartao:contabilidade-publica",
+    "colecao:contabilidade-publica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:controle-externo": {
+   "slug": "controle-externo",
+   "total": 7,
+   "bancas": {
+    "fgv": 6,
+    "fcc": 1
+   },
+   "anos": {
+    "2022": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/controle-externo.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/controle-externo.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:controle-externo",
+    "cartao:controle-externo",
+    "colecao:controle-externo"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:criminologia": {
+   "slug": "criminologia",
+   "total": 2,
+   "bancas": {
+    "cebraspe": 2
+   },
+   "anos": {
+    "2025": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/criminologia.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:criminologia",
+    "cartao:criminologia",
+    "colecao:criminologia"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-administrativo": {
+   "slug": "direito-administrativo",
+   "total": 227,
+   "bancas": {
+    "fgv": 114,
+    "cebraspe": 66,
+    "vunesp": 32,
+    "fcc": 15
+   },
+   "anos": {
+    "2021": 13,
+    "2022": 56,
+    "2023": 20,
+    "2024": 49,
+    "2025": 31,
+    "sem-ano": 58
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/inss-tecnico-2022/direito-administrativo.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2021/direito-administrativo.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/direito-administrativo.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-administrativo.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/direito-administrativo.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/direito-administrativo.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/tse-unificado-2024/direito-administrativo.md",
+     "questoes": 33
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/direito-administrativo.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/camara-contador-2023/direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-administrativo.md",
+     "questoes": 50
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/direito-administrativo.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/direito-administrativo.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-administracao-2022/direito-administrativo.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-processo-legislativo-2022/direito-administrativo.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/direito-administrativo.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/direito-administrativo.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-administrativo.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/direito-administrativo.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/direito-administrativo.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/direito-administrativo.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-administrativo",
+    "cartao:direito-administrativo",
+    "colecao:direito-administrativo",
+    "doutrina:administrativo"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-administrativo-conhecimentos-basicos": {
+   "slug": "direito-administrativo-conhecimentos-basicos",
+   "total": 8,
+   "bancas": {
+    "cebraspe": 8
+   },
+   "anos": {
+    "2024": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/direito-administrativo-conhecimentos-basicos.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-administrativo-conhecimentos-basicos",
+    "cartao:direito-administrativo-conhecimentos-basicos",
+    "colecao:direito-administrativo",
+    "doutrina:administrativo"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-administrativo-e-etica-no-servico-publico": {
+   "slug": "direito-administrativo-e-etica-no-servico-publico",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2023": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/direito-administrativo-e-etica-no-servico-publico.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-administrativo-e-etica-no-servico-publico",
+    "cartao:direito-administrativo-e-etica-no-servico-publico",
+    "colecao:direito-administrativo",
+    "doutrina:administrativo"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-ambiental": {
+   "slug": "direito-ambiental",
+   "total": 24,
+   "bancas": {
+    "fgv": 20,
+    "cebraspe": 4
+   },
+   "anos": {
+    "2025": 4,
+    "sem-ano": 20
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-ambiental.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-ambiental.md",
+     "questoes": 20
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-ambiental",
+    "cartao:direito-ambiental",
+    "colecao:direito-ambiental",
+    "doutrina:direito-ambiental"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-civil": {
+   "slug": "direito-civil",
+   "total": 92,
+   "bancas": {
+    "fgv": 71,
+    "vunesp": 11,
+    "fcc": 7,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 3,
+    "2022": 11,
+    "2023": 3,
+    "2024": 8,
+    "2025": 7,
+    "sem-ano": 60
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/direito-civil.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-civil.md",
+     "questoes": 60
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/direito-civil.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/direito-civil.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-civil.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/direito-civil.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/direito-civil.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-civil",
+    "cartao:direito-civil",
+    "colecao:direito-civil",
+    "doutrina:direito-civil"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-civil-direito-empresarial-e-nocoes-de-direito-penal": {
+   "slug": "direito-civil-direito-empresarial-e-nocoes-de-direito-penal",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2023": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/direito-civil-direito-empresarial-e-nocoes-de-direito-penal.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-civil-direito-empresarial-e-nocoes-de-direito-penal",
+    "cartao:direito-civil-direito-empresarial-e-nocoes-de-direito-penal"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:direito-constitucional": {
+   "slug": "direito-constitucional",
+   "total": 178,
+   "bancas": {
+    "fgv": 103,
+    "vunesp": 32,
+    "cebraspe": 30,
+    "fcc": 13
+   },
+   "anos": {
+    "2021": 7,
+    "2022": 39,
+    "2023": 18,
+    "2024": 18,
+    "2025": 31,
+    "sem-ano": 65
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/inss-tecnico-2022/direito-constitucional.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/direito-constitucional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-constitucional.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/direito-constitucional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/direito-constitucional.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/tse-unificado-2024/direito-constitucional.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/direito-constitucional.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/direito-constitucional.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-constitucional.md",
+     "questoes": 57
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/direito-constitucional.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/direito-constitucional.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/direito-constitucional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-administracao-2022/direito-constitucional.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-processo-legislativo-2022/direito-constitucional.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/direito-constitucional.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/direito-constitucional.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-constitucional.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/direito-constitucional.md",
+     "questoes": 12
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/direito-constitucional.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/direito-constitucional.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/direito-constitucional.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-constitucional",
+    "cartao:direito-constitucional",
+    "colecao:direito-constitucional",
+    "doutrina:constitucional"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-constitucional-e-regimento-interno-da-camara-dos-deputados": {
+   "slug": "direito-constitucional-e-regimento-interno-da-camara-dos-deputados",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2023": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/camara-contador-2023/direito-constitucional-e-regimento-interno-da-camara-dos-deputados.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-constitucional-e-regimento-interno-da-camara-dos-deputados",
+    "cartao:direito-constitucional-e-regimento-interno-da-camara-dos-deputados"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:direito-da-crianca-e-do-adolescente": {
+   "slug": "direito-da-crianca-e-do-adolescente",
+   "total": 19,
+   "bancas": {
+    "fgv": 19
+   },
+   "anos": {
+    "sem-ano": 19
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-da-crianca-e-do-adolescente.md",
+     "questoes": 19
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-da-crianca-e-do-adolescente",
+    "cartao:direito-da-crianca-e-do-adolescente",
+    "colecao:direito-da-crianca-e-do-adolescente"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-do-consumidor": {
+   "slug": "direito-do-consumidor",
+   "total": 18,
+   "bancas": {
+    "fgv": 18
+   },
+   "anos": {
+    "2022": 2,
+    "sem-ano": 16
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-do-consumidor.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-do-consumidor.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-do-consumidor",
+    "cartao:direito-do-consumidor",
+    "colecao:direito-do-consumidor",
+    "doutrina:direito-do-consumidor"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-do-trabalho": {
+   "slug": "direito-do-trabalho",
+   "total": 67,
+   "bancas": {
+    "fgv": 58,
+    "fcc": 9
+   },
+   "anos": {
+    "2022": 8,
+    "2025": 9,
+    "sem-ano": 50
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/direito-do-trabalho.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-do-trabalho.md",
+     "questoes": 50
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-do-trabalho.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-do-trabalho",
+    "cartao:direito-do-trabalho",
+    "colecao:direito-do-trabalho",
+    "doutrina:direito-do-trabalho"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-eleitoral": {
+   "slug": "direito-eleitoral",
+   "total": 29,
+   "bancas": {
+    "fgv": 20,
+    "cebraspe": 9
+   },
+   "anos": {
+    "2024": 9,
+    "sem-ano": 20
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/tse-unificado-2024/direito-eleitoral.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-eleitoral.md",
+     "questoes": 20
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-eleitoral",
+    "cartao:direito-eleitoral",
+    "colecao:direito-eleitoral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-empresarial": {
+   "slug": "direito-empresarial",
+   "total": 54,
+   "bancas": {
+    "fgv": 47,
+    "fcc": 4,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 6,
+    "2022": 8,
+    "2025": 3,
+    "sem-ano": 37
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-empresarial.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/direito-empresarial.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-empresarial.md",
+     "questoes": 37
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/direito-empresarial.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-empresarial.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-empresarial",
+    "cartao:direito-empresarial",
+    "colecao:direito-comercial-empresarial"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-financeiro": {
+   "slug": "direito-financeiro",
+   "total": 33,
+   "bancas": {
+    "fgv": 20,
+    "fcc": 10,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2022": 10,
+    "2025": 3,
+    "sem-ano": 20
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-financeiro.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/direito-financeiro.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-financeiro.md",
+     "questoes": 20
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-financeiro",
+    "cartao:direito-financeiro",
+    "colecao:direito-economico-financeiro"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-internacional": {
+   "slug": "direito-internacional",
+   "total": 26,
+   "bancas": {
+    "fgv": 20,
+    "cebraspe": 6
+   },
+   "anos": {
+    "2025": 6,
+    "sem-ano": 20
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-internacional.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-internacional.md",
+     "questoes": 20
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-internacional",
+    "cartao:direito-internacional"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:direito-penal": {
+   "slug": "direito-penal",
+   "total": 134,
+   "bancas": {
+    "fgv": 64,
+    "cebraspe": 37,
+    "vunesp": 30,
+    "fcc": 3
+   },
+   "anos": {
+    "2021": 16,
+    "2022": 4,
+    "2023": 12,
+    "2024": 14,
+    "2025": 28,
+    "sem-ano": 60
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2021/direito-penal.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/direito-penal.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-penal.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/direito-penal.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/direito-penal.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/direito-penal.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-penal.md",
+     "questoes": 60
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/direito-penal.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-penal.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/direito-penal.md",
+     "questoes": 12
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/direito-penal.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/direito-penal.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/direito-penal.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-penal",
+    "cartao:direito-penal",
+    "colecao:direito-penal",
+    "doutrina:direito-penal"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-previdenciario": {
+   "slug": "direito-previdenciario",
+   "total": 91,
+   "bancas": {
+    "cebraspe": 58,
+    "fgv": 29,
+    "fcc": 4
+   },
+   "anos": {
+    "2022": 53,
+    "2025": 10,
+    "sem-ano": 28
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/inss-tecnico-2022/direito-previdenciario.md",
+     "questoes": 52
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-previdenciario.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/direito-previdenciario.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-previdenciario.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/direito-previdenciario.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-previdenciario.md",
+     "questoes": 1
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-previdenciario",
+    "cartao:direito-previdenciario",
+    "colecao:direito-previdenciario",
+    "doutrina:direito-previdenciario"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-processual-civil": {
+   "slug": "direito-processual-civil",
+   "total": 35,
+   "bancas": {
+    "vunesp": 20,
+    "fgv": 7,
+    "cebraspe": 4,
+    "fcc": 4
+   },
+   "anos": {
+    "2022": 7,
+    "2024": 15,
+    "2025": 13
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-processual-civil.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/direito-processual-civil.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/direito-processual-civil.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-processual-civil.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/direito-processual-civil.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/direito-processual-civil.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/direito-processual-civil.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-processual-civil",
+    "cartao:direito-processual-civil",
+    "colecao:direito-processual-civil",
+    "doutrina:processo-civil"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-processual-do-trabalho": {
+   "slug": "direito-processual-do-trabalho",
+   "total": 11,
+   "bancas": {
+    "fcc": 9,
+    "fgv": 2
+   },
+   "anos": {
+    "2022": 2,
+    "2025": 9
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/direito-processual-do-trabalho.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/direito-processual-do-trabalho.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-processual-do-trabalho",
+    "cartao:direito-processual-do-trabalho",
+    "colecao:direito-processual-do-trabalho",
+    "doutrina:direito-processual-do-trabalho"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-processual-penal": {
+   "slug": "direito-processual-penal",
+   "total": 48,
+   "bancas": {
+    "vunesp": 32,
+    "cebraspe": 16
+   },
+   "anos": {
+    "2021": 5,
+    "2023": 11,
+    "2024": 16,
+    "2025": 16
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-processual-penal.md",
+     "questoes": 11
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/direito-processual-penal.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/direito-processual-penal.md",
+     "questoes": 11
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/direito-processual-penal.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/direito-processual-penal.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/direito-processual-penal.md",
+     "questoes": 9
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-processual-penal",
+    "cartao:direito-processual-penal",
+    "colecao:direito-processual-penal",
+    "doutrina:processo-penal"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direito-tributario": {
+   "slug": "direito-tributario",
+   "total": 127,
+   "bancas": {
+    "fgv": 104,
+    "fcc": 20,
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 32,
+    "2022": 20,
+    "2023": 12,
+    "2025": 3,
+    "sem-ano": 60
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direito-tributario.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/direito-tributario.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direito-tributario.md",
+     "questoes": 50
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/direito-tributario.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/direito-tributario.md",
+     "questoes": 32
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/direito-tributario.md",
+     "questoes": 12
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direito-tributario",
+    "cartao:direito-tributario",
+    "colecao:direito-tributario",
+    "doutrina:direito-tributario"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:direitos-humanos": {
+   "slug": "direitos-humanos",
+   "total": 55,
+   "bancas": {
+    "cebraspe": 23,
+    "fgv": 20,
+    "vunesp": 12
+   },
+   "anos": {
+    "2021": 5,
+    "2023": 12,
+    "2025": 18,
+    "sem-ano": 20
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/direitos-humanos.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/direitos-humanos.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/direitos-humanos.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/direitos-humanos.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/direitos-humanos.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/direitos-humanos.md",
+     "questoes": 12
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:direitos-humanos",
+    "cartao:direitos-humanos",
+    "colecao:direitos-humanos"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:economia-do-setor-publico": {
+   "slug": "economia-do-setor-publico",
+   "total": 4,
+   "bancas": {
+    "fgv": 4
+   },
+   "anos": {
+    "2022": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/economia-do-setor-publico.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:economia-do-setor-publico",
+    "cartao:economia-do-setor-publico",
+    "colecao:economia"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:economia-e-financas-publicas": {
+   "slug": "economia-e-financas-publicas",
+   "total": 16,
+   "bancas": {
+    "fcc": 10,
+    "fgv": 6
+   },
+   "anos": {
+    "2022": 10,
+    "sem-ano": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/economia-e-financas-publicas.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/economia-e-financas-publicas.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:economia-e-financas-publicas",
+    "cartao:economia-e-financas-publicas"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:engenharia-de-software-ce-tecnologia-da-informacao": {
+   "slug": "engenharia-de-software-ce-tecnologia-da-informacao",
+   "total": 23,
+   "bancas": {
+    "cebraspe": 23
+   },
+   "anos": {
+    "2024": 23
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/engenharia-de-software-ce-tecnologia-da-informacao.md",
+     "questoes": 23
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:engenharia-de-software-ce-tecnologia-da-informacao",
+    "cartao:engenharia-de-software-ce-tecnologia-da-informacao",
+    "colecao:engenharia-de-software-ti"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:estatistica": {
+   "slug": "estatistica",
+   "total": 30,
+   "bancas": {
+    "cebraspe": 15,
+    "fgv": 10,
+    "fcc": 5
+   },
+   "anos": {
+    "2021": 11,
+    "2022": 12,
+    "2025": 4,
+    "sem-ano": 3
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2021/estatistica.md",
+     "questoes": 11
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/estatistica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/estatistica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/estatistica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/estatistica.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/estatistica.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:estatistica",
+    "cartao:estatistica",
+    "colecao:estatistica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:estatistica-e-econometria-ce-economia-e-financas": {
+   "slug": "estatistica-e-econometria-ce-economia-e-financas",
+   "total": 11,
+   "bancas": {
+    "cebraspe": 11
+   },
+   "anos": {
+    "2024": 11
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/estatistica-e-econometria-ce-economia-e-financas.md",
+     "questoes": 11
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:estatistica-e-econometria-ce-economia-e-financas",
+    "cartao:estatistica-e-econometria-ce-economia-e-financas"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:etica-e-cidadania": {
+   "slug": "etica-e-cidadania",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2021": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/etica-e-cidadania.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:etica-e-cidadania",
+    "cartao:etica-e-cidadania",
+    "colecao:etica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:etica-e-filosofia": {
+   "slug": "etica-e-filosofia",
+   "total": 2,
+   "bancas": {
+    "fgv": 2
+   },
+   "anos": {
+    "2023": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/etica-e-filosofia.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:etica-e-filosofia",
+    "cartao:etica-e-filosofia",
+    "colecao:filosofia-e-etica",
+    "doutrina:direito-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:etica-no-servico-publico": {
+   "slug": "etica-no-servico-publico",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2022": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/inss-tecnico-2022/etica-no-servico-publico.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:etica-no-servico-publico",
+    "cartao:etica-no-servico-publico",
+    "colecao:etica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:etica-profissional": {
+   "slug": "etica-profissional",
+   "total": 80,
+   "bancas": {
+    "fgv": 80
+   },
+   "anos": {
+    "sem-ano": 80
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/etica-profissional.md",
+     "questoes": 80
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:etica-profissional",
+    "cartao:etica-profissional",
+    "colecao:etica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:ferramentas-aplicadas-ao-trabalho": {
+   "slug": "ferramentas-aplicadas-ao-trabalho",
+   "total": 11,
+   "bancas": {
+    "vunesp": 11
+   },
+   "anos": {
+    "2023": 11
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/prefsp-fiscal-posturas-2023/ferramentas-aplicadas-ao-trabalho.md",
+     "questoes": 11
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:ferramentas-aplicadas-ao-trabalho",
+    "cartao:ferramentas-aplicadas-ao-trabalho"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:filosofia-do-direito": {
+   "slug": "filosofia-do-direito",
+   "total": 18,
+   "bancas": {
+    "fgv": 18
+   },
+   "anos": {
+    "sem-ano": 18
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/filosofia-do-direito.md",
+     "questoes": 18
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:filosofia-do-direito",
+    "cartao:filosofia-do-direito",
+    "colecao:filosofia-e-sociologia-do-direito",
+    "doutrina:direito-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:financas-ce-economia-e-financas": {
+   "slug": "financas-ce-economia-e-financas",
+   "total": 15,
+   "bancas": {
+    "cebraspe": 15
+   },
+   "anos": {
+    "2024": 15
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/financas-ce-economia-e-financas.md",
+     "questoes": 15
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:financas-ce-economia-e-financas",
+    "cartao:financas-ce-economia-e-financas",
+    "colecao:financas"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:fisica-aplicada": {
+   "slug": "fisica-aplicada",
+   "total": 5,
+   "bancas": {
+    "cebraspe": 5
+   },
+   "anos": {
+    "2021": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/fisica-aplicada.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:fisica-aplicada",
+    "cartao:fisica-aplicada",
+    "colecao:fisica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:fluencia-de-dados": {
+   "slug": "fluencia-de-dados",
+   "total": 9,
+   "bancas": {
+    "fgv": 9
+   },
+   "anos": {
+    "sem-ano": 9
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/fluencia-de-dados.md",
+     "questoes": 9
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:fluencia-de-dados",
+    "cartao:fluencia-de-dados"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas": {
+   "slug": "fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas",
+   "total": 28,
+   "bancas": {
+    "cebraspe": 28
+   },
+   "anos": {
+    "2024": 28
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas.md",
+     "questoes": 28
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas",
+    "cartao:fundamentos-de-macroeconomia-e-microeconomia-ce-economia-e-financas"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos": {
+   "slug": "fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos",
+   "total": 5,
+   "bancas": {
+    "cebraspe": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos",
+    "cartao:fundamentos-de-macroeconomia-e-microeconomia-conhecimentos-basicos"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:gestao-em-ti-ce-tecnologia-da-informacao": {
+   "slug": "gestao-em-ti-ce-tecnologia-da-informacao",
+   "total": 2,
+   "bancas": {
+    "cebraspe": 2
+   },
+   "anos": {
+    "2024": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/gestao-em-ti-ce-tecnologia-da-informacao.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:gestao-em-ti-ce-tecnologia-da-informacao",
+    "cartao:gestao-em-ti-ce-tecnologia-da-informacao"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:governanca-e-normas-de-tic": {
+   "slug": "governanca-e-normas-de-tic",
+   "total": 5,
+   "bancas": {
+    "fgv": 5
+   },
+   "anos": {
+    "2022": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/governanca-e-normas-de-tic.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:governanca-e-normas-de-tic",
+    "cartao:governanca-e-normas-de-tic"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:historia-e-geografia-de-mato-grosso": {
+   "slug": "historia-e-geografia-de-mato-grosso",
+   "total": 12,
+   "bancas": {
+    "fgv": 12
+   },
+   "anos": {
+    "2023": 12
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/historia-e-geografia-de-mato-grosso.md",
+     "questoes": 12
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:historia-e-geografia-de-mato-grosso",
+    "cartao:historia-e-geografia-de-mato-grosso"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:informatica": {
+   "slug": "informatica",
+   "total": 103,
+   "bancas": {
+    "cebraspe": 76,
+    "vunesp": 27
+   },
+   "anos": {
+    "2021": 27,
+    "2022": 1,
+    "2024": 19,
+    "2025": 56
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/inss-tecnico-2022/informatica.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2021/informatica.md",
+     "questoes": 23
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/informatica.md",
+     "questoes": 24
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/informatica.md",
+     "questoes": 24
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/informatica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/informatica.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/informatica.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/informatica.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:informatica",
+    "cartao:informatica",
+    "colecao:informatica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:informatica-e-dados": {
+   "slug": "informatica-e-dados",
+   "total": 9,
+   "bancas": {
+    "fgv": 9
+   },
+   "anos": {
+    "2023": 9
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/camara-contador-2023/informatica-e-dados.md",
+     "questoes": 9
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:informatica-e-dados",
+    "cartao:informatica-e-dados",
+    "colecao:informatica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:infraestrutura-de-ti": {
+   "slug": "infraestrutura-de-ti",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2022": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/infraestrutura-de-ti.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:infraestrutura-de-ti",
+    "cartao:infraestrutura-de-ti"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:infraestrutura-em-ti-ce-tecnologia-da-informacao": {
+   "slug": "infraestrutura-em-ti-ce-tecnologia-da-informacao",
+   "total": 14,
+   "bancas": {
+    "cebraspe": 14
+   },
+   "anos": {
+    "2024": 14
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/infraestrutura-em-ti-ce-tecnologia-da-informacao.md",
+     "questoes": 14
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:infraestrutura-em-ti-ce-tecnologia-da-informacao",
+    "cartao:infraestrutura-em-ti-ce-tecnologia-da-informacao"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:inovacao-e-atualidades-do-mercado-financeiro": {
+   "slug": "inovacao-e-atualidades-do-mercado-financeiro",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/inovacao-e-atualidades-do-mercado-financeiro.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:inovacao-e-atualidades-do-mercado-financeiro",
+    "cartao:inovacao-e-atualidades-do-mercado-financeiro"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:legislacao": {
+   "slug": "legislacao",
+   "total": 5,
+   "bancas": {
+    "fcc": 5
+   },
+   "anos": {
+    "2023": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt18-tecnico-2023/legislacao.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao",
+    "cartao:legislacao"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:legislacao-aduaneira": {
+   "slug": "legislacao-aduaneira",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "sem-ano": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/legislacao-aduaneira.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao-aduaneira",
+    "cartao:legislacao-aduaneira"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:legislacao-de-transito": {
+   "slug": "legislacao-de-transito",
+   "total": 23,
+   "bancas": {
+    "cebraspe": 23
+   },
+   "anos": {
+    "2021": 23
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/legislacao-de-transito.md",
+     "questoes": 23
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao-de-transito",
+    "cartao:legislacao-de-transito",
+    "colecao:legislacao-de-transito"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:legislacao-especial": {
+   "slug": "legislacao-especial",
+   "total": 45,
+   "bancas": {
+    "cebraspe": 28,
+    "vunesp": 17
+   },
+   "anos": {
+    "2021": 6,
+    "2023": 9,
+    "2024": 8,
+    "2025": 22
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/legislacao-especial.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-delegado-2025/legislacao-especial.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/legislacao-especial.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/legislacao-especial.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/legislacao-especial.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/legislacao-especial.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao-especial",
+    "cartao:legislacao-especial"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:legislacao-interna": {
+   "slug": "legislacao-interna",
+   "total": 5,
+   "bancas": {
+    "vunesp": 5
+   },
+   "anos": {
+    "2025": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/legislacao-interna.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao-interna",
+    "cartao:legislacao-interna"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:legislacao-municipal-especifica": {
+   "slug": "legislacao-municipal-especifica",
+   "total": 24,
+   "bancas": {
+    "vunesp": 24
+   },
+   "anos": {
+    "2023": 24
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/prefsp-fiscal-posturas-2023/legislacao-municipal-especifica.md",
+     "questoes": 24
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao-municipal-especifica",
+    "cartao:legislacao-municipal-especifica",
+    "colecao:legislacao-municipal"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:legislacao-tributaria": {
+   "slug": "legislacao-tributaria",
+   "total": 32,
+   "bancas": {
+    "fcc": 24,
+    "fgv": 8
+   },
+   "anos": {
+    "2022": 24,
+    "sem-ano": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/legislacao-tributaria.md",
+     "questoes": 24
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/legislacao-tributaria.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao-tributaria",
+    "cartao:legislacao-tributaria",
+    "colecao:legislacao-tributaria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:legislacao-tributaria-estadual": {
+   "slug": "legislacao-tributaria-estadual",
+   "total": 10,
+   "bancas": {
+    "fgv": 10
+   },
+   "anos": {
+    "2023": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/legislacao-tributaria-estadual.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:legislacao-tributaria-estadual",
+    "cartao:legislacao-tributaria-estadual",
+    "colecao:legislacao-tributaria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:lingua-estrangeira-ingles": {
+   "slug": "lingua-estrangeira-ingles",
+   "total": 3,
+   "bancas": {
+    "cebraspe": 3
+   },
+   "anos": {
+    "2021": 3
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/lingua-estrangeira-ingles.md",
+     "questoes": 3
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:lingua-estrangeira-ingles",
+    "cartao:lingua-estrangeira-ingles",
+    "colecao:ingles"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:lingua-inglesa": {
+   "slug": "lingua-inglesa",
+   "total": 43,
+   "bancas": {
+    "fgv": 33,
+    "cesgranrio": 10
+   },
+   "anos": {
+    "2022": 24,
+    "2023": 6,
+    "2024": 5,
+    "sem-ano": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/lingua-inglesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/lingua-inglesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/camara-contador-2023/lingua-inglesa.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/lingua-inglesa.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-administracao-2022/lingua-inglesa.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-processo-legislativo-2022/lingua-inglesa.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/lingua-inglesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/lingua-inglesa.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:lingua-inglesa",
+    "cartao:lingua-inglesa",
+    "colecao:ingles"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:lingua-inglesa-i": {
+   "slug": "lingua-inglesa-i",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/lingua-inglesa-i.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:lingua-inglesa-i",
+    "cartao:lingua-inglesa-i",
+    "colecao:ingles"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:lingua-portuguesa": {
+   "slug": "lingua-portuguesa",
+   "total": 382,
+   "bancas": {
+    "vunesp": 109,
+    "fgv": 88,
+    "cebraspe": 84,
+    "fcc": 76,
+    "cesgranrio": 25
+   },
+   "anos": {
+    "2021": 41,
+    "2022": 113,
+    "2023": 110,
+    "2024": 66,
+    "2025": 42,
+    "sem-ano": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/inss-tecnico-2022/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2021/lingua-portuguesa.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/tse-unificado-2024/lingua-portuguesa.md",
+     "questoes": 18
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/lingua-portuguesa.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/transpetro-tecnico-quimico-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/dpeam-assistente-2022/lingua-portuguesa.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/lingua-portuguesa.md",
+     "questoes": 25
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/lingua-portuguesa.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt18-tecnico-2023/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/camara-contador-2023/lingua-portuguesa.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-administracao-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-processo-legislativo-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/lingua-portuguesa.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-escrivao-2023/lingua-portuguesa.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-investigador-2023/lingua-portuguesa.md",
+     "questoes": 20
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/prefsp-fiscal-posturas-2023/lingua-portuguesa.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/lingua-portuguesa.md",
+     "questoes": 23
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/lingua-portuguesa.md",
+     "questoes": 16
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/lingua-portuguesa.md",
+     "questoes": 20
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:lingua-portuguesa",
+    "cartao:lingua-portuguesa",
+    "colecao:portugues"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:lingua-portuguesa-conhecimentos-basicos": {
+   "slug": "lingua-portuguesa-conhecimentos-basicos",
+   "total": 7,
+   "bancas": {
+    "cebraspe": 7
+   },
+   "anos": {
+    "2024": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/lingua-portuguesa-conhecimentos-basicos.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:lingua-portuguesa-conhecimentos-basicos",
+    "cartao:lingua-portuguesa-conhecimentos-basicos",
+    "colecao:portugues"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:lingua-portuguesa-e-interpretacao-de-texto": {
+   "slug": "lingua-portuguesa-e-interpretacao-de-texto",
+   "total": 20,
+   "bancas": {
+    "vunesp": 20
+   },
+   "anos": {
+    "2026": 20
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/pmsp-soldado-2026/lingua-portuguesa-e-interpretacao-de-texto.md",
+     "questoes": 20
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:lingua-portuguesa-e-interpretacao-de-texto",
+    "cartao:lingua-portuguesa-e-interpretacao-de-texto",
+    "colecao:portugues"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:lingua-portuguesa-i": {
+   "slug": "lingua-portuguesa-i",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/lingua-portuguesa-i.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:lingua-portuguesa-i",
+    "cartao:lingua-portuguesa-i",
+    "colecao:portugues"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:matematica": {
+   "slug": "matematica",
+   "total": 27,
+   "bancas": {
+    "vunesp": 18,
+    "cesgranrio": 9
+   },
+   "anos": {
+    "2023": 9,
+    "2024": 7,
+    "2025": 2,
+    "2026": 9
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/matematica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/transpetro-tecnico-quimico-2023/matematica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pmsp-soldado-2026/matematica.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/matematica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/matematica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/matematica.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:matematica",
+    "cartao:matematica",
+    "colecao:matematica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:matematica-e-raciocinio-logico": {
+   "slug": "matematica-e-raciocinio-logico",
+   "total": 8,
+   "bancas": {
+    "fcc": 8
+   },
+   "anos": {
+    "2023": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt18-tecnico-2023/matematica-e-raciocinio-logico.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:matematica-e-raciocinio-logico",
+    "cartao:matematica-e-raciocinio-logico"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:matematica-financeira": {
+   "slug": "matematica-financeira",
+   "total": 20,
+   "bancas": {
+    "cesgranrio": 15,
+    "fgv": 5
+   },
+   "anos": {
+    "2022": 5,
+    "2023": 5,
+    "2024": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/matematica-financeira.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/matematica-financeira.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/matematica-financeira.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/matematica-financeira.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:matematica-financeira",
+    "cartao:matematica-financeira",
+    "colecao:matematica-financeira"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:medicina-legal": {
+   "slug": "medicina-legal",
+   "total": 3,
+   "bancas": {
+    "vunesp": 3
+   },
+   "anos": {
+    "2023": 3
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/medicina-legal.md",
+     "questoes": 3
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:medicina-legal",
+    "cartao:medicina-legal",
+    "colecao:medicina-legal"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-basicas-de-informatica": {
+   "slug": "nocoes-basicas-de-informatica",
+   "total": 4,
+   "bancas": {
+    "vunesp": 4
+   },
+   "anos": {
+    "2026": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/pmsp-soldado-2026/nocoes-basicas-de-informatica.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-basicas-de-informatica",
+    "cartao:nocoes-basicas-de-informatica",
+    "colecao:informatica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-administracao": {
+   "slug": "nocoes-de-administracao",
+   "total": 10,
+   "bancas": {
+    "fcc": 10
+   },
+   "anos": {
+    "2022": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/dpeam-assistente-2022/nocoes-de-administracao.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-administracao",
+    "cartao:nocoes-de-administracao",
+    "colecao:administracao-geral"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-administracao-publica": {
+   "slug": "nocoes-de-administracao-publica",
+   "total": 15,
+   "bancas": {
+    "fcc": 10,
+    "vunesp": 5
+   },
+   "anos": {
+    "2023": 8,
+    "2025": 2,
+    "2026": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/nocoes-de-administracao-publica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt18-tecnico-2023/nocoes-de-administracao-publica.md",
+     "questoes": 8
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pmsp-soldado-2026/nocoes-de-administracao-publica.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-administracao-publica",
+    "cartao:nocoes-de-administracao-publica",
+    "colecao:administracao-publica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-criminologia": {
+   "slug": "nocoes-de-criminologia",
+   "total": 26,
+   "bancas": {
+    "vunesp": 26
+   },
+   "anos": {
+    "2023": 26
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/nocoes-de-criminologia.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-escrivao-2023/nocoes-de-criminologia.md",
+     "questoes": 14
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-investigador-2023/nocoes-de-criminologia.md",
+     "questoes": 9
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-criminologia",
+    "cartao:nocoes-de-criminologia",
+    "colecao:criminologia"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-direito": {
+   "slug": "nocoes-de-direito",
+   "total": 74,
+   "bancas": {
+    "vunesp": 74
+   },
+   "anos": {
+    "2023": 74
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-escrivao-2023/nocoes-de-direito.md",
+     "questoes": 30
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-investigador-2023/nocoes-de-direito.md",
+     "questoes": 29
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/prefsp-fiscal-posturas-2023/nocoes-de-direito.md",
+     "questoes": 15
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-direito",
+    "cartao:nocoes-de-direito"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:nocoes-de-direito-administrativo": {
+   "slug": "nocoes-de-direito-administrativo",
+   "total": 31,
+   "bancas": {
+    "fcc": 31
+   },
+   "anos": {
+    "2022": 23,
+    "2023": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/dpeam-assistente-2022/nocoes-de-direito-administrativo.md",
+     "questoes": 13
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/nocoes-de-direito-administrativo.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt18-tecnico-2023/nocoes-de-direito-administrativo.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-direito-administrativo",
+    "cartao:nocoes-de-direito-administrativo",
+    "colecao:direito-administrativo",
+    "doutrina:administrativo"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-direito-constitucional": {
+   "slug": "nocoes-de-direito-constitucional",
+   "total": 34,
+   "bancas": {
+    "fcc": 34
+   },
+   "anos": {
+    "2022": 27,
+    "2023": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/dpeam-assistente-2022/nocoes-de-direito-constitucional.md",
+     "questoes": 17
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/nocoes-de-direito-constitucional.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt18-tecnico-2023/nocoes-de-direito-constitucional.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-direito-constitucional",
+    "cartao:nocoes-de-direito-constitucional",
+    "colecao:direito-constitucional",
+    "doutrina:constitucional"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-direito-do-trabalho": {
+   "slug": "nocoes-de-direito-do-trabalho",
+   "total": 7,
+   "bancas": {
+    "fcc": 7
+   },
+   "anos": {
+    "2023": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt18-tecnico-2023/nocoes-de-direito-do-trabalho.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-direito-do-trabalho",
+    "cartao:nocoes-de-direito-do-trabalho",
+    "colecao:direito-do-trabalho"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-direito-financeiro": {
+   "slug": "nocoes-de-direito-financeiro",
+   "total": 8,
+   "bancas": {
+    "fcc": 8
+   },
+   "anos": {
+    "2022": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/nocoes-de-direito-financeiro.md",
+     "questoes": 8
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-direito-financeiro",
+    "cartao:nocoes-de-direito-financeiro",
+    "colecao:direito-economico-financeiro"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-informatica": {
+   "slug": "nocoes-de-informatica",
+   "total": 29,
+   "bancas": {
+    "vunesp": 21,
+    "cesgranrio": 5,
+    "fcc": 3
+   },
+   "anos": {
+    "2023": 21,
+    "2024": 5,
+    "2025": 3
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/nocoes-de-informatica.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/nocoes-de-informatica.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-delegado-2023/nocoes-de-informatica.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-escrivao-2023/nocoes-de-informatica.md",
+     "questoes": 10
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-investigador-2023/nocoes-de-informatica.md",
+     "questoes": 9
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-informatica",
+    "cartao:nocoes-de-informatica",
+    "colecao:informatica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-legislacao-especifica-do-estado-de-goias": {
+   "slug": "nocoes-de-legislacao-especifica-do-estado-de-goias",
+   "total": 7,
+   "bancas": {
+    "fcc": 7
+   },
+   "anos": {
+    "2022": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/nocoes-de-legislacao-especifica-do-estado-de-goias.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-legislacao-especifica-do-estado-de-goias",
+    "cartao:nocoes-de-legislacao-especifica-do-estado-de-goias"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:nocoes-de-logica": {
+   "slug": "nocoes-de-logica",
+   "total": 8,
+   "bancas": {
+    "vunesp": 8
+   },
+   "anos": {
+    "2023": 8
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-escrivao-2023/nocoes-de-logica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/pcsp-investigador-2023/nocoes-de-logica.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-logica",
+    "cartao:nocoes-de-logica",
+    "colecao:raciocinio-logico"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-logica-e-estatistica-conhecimentos-basicos": {
+   "slug": "nocoes-de-logica-e-estatistica-conhecimentos-basicos",
+   "total": 10,
+   "bancas": {
+    "cebraspe": 10
+   },
+   "anos": {
+    "2024": 10
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/nocoes-de-logica-e-estatistica-conhecimentos-basicos.md",
+     "questoes": 10
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-logica-e-estatistica-conhecimentos-basicos",
+    "cartao:nocoes-de-logica-e-estatistica-conhecimentos-basicos",
+    "colecao:estatistica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-de-probabilidade-e-estatistica": {
+   "slug": "nocoes-de-probabilidade-e-estatistica",
+   "total": 9,
+   "bancas": {
+    "cesgranrio": 9
+   },
+   "anos": {
+    "2024": 9
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/nocoes-de-probabilidade-e-estatistica.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/caixa-tecnico-2024/nocoes-de-probabilidade-e-estatistica.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-de-probabilidade-e-estatistica",
+    "cartao:nocoes-de-probabilidade-e-estatistica",
+    "colecao:estatistica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:nocoes-sobre-direitos-das-pessoas-com-deficiencia": {
+   "slug": "nocoes-sobre-direitos-das-pessoas-com-deficiencia",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2025": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/nocoes-sobre-direitos-das-pessoas-com-deficiencia.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:nocoes-sobre-direitos-das-pessoas-com-deficiencia",
+    "cartao:nocoes-sobre-direitos-das-pessoas-com-deficiencia"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:normas-da-corregedoria-geral-da-justica": {
+   "slug": "normas-da-corregedoria-geral-da-justica",
+   "total": 5,
+   "bancas": {
+    "vunesp": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/normas-da-corregedoria-geral-da-justica.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:normas-da-corregedoria-geral-da-justica",
+    "cartao:normas-da-corregedoria-geral-da-justica"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:orcamento-publico": {
+   "slug": "orcamento-publico",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2022": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/orcamento-publico.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:orcamento-publico",
+    "cartao:orcamento-publico",
+    "colecao:administracao-financeira-e-orcamentaria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft": {
+   "slug": "organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft",
+   "total": 4,
+   "bancas": {
+    "fgv": 4
+   },
+   "anos": {
+    "2022": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft",
+    "cartao:organizacao-judiciaria-do-distrito-federal-e-regimento-interno-do-tjdft"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:processo-civil": {
+   "slug": "processo-civil",
+   "total": 60,
+   "bancas": {
+    "fgv": 60
+   },
+   "anos": {
+    "sem-ano": 60
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/processo-civil.md",
+     "questoes": 60
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:processo-civil",
+    "cartao:processo-civil",
+    "colecao:direito-processual-civil",
+    "doutrina:processo-civil"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:processo-do-trabalho": {
+   "slug": "processo-do-trabalho",
+   "total": 50,
+   "bancas": {
+    "fgv": 50
+   },
+   "anos": {
+    "sem-ano": 50
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/processo-do-trabalho.md",
+     "questoes": 50
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:processo-do-trabalho",
+    "cartao:processo-do-trabalho",
+    "colecao:direito-processual-do-trabalho",
+    "doutrina:direito-processual-do-trabalho"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:processo-penal": {
+   "slug": "processo-penal",
+   "total": 60,
+   "bancas": {
+    "fgv": 60
+   },
+   "anos": {
+    "sem-ano": 60
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/oab-1fase/processo-penal.md",
+     "questoes": 60
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:processo-penal",
+    "cartao:processo-penal",
+    "colecao:direito-processual-penal",
+    "doutrina:processo-penal"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:qualidade-do-atendimento-e-diversidade": {
+   "slug": "qualidade-do-atendimento-e-diversidade",
+   "total": 5,
+   "bancas": {
+    "cesgranrio": 5
+   },
+   "anos": {
+    "2024": 5
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/qualidade-do-atendimento-e-diversidade.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:qualidade-do-atendimento-e-diversidade",
+    "cartao:qualidade-do-atendimento-e-diversidade",
+    "colecao:atendimento-ao-publico"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:quimica-de-petroleo": {
+   "slug": "quimica-de-petroleo",
+   "total": 34,
+   "bancas": {
+    "cesgranrio": 34
+   },
+   "anos": {
+    "2023": 34
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/transpetro-tecnico-quimico-2023/quimica-de-petroleo.md",
+     "questoes": 34
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:quimica-de-petroleo",
+    "cartao:quimica-de-petroleo",
+    "colecao:quimica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:raciocinio-logico": {
+   "slug": "raciocinio-logico",
+   "total": 42,
+   "bancas": {
+    "cebraspe": 24,
+    "vunesp": 16,
+    "fgv": 2
+   },
+   "anos": {
+    "2021": 9,
+    "2022": 1,
+    "2023": 2,
+    "2024": 12,
+    "2025": 18
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/inss-tecnico-2022/raciocinio-logico.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2021/raciocinio-logico.md",
+     "questoes": 3
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-agente-2025/raciocinio-logico.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/pf-escrivao-2025/raciocinio-logico.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/cebraspe/prf-2021/raciocinio-logico.md",
+     "questoes": 6
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/raciocinio-logico.md",
+     "questoes": 2
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2024/raciocinio-logico.md",
+     "questoes": 7
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-escrevente-2025/raciocinio-logico.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/vunesp/tjsp-oficial-justica-2024/raciocinio-logico.md",
+     "questoes": 5
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:raciocinio-logico",
+    "cartao:raciocinio-logico",
+    "colecao:raciocinio-logico"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:raciocinio-logico-e-matematica-financeira": {
+   "slug": "raciocinio-logico-e-matematica-financeira",
+   "total": 6,
+   "bancas": {
+    "fgv": 6
+   },
+   "anos": {
+    "2021": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/raciocinio-logico-e-matematica-financeira.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:raciocinio-logico-e-matematica-financeira",
+    "cartao:raciocinio-logico-e-matematica-financeira"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:raciocinio-logico-matematico": {
+   "slug": "raciocinio-logico-matematico",
+   "total": 27,
+   "bancas": {
+    "fgv": 21,
+    "fcc": 6
+   },
+   "anos": {
+    "2022": 18,
+    "2023": 4,
+    "2025": 1,
+    "sem-ano": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/raciocinio-logico-matematico.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/raciocinio-logico-matematico.md",
+     "questoes": 1
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/camara-contador-2023/raciocinio-logico-matematico.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/receita-federal-2023-auditor/raciocinio-logico-matematico.md",
+     "questoes": 4
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-administracao-2022/raciocinio-logico-matematico.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/senado-analista-processo-legislativo-2022/raciocinio-logico-matematico.md",
+     "questoes": 5
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/trt16-analista-judiciaria-2022/raciocinio-logico-matematico.md",
+     "questoes": 3
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:raciocinio-logico-matematico",
+    "cartao:raciocinio-logico-matematico",
+    "colecao:raciocinio-logico"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:raciocinio-logico-quantitativo": {
+   "slug": "raciocinio-logico-quantitativo",
+   "total": 7,
+   "bancas": {
+    "vunesp": 7
+   },
+   "anos": {
+    "2023": 7
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/vunesp/prefsp-fiscal-posturas-2023/raciocinio-logico-quantitativo.md",
+     "questoes": 7
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:raciocinio-logico-quantitativo",
+    "cartao:raciocinio-logico-quantitativo",
+    "colecao:raciocinio-logico"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:redes-de-computadores-e-seguranca-da-informacao": {
+   "slug": "redes-de-computadores-e-seguranca-da-informacao",
+   "total": 12,
+   "bancas": {
+    "fgv": 12
+   },
+   "anos": {
+    "2022": 12
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tjdft-analista-suporte-ti-2022/redes-de-computadores-e-seguranca-da-informacao.md",
+     "questoes": 12
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:redes-de-computadores-e-seguranca-da-informacao",
+    "cartao:redes-de-computadores-e-seguranca-da-informacao",
+    "colecao:redes-de-computadores-ti"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:regimento-interno-do-trt15": {
+   "slug": "regimento-interno-do-trt15",
+   "total": 2,
+   "bancas": {
+    "fcc": 2
+   },
+   "anos": {
+    "2025": 2
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/trt15-analista-judiciaria-2025/regimento-interno-do-trt15.md",
+     "questoes": 2
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:regimento-interno-do-trt15",
+    "cartao:regimento-interno-do-trt15",
+    "colecao:regimento-interno"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:seguranca-da-informacao-ce-tecnologia-da-informacao": {
+   "slug": "seguranca-da-informacao-ce-tecnologia-da-informacao",
+   "total": 4,
+   "bancas": {
+    "cebraspe": 4
+   },
+   "anos": {
+    "2024": 4
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cebraspe/bcb-analista-2024/seguranca-da-informacao-ce-tecnologia-da-informacao.md",
+     "questoes": 4
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:seguranca-da-informacao-ce-tecnologia-da-informacao",
+    "cartao:seguranca-da-informacao-ce-tecnologia-da-informacao",
+    "colecao:seguranca-da-informacao-ti"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:sistema-normativo-anticorrupcao": {
+   "slug": "sistema-normativo-anticorrupcao",
+   "total": 3,
+   "bancas": {
+    "fgv": 3
+   },
+   "anos": {
+    "2022": 3
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fgv/tcu-auditor-2022/sistema-normativo-anticorrupcao.md",
+     "questoes": 3
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:sistema-normativo-anticorrupcao",
+    "cartao:sistema-normativo-anticorrupcao"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  },
+  "questoes-curadas:tecnicas-de-auditoria": {
+   "slug": "tecnicas-de-auditoria",
+   "total": 6,
+   "bancas": {
+    "fcc": 6
+   },
+   "anos": {
+    "2022": 6
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/tecnicas-de-auditoria.md",
+     "questoes": 6
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:tecnicas-de-auditoria",
+    "cartao:tecnicas-de-auditoria",
+    "colecao:auditoria"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:tecnologia-da-informacao": {
+   "slug": "tecnologia-da-informacao",
+   "total": 64,
+   "bancas": {
+    "fcc": 36,
+    "fgv": 28
+   },
+   "anos": {
+    "2021": 9,
+    "2022": 36,
+    "2023": 19
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/fcc/sefazpe-auditor-2022/tecnologia-da-informacao.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fcc/tcego-analista-ti-2022/tecnologia-da-informacao.md",
+     "questoes": 27
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-es-auditor-2021/tecnologia-da-informacao.md",
+     "questoes": 9
+    },
+    {
+     "caminho": "bancas-db/questoes/fgv/sefaz-mt-fte-2023/tecnologia-da-informacao.md",
+     "questoes": 19
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:tecnologia-da-informacao",
+    "cartao:tecnologia-da-informacao",
+    "colecao:informatica"
+   ],
+   "colecao_nota": null
+  },
+  "questoes-curadas:vendas-e-negociacao": {
+   "slug": "vendas-e-negociacao",
+   "total": 29,
+   "bancas": {
+    "cesgranrio": 29
+   },
+   "anos": {
+    "2023": 14,
+    "2024": 15
+   },
+   "fatias": [
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/basa-tecnico-2024/vendas-e-negociacao.md",
+     "questoes": 15
+    },
+    {
+     "caminho": "bancas-db/questoes/cesgranrio/bb-escriturario-2023/vendas-e-negociacao.md",
+     "questoes": 14
+    }
+   ],
+   "catalogo": "bancas-db/questoes/CATALOGO.md",
+   "relacionados": [
+    "disciplina:vendas-e-negociacao",
+    "cartao:vendas-e-negociacao"
+   ],
+   "colecao_nota": "sem colecção resolvida em ALIASES (ambíguo/sem equivalente) — vazio declarado"
+  }
+ }
+}
