@@ -45,7 +45,7 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-28T23:41:55Z · 45344 arquivos · 280 sub-masters · raiz 2551 bytes
+Gerado em 2026-12-29T00:20:51Z · 45590 arquivos · 280 sub-masters · raiz 2552 bytes
 
 | Ramo | Arquivos | Sub-master | Índices do ramo |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Gerado em 2026-12-28T23:41:55Z · 45344 arquivos · 280 sub-masters · raiz 2551
 | `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-MASTER.json` | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
 | `staging/fitness-biblioteca/` | 632 | `staging/fitness-biblioteca/INDICE-MASTER.json` | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
 | `staging/jurisprudencia/` | 193 | `staging/jurisprudencia/INDICE-MASTER.json` | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
-| `staging/leis/` | 10 | `staging/leis/INDICE-MASTER.json` | `staging/leis/INDICE.md`, `staging/leis/MAPA-146.md`, `staging/leis/VIGENCIA.md` |
+| `staging/leis/` | 256 | `staging/leis/INDICE-MASTER.json` | `staging/leis/INDICE.md`, `staging/leis/MAPA-146.md`, `staging/leis/VIGENCIA.md` |
 | `staging/leis-brasil/` | 39532 | `staging/leis-brasil/INDICE-MASTER.json` | `staging/leis-brasil/INDICE.md` |
 | `staging/memoria/` | 1 | `staging/memoria/INDICE-MASTER.json` | — |
 | `staging/modular/` | 140 | `staging/modular/INDICE-MASTER.json` | `staging/modular/INDICE.md` |
