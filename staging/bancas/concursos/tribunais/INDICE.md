@@ -1,0 +1,126 @@
+# Concursos — tribunais (117 slugs)
+
+Índice do grupo. Índice geral: [../INDICE.md](../INDICE.md).
+
+- [Supremo Tribunal Federal](stf.md) — `stf`, 330 leis ligadas
+- [Superior Tribunal de Justiça](stj.md) — `stj`, 776 leis ligadas
+- [Tribunal Superior do Trabalho](tst.md) — `tst`, 813 leis ligadas
+- [Tribunal Superior Eleitoral](tse.md) — `tse`, 137 leis ligadas
+- [Superior Tribunal Militar](stm.md) — `stm`, 1550 leis ligadas
+- [Tribunal Regional Federal da 1ª Região](trf-1.md) — `trf-1`, 4123 leis ligadas
+- [Tribunal Regional Federal da 2ª Região](trf-2.md) — `trf-2`, 4123 leis ligadas
+- [Tribunal Regional Federal da 3ª Região](trf-3.md) — `trf-3`, 4123 leis ligadas
+- [Tribunal Regional Federal da 4ª Região](trf-4.md) — `trf-4`, 4123 leis ligadas
+- [Tribunal Regional Federal da 5ª Região](trf-5.md) — `trf-5`, 4123 leis ligadas
+- [Tribunal Regional Federal da 6ª Região](trf-6.md) — `trf-6`, 4123 leis ligadas
+- [Tribunal Regional do Trabalho da 1ª Região](trt-1.md) — `trt-1`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 2ª Região](trt-2.md) — `trt-2`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 3ª Região](trt-3.md) — `trt-3`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 4ª Região](trt-4.md) — `trt-4`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 5ª Região](trt-5.md) — `trt-5`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 6ª Região](trt-6.md) — `trt-6`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 7ª Região](trt-7.md) — `trt-7`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 8ª Região](trt-8.md) — `trt-8`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 9ª Região](trt-9.md) — `trt-9`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 10ª Região](trt-10.md) — `trt-10`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 11ª Região](trt-11.md) — `trt-11`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 12ª Região](trt-12.md) — `trt-12`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 13ª Região](trt-13.md) — `trt-13`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 14ª Região](trt-14.md) — `trt-14`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 15ª Região](trt-15.md) — `trt-15`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 16ª Região](trt-16.md) — `trt-16`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 17ª Região](trt-17.md) — `trt-17`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 18ª Região](trt-18.md) — `trt-18`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 19ª Região](trt-19.md) — `trt-19`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 20ª Região](trt-20.md) — `trt-20`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 21ª Região](trt-21.md) — `trt-21`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 22ª Região](trt-22.md) — `trt-22`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 23ª Região](trt-23.md) — `trt-23`, 820 leis ligadas
+- [Tribunal Regional do Trabalho da 24ª Região](trt-24.md) — `trt-24`, 820 leis ligadas
+- [Tribunal Regional Eleitoral de Acre](tre-ac.md) — `tre-ac`, 155 leis ligadas
+- [Tribunal de Justiça de Acre](tj-ac.md) — `tj-ac`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Alagoas](tre-al.md) — `tre-al`, 155 leis ligadas
+- [Tribunal de Justiça de Alagoas](tj-al.md) — `tj-al`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Amapá](tre-ap.md) — `tre-ap`, 155 leis ligadas
+- [Tribunal de Justiça de Amapá](tj-ap.md) — `tj-ap`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Amazonas](tre-am.md) — `tre-am`, 155 leis ligadas
+- [Tribunal de Justiça de Amazonas](tj-am.md) — `tj-am`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Bahia](tre-ba.md) — `tre-ba`, 155 leis ligadas
+- [Tribunal de Justiça de Bahia](tj-ba.md) — `tj-ba`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Ceará](tre-ce.md) — `tre-ce`, 155 leis ligadas
+- [Tribunal de Justiça de Ceará](tj-ce.md) — `tj-ce`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Distrito Federal](tre-df.md) — `tre-df`, 155 leis ligadas
+- [Tribunal de Justiça do Distrito Federal e Territórios (TJDFT)](tj-df.md) — `tj-df`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Espírito Santo](tre-es.md) — `tre-es`, 155 leis ligadas
+- [Tribunal de Justiça de Espírito Santo](tj-es.md) — `tj-es`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Goiás](tre-go.md) — `tre-go`, 155 leis ligadas
+- [Tribunal de Justiça de Goiás](tj-go.md) — `tj-go`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Maranhão](tre-ma.md) — `tre-ma`, 155 leis ligadas
+- [Tribunal de Justiça de Maranhão](tj-ma.md) — `tj-ma`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Mato Grosso](tre-mt.md) — `tre-mt`, 155 leis ligadas
+- [Tribunal de Justiça de Mato Grosso](tj-mt.md) — `tj-mt`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Mato Grosso do Sul](tre-ms.md) — `tre-ms`, 155 leis ligadas
+- [Tribunal de Justiça de Mato Grosso do Sul](tj-ms.md) — `tj-ms`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Minas Gerais](tre-mg.md) — `tre-mg`, 155 leis ligadas
+- [Tribunal de Justiça de Minas Gerais](tj-mg.md) — `tj-mg`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Pará](tre-pa.md) — `tre-pa`, 155 leis ligadas
+- [Tribunal de Justiça de Pará](tj-pa.md) — `tj-pa`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Paraíba](tre-pb.md) — `tre-pb`, 155 leis ligadas
+- [Tribunal de Justiça de Paraíba](tj-pb.md) — `tj-pb`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Paraná](tre-pr.md) — `tre-pr`, 155 leis ligadas
+- [Tribunal de Justiça de Paraná](tj-pr.md) — `tj-pr`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Pernambuco](tre-pe.md) — `tre-pe`, 155 leis ligadas
+- [Tribunal de Justiça de Pernambuco](tj-pe.md) — `tj-pe`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Piauí](tre-pi.md) — `tre-pi`, 155 leis ligadas
+- [Tribunal de Justiça de Piauí](tj-pi.md) — `tj-pi`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Rio de Janeiro](tre-rj.md) — `tre-rj`, 155 leis ligadas
+- [Tribunal de Justiça de Rio de Janeiro](tj-rj.md) — `tj-rj`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Rio Grande do Norte](tre-rn.md) — `tre-rn`, 155 leis ligadas
+- [Tribunal de Justiça de Rio Grande do Norte](tj-rn.md) — `tj-rn`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Rio Grande do Sul](tre-rs.md) — `tre-rs`, 155 leis ligadas
+- [Tribunal de Justiça de Rio Grande do Sul](tj-rs.md) — `tj-rs`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Rondônia](tre-ro.md) — `tre-ro`, 155 leis ligadas
+- [Tribunal de Justiça de Rondônia](tj-ro.md) — `tj-ro`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Roraima](tre-rr.md) — `tre-rr`, 155 leis ligadas
+- [Tribunal de Justiça de Roraima](tj-rr.md) — `tj-rr`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Santa Catarina](tre-sc.md) — `tre-sc`, 155 leis ligadas
+- [Tribunal de Justiça de Santa Catarina](tj-sc.md) — `tj-sc`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de São Paulo](tre-sp.md) — `tre-sp`, 155 leis ligadas
+- [Tribunal de Justiça de São Paulo](tj-sp.md) — `tj-sp`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Sergipe](tre-se.md) — `tre-se`, 155 leis ligadas
+- [Tribunal de Justiça de Sergipe](tj-se.md) — `tj-se`, 1120 leis ligadas
+- [Tribunal Regional Eleitoral de Tocantins](tre-to.md) — `tre-to`, 155 leis ligadas
+- [Tribunal de Justiça de Tocantins](tj-to.md) — `tj-to`, 1120 leis ligadas
+- [Tribunal de Contas da União](tcu.md) — `tcu`, 4270 leis ligadas
+- [Tribunal de Contas do Estado de Acre](tce-ac.md) — `tce-ac`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Alagoas](tce-al.md) — `tce-al`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Amapá](tce-ap.md) — `tce-ap`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Amazonas](tce-am.md) — `tce-am`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Bahia](tce-ba.md) — `tce-ba`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Ceará](tce-ce.md) — `tce-ce`, 4315 leis ligadas
+- [Tribunal de Contas do Distrito Federal (TCDF)](tce-df.md) — `tce-df`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Espírito Santo](tce-es.md) — `tce-es`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Goiás](tce-go.md) — `tce-go`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Maranhão](tce-ma.md) — `tce-ma`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Mato Grosso](tce-mt.md) — `tce-mt`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Mato Grosso do Sul](tce-ms.md) — `tce-ms`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Minas Gerais](tce-mg.md) — `tce-mg`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Pará](tce-pa.md) — `tce-pa`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Paraíba](tce-pb.md) — `tce-pb`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Paraná](tce-pr.md) — `tce-pr`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Pernambuco](tce-pe.md) — `tce-pe`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Piauí](tce-pi.md) — `tce-pi`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Rio de Janeiro](tce-rj.md) — `tce-rj`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Rio Grande do Norte](tce-rn.md) — `tce-rn`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Rio Grande do Sul](tce-rs.md) — `tce-rs`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Rondônia](tce-ro.md) — `tce-ro`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Roraima](tce-rr.md) — `tce-rr`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Santa Catarina](tce-sc.md) — `tce-sc`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de São Paulo](tce-sp.md) — `tce-sp`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Sergipe](tce-se.md) — `tce-se`, 4315 leis ligadas
+- [Tribunal de Contas do Estado de Tocantins](tce-to.md) — `tce-to`, 4315 leis ligadas
+
+---
+
+Ligação master: [índice master](../../../INDICE-MASTER.md) · [memória master](../../../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../../../LEIA-ME-IA.md) · [questões/interconexões](../../../questoes/INDICE.md)
+

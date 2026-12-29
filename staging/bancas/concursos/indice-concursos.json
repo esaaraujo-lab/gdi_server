@@ -1,0 +1,3300 @@
+[
+ {
+  "slug": "policia-federal",
+  "orgao": "Polícia Federal",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente, Escrivão, Papiloscopista, Perito Criminal, cargos administrativos",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.gov.br/pf",
+  "estado_fonte": "verificada 200 em 2026-12-28",
+  "areas": [
+   "penal",
+   "processo-penal",
+   "administrativo"
+  ],
+  "leis_ligadas": 1148,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "policia-rodoviaria-federal",
+  "orgao": "Polícia Rodoviária Federal",
+  "grupo": "policias",
+  "carreiras": "Policial Rodoviário Federal, cargos administrativos",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.gov.br/prf",
+  "estado_fonte": "verificada 200 em 2026-12-28",
+  "areas": [
+   "transito-transporte",
+   "penal",
+   "administrativo"
+  ],
+  "leis_ligadas": 1644,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "policias-civis",
+  "orgao": "Polícias Civis (todas as UFs)",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito, Papiloscopista (varia por UF)",
+  "banca": "varia por UF — confirmar no edital",
+  "fonte_oficial": "site oficial de cada PC (sub-slugs pc-<uf>)",
+  "estado_fonte": "por recolher por UF",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "delegado",
+  "orgao": "Delegado de Polícia (carreira — PC e PF)",
+  "grupo": "policias",
+  "carreiras": "Delegado de Polícia Civil, Delegado de Polícia Federal",
+  "banca": "varia por órgão/UF — confirmar no edital",
+  "fonte_oficial": "editais PC/PF (sub-slugs)",
+  "estado_fonte": "por recolher por órgão",
+  "areas": [
+   "penal",
+   "processo-penal",
+   "constitucional"
+  ],
+  "leis_ligadas": 564,
+  "regimento": "por-recolher",
+  "edital": "editais/cebraspe/pc-to-2026"
+ },
+ {
+  "slug": "policia-df",
+  "orgao": "Polícia do Distrito Federal (PCDF + PMDF)",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente, Escrivão, Papiloscopista (PCDF); Oficial e Praças (PMDF)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.pcdf.df.gov.br",
+  "estado_fonte": "por confirmar (não verificado nesta ronda)",
+  "areas": [
+   "penal",
+   "processo-penal",
+   "militar"
+  ],
+  "leis_ligadas": 1593,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-ac",
+  "orgao": "Polícia Civil do Estado de Acre",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-AC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-al",
+  "orgao": "Polícia Civil do Estado de Alagoas",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-AL",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-ap",
+  "orgao": "Polícia Civil do Estado de Amapá",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-AP",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-am",
+  "orgao": "Polícia Civil do Estado de Amazonas",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-AM",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-ba",
+  "orgao": "Polícia Civil do Estado de Bahia",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-BA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-ce",
+  "orgao": "Polícia Civil do Estado de Ceará",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-CE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-df",
+  "orgao": "Polícia Civil do Distrito Federal (PCDF)",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.pcdf.df.gov.br",
+  "estado_fonte": "por confirmar (não verificado nesta ronda)",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-es",
+  "orgao": "Polícia Civil do Estado de Espírito Santo",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-ES",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-go",
+  "orgao": "Polícia Civil do Estado de Goiás",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-GO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-ma",
+  "orgao": "Polícia Civil do Estado de Maranhão",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-MA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-mt",
+  "orgao": "Polícia Civil do Estado de Mato Grosso",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-MT",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-ms",
+  "orgao": "Polícia Civil do Estado de Mato Grosso do Sul",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-MS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-mg",
+  "orgao": "Polícia Civil do Estado de Minas Gerais",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-MG",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-pa",
+  "orgao": "Polícia Civil do Estado de Pará",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-PA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-pb",
+  "orgao": "Polícia Civil do Estado de Paraíba",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-PB",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-pr",
+  "orgao": "Polícia Civil do Estado de Paraná",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-PR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-pe",
+  "orgao": "Polícia Civil do Estado de Pernambuco",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-PE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-pi",
+  "orgao": "Polícia Civil do Estado de Piauí",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-PI",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-rj",
+  "orgao": "Polícia Civil do Estado de Rio de Janeiro",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-RJ",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-rn",
+  "orgao": "Polícia Civil do Estado de Rio Grande do Norte",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-RN",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-rs",
+  "orgao": "Polícia Civil do Estado de Rio Grande do Sul",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-RS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-ro",
+  "orgao": "Polícia Civil do Estado de Rondônia",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-RO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-rr",
+  "orgao": "Polícia Civil do Estado de Roraima",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-RR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-sc",
+  "orgao": "Polícia Civil do Estado de Santa Catarina",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-SC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-sp",
+  "orgao": "Polícia Civil do Estado de São Paulo",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.policiacivil.sp.gov.br",
+  "estado_fonte": "por confirmar (não verificado nesta ronda)",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-se",
+  "orgao": "Polícia Civil do Estado de Sergipe",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da PC-SE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "pc-to",
+  "orgao": "Polícia Civil do Estado de Tocantins",
+  "grupo": "policias",
+  "carreiras": "Delegado, Agente/Investigador, Escrivão, Perito (varia)",
+  "banca": "Cebraspe (edital PC-TO 2026 na base)",
+  "fonte_oficial": "site oficial da PC-TO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "penal",
+   "processo-penal"
+  ],
+  "leis_ligadas": 364,
+  "regimento": "por-recolher",
+  "edital": "editais/cebraspe/pc-to-2026"
+ },
+ {
+  "slug": "stf",
+  "orgao": "Supremo Tribunal Federal",
+  "grupo": "tribunais",
+  "carreiras": "Ministro/Juiz (magistratura), Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.stf.jus.br",
+  "estado_fonte": "403 da VM em 2026-12-28 (bloqueado, declarado)",
+  "areas": [
+   "constitucional",
+   "processo-civil"
+  ],
+  "leis_ligadas": 330,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "stj",
+  "orgao": "Superior Tribunal de Justiça",
+  "grupo": "tribunais",
+  "carreiras": "Ministro/Juiz (magistratura), Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.stj.jus.br",
+  "estado_fonte": "verificada 200 em 2026-12-28",
+  "areas": [
+   "civil",
+   "processo-civil",
+   "penal"
+  ],
+  "leis_ligadas": 776,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tst",
+  "orgao": "Tribunal Superior do Trabalho",
+  "grupo": "tribunais",
+  "carreiras": "Ministro/Juiz (magistratura), Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tst.jus.br",
+  "estado_fonte": "202 da VM em 2026-12-28 (desafio, declarado)",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 813,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tse",
+  "orgao": "Tribunal Superior Eleitoral",
+  "grupo": "tribunais",
+  "carreiras": "Ministro/Juiz (magistratura), Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tse.jus.br",
+  "estado_fonte": "403 da VM em 2026-12-28 (bloqueado, declarado)",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 137,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "stm",
+  "orgao": "Superior Tribunal Militar",
+  "grupo": "tribunais",
+  "carreiras": "Ministro/Juiz (magistratura), Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.stm.jus.br",
+  "estado_fonte": "verificada 200 em 2026-12-28",
+  "areas": [
+   "militar",
+   "penal"
+  ],
+  "leis_ligadas": 1550,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trf-1",
+  "orgao": "Tribunal Regional Federal da 1ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Federal, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trf1.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "administrativo",
+   "tributario",
+   "previdenciario",
+   "civil"
+  ],
+  "leis_ligadas": 4123,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trf-2",
+  "orgao": "Tribunal Regional Federal da 2ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Federal, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trf2.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "administrativo",
+   "tributario",
+   "previdenciario",
+   "civil"
+  ],
+  "leis_ligadas": 4123,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trf-3",
+  "orgao": "Tribunal Regional Federal da 3ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Federal, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trf3.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "administrativo",
+   "tributario",
+   "previdenciario",
+   "civil"
+  ],
+  "leis_ligadas": 4123,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trf-4",
+  "orgao": "Tribunal Regional Federal da 4ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Federal, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trf4.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "administrativo",
+   "tributario",
+   "previdenciario",
+   "civil"
+  ],
+  "leis_ligadas": 4123,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trf-5",
+  "orgao": "Tribunal Regional Federal da 5ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Federal, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trf5.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "administrativo",
+   "tributario",
+   "previdenciario",
+   "civil"
+  ],
+  "leis_ligadas": 4123,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trf-6",
+  "orgao": "Tribunal Regional Federal da 6ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Federal, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trf6.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "administrativo",
+   "tributario",
+   "previdenciario",
+   "civil"
+  ],
+  "leis_ligadas": 4123,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-1",
+  "orgao": "Tribunal Regional do Trabalho da 1ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt1.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-2",
+  "orgao": "Tribunal Regional do Trabalho da 2ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt2.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-3",
+  "orgao": "Tribunal Regional do Trabalho da 3ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt3.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-4",
+  "orgao": "Tribunal Regional do Trabalho da 4ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt4.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-5",
+  "orgao": "Tribunal Regional do Trabalho da 5ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt5.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-6",
+  "orgao": "Tribunal Regional do Trabalho da 6ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt6.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-7",
+  "orgao": "Tribunal Regional do Trabalho da 7ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt7.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-8",
+  "orgao": "Tribunal Regional do Trabalho da 8ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt8.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-9",
+  "orgao": "Tribunal Regional do Trabalho da 9ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt9.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-10",
+  "orgao": "Tribunal Regional do Trabalho da 10ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt10.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-11",
+  "orgao": "Tribunal Regional do Trabalho da 11ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt11.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-12",
+  "orgao": "Tribunal Regional do Trabalho da 12ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt12.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-13",
+  "orgao": "Tribunal Regional do Trabalho da 13ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt13.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-14",
+  "orgao": "Tribunal Regional do Trabalho da 14ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt14.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-15",
+  "orgao": "Tribunal Regional do Trabalho da 15ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt15.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-16",
+  "orgao": "Tribunal Regional do Trabalho da 16ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt16.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-17",
+  "orgao": "Tribunal Regional do Trabalho da 17ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt17.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-18",
+  "orgao": "Tribunal Regional do Trabalho da 18ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt18.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-19",
+  "orgao": "Tribunal Regional do Trabalho da 19ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt19.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-20",
+  "orgao": "Tribunal Regional do Trabalho da 20ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt20.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-21",
+  "orgao": "Tribunal Regional do Trabalho da 21ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt21.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-22",
+  "orgao": "Tribunal Regional do Trabalho da 22ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt22.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "trt-23",
+  "orgao": "Tribunal Regional do Trabalho da 23ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "FCC (edital TRT-23 2026 na base)",
+  "fonte_oficial": "https://www.trt23.jus.br",
+  "estado_fonte": "verificada 200 em 2026-12-28",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": "editais/fcc/trt-23-2026"
+ },
+ {
+  "slug": "trt-24",
+  "orgao": "Tribunal Regional do Trabalho da 24ª Região",
+  "grupo": "tribunais",
+  "carreiras": "Juiz do Trabalho, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.trt24.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "trabalhista"
+  ],
+  "leis_ligadas": 820,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-ac",
+  "orgao": "Tribunal Regional Eleitoral de Acre",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-ac.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-ac",
+  "orgao": "Tribunal de Justiça de Acre",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-AC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-al",
+  "orgao": "Tribunal Regional Eleitoral de Alagoas",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-al.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-al",
+  "orgao": "Tribunal de Justiça de Alagoas",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-AL",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-ap",
+  "orgao": "Tribunal Regional Eleitoral de Amapá",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-ap.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-ap",
+  "orgao": "Tribunal de Justiça de Amapá",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-AP",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-am",
+  "orgao": "Tribunal Regional Eleitoral de Amazonas",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-am.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-am",
+  "orgao": "Tribunal de Justiça de Amazonas",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-AM",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-ba",
+  "orgao": "Tribunal Regional Eleitoral de Bahia",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-ba.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-ba",
+  "orgao": "Tribunal de Justiça de Bahia",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-BA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-ce",
+  "orgao": "Tribunal Regional Eleitoral de Ceará",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-ce.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-ce",
+  "orgao": "Tribunal de Justiça de Ceará",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-CE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-df",
+  "orgao": "Tribunal Regional Eleitoral de Distrito Federal",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-df.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-df",
+  "orgao": "Tribunal de Justiça do Distrito Federal e Territórios (TJDFT)",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-DF",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-es",
+  "orgao": "Tribunal Regional Eleitoral de Espírito Santo",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-es.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-es",
+  "orgao": "Tribunal de Justiça de Espírito Santo",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-ES",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-go",
+  "orgao": "Tribunal Regional Eleitoral de Goiás",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-go.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-go",
+  "orgao": "Tribunal de Justiça de Goiás",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-GO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-ma",
+  "orgao": "Tribunal Regional Eleitoral de Maranhão",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-ma.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-ma",
+  "orgao": "Tribunal de Justiça de Maranhão",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-MA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-mt",
+  "orgao": "Tribunal Regional Eleitoral de Mato Grosso",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-mt.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-mt",
+  "orgao": "Tribunal de Justiça de Mato Grosso",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-MT",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-ms",
+  "orgao": "Tribunal Regional Eleitoral de Mato Grosso do Sul",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-ms.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-ms",
+  "orgao": "Tribunal de Justiça de Mato Grosso do Sul",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-MS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-mg",
+  "orgao": "Tribunal Regional Eleitoral de Minas Gerais",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-mg.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-mg",
+  "orgao": "Tribunal de Justiça de Minas Gerais",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-MG",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-pa",
+  "orgao": "Tribunal Regional Eleitoral de Pará",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-pa.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-pa",
+  "orgao": "Tribunal de Justiça de Pará",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-PA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-pb",
+  "orgao": "Tribunal Regional Eleitoral de Paraíba",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-pb.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-pb",
+  "orgao": "Tribunal de Justiça de Paraíba",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-PB",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-pr",
+  "orgao": "Tribunal Regional Eleitoral de Paraná",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-pr.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-pr",
+  "orgao": "Tribunal de Justiça de Paraná",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-PR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-pe",
+  "orgao": "Tribunal Regional Eleitoral de Pernambuco",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-pe.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-pe",
+  "orgao": "Tribunal de Justiça de Pernambuco",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-PE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-pi",
+  "orgao": "Tribunal Regional Eleitoral de Piauí",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-pi.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-pi",
+  "orgao": "Tribunal de Justiça de Piauí",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-PI",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-rj",
+  "orgao": "Tribunal Regional Eleitoral de Rio de Janeiro",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-rj.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-rj",
+  "orgao": "Tribunal de Justiça de Rio de Janeiro",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-RJ",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-rn",
+  "orgao": "Tribunal Regional Eleitoral de Rio Grande do Norte",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-rn.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-rn",
+  "orgao": "Tribunal de Justiça de Rio Grande do Norte",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-RN",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-rs",
+  "orgao": "Tribunal Regional Eleitoral de Rio Grande do Sul",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-rs.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-rs",
+  "orgao": "Tribunal de Justiça de Rio Grande do Sul",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-RS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-ro",
+  "orgao": "Tribunal Regional Eleitoral de Rondônia",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-ro.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-ro",
+  "orgao": "Tribunal de Justiça de Rondônia",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-RO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-rr",
+  "orgao": "Tribunal Regional Eleitoral de Roraima",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-rr.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-rr",
+  "orgao": "Tribunal de Justiça de Roraima",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-RR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-sc",
+  "orgao": "Tribunal Regional Eleitoral de Santa Catarina",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-sc.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-sc",
+  "orgao": "Tribunal de Justiça de Santa Catarina",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-SC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-sp",
+  "orgao": "Tribunal Regional Eleitoral de São Paulo",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-sp.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-sp",
+  "orgao": "Tribunal de Justiça de São Paulo",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-SP",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-se",
+  "orgao": "Tribunal Regional Eleitoral de Sergipe",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-se.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-se",
+  "orgao": "Tribunal de Justiça de Sergipe",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-SE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tre-to",
+  "orgao": "Tribunal Regional Eleitoral de Tocantins",
+  "grupo": "tribunais",
+  "carreiras": "Juiz Eleitoral, Analista Judiciário, Técnico Judiciário",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.tre-to.jus.br",
+  "estado_fonte": "padrão oficial por confirmar",
+  "areas": [
+   "eleitoral"
+  ],
+  "leis_ligadas": 155,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tj-to",
+  "orgao": "Tribunal de Justiça de Tocantins",
+  "grupo": "tribunais",
+  "carreiras": "Juiz de Direito, Analista Judiciário, Técnico Judiciário, Oficial de Justiça",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TJ-TO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "civil",
+   "penal",
+   "processo-civil",
+   "familia-sucessoes"
+  ],
+  "leis_ligadas": 1120,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tcu",
+  "orgao": "Tribunal de Contas da União",
+  "grupo": "tribunais",
+  "carreiras": "Ministro, Auditor Federal de Controle Externo, Técnico Federal de Controle Externo",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://portal.tcu.gov.br",
+  "estado_fonte": "verificada 200 em 2026-12-28",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4270,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-ac",
+  "orgao": "Tribunal de Contas do Estado de Acre",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-AC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-al",
+  "orgao": "Tribunal de Contas do Estado de Alagoas",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-AL",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-ap",
+  "orgao": "Tribunal de Contas do Estado de Amapá",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-AP",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-am",
+  "orgao": "Tribunal de Contas do Estado de Amazonas",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-AM",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-ba",
+  "orgao": "Tribunal de Contas do Estado de Bahia",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-BA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-ce",
+  "orgao": "Tribunal de Contas do Estado de Ceará",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-CE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-df",
+  "orgao": "Tribunal de Contas do Distrito Federal (TCDF)",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-DF",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-es",
+  "orgao": "Tribunal de Contas do Estado de Espírito Santo",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-ES",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-go",
+  "orgao": "Tribunal de Contas do Estado de Goiás",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-GO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-ma",
+  "orgao": "Tribunal de Contas do Estado de Maranhão",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-MA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-mt",
+  "orgao": "Tribunal de Contas do Estado de Mato Grosso",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-MT",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-ms",
+  "orgao": "Tribunal de Contas do Estado de Mato Grosso do Sul",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-MS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-mg",
+  "orgao": "Tribunal de Contas do Estado de Minas Gerais",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-MG",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-pa",
+  "orgao": "Tribunal de Contas do Estado de Pará",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-PA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-pb",
+  "orgao": "Tribunal de Contas do Estado de Paraíba",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-PB",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-pr",
+  "orgao": "Tribunal de Contas do Estado de Paraná",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-PR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-pe",
+  "orgao": "Tribunal de Contas do Estado de Pernambuco",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-PE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-pi",
+  "orgao": "Tribunal de Contas do Estado de Piauí",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-PI",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-rj",
+  "orgao": "Tribunal de Contas do Estado de Rio de Janeiro",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-RJ",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-rn",
+  "orgao": "Tribunal de Contas do Estado de Rio Grande do Norte",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-RN",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-rs",
+  "orgao": "Tribunal de Contas do Estado de Rio Grande do Sul",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-RS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-ro",
+  "orgao": "Tribunal de Contas do Estado de Rondônia",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-RO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-rr",
+  "orgao": "Tribunal de Contas do Estado de Roraima",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-RR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-sc",
+  "orgao": "Tribunal de Contas do Estado de Santa Catarina",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-SC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-sp",
+  "orgao": "Tribunal de Contas do Estado de São Paulo",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-SP",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-se",
+  "orgao": "Tribunal de Contas do Estado de Sergipe",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-SE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "tce-to",
+  "orgao": "Tribunal de Contas do Estado de Tocantins",
+  "grupo": "tribunais",
+  "carreiras": "Conselheiro, Auditor de Controle Externo, Analista/Técnico",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial do TCE-TO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "financeiro-orcamentario",
+   "administrativo"
+  ],
+  "leis_ligadas": 4315,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "senado-federal",
+  "orgao": "Senado Federal",
+  "grupo": "legislativas",
+  "carreiras": "Consultor Legislativo, Analista Legislativo, Técnico Legislativo, Policial Legislativo",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.senado.leg.br",
+  "estado_fonte": "inacessível da VM (000) em 2026-12-28, declarado",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1134,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-dos-deputados",
+  "orgao": "Câmara dos Deputados",
+  "grupo": "legislativas",
+  "carreiras": "Consultor Legislativo, Analista Legislativo, Técnico Legislativo, Policial Legislativo",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "https://www.camara.leg.br",
+  "estado_fonte": "inacessível da VM (000) em 2026-12-28, declarado",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1066,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-ac",
+  "orgao": "Assembleia Legislativa de Acre",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-AC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-ac",
+  "orgao": "Câmara Municipal de Rio Branco (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Rio Branco",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-al",
+  "orgao": "Assembleia Legislativa de Alagoas",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-AL",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-al",
+  "orgao": "Câmara Municipal de Maceió (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Maceió",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-ap",
+  "orgao": "Assembleia Legislativa de Amapá",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-AP",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-ap",
+  "orgao": "Câmara Municipal de Macapá (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Macapá",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-am",
+  "orgao": "Assembleia Legislativa de Amazonas",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-AM",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-am",
+  "orgao": "Câmara Municipal de Manaus (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Manaus",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-ba",
+  "orgao": "Assembleia Legislativa de Bahia",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-BA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-ba",
+  "orgao": "Câmara Municipal de Salvador (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Salvador",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-ce",
+  "orgao": "Assembleia Legislativa de Ceará",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-CE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-ce",
+  "orgao": "Câmara Municipal de Fortaleza (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Fortaleza",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "cl-df",
+  "orgao": "Câmara Legislativa do Distrito Federal",
+  "grupo": "legislativas",
+  "carreiras": "Consultor Legislativo, Analista/Técnico Legislativo",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da CLDF",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-df",
+  "orgao": "Câmara Municipal de Brasília (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Brasília",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-es",
+  "orgao": "Assembleia Legislativa de Espírito Santo",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-ES",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-es",
+  "orgao": "Câmara Municipal de Vitória (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Vitória",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-go",
+  "orgao": "Assembleia Legislativa de Goiás",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-GO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-go",
+  "orgao": "Câmara Municipal de Goiânia (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Goiânia",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-ma",
+  "orgao": "Assembleia Legislativa de Maranhão",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-MA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-ma",
+  "orgao": "Câmara Municipal de São Luís (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de São Luís",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-mt",
+  "orgao": "Assembleia Legislativa de Mato Grosso",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-MT",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-mt",
+  "orgao": "Câmara Municipal de Cuiabá (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Cuiabá",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-ms",
+  "orgao": "Assembleia Legislativa de Mato Grosso do Sul",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-MS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-ms",
+  "orgao": "Câmara Municipal de Campo Grande (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Campo Grande",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-mg",
+  "orgao": "Assembleia Legislativa de Minas Gerais",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-MG",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-mg",
+  "orgao": "Câmara Municipal de Belo Horizonte (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Belo Horizonte",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-pa",
+  "orgao": "Assembleia Legislativa de Pará",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-PA",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-pa",
+  "orgao": "Câmara Municipal de Belém (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Belém",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-pb",
+  "orgao": "Assembleia Legislativa de Paraíba",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-PB",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-pb",
+  "orgao": "Câmara Municipal de João Pessoa (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de João Pessoa",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-pr",
+  "orgao": "Assembleia Legislativa de Paraná",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-PR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-pr",
+  "orgao": "Câmara Municipal de Curitiba (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Curitiba",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-pe",
+  "orgao": "Assembleia Legislativa de Pernambuco",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-PE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-pe",
+  "orgao": "Câmara Municipal de Recife (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Recife",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-pi",
+  "orgao": "Assembleia Legislativa de Piauí",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-PI",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-pi",
+  "orgao": "Câmara Municipal de Teresina (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Teresina",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-rj",
+  "orgao": "Assembleia Legislativa de Rio de Janeiro",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-RJ",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-rj",
+  "orgao": "Câmara Municipal de Rio de Janeiro (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Rio de Janeiro",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-rn",
+  "orgao": "Assembleia Legislativa de Rio Grande do Norte",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-RN",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-rn",
+  "orgao": "Câmara Municipal de Natal (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Natal",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-rs",
+  "orgao": "Assembleia Legislativa de Rio Grande do Sul",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-RS",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-rs",
+  "orgao": "Câmara Municipal de Porto Alegre (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Porto Alegre",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-ro",
+  "orgao": "Assembleia Legislativa de Rondônia",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-RO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-ro",
+  "orgao": "Câmara Municipal de Porto Velho (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Porto Velho",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-rr",
+  "orgao": "Assembleia Legislativa de Roraima",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-RR",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-rr",
+  "orgao": "Câmara Municipal de Boa Vista (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Boa Vista",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-sc",
+  "orgao": "Assembleia Legislativa de Santa Catarina",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-SC",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-sc",
+  "orgao": "Câmara Municipal de Florianópolis (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Florianópolis",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-sp",
+  "orgao": "Assembleia Legislativa de São Paulo",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-SP",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-sp",
+  "orgao": "Câmara Municipal de São Paulo (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de São Paulo",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-se",
+  "orgao": "Assembleia Legislativa de Sergipe",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-SE",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-se",
+  "orgao": "Câmara Municipal de Aracaju (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Aracaju",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "al-to",
+  "orgao": "Assembleia Legislativa de Tocantins",
+  "grupo": "legislativas",
+  "carreiras": "Consultor/Analista Legislativo, Técnico Legislativo, Procurador",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da AL-TO",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1005,
+  "regimento": "por-recolher",
+  "edital": null
+ },
+ {
+  "slug": "camara-to",
+  "orgao": "Câmara Municipal de Palmas (capital)",
+  "grupo": "legislativas",
+  "carreiras": "Analista/Técnico Legislativo, Procurador, Consultor",
+  "banca": "por confirmar no edital vigente",
+  "fonte_oficial": "site oficial da Câmara de Palmas",
+  "estado_fonte": "por recolher",
+  "areas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "leis_ligadas": 1004,
+  "regimento": "por-recolher",
+  "edital": null
+ }
+]

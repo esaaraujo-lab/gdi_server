@@ -45,11 +45,11 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-29T00:41:32Z · 45593 arquivos · 280 sub-masters · raiz 2608 bytes
+Gerado em 2026-12-29T01:24:40Z · 45805 arquivos · 280 sub-masters · raiz 2608 bytes
 
 | Ramo | Arquivos | Sub-master | Índices do ramo |
 |---|---|---|---|
-| `staging/bancas/` | 1222 | `staging/bancas/INDICE-MASTER.json` | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
+| `staging/bancas/` | 1434 | `staging/bancas/INDICE-MASTER.json` | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
 | `staging/core/` | 2 | `staging/core/INDICE-MASTER.json` | `staging/core/INDICE.md` |
 | `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-MASTER.json` | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
 | `staging/fitness-biblioteca/` | 632 | `staging/fitness-biblioteca/INDICE-MASTER.json` | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |

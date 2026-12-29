@@ -18,6 +18,11 @@ divergência, vale este índice e os ficheiros ligados.
 4. Sem ficheiro do exame, usa o **perfil geral da banca** (ponto de
    partida, incidência genérica) — e o plano diz isso na nota.
 
+
+## Slugs por concurso/órgão (2026-12-28)
+
+205 slugs em [concursos/INDICE.md](concursos/INDICE.md): polícias 32 (PF, PRF, polícias civis pc-<uf> incl. pc-sp/pc-df, delegado, polícia-df), tribunais 117 (STF/STJ/TST/TSE/STM, TRF 1-6, TRT 1-24, TRE/TJ/TCE por UF, TCU), casas legislativas 56 (Senado, Câmara, assembleias/CLDF, câmaras das capitais). Cada cartão liga leis relevantes, disciplinas/questões, doutrinas, julgados e edital quando existe; regimento interno por recolher da fonte oficial apontada.
+
 ## Roteamento — sinais do edital → ficheiro
 
 | Sinais no edital / nome do concurso | Banca | Exame | Ficheiro |
@@ -128,3 +133,4 @@ Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../
 
 - [`cesgranrio/`](cesgranrio/)
 - [`colecao-500k/`](colecao-500k/)
+- [`concursos/`](concursos/)

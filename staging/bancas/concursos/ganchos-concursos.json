@@ -1,0 +1,4578 @@
+{
+ "policia-federal": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal",
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-penal",
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1148
+ },
+ "policia-rodoviaria-federal": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica",
+   "legislacao-de-transito"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-penal",
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1644
+ },
+ "policias-civis": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "delegado": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica",
+   "direito-civil"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal",
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-penal",
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": "editais/cebraspe/pc-to-2026",
+  "leis": 564
+ },
+ "policia-df": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1593
+ },
+ "pc-ac": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-al": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-ap": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-am": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-ba": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-ce": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-df": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-es": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-go": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-ma": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-mt": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-ms": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-mg": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-pa": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-pb": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-pr": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-pe": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-pi": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-rj": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-rn": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-rs": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-ro": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-rr": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-sc": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-sp": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-se": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 364
+ },
+ "pc-to": {
+  "disciplinas": [
+   "direito-penal",
+   "direito-processual-penal",
+   "direito-constitucional",
+   "direito-administrativo",
+   "legislacao-especial",
+   "lingua-portuguesa",
+   "informatica"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal",
+   "processo-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": "editais/cebraspe/pc-to-2026",
+  "leis": 364
+ },
+ "stf": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": "stf",
+  "edital": null,
+  "leis": 330
+ },
+ "stj": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": "stj",
+  "edital": null,
+  "leis": 776
+ },
+ "tst": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": "tst",
+  "edital": null,
+  "leis": 813
+ },
+ "tse": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": "tse",
+  "edital": null,
+  "leis": 137
+ },
+ "stm": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1550
+ },
+ "trf-1": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-tributario",
+   "direito-previdenciario"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo",
+   "direito-tributario"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4123
+ },
+ "trf-2": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-tributario",
+   "direito-previdenciario"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo",
+   "direito-tributario"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4123
+ },
+ "trf-3": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-tributario",
+   "direito-previdenciario"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo",
+   "direito-tributario"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4123
+ },
+ "trf-4": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-tributario",
+   "direito-previdenciario"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo",
+   "direito-tributario"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4123
+ },
+ "trf-5": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-tributario",
+   "direito-previdenciario"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo",
+   "direito-tributario"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4123
+ },
+ "trf-6": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-tributario",
+   "direito-previdenciario"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo",
+   "direito-tributario"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4123
+ },
+ "trt-1": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-2": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-3": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-4": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-5": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-6": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-7": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-8": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-9": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-10": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-11": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-12": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-13": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-14": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-15": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-16": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-17": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-18": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-19": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-20": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-21": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-22": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "trt-23": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": "editais/fcc/trt-23-2026",
+  "leis": 820
+ },
+ "trt-24": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-do-trabalho",
+   "direito-processual-do-trabalho"
+  ],
+  "jurisprudencia": [
+   "direito-do-trabalho"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 820
+ },
+ "tre-ac": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-ac": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-al": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-al": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-ap": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-ap": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-am": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-am": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-ba": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-ba": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-ce": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-ce": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-df": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-df": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-es": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-es": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-go": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-go": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-ma": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-ma": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-mt": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-mt": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-ms": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-ms": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-mg": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-mg": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-pa": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-pa": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-pb": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-pb": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-pr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-pr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-pe": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-pe": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-pi": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-pi": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-rj": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-rj": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-rn": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-rn": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-rs": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-rs": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-ro": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-ro": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-rr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-rr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-sc": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-sc": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-sp": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-sp": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-se": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-se": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tre-to": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-eleitoral"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-eleitoral"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 155
+ },
+ "tj-to": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-penal",
+   "direito-processual-penal"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "direito-civil",
+   "processo-civil",
+   "direito-penal"
+  ],
+  "jurisprudencia": [
+   "direito-civil",
+   "direito-penal"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1120
+ },
+ "tcu": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria",
+   "direito-financeiro"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": "tcu",
+  "edital": null,
+  "leis": 4270
+ },
+ "tce-ac": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-al": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-ap": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-am": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-ba": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-ce": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-df": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-es": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-go": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-ma": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-mt": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-ms": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-mg": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-pa": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-pb": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-pr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-pe": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-pi": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-rj": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-rn": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-rs": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-ro": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-rr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-sc": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-sp": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-se": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "tce-to": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "direito-civil",
+   "direito-processual-civil",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "administracao-financeira-e-orcamentaria"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-administrativo"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 4315
+ },
+ "senado-federal": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1134
+ },
+ "camara-dos-deputados": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia",
+   "direito-constitucional-e-regimento-interno-da-camara-dos-deputados"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional",
+   "administrativo"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1066
+ },
+ "al-ac": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-ac": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-al": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-al": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-ap": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-ap": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-am": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-am": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-ba": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-ba": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-ce": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-ce": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "cl-df": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-df": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-es": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-es": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-go": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-go": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-ma": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-ma": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-mt": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-mt": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-ms": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-ms": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-mg": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-mg": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-pa": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-pa": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-pb": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-pb": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-pr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-pr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-pe": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-pe": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-pi": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-pi": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-rj": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-rj": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-rn": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-rn": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-rs": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-rs": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-ro": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-ro": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-rr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-rr": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-sc": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-sc": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-sp": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-sp": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-se": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-se": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ },
+ "al-to": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1005
+ },
+ "camara-to": {
+  "disciplinas": [
+   "direito-constitucional",
+   "direito-administrativo",
+   "conhecimentos-especificos-processo-legislativo",
+   "lingua-portuguesa",
+   "informatica",
+   "arquivologia"
+  ],
+  "disciplinas_sem_cartao": [],
+  "doutrinas": [
+   "constitucional"
+  ],
+  "jurisprudencia": [
+   "direito-constitucional"
+  ],
+  "julgados": null,
+  "edital": null,
+  "leis": 1004
+ }
+}
