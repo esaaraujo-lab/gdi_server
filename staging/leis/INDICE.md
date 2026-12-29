@@ -239,6 +239,20 @@ ficheiro ou fora do acervo.
 - Estaduais/municipais: inventário contado; catálogo por UF/município
   monta-se quando houver procura (mesma convenção de nomes).
 
+## Legislação relevante — advogada e juiz (2026-12-28)
+
+Ramificação completa em [`relevantes/INDICE.md`](relevantes/INDICE.md):
+**15.230 normas federais primárias mapeadas em 25 áreas jurídicas**
+(lei, lei complementar, decreto-lei, emenda constitucional, constituição)
+de 16.929 inventariadas da fonte Licitei/leis (232.863 normas no total;
+100.050 federais). Classificação iterada por ementa/palavras/texto inicial/
+lei alterada citada; 1.699 por classificar com motivo declarado em
+`relevantes/por-classificar.md`. Índice máquina
+`relevantes/indice-relevantes-01.json` … `-04.json` (4 fatias, 16.929 registos) para cruzamento das personas com
+julgados/doutrinas/questões por disciplina. Vigência só nos 49 registos
+verificados; resto `nao-verificada`. Fila seguinte: decretos regulamentares
+(76.448), medidas provisórias (5.073), estaduais/municipais.
+
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
 - Nós `lei:*`: [58 em ganchos.json](ganchos.json) · [MAPA-146.md](MAPA-146.md) (antigo→novo, contagens).
