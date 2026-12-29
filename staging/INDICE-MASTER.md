@@ -45,7 +45,7 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-29T18:06:03Z · 45820 arquivos · 280 sub-masters · raiz 2608 bytes
+Gerado em 2026-12-29T20:03:24Z · 45820 arquivos · 280 sub-masters · raiz 2608 bytes
 
 | Ramo | Arquivos | Sub-master | Índices do ramo |
 |---|---|---|---|

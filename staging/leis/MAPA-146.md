@@ -2,15 +2,15 @@
 
 Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json` (`lei:<numero>-<ano>`, CF: `lei:constituicao-1988`).
 
-- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **49**.
-- Depois: **58 nós** `lei:*` em `ganchos.json`; 46 com vigência registada, 12 sem registo (declarado, nunca presumido).
+- Antes: catálogo em `INDICE.md` = **58 leis**; registos em `VIGENCIA.md` = **51**.
+- Depois: **58 nós** `lei:*` em `ganchos.json`; 48 com vigência registada, 10 sem registo (declarado, nunca presumido).
 - Relacionados deriváveis dos cartões/ALIASES: **1 lei(s)**; 57 com vazio declarado.
 
 ## Divergências (números medidos, nada corrigido à mão)
 
-- Resumo do INDICE reclama 49 registos de vigência; a tabela de VIGENCIA.md tem 49 linhas de dados.
+- Resumo do INDICE reclama 51 registos de vigência; a tabela de VIGENCIA.md tem 51 linhas de dados.
 - Registos de vigência sem entrada no catálogo do INDICE: Lei nº 10.257/2001 (parcialmente-alterada); Lei nº 8.072/1990 (parcialmente-alterada); Lei nº 9.613/1998 (parcialmente-alterada).
-- Leis do catálogo sem registo de vigência: 12.
+- Leis do catálogo sem registo de vigência: 10.
 
 ## Mapa antigo → novo
 
@@ -64,7 +64,7 @@ Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json`
 | Lei nº 6.404/1976 — `federal/br-federal-lei-1976-12-15-6404.md` | `lei:6404-1976` | sem registo | — (vazio declarado) |
 | Lei nº 9.279/1996 — `federal/br-federal-lei-1996-05-14-9279.md` | `lei:9279-1996` | sem registo | — (vazio declarado) |
 | Lei nº 9.610/1998 — `federal/br-federal-lei-1998-02-19-9610.md` | `lei:9610-1998` | sem registo | — (vazio declarado) |
-| Lei nº 8.245/1991 — `federal/br-federal-lei-1991-10-18-8245.md` | `lei:8245-1991` | sem registo | — (vazio declarado) |
+| Lei nº 8.245/1991 — `federal/br-federal-lei-1991-10-18-8245.md` | `lei:8245-1991` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 10.520/2002 — `federal/br-federal-lei-2002-07-17-10520.md` | `lei:10520-2002` | revogada | — (vazio declarado) |
 | Lei nº 13.146/2015 — `federal/br-federal-lei-2015-07-06-13146.md` | `lei:13146-2015` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 9.307/1996 — `federal/br-federal-lei-1996-09-23-9307.md` | `lei:9307-1996` | sem registo | — (vazio declarado) |
@@ -72,5 +72,5 @@ Originais intactos; só aditivos gerados. Nó estável por lei em `ganchos.json`
 | Lei nº 11.101/2005 — `federal/br-federal-lei-2005-02-09-11101.md` | `lei:11101-2005` | sem registo | — (vazio declarado) |
 | Lei nº 6.015/1973 — `federal/br-federal-lei-1973-12-31-6015.md` | `lei:6015-1973` | sem registo | — (vazio declarado) |
 | Decreto-Lei nº 201/1967 — `federal/br-federal-decreto-lei-1967-02-27-201.md` | `lei:201-1967` | sem registo | — (vazio declarado) |
-| Lei nº 9.296/1996 — `federal/br-federal-lei-1996-07-24-9296.md` | `lei:9296-1996` | sem registo | — (vazio declarado) |
+| Lei nº 9.296/1996 — `federal/br-federal-lei-1996-07-24-9296.md` | `lei:9296-1996` | parcialmente-alterada | — (vazio declarado) |
 | Lei nº 13.675/2018 — `federal/br-federal-lei-2018-06-11-13675.md` | `lei:13675-2018` | sem registo | — (vazio declarado) |

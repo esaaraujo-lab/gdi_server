@@ -11,7 +11,7 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > desta base é apresentada como "em vigor" sem verificação na fonte
 > oficial — ver [VIGENCIA.md](VIGENCIA.md).
 >
-> **Verificado até agora (2026-12-28 — 49 registos):** Lei nº 8.666/1993 **revogada**
+> **Verificado até agora (2026-12-29 — 51 registos):** Lei nº 8.666/1993 **revogada**
 > (30/12/2023, art. 193, II, Lei 14.133/2021); Lei nº 10.520/2002
 > **revogada** (30/12/2023, mesmo fundamento); Lei nº 14.133/2021
 > **em vigor**; Lei nº 5.869/1973 (CPC/1973) **revogada** (18/03/2016,
@@ -82,7 +82,11 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > publicação, art. 27); Lei nº 9.455/1997 (Tortura) **em vigor,
 > parcialmente alterada** (desde a publicação, art. 3º); Lei nº
 > 4.320/1964 (Normas de Direito Financeiro) **em vigor, parcialmente
-> alterada** (efeitos desde 01/01/1964/01/01/1965, art. 114). As Leis nº 8.072/1990, 9.613/1998 e
+> alterada** (efeitos desde 01/01/1964/01/01/1965, art. 114); Lei nº
+> 9.296/1996 (Interceptação telefónica) **em vigor, parcialmente
+> alterada** (desde a publicação, art. 11); Lei nº 8.245/1991 (Lei do
+> Inquilinato) **em vigor, parcialmente alterada** (desde 20/12/1991,
+> art. 89). As Leis nº 8.072/1990, 9.613/1998 e
 > 10.257/2001 ainda não têm caminho confirmado no catálogo de 58 abaixo.
 > Detalhe e fontes em [VIGENCIA.md](VIGENCIA.md).
 
@@ -235,7 +239,7 @@ ficheiro ou fora do acervo.
 - Catálogo federal principal: **montado** (58 caminhos verificados).
 - Textos integrais: **não** descarregados em massa — só os 3 exemplos
   de formato em `exemplos/`. Cada texto entra por raw, sob pedido.
-- Vigência lei a lei: **em curso** — 49 leis verificadas (ver VIGENCIA.md; última ronda 2026-12-28: Tortura 9.455/1997 e Normas de Direito Financeiro 4.320/1964, ambas `parcialmente-alterada`); próximos da fila: Lei nº 9.296/1996 (Interceptação telefónica) e Lei nº 8.245/1991 (Lei do Inquilinato). As Leis nº 8.072/1990, 9.613/1998 e 10.257/2001 têm vigência verificada mas ainda não têm caminho de catálogo confirmado neste índice. Desenho e registos em VIGENCIA.md.
+- Vigência lei a lei: **em curso** — 51 leis verificadas (ver VIGENCIA.md; última ronda 2026-12-29: Interceptação telefónica 9.296/1996 e Lei do Inquilinato 8.245/1991, ambas `parcialmente-alterada`); próximos da fila: Lei nº 11.101/2005 (Falências e recuperação de empresas) e Lei nº 6.015/1973 (Registros Públicos). As Leis nº 8.072/1990, 9.613/1998 e 10.257/2001 têm vigência verificada mas ainda não têm caminho de catálogo confirmado neste índice. Desenho e registos em VIGENCIA.md.
 - Estaduais/municipais: inventário contado; catálogo por UF/município
   monta-se quando houver procura (mesma convenção de nomes).
 
@@ -249,7 +253,7 @@ de 16.929 inventariadas da fonte Licitei/leis (232.863 normas no total;
 lei alterada citada; 1.699 por classificar com motivo declarado em
 `relevantes/por-classificar.md`. Índice máquina
 `relevantes/indice-relevantes-01.json` … `-04.json` (4 fatias, 16.929 registos) para cruzamento das personas com
-julgados/doutrinas/questões por disciplina. Vigência só nos 49 registos
+julgados/doutrinas/questões por disciplina. Vigência só nos 51 registos
 verificados; resto `nao-verificada`. Fila seguinte: decretos regulamentares
 (76.448), medidas provisórias (5.073), estaduais/municipais.
 
