@@ -715,6 +715,21 @@ fichas: 263
 | vovo-golfe-idosos-saude.md | 60+ | vovo | idosos, golfe, passos, actividade fisica, cognicao |
 | vovo-leitura-cognicao-demencia.md | 60+ | vovo | idosos, leitura, cognicao, demencia, reserva cognitiva |
 | vovo-parar-conduzir-depressao.md | 60+ | vovo | idosos, conducao, parar de conduzir, depressao, mobilidade |
+| corpo-epicondilite-lateral-cotovelo-tenista.md | corpo/movimento | bibi, vovo | epicondilite lateral, cotovelo de tenista, tendinopatia, exercicio, infiltracao |
+| corpo-metatarsalgia-orteses-exercicio.md | corpo/movimento | bibi, vovo | metatarsalgia, dor antepe, ortese, palmilha, pad metatarsal |
+| nutri-banana-potassio-pressao.md | nutrição | bibi, vovo | banana, potassio, pressao arterial, hipertensao |
+| nutri-manga-glicemia.md | nutrição | bibi, vovo | manga, glicemia, pre-diabetes, insulina, fruta |
+| nutri-uva-polifenois-pressao.md | nutrição | bibi, vovo | uva, polifenois, pressao arterial, passas, extracto semente |
+| sup-beta-glucano-levedura-imunidade.md | suplementos | bibi, vovo | beta-glucano, levedura, imunidade, infeccao respiratoria, constipacao |
+| sup-erva-cidreira-ansiedade-cognicao.md | suplementos | bibi, vovo | erva-cidreira, melissa, ansiedade, cognicao, sono |
+| sup-oleo-primula-borragem-eczema.md | suplementos | bibi, vovo | oleo de primula, oleo de borragem, eczema, dermatite atopica, gla |
+| sup-passiflora-ansiedade.md | suplementos | bibi, vovo | passiflora, maracuja, ansiedade, sono, erva |
+| treino-artes-marciais-idosos.md | treino | vovo | artes marciais, idosos, taekwondo, karate, mobilidade, equilibrio |
+| treino-exercicio-hipotiroidismo.md | treino | bibi, vovo | hipotiroidismo, exercicio, tiroide, fadiga, qualidade de vida |
+| treino-remo-ergometro-idosos.md | treino | vovo | remo, ergometro, idosos, capacidade aerobica, vo2 |
+| vovo-aprendizagem-lingua-cognicao.md | 60+ | vovo | lingua estrangeira, idosos, cognicao, memoria, aprendizagem |
+| vovo-teatro-drama-idosos-bem-estar.md | 60+ | vovo | teatro, drama, idosos, bem-estar, depressao, solidao |
+| vovo-xadrez-cognicao-demencia.md | 60+ | vovo | xadrez, idosos, cognicao, demencia, jogos tabuleiro, humor |
 
 ## Regras de uso (resumo — o desenho manda)
 

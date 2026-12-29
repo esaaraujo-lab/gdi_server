@@ -10,13 +10,13 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-28
-total: **627 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-29
+total: **642 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01 + 15 da ronda diária de 2026-12-26 15:01 + 15 da ronda diária de 2026-12-27 15:01 + 15 da ronda diária de 2026-12-28 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01 + 15 da ronda diária de 2026-12-26 15:01 + 15 da ronda diária de 2026-12-27 15:01 + 15 da ronda diária de 2026-12-28 15:01 + 15 da ronda diária de 2026-12-29 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +156,18 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-29 15:01 (rotação: passiflora, erva-cidreira, beta-glucano de levedura, óleos de prímula/borragem, banana/potássio, uva/polifenóis, manga, cotovelo de tenista, metatarsalgia, exercício no hipotiroidismo, remo ergómetro em idosos, artes marciais em idosos, xadrez, aprendizagem de língua, teatro/drama em idosos)
+
+**+15 fichas** (biblioteca de 627 → 642 fichas; 26.324 bytes novos). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos:** não atacados nesta rotação — disponibilidade Glemway (30 dez/jan) e lançamentos UE do Foundayo continuam pendentes para a ronda seguinte (hoje é 29 dez, antes da janela anunciada).
+
+**Suplementos (4):** `sup-passiflora-ansiedade` (🟡 ensaios pequenos; ❌ meta-análise em rede nula), `sup-erva-cidreira-ansiedade-cognicao` (🟡 SMD −0,98/−0,47 heterogeneidade alta; ❌ cognição longo prazo), `sup-beta-glucano-levedura-imunidade` (🟡 OR 0,35 meta-análise; ensaios grandes nulos no primário), `sup-oleo-primula-borragem-eczema` (❌ Cochrane 27 estudos).
+
+**Nutrição (3):** `nutri-banana-potassio-pressao` (🟡 potássio −3,5/−2,0 mmHg em hipertensos, extrapolação; ❌ banana directa), `nutri-uva-polifenois-pressao` (🟡 sistólica −3,2 mmHg certeza baixa), `nutri-manga-glicemia` (🟡 ECR n=23, certeza muito baixa).
+
+**Treino/Corpo/Idosos (8):** `corpo-epicondilite-lateral-cotovelo-tenista` (✅ exercício ganha a 1 ano; injecção recidiva 54%), `corpo-metatarsalgia-orteses-exercicio` (🟡 ortoses; ❌ personalizadas > simples), `treino-exercicio-hipotiroidismo` (🟡 saúde física/mental; ❌ TSH), `treino-remo-ergometro-idosos` (🟡 VO2 pico), `treino-artes-marciais-idosos` (🟡 mobilidade, certeza baixa; ❌ quedas), `vovo-xadrez-cognicao-demencia` (🟡 humor SMD −0,48; ❌ cognição/prevenção), `vovo-aprendizagem-lingua-cognicao` (❌ maior ECR nulo p/ memória), `vovo-teatro-drama-idosos-bem-estar` (🟡 sinais pequenos; ❌ eficácia estabelecida).
+
+**Ficam para a ronda seguinte:** medicamentos (disponibilidade real Glemway 30 dez/jan; lançamentos UE do Foundayo; TRIUMPH/TRANSCEND artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (passiflora, cotovelo de tenista, banana).
 
 ## Ronda diária — 2026-12-28 15:01 (rotação: biotina, diosmina/hesperidina, eleuterococo, cranberry, D-manose, bromelina, morango, espinafre, vertigem posicional/Epley, boxe no Parkinson, golfe em idosos, escalada na depressão, leitura em idosos, parar de conduzir, exercício na fibrose cística)
 
