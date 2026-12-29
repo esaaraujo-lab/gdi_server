@@ -1,0 +1,175 @@
+{
+ "gerado": "2026-12-28 interconexao",
+ "total_mapeadas": 15230,
+ "por_classificar": 1699,
+ "areas": {
+  "administrativo": {
+   "leis": 792,
+   "disciplina": "direito-administrativo",
+   "doutrina": "administrativo",
+   "jurisprudencia_materia": "direito-administrativo",
+   "indice_area": "leis-db/relevantes/administrativo-01.md"
+  },
+  "agrario": {
+   "leis": 217,
+   "disciplina": null,
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": "leis-db/relevantes/agrario-01.md"
+  },
+  "ambiental": {
+   "leis": 257,
+   "disciplina": "direito-ambiental",
+   "doutrina": "direito-ambiental",
+   "jurisprudencia_materia": "direito-ambiental",
+   "indice_area": "leis-db/relevantes/ambiental-01.md"
+  },
+  "civil": {
+   "leis": 389,
+   "disciplina": "direito-civil",
+   "doutrina": "direito-civil",
+   "jurisprudencia_materia": "direito-civil",
+   "indice_area": "leis-db/relevantes/civil-01.md"
+  },
+  "constitucional": {
+   "leis": 212,
+   "disciplina": "direito-constitucional",
+   "doutrina": "constitucional",
+   "jurisprudencia_materia": "direito-constitucional",
+   "indice_area": "leis-db/relevantes/constitucional-01.md"
+  },
+  "consumidor": {
+   "leis": 48,
+   "disciplina": "direito-do-consumidor",
+   "doutrina": "direito-do-consumidor",
+   "jurisprudencia_materia": "direito-do-consumidor",
+   "indice_area": null
+  },
+  "digital-dados": {
+   "leis": 87,
+   "disciplina": null,
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": null
+  },
+  "educacao": {
+   "leis": 958,
+   "disciplina": null,
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": "leis-db/relevantes/educacao-01.md"
+  },
+  "eleitoral": {
+   "leis": 114,
+   "disciplina": "direito-eleitoral",
+   "doutrina": null,
+   "jurisprudencia_materia": "direito-eleitoral",
+   "indice_area": "leis-db/relevantes/eleitoral-01.md"
+  },
+  "empresarial": {
+   "leis": 558,
+   "disciplina": "direito-empresarial",
+   "doutrina": "direito-comercial-e-empresarial",
+   "jurisprudencia_materia": "direito-empresarial",
+   "indice_area": "leis-db/relevantes/empresarial-01.md"
+  },
+  "familia-sucessoes": {
+   "leis": 321,
+   "disciplina": "direito-civil",
+   "doutrina": "direito-civil",
+   "jurisprudencia_materia": "direito-civil",
+   "indice_area": "leis-db/relevantes/familia-sucessoes-01.md"
+  },
+  "financeiro-bancario": {
+   "leis": 1021,
+   "disciplina": "direito-financeiro",
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": "leis-db/relevantes/financeiro-bancario-01.md"
+  },
+  "financeiro-orcamentario": {
+   "leis": 3433,
+   "disciplina": "direito-financeiro",
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": "leis-db/relevantes/financeiro-orcamentario-01.md"
+  },
+  "imobiliario-registral": {
+   "leis": 201,
+   "disciplina": "direito-civil",
+   "doutrina": "outros",
+   "jurisprudencia_materia": "direito-civil",
+   "indice_area": "leis-db/relevantes/imobiliario-registral-01.md"
+  },
+  "internacional": {
+   "leis": 193,
+   "disciplina": "direito-internacional",
+   "doutrina": "direito-empresarial-internacional-e-comercial",
+   "jurisprudencia_materia": "direito-internacional",
+   "indice_area": "leis-db/relevantes/internacional-01.md"
+  },
+  "militar": {
+   "leis": 1233,
+   "disciplina": null,
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": "leis-db/relevantes/militar-01.md"
+  },
+  "penal": {
+   "leis": 309,
+   "disciplina": "direito-penal",
+   "doutrina": "direito-penal",
+   "jurisprudencia_materia": "direito-penal",
+   "indice_area": "leis-db/relevantes/penal-01.md"
+  },
+  "previdenciario": {
+   "leis": 277,
+   "disciplina": "direito-previdenciario",
+   "doutrina": "direito-previdenciario",
+   "jurisprudencia_materia": "direito-previdenciario",
+   "indice_area": "leis-db/relevantes/previdenciario-01.md"
+  },
+  "processo-civil": {
+   "leis": 74,
+   "disciplina": "processo-civil",
+   "doutrina": "processo-civil",
+   "jurisprudencia_materia": "direito-processual-civil",
+   "indice_area": null
+  },
+  "processo-penal": {
+   "leis": 40,
+   "disciplina": "processo-penal",
+   "doutrina": "processo-penal",
+   "jurisprudencia_materia": "direito-processual-penal",
+   "indice_area": null
+  },
+  "saude": {
+   "leis": 548,
+   "disciplina": null,
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": "leis-db/relevantes/saude-01.md"
+  },
+  "trabalhista": {
+   "leis": 784,
+   "disciplina": "direito-do-trabalho",
+   "doutrina": "direito-do-trabalho",
+   "jurisprudencia_materia": "direito-do-trabalho",
+   "indice_area": "leis-db/relevantes/trabalhista-01.md"
+  },
+  "transito-transporte": {
+   "leis": 542,
+   "disciplina": null,
+   "doutrina": null,
+   "jurisprudencia_materia": null,
+   "indice_area": "leis-db/relevantes/transito-transporte-01.md"
+  },
+  "tributario": {
+   "leis": 2622,
+   "disciplina": "direito-tributario",
+   "doutrina": "direito-tributario",
+   "jurisprudencia_materia": "direito-tributario",
+   "indice_area": "leis-db/relevantes/tributario-01.md"
+  }
+ }
+}
