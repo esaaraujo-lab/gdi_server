@@ -45,14 +45,14 @@ sem copiar texto. Memória master da Meggy:
 `staging/memoria/MEMORIA-MEGGY.md`, fonte única de meucurso,
 staging, produção e educa.eu.org (atualização pela §2).
 
-Gerado em 2026-12-29T20:03:24Z · 45820 arquivos · 280 sub-masters · raiz 2608 bytes
+Gerado em 2026-12-30T21:05:47Z · 45835 arquivos · 280 sub-masters · raiz 2608 bytes
 
 | Ramo | Arquivos | Sub-master | Índices do ramo |
 |---|---|---|---|
 | `staging/bancas/` | 1434 | `staging/bancas/INDICE-MASTER.json` | `staging/bancas/INDICE.md`, `staging/bancas/MAPA-MILITARES-BIBLIOGRAFIAS.md` |
 | `staging/core/` | 2 | `staging/core/INDICE-MASTER.json` | `staging/core/INDICE.md` |
 | `staging/doutrinas/` | 3558 | `staging/doutrinas/INDICE-MASTER.json` | `staging/doutrinas/INDICE-DOUTRINADORES.md`, `staging/doutrinas/INDICE.md`, `staging/doutrinas/REGISTO.md` |
-| `staging/fitness-biblioteca/` | 647 | `staging/fitness-biblioteca/INDICE-MASTER.json` | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
+| `staging/fitness-biblioteca/` | 662 | `staging/fitness-biblioteca/INDICE-MASTER.json` | `staging/fitness-biblioteca/COBERTURA.md`, `staging/fitness-biblioteca/INDICE.md`, `staging/fitness-biblioteca/MAPA-146.md` |
 | `staging/jurisprudencia/` | 194 | `staging/jurisprudencia/INDICE-MASTER.json` | `staging/jurisprudencia/CATALOGO.md`, `staging/jurisprudencia/INDICE.md` |
 | `staging/leis/` | 257 | `staging/leis/INDICE-MASTER.json` | `staging/leis/INDICE.md`, `staging/leis/MAPA-146.md`, `staging/leis/VIGENCIA.md` |
 | `staging/leis-brasil/` | 39532 | `staging/leis-brasil/INDICE-MASTER.json` | `staging/leis-brasil/INDICE.md` |

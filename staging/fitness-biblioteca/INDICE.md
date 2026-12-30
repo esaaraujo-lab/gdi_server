@@ -730,6 +730,21 @@ fichas: 263
 | vovo-aprendizagem-lingua-cognicao.md | 60+ | vovo | lingua estrangeira, idosos, cognicao, memoria, aprendizagem |
 | vovo-teatro-drama-idosos-bem-estar.md | 60+ | vovo | teatro, drama, idosos, bem-estar, depressao, solidao |
 | vovo-xadrez-cognicao-demencia.md | 60+ | vovo | xadrez, idosos, cognicao, demencia, jogos tabuleiro, humor |
+| corpo-diastase-abdominal-pos-parto.md | corpo/movimento | bibi, vovo | diastase, rectos-abdominais, pos-parto, core, cirurgia, plicatura |
+| med-glemway-disponibilidade-preco.md | medicamentos | bibi, vovo | glemway, cagrisema, disponibilidade, preço, telehealth, farmácia, self-pay, emagrecimento |
+| nutri-ameixa-seca-constipacao-osso.md | nutrição | bibi, vovo | ameixa-seca, constipacao, intestino, osso, osteoporose, fibra, sorbitol |
+| nutri-batata-doce-glicemia.md | nutrição | bibi, vovo | batata-doce, glicemia, indice-glicemico, diabetes, hidratos |
+| nutri-citricos-hesperidina-pressao.md | nutrição | bibi, vovo | laranja, citrinos, hesperidina, pressao-arterial, sumo, flavanonas |
+| sup-acido-hialuronico-artrose-pele.md | suplementos | bibi, vovo | ácido hialurónico, hialuronato, artrose, joelho, pele, rugas, hidratação |
+| sup-cetonas-exogenas-desempenho.md | suplementos | bibi, vovo | cetonas exógenas, éster de cetona, beta-hidroxibutirato, desempenho, endurance, ciclismo |
+| sup-niacina-colesterol.md | suplementos | bibi, vovo | niacina, vitamina b3, ácido nicotínico, colesterol, hdl, ldl, triglicéridos, flushing |
+| sup-vitamina-b2-riboflavina-enxaqueca.md | suplementos | bibi, vovo | vitamina b2, riboflavina, enxaqueca, prevenção, dor de cabeça |
+| treino-exercicio-cefaleia-tensional.md | treino | bibi, vovo | cefaleia-tensional, dor-de-cabeca, pescoco, ombros, forca, relaxamento |
+| treino-exercicio-tremor-essencial.md | treino | bibi, vovo | tremor-essencial, treino-resistencia, destreza, mao, idosos |
+| vovo-canto-coro-idosos-bem-estar.md | 60+ | vovo | canto, coro, bem-estar, solidao, idosos, humor |
+| vovo-escrita-diario-idosos.md | 60+ | vovo | escrita, diario, escrita-expressiva, bem-estar, idosos, ansiedade |
+| vovo-pintura-artes-idosos.md | 60+ | vovo | pintura, artes-visuais, arte-terapia, cognicao, idosos, humor |
+| vovo-tenis-mesa-cognicao-equilibrio.md | 60+ | vovo | tenis-de-mesa, pingue-pongue, cognicao, equilibrio, idosos, quedas |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -745,7 +760,7 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [627 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [657 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
 
 ---

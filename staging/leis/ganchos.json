@@ -4,14 +4,14 @@
  "ramo": "leis",
  "totais": {
   "catalogo": 58,
-  "registos_vigencia": 51,
-  "com_vigencia_no_catalogo": 48,
+  "registos_vigencia": 53,
+  "com_vigencia_no_catalogo": 50,
   "vigencia_fora_do_catalogo": [
    "Lei nº 10.257/2001 (parcialmente-alterada)",
    "Lei nº 8.072/1990 (parcialmente-alterada)",
    "Lei nº 9.613/1998 (parcialmente-alterada)"
   ],
-  "registos_reclamados_resumo_indice": 51,
+  "registos_reclamados_resumo_indice": 53,
   "com_relacionados_derivaveis": 1,
   "relacionados_vazio_declarado": 57
  },
@@ -748,8 +748,11 @@
    "tema": "Falências e recuperação de empresas",
    "caminho_catalogo": "federal/br-federal-lei-2005-02-09-11101.md",
    "indice": "leis-db/INDICE.md",
-   "vigencia": null,
-   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
    "relacionados": [],
    "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
   },
@@ -759,8 +762,11 @@
    "tema": "Lei de Registros Públicos",
    "caminho_catalogo": "federal/br-federal-lei-1973-12-31-6015.md",
    "indice": "leis-db/INDICE.md",
-   "vigencia": null,
-   "vigencia_nota": "sem registo em VIGENCIA.md — vigência por verificar",
+   "vigencia": {
+    "situacao": "parcialmente-alterada",
+    "registo": "leis-db/VIGENCIA.md"
+   },
+   "vigencia_nota": null,
    "relacionados": [],
    "relacionados_nota": "vazio declarado: nenhuma disciplina cita esta lei nos cartões/ALIASES"
   },
