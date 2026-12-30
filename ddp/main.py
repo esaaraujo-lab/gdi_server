@@ -190,54 +190,104 @@ class Chrome:
     def iniciar(self):
         from playwright.sync_api import sync_playwright
         self.pw = sync_playwright().start()
-        args = ["--disable-blink-features=AutomationControlled", "--no-sandbox"]
-        for headless in (False, True):
-            try:
-                self.browser = self.pw.chromium.launch(headless=headless, args=args)
-                log("chrome lancado (headless=%s)" % headless)
+        args = ["--disable-blink-features=AutomationControlled", "--no-sandbox",
+                "--disable-dev-shm-usage"]
+        # Chrome REAL do runner (canal "chrome") tem fingerprint muito melhor
+        # para o Turnstile; fallback para o chromium embutido do playwright.
+        for canal in ("chrome", None):
+            for headless in (False, True):
+                try:
+                    kw = {"headless": headless, "args": args}
+                    if canal:
+                        kw["channel"] = canal
+                    self.browser = self.pw.chromium.launch(**kw)
+                    log("chrome lancado (canal=%s, headless=%s)"
+                        % (canal or "chromium", headless))
+                    break
+                except Exception as e:
+                    log("launch canal=%s headless=%s falhou: %s"
+                        % (canal or "chromium", headless, str(e).splitlines()[0][:100]))
+            if self.browser:
                 break
-            except Exception as e:
-                log("launch headless=%s falhou: %s" % (headless, str(e).splitlines()[0][:120]))
         if not self.browser:
             raise RuntimeError("chrome nao abriu")
-        self.ctx = self.browser.new_context(user_agent=UA,
-                                            viewport={"width": 1280, "height": 800},
+        # Sem override de UA: um UA de Windows num Chrome/Linux e' inconsistencia
+        # que o Turnstile detecta. O UA genuíno do navegador sera' adotado pelo
+        # urllib depois da resolucao do desafio (ver fase_chrome).
+        self.ctx = self.browser.new_context(viewport={"width": 1280, "height": 800},
                                             locale="pt-BR")
+        self.ctx.add_init_script(
+            "Object.defineProperty(navigator,'webdriver',{get:()=>undefined});"
+            "window.chrome = window.chrome || {runtime:{}};"
+            "Object.defineProperty(navigator,'languages',{get:()=>['pt-BR','pt','en']});"
+            "Object.defineProperty(navigator,'plugins',"
+            "{get:()=>[{name:'Chrome PDF Plugin'},{name:'Chrome PDF Viewer'}]});")
         self.page = self.ctx.new_page()
 
-    def resolver_desafio(self, url_alvo, max_seg=130):
-        """Navega, aguarda o Turnstile resolver (auto ou clique) e a saida de /desafio."""
+    def resolver_desafio(self, url_alvo, max_seg=150):
+        """Navega; no intersticio 'So um instante' resolve o Turnstile: espera o
+        token (auto-solve), clica o widget se precisar, submete o form
+        /desafio/verificar (proof=token) e aguarda a saida do intersticio."""
         try:
             self.page.goto(url_alvo, wait_until="domcontentloaded", timeout=60000)
         except Exception as e:
             log("goto: " + str(e).splitlines()[0][:120])
         inicio = time.time()
         passou = False
+        clicou = False
         while time.time() - inicio < max_seg:
             time.sleep(5)
             try:
                 t, u = self.page.title(), self.page.url
             except Exception:
                 break
-            log("  t+%ds: %s | %s" % (int(time.time() - inicio), u, t))
             if "/desafio" not in u and "instante" not in (t or "").lower():
                 passou = True
                 break
-            # tenta clicar no checkbox do Turnstile (iframe cross-origin)
+            log("  t+%ds: %s | %s" % (int(time.time() - inicio), u, t))
+            # 1) token do turnstile presente (auto-solve)? -> submete o form
             try:
-                fl = self.page.frame_locator("iframe[src*='challenges.cloudflare.com']")
-                box = fl.locator("input[type='checkbox']")
-                if box.count() > 0:
-                    box.first.click(timeout=4000)
-                    log("  cliquei no turnstile")
-                    time.sleep(10)
+                tok = self.page.evaluate(
+                    "() => { const i = document.querySelector("
+                    "'input[name=\"cf-turnstile-response\"]'); return i ? i.value : ''; }")
             except Exception:
-                pass
-            # apos 60s sem passar, recarrega (novo token)
-            if time.time() - inicio > 60 and not passou:
+                tok = ""
+            if tok:
+                log("  token turnstile ok (%d chars) — submetendo /desafio/verificar" % len(tok))
+                try:
+                    r = self.page.evaluate(
+                        "() => { const f = document.getElementById('ddp-desafio-form');"
+                        " if (!f) return 'sem form';"
+                        " document.querySelector('input[name=\"proof\"]').value ="
+                        " document.querySelector('input[name=\"cf-turnstile-response\"]').value;"
+                        " f.submit(); return 'ok'; }")
+                    log("  submit: %s" % r)
+                except Exception as e:
+                    log("  submit: " + repr(e))
+                time.sleep(6)
+                continue
+            # 2) sem token: clica o checkbox do widget (coordenada a esquerda)
+            if not clicou:
+                try:
+                    el = self.page.locator("div.cf-turnstile")
+                    if el.count() > 0:
+                        b = el.first.bounding_box()
+                        if b and b.get("width", 0) > 20:
+                            x = b["x"] + 28
+                            y = b["y"] + b["height"] / 2
+                            self.page.mouse.click(x, y)
+                            log("  cliquei no widget turnstile (%.0f,%.0f)" % (x, y))
+                            clicou = True
+                            time.sleep(9)
+                            continue
+                except Exception:
+                    pass
+            # 3) apos 45s sem passar: recarrega (novo token) e permite novo clique
+            if time.time() - inicio > 45:
                 try:
                     self.page.reload(wait_until="domcontentloaded", timeout=45000)
                     log("  recarreguei a pagina")
+                    clicou = False
                 except Exception:
                     pass
         return passou
@@ -322,6 +372,13 @@ def fase_chrome(tree_vazia):
             if c.get("name") and c.get("value"):
                 COOKIE_JAR[c["name"]] = c["value"]
         log("cookies do chrome carregados: %s" % sorted(COOKIE_JAR))
+        # urllib passa a usar o UA genuíno do navegador (consistencia p/ o WAF)
+        try:
+            global UA
+            UA = chrome.eval("() => navigator.userAgent")
+            log("UA do navegador adotado: %s" % UA[:90])
+        except Exception as e:
+            log("ua sync: " + repr(e))
         # amostra da API no navegador (revela o formato real dos itens)
         try:
             api = chrome.eval(
