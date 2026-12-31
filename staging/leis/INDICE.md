@@ -11,7 +11,7 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > desta base é apresentada como "em vigor" sem verificação na fonte
 > oficial — ver [VIGENCIA.md](VIGENCIA.md).
 >
-> **Verificado até agora (2026-12-30 — 53 registos):** Lei nº 8.666/1993 **revogada**
+> **Verificado até agora (2026-12-31 — 55 registos):** Lei nº 8.666/1993 **revogada**
 > (30/12/2023, art. 193, II, Lei 14.133/2021); Lei nº 10.520/2002
 > **revogada** (30/12/2023, mesmo fundamento); Lei nº 14.133/2021
 > **em vigor**; Lei nº 5.869/1973 (CPC/1973) **revogada** (18/03/2016,
@@ -89,7 +89,11 @@ de fontes oficiais). No GitHub da Meggy esta pasta vive em
 > art. 89); Lei nº 11.101/2005 (Falências e recuperação de empresas)
 > **em vigor, parcialmente alterada** (desde 09/06/2005, art. 201);
 > Lei nº 6.015/1973 (Registros Públicos) **em vigor, parcialmente
-> alterada** (desde 01/01/1976, art. 298). As Leis nº 8.072/1990, 9.613/1998 e
+> alterada** (desde 01/01/1976, art. 298); Lei nº 6.404/1976
+> (Sociedades por Ações) **em vigor, parcialmente alterada**
+> (DOU 17/12/1976, art. 300); Lei nº 9.279/1996 (Propriedade
+> Industrial) **em vigor, parcialmente alterada** (vigência
+> escalonada, art. 243). As Leis nº 8.072/1990, 9.613/1998 e
 > 10.257/2001 ainda não têm caminho confirmado no catálogo de 58 abaixo.
 > Detalhe e fontes em [VIGENCIA.md](VIGENCIA.md).
 
@@ -242,7 +246,7 @@ ficheiro ou fora do acervo.
 - Catálogo federal principal: **montado** (58 caminhos verificados).
 - Textos integrais: **não** descarregados em massa — só os 3 exemplos
   de formato em `exemplos/`. Cada texto entra por raw, sob pedido.
-- Vigência lei a lei: **em curso** — 53 leis verificadas (ver VIGENCIA.md; última ronda 2026-12-30: Falências 11.101/2005 e Registros Públicos 6.015/1973, ambas `parcialmente-alterada`); próximos da fila: Lei nº 6.404/1976 (Sociedades por Ações) e Lei nº 9.279/1996 (Propriedade Industrial). As Leis nº 8.072/1990, 9.613/1998 e 10.257/2001 têm vigência verificada mas ainda não têm caminho de catálogo confirmado neste índice. Desenho e registos em VIGENCIA.md.
+- Vigência lei a lei: **em curso** — 55 leis verificadas (ver VIGENCIA.md; última ronda 2026-12-31: Sociedades por Ações 6.404/1976 e Propriedade Industrial 9.279/1996, ambas `parcialmente-alterada`); próximos da fila: Lei nº 9.610/1998 (Direitos Autorais) e Lei nº 9.307/1996 (Arbitragem). As Leis nº 8.072/1990, 9.613/1998 e 10.257/2001 têm vigência verificada mas ainda não têm caminho de catálogo confirmado neste índice. Desenho e registos em VIGENCIA.md.
 - Estaduais/municipais: inventário contado; catálogo por UF/município
   monta-se quando houver procura (mesma convenção de nomes).
 

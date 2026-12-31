@@ -745,6 +745,21 @@ fichas: 263
 | vovo-escrita-diario-idosos.md | 60+ | vovo | escrita, diario, escrita-expressiva, bem-estar, idosos, ansiedade |
 | vovo-pintura-artes-idosos.md | 60+ | vovo | pintura, artes-visuais, arte-terapia, cognicao, idosos, humor |
 | vovo-tenis-mesa-cognicao-equilibrio.md | 60+ | vovo | tenis-de-mesa, pingue-pongue, cognicao, equilibrio, idosos, quedas |
+| corpo-hernia-inguinal-exercicio.md | corpo/movimento | bibi, vovo | hernia-inguinal, exercicio, levantamento-pesos, vigilancia, cirurgia |
+| nutri-castanha-caju-colesterol.md | nutrição | bibi, vovo | castanha-de-caju, caju, colesterol, ldl, frutos-secos, oleaginosas, lipidos |
+| nutri-cenoura-carotenoides-visao.md | nutrição | bibi, vovo | cenoura, carotenoides, beta-caroteno, vitamina a, visao, cegueira-nocturna, luteina, zeaxantina, degeneracao-macular |
+| nutri-maca-fruta-pressao-cognicao.md | nutrição | bibi, vovo | maçã, fruta, pressão arterial, cognição, demência, flavonoides, quercetina, fibra |
+| sup-colostro-bovino-desempenho-imunidade.md | suplementos | bibi, vovo | colostro bovino, imunidade, infecções respiratórias, desempenho, recuperação, igg, iga |
+| sup-dong-quai-menopausa.md | suplementos | bibi, vovo | dong quai, angelica sinensis, menopausa, afrontamentos, fogachos, medicina tradicional chinesa |
+| sup-ribose-desempenho-fibromialgia.md | suplementos | bibi, vovo | d-ribose, ribose, desempenho, atp, fibromialgia, fadiga crónica, energia |
+| sup-trevo-vermelho-isoflavonas-menopausa.md | suplementos | bibi, vovo | trevo vermelho, red clover, trifolium pratense, isoflavonas, menopausa, afrontamentos, fogachos, fitoestrogénios |
+| treino-caminhada-com-cao-idosos.md | treino | vovo | caminhada, cao, idosos, actividade-fisica, quedas, fracturas |
+| treino-exercicio-cancro-endometrio.md | treino | bibi, vovo | cancro-endometrio, endometrio, exercicio, atividade-fisica, prevencao, obesidade, mulheres |
+| treino-exercicio-dermatite-atopica-eczema.md | treino | bibi, vovo | dermatite-atopica, eczema, exercicio, suor, comichao, pele, atividade-fisica |
+| treino-exercicio-sindrome-intestino-irritavel.md | treino | bibi, vovo | sindrome-intestino-irritavel, sii, ibs, exercicio, atividade-fisica, intestino, yoga, caminhada |
+| vovo-cozinhar-culinaria-idosos.md | 60+ | vovo | cozinhar, culinaria, cognicao, mortalidade, idosos, autonomia |
+| vovo-cuidar-netos-saude-idosos.md | 60+ | vovo | netos, cuidar, avos, mortalidade, cognicao, idosos |
+| vovo-trico-croche-idosos.md | 60+ | vovo | trico, croche, artesanato, cognicao, bem-estar, idosos |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -760,7 +775,7 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [657 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [672 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
 
 ---

@@ -3,14 +3,14 @@
  "data": "2026-12-15",
  "ramo": "fitness",
  "totais": {
-  "fichas": 627,
+  "fichas": 672,
   "categorias": {
-   "corpo": 97,
-   "med": 30,
-   "nutri": 101,
-   "sup": 168,
-   "treino": 136,
-   "vovo": 95
+   "corpo": 101,
+   "med": 31,
+   "nutri": 110,
+   "sup": 180,
+   "treino": 145,
+   "vovo": 105
   }
  },
  "nos": {
@@ -353,6 +353,28 @@
     "fitness-categoria:corpo"
    ]
   },
+  "fitness:corpo-diastase-abdominal-pos-parto": {
+   "slug": "corpo-diastase-abdominal-pos-parto",
+   "categoria": "corpo",
+   "titulo": "Diástase dos rectos abdominais pós-parto: exercício vs. cirurgia — 🟡 exercício estreita pouco a distância entre rectos (efeito pequeno), sem ganho funcional provado; cirurgia fecha anatomicamente, com complicações em ~1 em 8",
+   "caminho": "fitness-biblioteca/corpo-diastase-abdominal-pos-parto.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/corpo/INDICE.md",
+   "temas": [
+    "diastase",
+    "rectos-abdominais",
+    "pos-parto",
+    "core",
+    "cirurgia",
+    "plicatura"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:corpo"
+   ]
+  },
   "fitness:corpo-dor-anterior-joelho-corredores": {
    "slug": "corpo-dor-anterior-joelho-corredores",
    "categoria": "corpo",
@@ -652,6 +674,27 @@
     "reabilitação",
     "equilíbrio",
     "recidiva"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:corpo"
+   ]
+  },
+  "fitness:corpo-epicondilite-lateral-cotovelo-tenista": {
+   "slug": "corpo-epicondilite-lateral-cotovelo-tenista",
+   "categoria": "corpo",
+   "titulo": "Cotovelo de tenista (epicondilite lateral) — ✅ exercício/fisioterapia ganha a 1 ano; injecção de corticoide ganha a 6 semanas e perde depois",
+   "caminho": "fitness-biblioteca/corpo-epicondilite-lateral-cotovelo-tenista.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/corpo/INDICE.md",
+   "temas": [
+    "epicondilite lateral",
+    "cotovelo de tenista",
+    "tendinopatia",
+    "exercicio",
+    "infiltracao"
    ],
    "personas": [
     "fitness-bibi",
@@ -1071,6 +1114,27 @@
     "McKenzie",
     "discectomia",
     "cirurgia hérnia"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:corpo"
+   ]
+  },
+  "fitness:corpo-hernia-inguinal-exercicio": {
+   "slug": "corpo-hernia-inguinal-exercicio",
+   "categoria": "corpo",
+   "titulo": "Hérnia inguinal e exercício: ❌ exercício não fecha a hérnia; 🟡 esperar vigiando foi seguro em homens pouco sintomáticos, mas a maioria acaba operada",
+   "caminho": "fitness-biblioteca/corpo-hernia-inguinal-exercicio.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/corpo/INDICE.md",
+   "temas": [
+    "hernia-inguinal",
+    "exercicio",
+    "levantamento-pesos",
+    "vigilancia",
+    "cirurgia"
    ],
    "personas": [
     "fitness-bibi",
@@ -1507,6 +1571,27 @@
     "cirurgia rotura traumática",
     "reparo precoce manguito",
     "queda rotura ombro"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:corpo"
+   ]
+  },
+  "fitness:corpo-metatarsalgia-orteses-exercicio": {
+   "slug": "corpo-metatarsalgia-orteses-exercicio",
+   "categoria": "corpo",
+   "titulo": "Metatarsalgia (dor na planta do antepé) — 🟡 ortoses reduzem dor/pressão; ❌ personalizadas não provadas melhores que simples",
+   "caminho": "fitness-biblioteca/corpo-metatarsalgia-orteses-exercicio.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/corpo/INDICE.md",
+   "temas": [
+    "metatarsalgia",
+    "dor antepe",
+    "ortese",
+    "palmilha",
+    "pad metatarsal"
    ],
    "personas": [
     "fitness-bibi",
@@ -2260,6 +2345,30 @@
     "glp-1",
     "emagrecimento",
     "novo remédio"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:med"
+   ]
+  },
+  "fitness:med-glemway-disponibilidade-preco": {
+   "slug": "med-glemway-disponibilidade-preco",
+   "categoria": "med",
+   "titulo": "Glemway (CagriSema) — disponibilidade e preço a 30 dez 2026 — ✅ listada em telehealth nos EUA, farmácias no início de jan 2027",
+   "caminho": "fitness-biblioteca/med-glemway-disponibilidade-preco.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/med/INDICE.md",
+   "temas": [
+    "glemway",
+    "cagrisema",
+    "disponibilidade",
+    "preço",
+    "telehealth",
+    "farmácia",
+    "self-pay",
+    "emagrecimento"
    ],
    "personas": [
     "fitness-bibi",
@@ -3110,6 +3219,29 @@
     "fitness-categoria:nutri"
    ]
   },
+  "fitness:nutri-ameixa-seca-constipacao-osso": {
+   "slug": "nutri-ameixa-seca-constipacao-osso",
+   "categoria": "nutri",
+   "titulo": "Ameixa seca para constipação e osso — 🟡 sinal em ensaios pequenos nos dois usos; efeito pequeno, sem prova em fracturas",
+   "caminho": "fitness-biblioteca/nutri-ameixa-seca-constipacao-osso.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "ameixa-seca",
+    "constipacao",
+    "intestino",
+    "osso",
+    "osteoporose",
+    "fibra",
+    "sorbitol"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
   "fitness:nutri-amendoa-colesterol": {
    "slug": "nutri-amendoa-colesterol",
    "categoria": "nutri",
@@ -3180,6 +3312,47 @@
     "olive oil cardiovascular",
     "azeite extra virgem",
     "gordura mediterrânica"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-banana-potassio-pressao": {
+   "slug": "nutri-banana-potassio-pressao",
+   "categoria": "nutri",
+   "titulo": "Banana e pressão arterial — 🟡 potássio baixa a pressão em hipertensos (−3,5/−2,0 mmHg); ❌ nenhuma prova directa da banana",
+   "caminho": "fitness-biblioteca/nutri-banana-potassio-pressao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "banana",
+    "potassio",
+    "pressao arterial",
+    "hipertensao"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-batata-doce-glicemia": {
+   "slug": "nutri-batata-doce-glicemia",
+   "categoria": "nutri",
+   "titulo": "Batata-doce e glicemia — 🟡 o índice glicémico depende muito da cozedura (cozida baixa, assada alta); ❌ sem evidência suficiente como tratamento da diabetes",
+   "caminho": "fitness-biblioteca/nutri-batata-doce-glicemia.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "batata-doce",
+    "glicemia",
+    "indice-glicemico",
+    "diabetes",
+    "hidratos"
    ],
    "personas": [
     "fitness-bibi",
@@ -3379,6 +3552,29 @@
     "fitness-categoria:nutri"
    ]
   },
+  "fitness:nutri-castanha-caju-colesterol": {
+   "slug": "nutri-castanha-caju-colesterol",
+   "categoria": "nutri",
+   "titulo": "Castanha-de-caju para o colesterol — 🟡 sinal pequeno e inconsistente, ❌ sem efeito provado por si só",
+   "caminho": "fitness-biblioteca/nutri-castanha-caju-colesterol.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "castanha-de-caju",
+    "caju",
+    "colesterol",
+    "ldl",
+    "frutos-secos",
+    "oleaginosas",
+    "lipidos"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
   "fitness:nutri-castanha-para-selenio": {
    "slug": "nutri-castanha-para-selenio",
    "categoria": "nutri",
@@ -3389,6 +3585,31 @@
     "castanha-do-pará",
     "selénio",
     "selenose"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-cenoura-carotenoides-visao": {
+   "slug": "nutri-cenoura-carotenoides-visao",
+   "categoria": "nutri",
+   "titulo": "Cenoura e carotenoides para a visão — ✅ corrige a falta de vitamina A, ❌ não aguça olhos saudáveis",
+   "caminho": "fitness-biblioteca/nutri-cenoura-carotenoides-visao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "cenoura",
+    "carotenoides",
+    "beta-caroteno",
+    "vitamina a",
+    "visao",
+    "cegueira-nocturna",
+    "luteina",
+    "zeaxantina",
+    "degeneracao-macular"
    ],
    "personas": [
     "fitness-bibi",
@@ -3472,6 +3693,28 @@
     "peso",
     "fibra",
     "ómega-3 vegetal"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-citricos-hesperidina-pressao": {
+   "slug": "nutri-citricos-hesperidina-pressao",
+   "categoria": "nutri",
+   "titulo": "Laranja, citrinos e hesperidina para a pressão arterial — ❌ suplemento de hesperidina sem efeito em meta-análise; 🟡 sumo com efeito muito pequeno e inconsistente",
+   "caminho": "fitness-biblioteca/nutri-citricos-hesperidina-pressao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "laranja",
+    "citrinos",
+    "hesperidina",
+    "pressao-arterial",
+    "sumo",
+    "flavanonas"
    ],
    "personas": [
     "fitness-bibi",
@@ -4288,6 +4531,51 @@
     "colesterol",
     "LDL",
     "fibra"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-maca-fruta-pressao-cognicao": {
+   "slug": "nutri-maca-fruta-pressao-cognicao",
+   "categoria": "nutri",
+   "titulo": "Maçã (fruta) para pressão arterial e cognição — 🟡 associação observacional com menos demência; ❌ sem prova de baixar a pressão",
+   "caminho": "fitness-biblioteca/nutri-maca-fruta-pressao-cognicao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "maçã",
+    "fruta",
+    "pressão arterial",
+    "cognição",
+    "demência",
+    "flavonoides",
+    "quercetina",
+    "fibra"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-manga-glicemia": {
+   "slug": "nutri-manga-glicemia",
+   "categoria": "nutri",
+   "titulo": "Manga diária e glicemia — 🟡 um ECR pequeno (n=23) com glicemia de jejum menor; certeza muito baixa",
+   "caminho": "fitness-biblioteca/nutri-manga-glicemia.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "manga",
+    "glicemia",
+    "pre-diabetes",
+    "insulina",
+    "fruta"
    ],
    "personas": [
     "fitness-bibi",
@@ -5203,6 +5491,27 @@
     "fitness-categoria:nutri"
    ]
   },
+  "fitness:nutri-uva-polifenois-pressao": {
+   "slug": "nutri-uva-polifenois-pressao",
+   "categoria": "nutri",
+   "titulo": "Uva e produtos de uva e pressão — 🟡 sistólica −3,2 mmHg (certeza baixa); ❌ função endotelial/diastólica sem efeito consistente",
+   "caminho": "fitness-biblioteca/nutri-uva-polifenois-pressao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "uva",
+    "polifenois",
+    "pressao arterial",
+    "passas",
+    "extracto semente"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
   "fitness:nutri-vinagre-glicose-pos-prandial": {
    "slug": "nutri-vinagre-glicose-pos-prandial",
    "categoria": "nutri",
@@ -5299,6 +5608,29 @@
     "folato memória homocisteína",
     "folic acid dementia prevention",
     "vitamina B9 cérebro envelhecimento"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-acido-hialuronico-artrose-pele": {
+   "slug": "sup-acido-hialuronico-artrose-pele",
+   "categoria": "sup",
+   "titulo": "Ácido hialurónico oral para artrose e pele — 🟡 efeito pequeno na pele, 🟡/❌ sinal fraco e misto no joelho",
+   "caminho": "fitness-biblioteca/sup-acido-hialuronico-artrose-pele.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "ácido hialurónico",
+    "hialuronato",
+    "artrose",
+    "joelho",
+    "pele",
+    "rugas",
+    "hidratação"
    ],
    "personas": [
     "fitness-bibi",
@@ -5541,6 +5873,27 @@
     "parestesia",
     "pré-treino",
     "esforços curtos"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-beta-glucano-levedura-imunidade": {
+   "slug": "sup-beta-glucano-levedura-imunidade",
+   "categoria": "sup",
+   "titulo": "Beta-glucano de levedura e infecções respiratórias — 🟡 menos episódios na meta-análise (OR 0,35), ensaios grandes nulos no desfecho primário",
+   "caminho": "fitness-biblioteca/sup-beta-glucano-levedura-imunidade.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "beta-glucano",
+    "levedura",
+    "imunidade",
+    "infeccao respiratoria",
+    "constipacao"
    ],
    "personas": [
     "fitness-bibi",
@@ -5864,6 +6217,28 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-cetonas-exogenas-desempenho": {
+   "slug": "sup-cetonas-exogenas-desempenho",
+   "categoria": "sup",
+   "titulo": "Cetonas exógenas para desempenho — ❌ sem evidência de eficácia média em meta-análises",
+   "caminho": "fitness-biblioteca/sup-cetonas-exogenas-desempenho.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "cetonas exógenas",
+    "éster de cetona",
+    "beta-hidroxibutirato",
+    "desempenho",
+    "endurance",
+    "ciclismo"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-cha-verde-egcg-peso": {
    "slug": "sup-cha-verde-egcg-peso",
    "categoria": "sup",
@@ -6106,6 +6481,29 @@
     "articulações",
     "dor no tendão",
     "tendinopatia"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-colostro-bovino-desempenho-imunidade": {
+   "slug": "sup-colostro-bovino-desempenho-imunidade",
+   "categoria": "sup",
+   "titulo": "Colostro bovino para imunidade e desempenho — 🟡 menos dias de sintomas respiratórios em quem treina; ❌ marcadores imunes e desempenho sem prova consistente",
+   "caminho": "fitness-biblioteca/sup-colostro-bovino-desempenho-imunidade.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "colostro bovino",
+    "imunidade",
+    "infecções respiratórias",
+    "desempenho",
+    "recuperação",
+    "igg",
+    "iga"
    ],
    "personas": [
     "fitness-bibi",
@@ -6525,6 +6923,28 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-dong-quai-menopausa": {
+   "slug": "sup-dong-quai-menopausa",
+   "categoria": "sup",
+   "titulo": "Dong quai para a menopausa — ❌ sem evidência de eficácia",
+   "caminho": "fitness-biblioteca/sup-dong-quai-menopausa.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "dong quai",
+    "angelica sinensis",
+    "menopausa",
+    "afrontamentos",
+    "fogachos",
+    "medicina tradicional chinesa"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-ecdisterona": {
    "slug": "sup-ecdisterona",
    "categoria": "sup",
@@ -6623,6 +7043,27 @@
     "digestão",
     "refluxo",
     "inchaço"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-erva-cidreira-ansiedade-cognicao": {
+   "slug": "sup-erva-cidreira-ansiedade-cognicao",
+   "categoria": "sup",
+   "titulo": "Erva-cidreira (Melissa officinalis) — 🟡 ansiedade/depressão SMD −0,98/−0,47 com heterogeneidade alta; ❌ cognição a longo prazo",
+   "caminho": "fitness-biblioteca/sup-erva-cidreira-ansiedade-cognicao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "erva-cidreira",
+    "melissa",
+    "ansiedade",
+    "cognicao",
+    "sono"
    ],
    "personas": [
     "fitness-bibi",
@@ -7497,6 +7938,30 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-niacina-colesterol": {
+   "slug": "sup-niacina-colesterol",
+   "categoria": "sup",
+   "titulo": "Niacina (vitamina B3) para o colesterol — ✅ melhora os números dos lípidos, ❌ sem benefício cardiovascular demonstrado",
+   "caminho": "fitness-biblioteca/sup-niacina-colesterol.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "niacina",
+    "vitamina b3",
+    "ácido nicotínico",
+    "colesterol",
+    "hdl",
+    "ldl",
+    "triglicéridos",
+    "flushing"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-nitrato-beterraba": {
    "slug": "sup-nitrato-beterraba",
    "categoria": "sup",
@@ -7532,6 +7997,27 @@
     "NR NAD+",
     "nicotinamida mononucleótido sarcopenia",
     "NAD envelhecimento"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-oleo-primula-borragem-eczema": {
+   "slug": "sup-oleo-primula-borragem-eczema",
+   "categoria": "sup",
+   "titulo": "Óleos de prímula/borragem no eczema — ❌ sem efeito vs. placebo (Cochrane, 27 estudos)",
+   "caminho": "fitness-biblioteca/sup-oleo-primula-borragem-eczema.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "oleo de primula",
+    "oleo de borragem",
+    "eczema",
+    "dermatite atopica",
+    "gla"
    ],
    "personas": [
     "fitness-bibi",
@@ -7754,6 +8240,27 @@
     "AREDS2",
     "vista idoso suplemento",
     "DHA visão"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-passiflora-ansiedade": {
+   "slug": "sup-passiflora-ansiedade",
+   "categoria": "sup",
+   "titulo": "Passiflora (maracujá) para ansiedade — 🟡 sinal em ensaios pequenos, ❌ não confirmado em meta-análise em rede",
+   "caminho": "fitness-biblioteca/sup-passiflora-ansiedade.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "passiflora",
+    "maracuja",
+    "ansiedade",
+    "sono",
+    "erva"
    ],
    "personas": [
     "fitness-bibi",
@@ -8058,6 +8565,29 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-ribose-desempenho-fibromialgia": {
+   "slug": "sup-ribose-desempenho-fibromialgia",
+   "categoria": "sup",
+   "titulo": "D-ribose para desempenho e fibromialgia — ❌ sem evidência de eficácia controlada",
+   "caminho": "fitness-biblioteca/sup-ribose-desempenho-fibromialgia.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "d-ribose",
+    "ribose",
+    "desempenho",
+    "atp",
+    "fibromialgia",
+    "fadiga crónica",
+    "energia"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-same-humor": {
    "slug": "sup-same-humor",
    "categoria": "sup",
@@ -8304,6 +8834,30 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-trevo-vermelho-isoflavonas-menopausa": {
+   "slug": "sup-trevo-vermelho-isoflavonas-menopausa",
+   "categoria": "sup",
+   "titulo": "Trevo vermelho (isoflavonas) para afrontamentos da menopausa — 🟡 efeito pequeno e inconsistente",
+   "caminho": "fitness-biblioteca/sup-trevo-vermelho-isoflavonas-menopausa.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "trevo vermelho",
+    "red clover",
+    "trifolium pratense",
+    "isoflavonas",
+    "menopausa",
+    "afrontamentos",
+    "fogachos",
+    "fitoestrogénios"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-tribulus-testosterona": {
    "slug": "sup-tribulus-testosterona",
    "categoria": "sup",
@@ -8459,6 +9013,27 @@
     "B12 cognição",
     "B12 anemia",
     "cobalamina idoso"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-vitamina-b2-riboflavina-enxaqueca": {
+   "slug": "sup-vitamina-b2-riboflavina-enxaqueca",
+   "categoria": "sup",
+   "titulo": "Vitamina B2 (riboflavina) para prevenção da enxaqueca — 🟡 efeito pequeno a moderado em adultos, certeza moderada",
+   "caminho": "fitness-biblioteca/sup-vitamina-b2-riboflavina-enxaqueca.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "vitamina b2",
+    "riboflavina",
+    "enxaqueca",
+    "prevenção",
+    "dor de cabeça"
    ],
    "personas": [
     "fitness-bibi",
@@ -9122,6 +9697,27 @@
     "fitness-categoria:treino"
    ]
   },
+  "fitness:treino-artes-marciais-idosos": {
+   "slug": "treino-artes-marciais-idosos",
+   "categoria": "treino",
+   "titulo": "Artes marciais em idosos — 🟡 mobilidade funcional melhor (certeza baixa); ❌ quedas/cognição não provadas",
+   "caminho": "fitness-biblioteca/treino-artes-marciais-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "artes marciais",
+    "idosos",
+    "taekwondo",
+    "karate",
+    "mobilidade",
+    "equilibrio"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
   "fitness:treino-bfr-oclusao": {
    "slug": "treino-bfr-oclusao",
    "categoria": "treino",
@@ -9189,6 +9785,27 @@
    ],
    "personas": [
     "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
+  "fitness:treino-caminhada-com-cao-idosos": {
+   "slug": "treino-caminhada-com-cao-idosos",
+   "categoria": "treino",
+   "titulo": "Caminhar com cão em idosos: 🟡 mais ~22 min de caminhada/dia (observacional), mas risco real de fractura por queda com trela",
+   "caminho": "fitness-biblioteca/treino-caminhada-com-cao-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "caminhada",
+    "cao",
+    "idosos",
+    "actividade-fisica",
+    "quedas",
+    "fracturas"
+   ],
+   "personas": [
     "fitness-vovo"
    ],
    "relacionados": [
@@ -9909,6 +10526,29 @@
     "fitness-categoria:treino"
    ]
   },
+  "fitness:treino-exercicio-cancro-endometrio": {
+   "slug": "treino-exercicio-cancro-endometrio",
+   "categoria": "treino",
+   "titulo": "Actividade física e cancro do endométrio — ✅ mais actividade, menor risco associado (≈−20%); prova observacional, peso é mediador provável",
+   "caminho": "fitness-biblioteca/treino-exercicio-cancro-endometrio.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "cancro-endometrio",
+    "endometrio",
+    "exercicio",
+    "atividade-fisica",
+    "prevencao",
+    "obesidade",
+    "mulheres"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
   "fitness:treino-exercicio-cancro-mama-fadiga": {
    "slug": "treino-exercicio-cancro-mama-fadiga",
    "categoria": "treino",
@@ -9958,6 +10598,28 @@
     "exercício",
     "cancro do pulmão",
     "fadiga"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
+  "fitness:treino-exercicio-cefaleia-tensional": {
+   "slug": "treino-exercicio-cefaleia-tensional",
+   "categoria": "treino",
+   "titulo": "Exercício na cefaleia tipo tensão — 🟡 força de pescoço/ombros e relaxamento reduzem intensidade e frequência em meta-análises; certeza baixa a muito baixa",
+   "caminho": "fitness-biblioteca/treino-exercicio-cefaleia-tensional.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "cefaleia-tensional",
+    "dor-de-cabeca",
+    "pescoco",
+    "ombros",
+    "forca",
+    "relaxamento"
    ],
    "personas": [
     "fitness-bibi",
@@ -10019,6 +10681,29 @@
     "ioga",
     "força",
     "saúde mental"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
+  "fitness:treino-exercicio-dermatite-atopica-eczema": {
+   "slug": "treino-exercicio-dermatite-atopica-eczema",
+   "categoria": "treino",
+   "titulo": "Exercício na dermatite atópica (eczema) — ❌ sem evidência de que trate a pele; suor é gatilho frequente da comichão",
+   "caminho": "fitness-biblioteca/treino-exercicio-dermatite-atopica-eczema.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "dermatite-atopica",
+    "eczema",
+    "exercicio",
+    "suor",
+    "comichao",
+    "pele",
+    "atividade-fisica"
    ],
    "personas": [
     "fitness-bibi",
@@ -10220,6 +10905,27 @@
     "força",
     "articulações",
     "sangramento"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
+  "fitness:treino-exercicio-hipotiroidismo": {
+   "slug": "treino-exercicio-hipotiroidismo",
+   "categoria": "treino",
+   "titulo": "Exercício no hipotiroidismo — 🟡 melhora saúde física/mental; ❌ não move o TSH de forma significativa nem substitui levotiroxina",
+   "caminho": "fitness-biblioteca/treino-exercicio-hipotiroidismo.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "hipotiroidismo",
+    "exercicio",
+    "tiroide",
+    "fadiga",
+    "qualidade de vida"
    ],
    "personas": [
     "fitness-bibi",
@@ -10472,6 +11178,30 @@
     "fitness-categoria:treino"
    ]
   },
+  "fitness:treino-exercicio-sindrome-intestino-irritavel": {
+   "slug": "treino-exercicio-sindrome-intestino-irritavel",
+   "categoria": "treino",
+   "titulo": "Exercício na síndrome do intestino irritável (SII) — 🟡 sintomas melhoram nos ensaios, certeza muito baixa",
+   "caminho": "fitness-biblioteca/treino-exercicio-sindrome-intestino-irritavel.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "sindrome-intestino-irritavel",
+    "sii",
+    "ibs",
+    "exercicio",
+    "atividade-fisica",
+    "intestino",
+    "yoga",
+    "caminhada"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
   "fitness:treino-exercicio-tdah-adultos": {
    "slug": "treino-exercicio-tdah-adultos",
    "categoria": "treino",
@@ -10521,6 +11251,27 @@
     "exercício",
     "depressão",
     "mania"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
+  "fitness:treino-exercicio-tremor-essencial": {
+   "slug": "treino-exercicio-tremor-essencial",
+   "categoria": "treino",
+   "titulo": "Exercício (treino de resistência do membro superior) no tremor essencial — 🟡 sinal em estudos pequenos, sem cura nem rotina provada",
+   "caminho": "fitness-biblioteca/treino-exercicio-tremor-essencial.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "tremor-essencial",
+    "treino-resistencia",
+    "destreza",
+    "mao",
+    "idosos"
    ],
    "personas": [
     "fitness-bibi",
@@ -11845,6 +12596,26 @@
     "fitness-categoria:treino"
    ]
   },
+  "fitness:treino-remo-ergometro-idosos": {
+   "slug": "treino-remo-ergometro-idosos",
+   "categoria": "treino",
+   "titulo": "Remo ergómetro em idosos — 🟡 melhora capacidade aeróbia em ensaios pequenos; ❌ peso/osso sem prova",
+   "caminho": "fitness-biblioteca/treino-remo-ergometro-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "remo",
+    "ergometro",
+    "idosos",
+    "capacidade aerobica",
+    "vo2"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
   "fitness:treino-respiracao-lenta-pressao-arterial": {
    "slug": "treino-respiracao-lenta-pressao-arterial",
    "categoria": "treino",
@@ -12062,6 +12833,26 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-aprendizagem-lingua-cognicao": {
+   "slug": "vovo-aprendizagem-lingua-cognicao",
+   "categoria": "vovo",
+   "titulo": "Aprender língua depois dos 65 — ❌ memória/inteligência sem ganho no maior ECR; 🟡 sinais inconsistentes em atenção",
+   "caminho": "fitness-biblioteca/vovo-aprendizagem-lingua-cognicao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "lingua estrangeira",
+    "idosos",
+    "cognicao",
+    "memoria",
+    "aprendizagem"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-artrose-exercicio": {
    "slug": "vovo-artrose-exercicio",
    "categoria": "vovo",
@@ -12146,6 +12937,27 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-canto-coro-idosos-bem-estar": {
+   "slug": "vovo-canto-coro-idosos-bem-estar",
+   "categoria": "vovo",
+   "titulo": "Canto em coro em idosos: bem-estar e solidão — 🟡 efeito pequeno vs. actividades habituais, ❌ sem superioridade vs. grupo activo",
+   "caminho": "fitness-biblioteca/vovo-canto-coro-idosos-bem-estar.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "canto",
+    "coro",
+    "bem-estar",
+    "solidao",
+    "idosos",
+    "humor"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-cognicao-exercicio": {
    "slug": "vovo-cognicao-exercicio",
    "categoria": "vovo",
@@ -12169,6 +12981,27 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-cozinhar-culinaria-idosos": {
+   "slug": "vovo-cozinhar-culinaria-idosos",
+   "categoria": "vovo",
+   "titulo": "Cozinhar em casa em idosos: 🟡 associação observacional com menor mortalidade e menos demência registada; ❌ sem prova causal",
+   "caminho": "fitness-biblioteca/vovo-cozinhar-culinaria-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "cozinhar",
+    "culinaria",
+    "cognicao",
+    "mortalidade",
+    "idosos",
+    "autonomia"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-cuidadores-demencia-exercicio": {
    "slug": "vovo-cuidadores-demencia-exercicio",
    "categoria": "vovo",
@@ -12181,6 +13014,27 @@
     "cuidador sono carga",
     "caregiver exercise dementia",
     "burden caregivers physical activity"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-cuidar-netos-saude-idosos": {
+   "slug": "vovo-cuidar-netos-saude-idosos",
+   "categoria": "vovo",
+   "titulo": "Cuidar dos netos: 🟡 cuidar ocasional associado a menor mortalidade; cuidar intensivo (≥5 dias/semana) associado a pior cognição — dose importa",
+   "caminho": "fitness-biblioteca/vovo-cuidar-netos-saude-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "netos",
+    "cuidar",
+    "avos",
+    "mortalidade",
+    "cognicao",
+    "idosos"
    ],
    "personas": [
     "fitness-vovo"
@@ -12371,6 +13225,27 @@
     "fratura",
     "fractura",
     "balance"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-escrita-diario-idosos": {
+   "slug": "vovo-escrita-diario-idosos",
+   "categoria": "vovo",
+   "titulo": "Escrita e diário expressivo em idosos — 🟡 efeito muito pequeno no mal-estar, ❌ sem prova de prevenir demência",
+   "caminho": "fitness-biblioteca/vovo-escrita-diario-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "escrita",
+    "diario",
+    "escrita-expressiva",
+    "bem-estar",
+    "idosos",
+    "ansiedade"
    ],
    "personas": [
     "fitness-vovo"
@@ -13109,6 +13984,27 @@
     "parar de conduzir",
     "depressao",
     "mobilidade"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-pintura-artes-idosos": {
+   "slug": "vovo-pintura-artes-idosos",
+   "categoria": "vovo",
+   "titulo": "Pintura e artes visuais em idosos — 🟡 efeito pequeno na cognição global, sobretudo com défice cognitivo ligeiro",
+   "caminho": "fitness-biblioteca/vovo-pintura-artes-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "pintura",
+    "artes-visuais",
+    "arte-terapia",
+    "cognicao",
+    "idosos",
+    "humor"
    ],
    "personas": [
     "fitness-vovo"
@@ -13896,6 +14792,27 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-teatro-drama-idosos-bem-estar": {
+   "slug": "vovo-teatro-drama-idosos-bem-estar",
+   "categoria": "vovo",
+   "titulo": "Teatro/drama em idosos — 🟡 sinais de bem-estar em ensaios pequenos; ❌ eficácia não estabelecida (certeza muito baixa)",
+   "caminho": "fitness-biblioteca/vovo-teatro-drama-idosos-bem-estar.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "teatro",
+    "drama",
+    "idosos",
+    "bem-estar",
+    "depressao",
+    "solidao"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-tecnologia-quedas": {
    "slug": "vovo-tecnologia-quedas",
    "categoria": "vovo",
@@ -13943,6 +14860,27 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-tenis-mesa-cognicao-equilibrio": {
+   "slug": "vovo-tenis-mesa-cognicao-equilibrio",
+   "categoria": "vovo",
+   "titulo": "Ténis de mesa em idosos: cognição e equilíbrio — 🟡 efeitos reportados grandes, certeza baixa (heterogeneidade alta)",
+   "caminho": "fitness-biblioteca/vovo-tenis-mesa-cognicao-equilibrio.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "tenis-de-mesa",
+    "pingue-pongue",
+    "cognicao",
+    "equilibrio",
+    "idosos",
+    "quedas"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-treino-dupla-tarefa-idosos": {
    "slug": "vovo-treino-dupla-tarefa-idosos",
    "categoria": "vovo",
@@ -13953,6 +14891,27 @@
     "dupla tarefa idosos",
     "caminhar falar equilíbrio",
     "quedas cognição treino"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-trico-croche-idosos": {
+   "slug": "vovo-trico-croche-idosos",
+   "categoria": "vovo",
+   "titulo": "Tricô e crochê em idosos: 🟡 associação observacional com menos défice cognitivo ligeiro e mais calma; ❌ sem prova causal de prevenção",
+   "caminho": "fitness-biblioteca/vovo-trico-croche-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "trico",
+    "croche",
+    "artesanato",
+    "cognicao",
+    "bem-estar",
+    "idosos"
    ],
    "personas": [
     "fitness-vovo"
@@ -13996,6 +14955,27 @@
    ],
    "personas": [
     "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-xadrez-cognicao-demencia": {
+   "slug": "vovo-xadrez-cognicao-demencia",
+   "categoria": "vovo",
+   "titulo": "Xadrez em idosos — 🟡 humor/qualidade de vida (SMD −0,48 depressão); ❌ cognição global e prevenção de demência não provadas",
+   "caminho": "fitness-biblioteca/vovo-xadrez-cognicao-demencia.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "xadrez",
+    "idosos",
+    "cognicao",
+    "demencia",
+    "jogos tabuleiro",
+    "humor"
+   ],
+   "personas": [
     "fitness-vovo"
    ],
    "relacionados": [

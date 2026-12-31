@@ -10,13 +10,14 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-30
-total: **657 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2026-12-31
+total: **672 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
-2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01 + 15 da ronda diária de 2026-12-26 15:01 + 15 da ronda diária de 2026-12-27 15:01 + 15 da ronda diária de 2026-12-28 15:01 + 15 da ronda diária de 2026-12-29 15:01 + 15 da ronda diária de 2026-12-30 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
+2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01 + 15 da ronda diária de 2026-12-26 15:01 + 15 da ronda diária de 2026-12-27 15:01 + 15 da ronda diária de 2026-12-28 15:01 + 15 da ronda diária de 2026-12-29 15:01 + 15 da ronda diária de 2026-12-30 15:01 + 15 da ronda diária de
+2026-12-31 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -156,6 +157,18 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2026-12-31 15:01 (rotação: trevo vermelho, dong quai, colostro bovino, ribose, maçã, cenoura, castanha-de-caju, intestino irritável, dermatite atópica, cancro do endométrio, hérnia inguinal, tricô/crochê, cozinhar, cuidar dos netos, caminhada com cão em idosos)
+
+**+15 fichas** (biblioteca de 657 → 672 fichas; 42.928 bytes nas fichas novas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — sem novidade a 31 dez:** Glemway (CagriSema) aprovado FDA 17 dez, farmácias EUA início jan 2027 (telehealth fim dez); Foundayo autorizado na UE (Comissão 14 dez, anúncio 16 dez), lançamentos país a país sem datas confirmadas [fontes secundárias frescas de 30–31 dez].
+
+**Suplementos (4):** `sup-trevo-vermelho-isoflavonas-menopausa` (🟡 −1,73 afrontamentos/dia, certeza baixa), `sup-dong-quai-menopausa` (❌ ECR n=71 nulo; risco varfarina), `sup-colostro-bovino-desempenho-imunidade` (🟡 −44% dias de sintomas respiratórios, viés moderado/alto; ❌ marcadores), `sup-ribose-desempenho-fibromialgia` (❌ desempenho nulo; fibromialgia só piloto aberto).
+
+**Nutrição (3):** `nutri-maca-fruta-pressao-cognicao` (❌ pressão em ECR; 🟡 associação demência HR 0,56), `nutri-cenoura-carotenoides-visao` (✅ corrige deficiência vitamina A; ❌ visão saudável; beta-caroteno fumadores ⚠), `nutri-castanha-caju-colesterol` (❌ LDL SMD −0,18 NS, 6 ECR).
+
+**Treino/Corpo/Idosos (8):** `treino-exercicio-sindrome-intestino-irritavel` (🟡 Cochrane SMD −0,93, certeza muito baixa), `treino-exercicio-dermatite-atopica-eczema` (❌ sem prova de tratamento; suor gatilho), `treino-exercicio-cancro-endometrio` (✅ RR 0,80 risco associado; IMC mediador), `corpo-hernia-inguinal-exercicio` (❌ não fecha; 🟡 espera vigilante, cruzamento 68%), `vovo-trico-croche-idosos` (🟡 HR ≈0,72 défice ligeiro, observacional), `vovo-cozinhar-culinaria-idosos` (🟡 HR 0,59 mortalidade, observacional), `vovo-cuidar-netos-saude-idosos` (🟡 ocasional −37% mortalidade; ≥5 dias/semana pior memória), `treino-caminhada-com-cao-idosos` (🟡 +22 min/dia; ⚠ fracturas por queda com trela).
+
+**Ficam para a ronda seguinte:** medicamentos (Glemway em farmácias início jan 2027 — confirmar stock real; lançamentos UE do Foundayo país a país; TRIUMPH/TRANSCEND artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (colostro, tricô, cozinhar, cão/TILDA).
 
 ## Ronda diária — 2026-12-30 15:01 (rotação: Glemway disponibilidade/preço, vitamina B2/enxaqueca, niacina, ácido hialurónico oral, cetonas exógenas, ameixa seca, citrinos/hesperidina, batata-doce, cefaleia tensional, diástase pós-parto, tremor essencial, ténis de mesa, canto/coro, pintura/artes, escrita/diário em idosos)
 
