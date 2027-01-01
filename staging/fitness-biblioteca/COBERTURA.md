@@ -10,14 +10,14 @@
 > primárias/consenso lidas (abstract ou texto). Registo honesto
 > dos pontos não confirmados no fim.
 
-actualizado: 2026-12-31
-total: **672 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
+actualizado: 2027-01-01
+total: **688 fichas** (16 iniciais + 44 da colheita + 26 da ronda de
 suplementos + 13 da ronda de 4h de 2026-11-26 20:09 + 12 da ronda de
 4h de 2026-11-27 00:09 + 12 da ronda de 4h de 2026-11-27 04:09 + 13 da
 ronda de 4h de 2026-11-27 08:09 + 12 da ronda de 4h de 2026-11-27
 12:09 + 12 da ronda de 4h de 2026-11-27 16:09 + 14 da ronda de 4h de
 2026-11-27 20:09 + 15 da ronda diária de 2026-11-28 15:01 + 14 da ronda diária de 2026-11-29 15:01 + 15 da ronda diária de 2026-11-30 15:01 + 15 da ronda diária de 2026-12-01 15:01 + 15 da ronda diária de 2026-12-02 15:01 + 15 da ronda diária de 2026-12-03 15:01 + 15 da ronda diária de 2026-12-04 15:01 + 16 da ronda diária de 2026-12-05 15:01 + 15 da ronda diária de 2026-12-06 15:01 + 15 da ronda diária de 2026-12-07 15:01 + 18 da ronda diária de 2026-12-08 15:01 + 15 da ronda diária de 2026-12-09 15:01 + 15 da ronda diária de 2026-12-10 15:01 + 15 da ronda diária de 2026-12-11 15:01 + 15 da ronda diária de 2026-12-12 15:01 + 15 da ronda diária de 2026-12-13 15:01 + 15 da ronda diária de 2026-12-14 15:01 + 15 da ronda diária de 2026-12-16 15:01 + 15 da ronda diária de 2026-12-17 15:01 + 15 da ronda diária de 2026-12-18 15:01 + 15 da ronda diária de 2026-12-19 15:01 + 15 da ronda diária de 2026-12-20 15:01 + 15 da ronda diária de 2026-12-21 15:01 + 15 da ronda diária de 2026-12-22 15:01 + 15 da ronda diária de 2026-12-23 15:01 + 15 da ronda diária de 2026-12-24 15:01 + 15 da ronda diária de 2026-12-25 15:01 + 15 da ronda diária de 2026-12-26 15:01 + 15 da ronda diária de 2026-12-27 15:01 + 15 da ronda diária de 2026-12-28 15:01 + 15 da ronda diária de 2026-12-29 15:01 + 15 da ronda diária de 2026-12-30 15:01 + 15 da ronda diária de
-2026-12-31 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
+2026-12-31 15:01 + 16 da ronda diária de 2027-01-01 15:01; ronda de 2026-12-15 não correu) + INDICE.md + este relatório
 
 ## Cobertura por área
 
@@ -157,6 +157,20 @@ corpo (dor crónica e exercício; sono e hormonas), nutrição
 suplementos (inositol, DAA, colina, DHEA — avaliar se entram;
 creatina em mulheres — aprofundar), idosos (tecnologia e quedas;
 treino de força em casa).
+
+## Ronda diária — 2027-01-01 15:01 (rotação: juba-de-leão, ómega-7/espinheiro-marítimo, vitamina B1, iogurte, kefir, kimchi, arroz integral, transplante renal, rinite alérgica, bruxismo, puzzles, fotografia, bridge/cartas, internet/tecnologia, televisão/tempo sentado, pesca recreativa em idosos)
+
+**+16 fichas** (biblioteca de 672 → 688 fichas; 28.014 bytes nas fichas novas). Nenhuma ficha ⚠ de interacções foi editada nem criada; não há fichas de interacções a aguardar revisão. **Medicamentos — Glemway:** telehealth com envios anunciados desde 30 dez 2026 e farmácias EUA no início de jan 2027 (NovoCare/Amazon Pharmacy/CVS/Costco anunciados); stock real em farmácia ainda sem confirmação directa a 1 jan [fontes secundárias frescas de 1 jan 2027].
+
+**Suplementos (3):** `sup-juba-de-leao-cognicao` (🟡 MMSE +1,17 em défice ligeiro, certeza baixa; ❌ jovens), `sup-omega7-espinheiro-maritimo` (🟡 olho seco 1 ECR/lípidos sínteses divergem; ❌ inflamação), `sup-vitamina-b1-tiamina-idosos` (✅ deficiência; ❌ extra sem deficiência, insuficiência cardíaca nula n=274).
+
+**Nutrição (4):** `nutri-iogurte-diabetes-peso` (🟡 RR 0,86 a 80 g/dia, observacional), `nutri-kefir-glicemia-colesterol` (🟡 HOMA-IR −2,56; ❌ HbA1c/colesterol/peso), `nutri-kimchi-metabolismo-sal` (🟡 glicemia −1,93 mg/dL; ⚠ sal), `nutri-arroz-integral-diabetes` (🟡 RR 0,89 coortes; ECR só HDL).
+
+**Treino/Corpo (3):** `treino-exercicio-transplante-renal` (✅ VO2peak +3,87, 23 ECR; ❌ enxerto), `treino-exercicio-rinite-alergica` (🟡 fluxo nasal SMD 0,99, 7 ECR; ⚠ pólen), `corpo-bruxismo-exercicio-sono` (❌ exercício sem ECR directo; placa protege dentes).
+
+**Idosos (6):** `vovo-puzzles-quebra-cabecas-idosos` (❌ ECR 30 dias nulo), `vovo-fotografia-aprender-idosos` (🟡 Synapse, memória episódica), `vovo-jogos-cartas-bridge-idosos` (🟡 −20–30% défice ligeiro associado), `vovo-internet-tecnologia-cognicao-idosos` (🟡 OR 0,42/HR 0,74, observacional), `vovo-televisao-tempo-sentado-idosos` (✅ dose-resposta diabetes/mortalidade), `vovo-pesca-recreativa-idosos` (🟡 bem-estar transversal).
+
+**Ficam para a ronda seguinte:** medicamentos (confirmar stock real Glemway em farmácia; lançamentos UE Foundayo; TRIUMPH/TRANSCEND artigos), continuar rotação por temas sem ficha nas 6 áreas, revisão fina das sínteses secundárias desta ronda (bruxismo, bridge/coorte francesa, ómega-7).
 
 ## Ronda diária — 2026-12-31 15:01 (rotação: trevo vermelho, dong quai, colostro bovino, ribose, maçã, cenoura, castanha-de-caju, intestino irritável, dermatite atópica, cancro do endométrio, hérnia inguinal, tricô/crochê, cozinhar, cuidar dos netos, caminhada com cão em idosos)
 

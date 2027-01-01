@@ -760,6 +760,22 @@ fichas: 263
 | vovo-cozinhar-culinaria-idosos.md | 60+ | vovo | cozinhar, culinaria, cognicao, mortalidade, idosos, autonomia |
 | vovo-cuidar-netos-saude-idosos.md | 60+ | vovo | netos, cuidar, avos, mortalidade, cognicao, idosos |
 | vovo-trico-croche-idosos.md | 60+ | vovo | trico, croche, artesanato, cognicao, bem-estar, idosos |
+| corpo-bruxismo-exercicio-sono.md | corpo/movimento | bibi, vovo | bruxismo, ranger dentes, sono, stress, mandibula, exercicio |
+| nutri-arroz-integral-diabetes.md | nutrição | bibi, vovo | arroz integral, arroz branco, diabetes tipo 2, fibra, cereais integrais |
+| nutri-iogurte-diabetes-peso.md | nutrição | bibi, vovo | iogurte, diabetes tipo 2, peso, laticinios fermentados, proteina |
+| nutri-kefir-glicemia-colesterol.md | nutrição | bibi, vovo | kefir, glicemia, insulina, colesterol, fermentados, probiotico |
+| nutri-kimchi-metabolismo-sal.md | nutrição | bibi, vovo | kimchi, fermentados, glicemia, pressao arterial, sodio, obesidade |
+| sup-juba-de-leao-cognicao.md | suplementos | bibi, vovo | juba-de-leao, hericium erinaceus, cogumelo, cognicao, memoria, idosos |
+| sup-omega7-espinheiro-maritimo.md | suplementos | bibi, vovo | omega-7, espinheiro-maritimo, sea buckthorn, palmitoleico, olho seco, colesterol |
+| sup-vitamina-b1-tiamina-idosos.md | suplementos | bibi, vovo | vitamina b1, tiamina, deficiencia, beriberi, wernicke, idosos, insuficiencia cardiaca |
+| treino-exercicio-rinite-alergica.md | treino | bibi, vovo | rinite alergica, exercicio, nariz, polen, alergia, respiracao nasal |
+| treino-exercicio-transplante-renal.md | treino | bibi, vovo | transplante renal, exercicio, vo2peak, qualidade de vida, forca |
+| vovo-fotografia-aprender-idosos.md | 60+ | vovo | fotografia, aprender habilidade nova, memoria episodica, synapse, idosos |
+| vovo-internet-tecnologia-cognicao-idosos.md | 60+ | vovo | internet, tecnologia digital, smartphone, cognicao, demencia, idosos |
+| vovo-jogos-cartas-bridge-idosos.md | 60+ | vovo | bridge, jogos cartas, tabuleiro, cognicao, demencia, idosos, social |
+| vovo-pesca-recreativa-idosos.md | 60+ | vovo | pesca recreativa, bem-estar, natureza, idosos, stress, social |
+| vovo-puzzles-quebra-cabecas-idosos.md | 60+ | vovo | puzzle, quebra-cabeca, cognicao, visuoespacial, idosos, demencia |
+| vovo-televisao-tempo-sentado-idosos.md | 60+ | vovo | televisao, tempo sentado, sedentarismo, mortalidade, diabetes, idosos |
 
 ## Regras de uso (resumo — o desenho manda)
 
@@ -777,7 +793,3 @@ fichas: 263
 ## Ganchos .146 (gerado)
 - Nós `fitness:*`: [672 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
-
----
-
-Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md) · [questões/interconexões](../questoes/INDICE.md)
