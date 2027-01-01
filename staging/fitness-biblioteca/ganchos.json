@@ -3,14 +3,14 @@
  "data": "2026-12-15",
  "ramo": "fitness",
  "totais": {
-  "fichas": 672,
+  "fichas": 688,
   "categorias": {
-   "corpo": 101,
+   "corpo": 102,
    "med": 31,
-   "nutri": 110,
-   "sup": 180,
-   "treino": 145,
-   "vovo": 105
+   "nutri": 114,
+   "sup": 183,
+   "treino": 147,
+   "vovo": 111
   }
  },
  "nos": {
@@ -135,6 +135,28 @@
     "curva de resistência",
     "máquina vs peso livre",
     "sticking point"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:corpo"
+   ]
+  },
+  "fitness:corpo-bruxismo-exercicio-sono": {
+   "slug": "corpo-bruxismo-exercicio-sono",
+   "categoria": "corpo",
+   "titulo": "Bruxismo, sono e exercício — 🟡 stress/sono pesam mais que treino; placa protege dentes, não \"cura\"",
+   "caminho": "fitness-biblioteca/corpo-bruxismo-exercicio-sono.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/corpo/INDICE.md",
+   "temas": [
+    "bruxismo",
+    "ranger dentes",
+    "sono",
+    "stress",
+    "mandibula",
+    "exercicio"
    ],
    "personas": [
     "fitness-bibi",
@@ -3281,6 +3303,27 @@
     "fitness-categoria:nutri"
    ]
   },
+  "fitness:nutri-arroz-integral-diabetes": {
+   "slug": "nutri-arroz-integral-diabetes",
+   "categoria": "nutri",
+   "titulo": "Arroz integral vs. branco e diabetes — 🟡 troca associada a menor risco; ECR só mexem pouco nos marcadores",
+   "caminho": "fitness-biblioteca/nutri-arroz-integral-diabetes.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "arroz integral",
+    "arroz branco",
+    "diabetes tipo 2",
+    "fibra",
+    "cereais integrais"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
   "fitness:nutri-aveia-beta-glucano-colesterol": {
    "slug": "nutri-aveia-beta-glucano-colesterol",
    "categoria": "nutri",
@@ -4371,6 +4414,27 @@
     "fitness-categoria:nutri"
    ]
   },
+  "fitness:nutri-iogurte-diabetes-peso": {
+   "slug": "nutri-iogurte-diabetes-peso",
+   "categoria": "nutri",
+   "titulo": "Iogurte e diabetes tipo 2 / peso — 🟡 associação pequena e consistente; causalidade por provar",
+   "caminho": "fitness-biblioteca/nutri-iogurte-diabetes-peso.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "iogurte",
+    "diabetes tipo 2",
+    "peso",
+    "laticinios fermentados",
+    "proteina"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
   "fitness:nutri-jejum-desempenho": {
    "slug": "nutri-jejum-desempenho",
    "categoria": "nutri",
@@ -4407,6 +4471,50 @@
     "intermittent fasting older adults",
     "jejum 16 8 idosos",
     "jejum massa muscular idosos"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-kefir-glicemia-colesterol": {
+   "slug": "nutri-kefir-glicemia-colesterol",
+   "categoria": "nutri",
+   "titulo": "Kefir para glicemia e colesterol — 🟡 insulina/resistência com sinal pequeno; ❌ colesterol, HbA1c e peso sem efeito",
+   "caminho": "fitness-biblioteca/nutri-kefir-glicemia-colesterol.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "kefir",
+    "glicemia",
+    "insulina",
+    "colesterol",
+    "fermentados",
+    "probiotico"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:nutri"
+   ]
+  },
+  "fitness:nutri-kimchi-metabolismo-sal": {
+   "slug": "nutri-kimchi-metabolismo-sal",
+   "categoria": "nutri",
+   "titulo": "Kimchi e metabolismo — 🟡 efeito pequeno em glicemia; ⚠ sal elevado limita o entusiasmo",
+   "caminho": "fitness-biblioteca/nutri-kimchi-metabolismo-sal.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/nutri/INDICE.md",
+   "temas": [
+    "kimchi",
+    "fermentados",
+    "glicemia",
+    "pressao arterial",
+    "sodio",
+    "obesidade"
    ],
    "personas": [
     "fitness-bibi",
@@ -7655,6 +7763,28 @@
     "fitness-categoria:sup"
    ]
   },
+  "fitness:sup-juba-de-leao-cognicao": {
+   "slug": "sup-juba-de-leao-cognicao",
+   "categoria": "sup",
+   "titulo": "Juba-de-leão (Hericium erinaceus) para cognição — 🟡 efeito pequeno em défice ligeiro; ❌ sem prova em jovens saudáveis",
+   "caminho": "fitness-biblioteca/sup-juba-de-leao-cognicao.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "juba-de-leao",
+    "hericium erinaceus",
+    "cogumelo",
+    "cognicao",
+    "memoria",
+    "idosos"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
   "fitness:sup-kava-ansiedade-figado": {
    "slug": "sup-kava-ansiedade-figado",
    "categoria": "sup",
@@ -8240,6 +8370,28 @@
     "AREDS2",
     "vista idoso suplemento",
     "DHA visão"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-omega7-espinheiro-maritimo": {
+   "slug": "sup-omega7-espinheiro-maritimo",
+   "categoria": "sup",
+   "titulo": "Ómega-7 / espinheiro-marítimo (sea buckthorn) — 🟡 olho seco e lípidos alterados, certeza baixa; ❌ inflamação/metabolismo sem prova",
+   "caminho": "fitness-biblioteca/sup-omega7-espinheiro-maritimo.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "omega-7",
+    "espinheiro-maritimo",
+    "sea buckthorn",
+    "palmitoleico",
+    "olho seco",
+    "colesterol"
    ],
    "personas": [
     "fitness-bibi",
@@ -8950,6 +9102,29 @@
     "valeriana officinalis",
     "insónia",
     "dormir"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:sup"
+   ]
+  },
+  "fitness:sup-vitamina-b1-tiamina-idosos": {
+   "slug": "sup-vitamina-b1-tiamina-idosos",
+   "categoria": "sup",
+   "titulo": "Vitamina B1 (tiamina) — ✅ corrigir deficiência é essencial; ❌ extra sem deficiência sem benefício provado",
+   "caminho": "fitness-biblioteca/sup-vitamina-b1-tiamina-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/sup/INDICE.md",
+   "temas": [
+    "vitamina b1",
+    "tiamina",
+    "deficiencia",
+    "beriberi",
+    "wernicke",
+    "idosos",
+    "insuficiencia cardiaca"
    ],
    "personas": [
     "fitness-bibi",
@@ -11158,6 +11333,28 @@
     "fitness-categoria:treino"
    ]
   },
+  "fitness:treino-exercicio-rinite-alergica": {
+   "slug": "treino-exercicio-rinite-alergica",
+   "categoria": "treino",
+   "titulo": "Exercício na rinite alérgica — 🟡 sintomas/fluxo nasal podem melhorar; exposição ao pólen pode piorar",
+   "caminho": "fitness-biblioteca/treino-exercicio-rinite-alergica.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "rinite alergica",
+    "exercicio",
+    "nariz",
+    "polen",
+    "alergia",
+    "respiracao nasal"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
   "fitness:treino-exercicio-sindrome-down-adultos": {
    "slug": "treino-exercicio-sindrome-down-adultos",
    "categoria": "treino",
@@ -11231,6 +11428,27 @@
     "exercício",
     "TOC",
     "obsessivo-compulsivo"
+   ],
+   "personas": [
+    "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:treino"
+   ]
+  },
+  "fitness:treino-exercicio-transplante-renal": {
+   "slug": "treino-exercicio-transplante-renal",
+   "categoria": "treino",
+   "titulo": "Exercício após transplante renal — ✅ aptidão e função sobem; ❌ função do enxerto sem prova",
+   "caminho": "fitness-biblioteca/treino-exercicio-transplante-renal.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/treino/INDICE.md",
+   "temas": [
+    "transplante renal",
+    "exercicio",
+    "vo2peak",
+    "qualidade de vida",
+    "forca"
    ],
    "personas": [
     "fitness-bibi",
@@ -13451,6 +13669,26 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-fotografia-aprender-idosos": {
+   "slug": "vovo-fotografia-aprender-idosos",
+   "categoria": "vovo",
+   "titulo": "Aprender fotografia na velhice (Projecto Synapse) — 🟡 memória episódica melhorou com aprendizagem exigente",
+   "caminho": "fitness-biblioteca/vovo-fotografia-aprender-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "fotografia",
+    "aprender habilidade nova",
+    "memoria episodica",
+    "synapse",
+    "idosos"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-fragilidade-avaliacao-idosos": {
    "slug": "vovo-fragilidade-avaliacao-idosos",
    "categoria": "vovo",
@@ -13657,6 +13895,27 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-internet-tecnologia-cognicao-idosos": {
+   "slug": "vovo-internet-tecnologia-cognicao-idosos",
+   "categoria": "vovo",
+   "titulo": "Internet/tecnologia digital e cognição em idosos — 🟡 utilizadores têm menos défice; causalidade inversa provável em parte",
+   "caminho": "fitness-biblioteca/vovo-internet-tecnologia-cognicao-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "internet",
+    "tecnologia digital",
+    "smartphone",
+    "cognicao",
+    "demencia",
+    "idosos"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-jardinagem-idosos-saude": {
    "slug": "vovo-jardinagem-idosos-saude",
    "categoria": "vovo",
@@ -13672,6 +13931,28 @@
    ],
    "personas": [
     "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-jogos-cartas-bridge-idosos": {
+   "slug": "vovo-jogos-cartas-bridge-idosos",
+   "categoria": "vovo",
+   "titulo": "Bridge e jogos de cartas/tabuleiro em idosos — 🟡 associação com menos défice/demência; causalidade por provar",
+   "caminho": "fitness-biblioteca/vovo-jogos-cartas-bridge-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "bridge",
+    "jogos cartas",
+    "tabuleiro",
+    "cognicao",
+    "demencia",
+    "idosos",
+    "social"
+   ],
+   "personas": [
     "fitness-vovo"
    ],
    "relacionados": [
@@ -13992,6 +14273,27 @@
     "fitness-categoria:vovo"
    ]
   },
+  "fitness:vovo-pesca-recreativa-idosos": {
+   "slug": "vovo-pesca-recreativa-idosos",
+   "categoria": "vovo",
+   "titulo": "Pesca recreativa em idosos — 🟡 bem-estar associado; evidência transversal e pequena",
+   "caminho": "fitness-biblioteca/vovo-pesca-recreativa-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "pesca recreativa",
+    "bem-estar",
+    "natureza",
+    "idosos",
+    "stress",
+    "social"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
   "fitness:vovo-pintura-artes-idosos": {
    "slug": "vovo-pintura-artes-idosos",
    "categoria": "vovo",
@@ -14212,6 +14514,27 @@
     "proteína sarcopenia frágeis",
     "distribuição proteína idosos",
     "0.4 g/kg proteína refeição"
+   ],
+   "personas": [
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-puzzles-quebra-cabecas-idosos": {
+   "slug": "vovo-puzzles-quebra-cabecas-idosos",
+   "categoria": "vovo",
+   "titulo": "Puzzles (quebra-cabeças) em idosos — ❌ 30 dias sem transferência; 🟡 hábito de vida associado a melhor visuoespacial",
+   "caminho": "fitness-biblioteca/vovo-puzzles-quebra-cabecas-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "puzzle",
+    "quebra-cabeca",
+    "cognicao",
+    "visuoespacial",
+    "idosos",
+    "demencia"
    ],
    "personas": [
     "fitness-vovo"
@@ -14854,6 +15177,27 @@
    ],
    "personas": [
     "fitness-bibi",
+    "fitness-vovo"
+   ],
+   "relacionados": [
+    "fitness-categoria:vovo"
+   ]
+  },
+  "fitness:vovo-televisao-tempo-sentado-idosos": {
+   "slug": "vovo-televisao-tempo-sentado-idosos",
+   "categoria": "vovo",
+   "titulo": "Tempo de televisão / sentado em idosos — ✅ associação dose-resposta com diabetes e mortalidade",
+   "caminho": "fitness-biblioteca/vovo-televisao-tempo-sentado-idosos.md",
+   "indice_categoria": "fitness-biblioteca/ramificada/vovo/INDICE.md",
+   "temas": [
+    "televisao",
+    "tempo sentado",
+    "sedentarismo",
+    "mortalidade",
+    "diabetes",
+    "idosos"
+   ],
+   "personas": [
     "fitness-vovo"
    ],
    "relacionados": [

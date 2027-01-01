@@ -791,5 +791,9 @@ fichas: 263
 
 <!-- GANCHO-146 -->
 ## Ganchos .146 (gerado)
-- Nós `fitness:*`: [672 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
+- Nós `fitness:*`: [688 em ganchos.json](ganchos.json) · [ramificada/INDICE.md](ramificada/INDICE.md) por categoria · [MAPA-146.md](MAPA-146.md).
 <!-- /GANCHO-146 -->
+
+---
+
+Ligação master: [índice master](../INDICE-MASTER.md) · [memória master](../memoria/MEMORIA-MEGGY.md) · [entrada para IAs](../LEIA-ME-IA.md)
